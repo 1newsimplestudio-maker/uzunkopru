@@ -1,9 +1,9 @@
-name: Uzunkopru Gunluk Nobetci Eczane (07:00)
+name: Uzunkopru Gunluk Nobetci Eczane (09:00)
 
 on:
   schedule:
-    # Her sabah Türkiye saati 07:00 (UTC 04:00) otomatik paylaşır
-    - cron: "0 4 * * *"
+    # Her sabah Türkiye saati 09:00 (UTC 06:00) otomatik paylaşır (08:30 nöbet değişiminden sonra)
+    - cron: "0 6 * * *"
   workflow_dispatch:
     inputs:
       mode:
