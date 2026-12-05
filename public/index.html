@@ -162,6 +162,44 @@
     }
     .btn-gold { background: linear-gradient(135deg, #f5da8e 0%, #dfb456 100%); color: #0b1b30; }
     .btn-ghost { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.16); color: var(--text); }
+    .btn-ai { background: linear-gradient(135deg, #7c5cff 0%, #4e6ef2 100%); color: #ffffff; }
+    .btn-fb { background: linear-gradient(135deg, #1877f2 0%, #0d5cc4 100%); color: #ffffff; }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+
+    .status-box {
+      display: none;
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      line-height: 1.45;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(7, 18, 33, 0.85);
+    }
+    .status-box.show { display: block; }
+    .status-box.ok { border-color: rgba(74, 222, 128, 0.45); background: rgba(22, 101, 52, 0.25); color: #bbf7d0; }
+    .status-box.err { border-color: rgba(248, 113, 113, 0.5); background: rgba(127, 29, 29, 0.28); color: #fecaca; }
+    .status-box.info { border-color: rgba(147, 197, 253, 0.45); background: rgba(30, 58, 138, 0.26); color: #dbeafe; }
+
+    .publish-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .settings-drawer {
+      display: none;
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: 14px;
+      background: rgba(7, 18, 33, 0.9);
+      border: 1px solid rgba(241, 212, 131, 0.28);
+    }
+    .settings-drawer.open { display: block; }
 
     select {
       background: rgba(7, 18, 33, 0.9);
@@ -174,7 +212,7 @@
       max-width: 100%;
     }
 
-    input[type="text"] {
+    input[type="text"], input[type="password"] {
       width: 100%;
       background: rgba(7, 18, 33, 0.9);
       border: 1px solid rgba(255, 255, 255, 0.18);
@@ -284,15 +322,66 @@ Operasyonu</textarea>
           </div>
         </div>
 
+        <div class="form-field">
+          <label for="newsPostText">Facebook Paylaşım Metni (AI otomatik üretir, paylaşmadan önce dilediğiniz gibi düzenleyebilirsiniz)</label>
+          <textarea id="newsPostText" style="min-height:135px;" placeholder="Yukarıdan bir haber seçip 'AI ile Hazırla'ya basın veya kendi haber metninizi yazın..."></textarea>
+        </div>
+
         <div class="btn-row" style="margin-top:4px;">
-          <button class="btn btn-gold" onclick="renderNewsCards()">✨ Kartları Oluştur / Güncelle</button>
+          <button class="btn btn-ai" id="btnAiGen" onclick="generateNewsWithAi()">✨ AI ile İçerik &amp; Kart Üret</button>
+          <button class="btn btn-gold" onclick="renderNewsCards()">🎨 Kartları Güncelle</button>
+          <button class="btn btn-ghost" onclick="copyText('newsPostText', this)">📋 Metni Kopyala</button>
           <button class="btn btn-ghost" onclick="clearNewsForm()">Temizle</button>
+        </div>
+
+        <div class="publish-bar">
+          <select id="newsPublishMode" aria-label="Paylaşım Türü">
+            <option value="both" selected>Gönderi + Hikaye (Önerilen)</option>
+            <option value="post">Sadece Gönderi (4:5)</option>
+            <option value="story">Sadece Hikaye (9:16)</option>
+          </select>
+          <button class="btn btn-fb" id="btnFbPublish" onclick="publishNewsManual()">🚀 Tek Tıkla Facebook'ta Paylaş</button>
+          <button class="btn btn-ghost" onclick="togglePublishSettings()">⚙️ Yayın Ayarları</button>
+          <span id="publishConnBadge" style="font-size:0.8rem;color:var(--muted);"></span>
+        </div>
+
+        <div id="newsActionStatus" class="status-box"></div>
+
+        <div id="publishSettingsDrawer" class="settings-drawer">
+          <div style="font-weight:700;color:var(--gold);margin-bottom:8px;">⚙️ Tek Tıkla AI &amp; Facebook Yayın Ayarları</div>
+          <p style="font-size:0.82rem;color:var(--muted);margin-bottom:12px;">
+            Bu bilgiler <strong>sadece kendi tarayıcınızda (localStorage)</strong> saklanır; site ziyaretçileri göremez ve izinsiz paylaşım yapamaz.
+          </p>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="cfgGeminiKey">Gemini API Anahtarı</label>
+              <input id="cfgGeminiKey" type="password" placeholder="AQ.Ab8RN6..." autocomplete="off" />
+            </div>
+            <div class="form-field">
+              <label for="cfgFbPageId">Facebook Sayfa ID</label>
+              <input id="cfgFbPageId" type="text" placeholder="1502659112923714" autocomplete="off" />
+            </div>
+          </div>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="cfgFbToken">Facebook Sayfa Access Token</label>
+              <input id="cfgFbToken" type="password" placeholder="EAA..." autocomplete="off" />
+            </div>
+            <div class="form-field">
+              <label for="cfgAdminPin">Yönetici PIN (İsteğe bağlı — Vercel Env Var kuruluysa)</label>
+              <input id="cfgAdminPin" type="password" placeholder="Sadece Vercel Env Var kuruluysa gerekli" autocomplete="off" />
+            </div>
+          </div>
+          <div class="btn-row" style="margin-top:4px;">
+            <button class="btn btn-gold" onclick="savePublishSettings()">💾 Bu Cihaza Kaydet</button>
+            <button class="btn btn-ghost" onclick="clearPublishSettings()">Kayıtlı Anahtarları Sil</button>
+          </div>
         </div>
       </section>
 
       <section class="panel">
         <div class="section-title">
-          <span>📡 Canlı Uzunköprü Son Dakika Haber Akışı (Tek Tıkla Karta Aktar)</span>
+          <span>📡 Canlı Uzunköprü Son Dakika Haber Akışı (AI ile Hazırla veya Karta Aktar)</span>
           <button class="btn btn-ghost" onclick="loadNewsFeed()">Akışı Yenile</button>
         </div>
         <div id="newsFeedList" style="display:flex;flex-direction:column;gap:10px;font-size:0.9rem;color:var(--muted);">
@@ -700,11 +789,214 @@ Operasyonu</textarea>
       document.getElementById('nStoryOpen').href = storyUrl;
     }
 
+    const STORAGE_KEYS = {
+      gemini: 'uzk_gemini_key',
+      fbPageId: 'uzk_fb_page_id',
+      fbToken: 'uzk_fb_token',
+      pin: 'uzk_admin_pin',
+    };
+    let selectedNewsContext = { link: '', source: '', snippet: '' };
+    let serverStatus = { serverAiReady: false, serverFbReady: false, pinConfigured: false };
+
+    function setNewsStatus(kind, htmlText) {
+      const el = document.getElementById('newsActionStatus');
+      el.className = 'status-box show ' + kind;
+      el.innerHTML = htmlText;
+    }
+
     function clearNewsForm() {
       document.getElementById('newsTitle').value = '';
       document.getElementById('newsSub').value = '';
       document.getElementById('newsTag').value = '';
+      document.getElementById('newsPostText').value = '';
+      selectedNewsContext = { link: '', source: '', snippet: '' };
+      document.getElementById('newsActionStatus').className = 'status-box';
       document.getElementById('newsTitle').focus();
+    }
+
+    function togglePublishSettings(forceOpen) {
+      const d = document.getElementById('publishSettingsDrawer');
+      if (forceOpen === true) d.classList.add('open');
+      else if (forceOpen === false) d.classList.remove('open');
+      else d.classList.toggle('open');
+    }
+
+    function getLocalCreds() {
+      return {
+        gemini: (localStorage.getItem(STORAGE_KEYS.gemini) || '').trim(),
+        fbPageId: (localStorage.getItem(STORAGE_KEYS.fbPageId) || '1502659112923714').trim(),
+        fbToken: (localStorage.getItem(STORAGE_KEYS.fbToken) || '').trim(),
+        pin: (localStorage.getItem(STORAGE_KEYS.pin) || '').trim(),
+      };
+    }
+
+    function refreshConnBadge() {
+      const c = getLocalCreds();
+      const aiOk = Boolean(c.gemini || serverStatus.serverAiReady);
+      const fbOk = Boolean(c.fbToken || (serverStatus.serverFbReady && c.pin));
+      const badge = document.getElementById('publishConnBadge');
+      if (aiOk && fbOk) {
+        badge.innerHTML = '<span style="color:#4ade80;">● AI &amp; Facebook Hazır</span>';
+      } else if (aiOk) {
+        badge.innerHTML = '<span style="color:#facc15;">● AI Hazır • Facebook için Yayın Ayarlarını girin</span>';
+      } else {
+        badge.innerHTML = '<span style="color:#9eb5cf;">● İlk kullanım için Yayın Ayarlarından anahtar girin</span>';
+      }
+    }
+
+    function loadPublishSettings() {
+      const c = getLocalCreds();
+      document.getElementById('cfgGeminiKey').value = c.gemini;
+      document.getElementById('cfgFbPageId').value = c.fbPageId;
+      document.getElementById('cfgFbToken').value = c.fbToken;
+      document.getElementById('cfgAdminPin').value = c.pin;
+      fetch('/api/publish-status')
+        .then((r) => r.json())
+        .then((d) => {
+          if (d && d.ok) serverStatus = d;
+          refreshConnBadge();
+        })
+        .catch(() => refreshConnBadge());
+    }
+
+    function savePublishSettings() {
+      const g = document.getElementById('cfgGeminiKey').value.trim();
+      const pid = document.getElementById('cfgFbPageId').value.trim() || '1502659112923714';
+      const tok = document.getElementById('cfgFbToken').value.trim();
+      const pin = document.getElementById('cfgAdminPin').value.trim();
+      if (g) localStorage.setItem(STORAGE_KEYS.gemini, g);
+      else localStorage.removeItem(STORAGE_KEYS.gemini);
+      localStorage.setItem(STORAGE_KEYS.fbPageId, pid);
+      if (tok) localStorage.setItem(STORAGE_KEYS.fbToken, tok);
+      else localStorage.removeItem(STORAGE_KEYS.fbToken);
+      if (pin) localStorage.setItem(STORAGE_KEYS.pin, pin);
+      else localStorage.removeItem(STORAGE_KEYS.pin);
+      refreshConnBadge();
+      togglePublishSettings(false);
+      setNewsStatus('ok', '✅ Yayın ayarları bu tarayıcıya güvenle kaydedildi. Artık tek tıkla AI üretim ve Facebook paylaşımı yapabilirsiniz.');
+    }
+
+    function clearPublishSettings() {
+      Object.values(STORAGE_KEYS).forEach((k) => localStorage.removeItem(k));
+      document.getElementById('cfgGeminiKey').value = '';
+      document.getElementById('cfgFbPageId').value = '1502659112923714';
+      document.getElementById('cfgFbToken').value = '';
+      document.getElementById('cfgAdminPin').value = '';
+      refreshConnBadge();
+      setNewsStatus('info', 'Kayıtlı yerel anahtarlar temizlendi.');
+    }
+
+    async function generateNewsWithAi(itemOverride) {
+      const c = getLocalCreds();
+      if (!c.gemini && !serverStatus.serverAiReady) {
+        togglePublishSettings(true);
+        setNewsStatus('err', '⚠️ Gemini AI için önce <strong>Yayın Ayarları</strong> kısmından Gemini API anahtarınızı girip kaydedin.');
+        return;
+      }
+
+      const title = itemOverride ? itemOverride.title : document.getElementById('newsTitle').value.trim();
+      const snippet = itemOverride
+        ? itemOverride.snippet || itemOverride.cardSubtitle || ''
+        : selectedNewsContext.snippet || document.getElementById('newsSub').value.trim() || document.getElementById('newsPostText').value.trim();
+      const link = itemOverride ? itemOverride.link || '' : selectedNewsContext.link || '';
+      const source = itemOverride ? itemOverride.source || '' : selectedNewsContext.source || 'Manuel Giriş';
+
+      if (itemOverride) {
+        selectedNewsContext = { link, source, snippet };
+      }
+
+      const btn = document.getElementById('btnAiGen');
+      btn.disabled = true;
+      btn.textContent = '⏳ Gemini İçerik Üretiyor...';
+      setNewsStatus('info', '✨ Gemini haberin detaylarını okuyor, özgün Facebook metni ve kart başlıklarını hazırlıyor...');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      try {
+        const headers = { 'Content-Type': 'application/json' };
+        if (c.gemini) headers['x-gemini-key'] = c.gemini;
+        if (c.pin) headers['x-admin-pin'] = c.pin;
+
+        const res = await fetch('/api/news-ai', {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({ title, snippet, link, source }),
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error(data.error || 'AI yanıtı alınamadı.');
+
+        document.getElementById('newsTitle').value = data.cardTitle || title;
+        document.getElementById('newsSub').value = data.cardSubtitle || '';
+        document.getElementById('newsAccent').value = data.accent || 'red';
+        document.getElementById('newsPostText').value = data.facebookPost || '';
+        renderNewsCards();
+        setNewsStatus('ok', '✅ <strong>AI içeriği ve kartlar hazır!</strong> Aşağıdan görselleri ve metni kontrol edip <strong>🚀 Tek Tıkla Facebook\'ta Paylaş</strong> butonuna basabilirsiniz.');
+      } catch (e) {
+        setNewsStatus('err', '❌ AI üretim hatası: ' + String(e.message || e).replace(/</g, '&lt;'));
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '✨ AI ile İçerik & Kart Üret';
+      }
+    }
+
+    async function publishNewsManual() {
+      const c = getLocalCreds();
+      if (!c.fbToken && !(serverStatus.serverFbReady && c.pin)) {
+        togglePublishSettings(true);
+        setNewsStatus('err', '⚠️ Tek tıkla paylaşım için <strong>Yayın Ayarları</strong> bölümünden Facebook Sayfa Access Token bilginizi girip kaydedin.');
+        return;
+      }
+
+      const title = document.getElementById('newsTitle').value.trim();
+      const subtitle = document.getElementById('newsSub').value.trim();
+      const tag = document.getElementById('newsTag').value.trim();
+      const accent = document.getElementById('newsAccent').value;
+      const message = document.getElementById('newsPostText').value.trim();
+      const mode = document.getElementById('newsPublishMode').value;
+
+      if (!title) {
+        setNewsStatus('err', '⚠️ Lütfen önce bir haber başlığı girin.');
+        return;
+      }
+
+      const modeLabel = mode === 'both' ? 'Gönderi + Hikaye' : mode === 'post' ? 'Sadece Gönderi' : 'Sadece Hikaye';
+      if (!confirm(`"${title.replace(/\n/g, ' ')}"\n\nBu haber Uzunköprü'de Yaşam Facebook sayfasında (${modeLabel}) olarak hemen yayınlansın mı?`)) {
+        return;
+      }
+
+      const btn = document.getElementById('btnFbPublish');
+      btn.disabled = true;
+      btn.textContent = '⏳ Facebook\'a Yayınlanıyor...';
+      setNewsStatus('info', `🚀 Kartlar üretiliyor ve Facebook sayfanıza (${modeLabel}) olarak yükleniyor... Lütfen birkaç saniye bekleyin.`);
+
+      try {
+        const headers = { 'Content-Type': 'application/json' };
+        if (c.fbToken) {
+          headers['x-fb-token'] = c.fbToken;
+          headers['x-fb-page-id'] = c.fbPageId || '1502659112923714';
+        }
+        if (c.pin) headers['x-admin-pin'] = c.pin;
+
+        const res = await fetch('/api/news-publish', {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({ title, subtitle, tag, accent, message, mode }),
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error(data.error || 'Paylaşım başarısız oldu.');
+
+        const parts = [];
+        if (data.postId) parts.push('Gönderi ✓');
+        if (data.storyId) parts.push('Hikaye ✓');
+        setNewsStatus(
+          'ok',
+          `✅ <strong>Facebook'ta başarıyla yayınlandı!</strong> (${parts.join(' • ')}) — <a href="${data.pageUrl}" target="_blank" style="color:#f5da8e;text-decoration:underline;">Sayfada Görüntüle</a>`
+        );
+      } catch (e) {
+        setNewsStatus('err', '❌ Facebook yayın hatası: ' + String(e.message || e).replace(/</g, '&lt;'));
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "🚀 Tek Tıkla Facebook'ta Paylaş";
+      }
     }
 
     async function loadNewsFeed() {
@@ -725,17 +1017,32 @@ Operasyonu</textarea>
           left.style.cssText = 'flex:1;min-width:220px;';
           const similarText = item.similarCount > 1 ? ` • ${item.similarCount} kaynak tekilleştirildi` : '';
           left.innerHTML = `<div style="font-weight:700;color:#f3f7fc;">${item.title.replace(/</g,'&lt;')}</div><div style="font-size:0.78rem;color:#9eb5cf;margin-top:3px;">${item.source.replace(/</g,'&lt;')}${similarText}</div>`;
+
+          const actions = document.createElement('div');
+          actions.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;';
+
+          const aiBtn = document.createElement('button');
+          aiBtn.className = 'btn btn-ai';
+          aiBtn.style.padding = '8px 14px';
+          aiBtn.textContent = '✨ AI ile Hazırla';
+          aiBtn.onclick = () => generateNewsWithAi(item);
+
           const btn = document.createElement('button');
           btn.className = 'btn btn-ghost';
+          btn.style.padding = '8px 14px';
           btn.textContent = 'Karta Aktar';
           btn.onclick = () => {
+            selectedNewsContext = { link: item.link || '', source: item.source || '', snippet: item.snippet || '' };
             document.getElementById('newsTitle').value = item.cardTitle || item.title;
             document.getElementById('newsSub').value = item.cardSubtitle || '';
             renderNewsCards();
             window.scrollTo({ top: 0, behavior: 'smooth' });
           };
+
+          actions.appendChild(aiBtn);
+          actions.appendChild(btn);
           row.appendChild(left);
-          row.appendChild(btn);
+          row.appendChild(actions);
           box.appendChild(row);
         });
       } catch (e) {
@@ -743,6 +1050,7 @@ Operasyonu</textarea>
       }
     }
 
+    loadPublishSettings();
     renderNewsCards();
     loadNewsFeed();
     loadWeather();
