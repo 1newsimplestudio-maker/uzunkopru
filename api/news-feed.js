@@ -1,5 +1,5 @@
 // Canlı Uzunköprü Haber Akışı (Yerel Edirne RSS + Google Haberler — Akıllı Olay Tekilleştirmeli)
-import { dedupeNewsItems } from './_lib/newsDedupe.js';
+import { dedupeNewsItems, isClickbaitTitle, isSocialNoiseSource } from './_lib/newsDedupe.js';
 
 const RSS_FEEDS = [
   { name: 'Hudut Gazetesi', url: 'https://www.hudutgazetesi.com/rss', isGoogle: false },
@@ -62,6 +62,7 @@ function parseRssItems(xml, feed) {
     if (BLOCKED_RE.test(titleLow)) continue;
     if (!titleLow.includes('uzunköprü') && !hay.includes('uzunköprü')) continue;
     if (feed.isGoogle && !titleLow.includes('uzunköprü')) continue;
+    if (feed.isGoogle && (isClickbaitTitle(title) || isSocialNoiseSource(source))) continue;
 
     const ts = pubDate ? Date.parse(pubDate) : Date.now();
     items.push({

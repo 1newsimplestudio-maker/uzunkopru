@@ -73,7 +73,16 @@ const STOPWORDS = new Set([
   'ajansi',
 ]);
 
-const CLICKBAIT_RE = /şaşkına çevirdi|bakın ne çıktı|görenler inanamadı|gözlerine inanamadı|şoke oldu|hayrete düşürdü/i;
+const CLICKBAIT_RE = /şaşkına çevirdi|bakın ne çıktı|görenler inanamadı|gözlerine inanamadı|şoke oldu|hayrete düşürdü|çıkanlar .*çevirdi/i;
+const SOCIAL_SOURCE_RE = /^(instagram|facebook|tiktok|youtube|twitter|x\.com)$/i;
+
+export function isClickbaitTitle(title = '') {
+  return CLICKBAIT_RE.test(title);
+}
+
+export function isSocialNoiseSource(source = '') {
+  return SOCIAL_SOURCE_RE.test(String(source).trim());
+}
 
 function stemTurkishToken(raw) {
   if (/^\d+$/.test(raw)) return raw; // Sayılar olay parmak izidir (ör. "9", "2027", "16")
@@ -174,8 +183,10 @@ export function isSameNewsEvent(a, b) {
 
 function sourcePriority(item) {
   let score = 0;
-  if (!item.isGoogle) score += 10; // Doğrudan yerel Edirne gazeteleri her zaman öncelikli
-  if (CLICKBAIT_RE.test(item.title || '')) score -= 5; // Tık tuzağı başlıkları en alta it
+  if (!item.isGoogle) score += 12; // Doğrudan yerel Edirne gazeteleri her zaman öncelikli
+  if (SOCIAL_SOURCE_RE.test(item.source || '')) score -= 10; // Sosyal medya gönderisi yerine haber sitesi başlığını seç
+  if (CLICKBAIT_RE.test(item.title || '')) score -= 8; // Tık tuzağı başlıkları en alta it
+  if ((item.title || '').length > 130) score -= 4; // Aşırı uzun sosyal medya metin başlıklarını düşür
   if ((item.snippet || item.body || '').length > 140) score += 2;
   return score;
 }

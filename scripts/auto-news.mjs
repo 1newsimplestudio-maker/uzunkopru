@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { dedupeNewsItems, isSameNewsEvent } from '../api/_lib/newsDedupe.js';
+import { dedupeNewsItems, isSameNewsEvent, isClickbaitTitle, isSocialNoiseSource } from '../api/_lib/newsDedupe.js';
 
 const GRAPH_VERSION = 'v22.0';
 const STATE_FILE = 'data/published-news.json';
@@ -103,6 +103,7 @@ function parseRssItems(xml, feed) {
     if (BLOCKED_RE.test(titleLow)) continue;
     if (!titleLow.includes('uzunköprü') && !descLow.includes('uzunköprü')) continue;
     if (feed.isGoogle && !titleLow.includes('uzunköprü')) continue;
+    if (feed.isGoogle && (isClickbaitTitle(title) || isSocialNoiseSource(source))) continue;
 
     const ts = pubDate ? Date.parse(pubDate) : Date.now();
     const ageHours = (Date.now() - (Number.isNaN(ts) ? Date.now() : ts)) / 3600000;
@@ -162,7 +163,7 @@ async function callGeminiEditor(item, articleText, recentTitles) {
     '1. Haber doğrudan Edirne\'nin Uzunköprü ilçesini ilgilendirmiyorsa veya hava durumu/nöbetçi eczane/reklam/spam niteliğindeyse "shouldPublish": false yap.',
     '2. Haber, aşağıdaki SON PAYLAŞILAN BAŞLIKLAR listesindeki herhangi bir olayla AYNI olayı anlatıyorsa (farklı siteden gelmiş olsa bile) "shouldPublish": false ve "skipReason": "duplicate" yap.',
     '3. Haberde GEÇMEYEN hiçbir bilgi, sayı, isim veya detay UYDURMA. Sadece verilen metne sadık kalarak %100 özgün, akıcı, tarafsız, saygılı Türkçe bir haber metni yaz.',
-    '4. "cardTitle": Görsel haber kartı için vurucu, sade ve okunaklı başlık (toplam 3-8 kelime, satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, normal başlık düzeninde yaz).',
+    '4. "cardTitle": Görsel haber kartı için vurucu, sade ve okunaklı başlık (toplam 3-8 kelime, satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, normal başlık düzeninde ve %100 doğru Türkçe imla ile yaz; kısaltma/uydurma/bozuk kelime kullanma).',
     '5. "cardSubtitle": Karttaki renkli alt başlık (tek kısa vurucu cümle, 4-10 kelime).',
     '6. "accent": Haber türüne göre sadece biri: "red" (asayiş, kaza, operasyon, son dakika), "navy" (belediye, kaymakamlık, atama, resmi duyuru), "green" (spor, başarı, yatırım, müjde), "gold" (kültür, tarih, tarım, etkinlik).',
     '7. "facebookPost": Facebook gönderisi için 2 kısa paragraflık özgün Türkçe haber özeti + en alta uygun 4-5 yerel etiket (#Uzunköprü #UzunköprüdeYaşam #Edirne vb.).',
