@@ -1,0 +1,207 @@
+name: Uzunkopruspor Mac Sonucu Otomasyonu
+
+on:
+  schedule:
+    # Maç günleri (Cumartesi, Pazar, Çarşamba) Türkiye saati 16:00, 18:00, 20:00, 22:00, 00:00 kontrol eder
+    - cron: "0 13,15,17,19,21 * * 0,3,6"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Paylaşım türü (both / post / story)"
+        required: true
+        default: "both"
+        type: choice
+        options:
+          - both
+          - post
+          - story
+      match_id:
+        description: "İsteğe bağlı özel maç ID (boş bırakılırsa en son biten maç)"
+        required: false
+        default: ""
+      force:
+        description: "Daha önce paylaşılmış olsa bile tekrar paylaş"
+        required: true
+        default: false
+        type: boolean
+      dry_run:
+        description: "Güvenli test (true = Facebook'a atmadan dene)"
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  check-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Biten Uzunköprüspor Maçını Kontrol Et ve Paylaş
+        id: publish
+        env:
+          APP_URL: ${{ secrets.VERCEL_APP_URL }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          MODE: ${{ github.event.inputs.mode || 'both' }}
+          MATCH_ID: ${{ github.event.inputs.match_id || '' }}
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: |
+          node << 'EOF'
+          const fs = require('node:fs');
+          const GRAPH_VERSION = 'v22.0';
+          const STATE_FILE = 'data/last-published-match.json';
+
+          const appUrl = (process.env.APP_URL || 'https://uzunkoprudeyasam.vercel.app').replace(/\/$/, '');
+          const pageId = process.env.FB_PAGE_ID;
+          const token = process.env.FB_PAGE_ACCESS_TOKEN;
+          const mode = process.env.MODE || 'both';
+          const requestedId = (process.env.MATCH_ID || '').trim();
+          const force = process.env.FORCE === 'true';
+          const dryRun = process.env.DRY_RUN === 'true';
+          const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+          function readState() {
+            try {
+              return JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
+            } catch {
+              return { publishedMatchIds: [], lastUpdated: null };
+            }
+          }
+
+          async function fetchJson(url) {
+            const res = await fetch(url);
+            const data = await res.json();
+            if (!res.ok || data.ok === false) throw new Error(`API hatası: ${data.error || res.status}`);
+            return data;
+          }
+
+          async function fetchPng(url) {
+            const res = await fetch(url);
+            if (!res.ok) throw new Error(`Kart indirilemedi: HTTP ${res.status}`);
+            return Buffer.from(await res.arrayBuffer());
+          }
+
+          async function fbPostPhoto(pngBuffer, { message, published }) {
+            const form = new FormData();
+            form.append('source', new Blob([pngBuffer], { type: 'image/png' }), published ? 'mac-sonucu-post.png' : 'mac-sonucu-story.png');
+            form.append('published', published ? 'true' : 'false');
+            if (message) form.append('message', message);
+            form.append('access_token', token);
+
+            const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${pageId}/photos`, {
+              method: 'POST',
+              body: form,
+            });
+            const data = await res.json();
+            if (!res.ok || data.error) throw new Error(`Facebook fotoğraf hatası: ${data?.error?.message || res.status}`);
+            return data;
+          }
+
+          async function fbPublishStory(pngBuffer) {
+            const uploaded = await fbPostPhoto(pngBuffer, { published: false });
+            await sleep(2500);
+
+            const publishOnce = async () => {
+              const params = new URLSearchParams({ photo_id: uploaded.id, access_token: token });
+              const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${pageId}/photo_stories`, {
+                method: 'POST',
+                body: params,
+              });
+              const data = await res.json();
+              return { ok: res.ok && !data.error, status: res.status, data };
+            };
+
+            let attempt = await publishOnce();
+            if (!attempt.ok) {
+              await sleep(3000);
+              attempt = await publishOnce();
+            }
+            if (!attempt.ok) throw new Error(`Facebook hikaye hatası: ${attempt.data?.error?.message || attempt.status}`);
+            return { photoId: uploaded.id, ...attempt.data };
+          }
+
+          (async () => {
+            const state = readState();
+            const sportUrl = requestedId
+              ? `${appUrl}/api/sport?matchId=${encodeURIComponent(requestedId)}`
+              : `${appUrl}/api/sport`;
+            const data = await fetchJson(sportUrl);
+            const match = data.latestMatch;
+
+            if (!match) {
+              console.log('Tamamlanmış maç bulunamadı.');
+              return;
+            }
+
+            console.log(`Bulunan maç: ${match.home.name} ${match.home.score}-${match.away.score} ${match.away.name} (${match.matchId}) | MS=${match.isFullTime} | Golcüler=${match.totalScorersFound}`);
+
+            if (!match.isFullTime && !force) {
+              console.log('Maç henüz bitmemiş (MS değil), bekleniyor.');
+              return;
+            }
+
+            if (!force && state.publishedMatchIds.includes(match.matchId)) {
+              console.log('Bu maç daha önce paylaşılmış, tekrar paylaşılmayacak.');
+              return;
+            }
+
+            // Gol olan maç yeni bittiyse (<3.5 saat) ve Mackolik golcüleri henüz girmediyse bir sonraki kontrole bırak
+            const totalGoals = (match.home.score || 0) + (match.away.score || 0);
+            const ageSec = Math.floor(Date.now() / 1000) - match.timestamp;
+            if (!force && !dryRun && totalGoals > 0 && match.totalScorersFound === 0 && ageSec < 3.5 * 3600) {
+              console.log('Gol atan oyuncular Mackolik tarafında henüz işlenmemiş; bir sonraki kontrolde tekrar denenecek.');
+              return;
+            }
+
+            const ts = Date.now();
+            const doPost = mode === 'both' || mode === 'post';
+            const doStory = mode === 'both' || mode === 'story';
+
+            if (doPost) {
+              const postPng = await fetchPng(`${appUrl}/api/sport-card?kind=match&type=post&matchId=${encodeURIComponent(match.matchId)}&t=${ts}`);
+              console.log(`Maç gönderi kartı hazır: ${postPng.length} bytes`);
+              if (dryRun) {
+                console.log('[DRY RUN] Maç gönderisi atlandı.');
+              } else {
+                const postRes = await fbPostPhoto(postPng, { message: match.caption, published: true });
+                console.log('✅ Maç gönderisi yayınlandı:', postRes.post_id || postRes.id);
+              }
+            }
+
+            if (doStory) {
+              const storyPng = await fetchPng(`${appUrl}/api/sport-card?kind=match&type=story&matchId=${encodeURIComponent(match.matchId)}&t=${ts}`);
+              console.log(`Maç hikaye kartı hazır: ${storyPng.length} bytes`);
+              if (dryRun) {
+                console.log('[DRY RUN] Maç hikayesi atlandı.');
+              } else {
+                const storyRes = await fbPublishStory(storyPng);
+                console.log('✅ Maç hikayesi yayınlandı:', JSON.stringify(storyRes));
+              }
+            }
+
+            if (!dryRun && !state.publishedMatchIds.includes(match.matchId)) {
+              state.publishedMatchIds.push(match.matchId);
+              state.lastUpdated = new Date().toISOString();
+              fs.mkdirSync('data', { recursive: true });
+              fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2) + '\n', 'utf8');
+              fs.appendFileSync(process.env.GITHUB_OUTPUT, 'state_changed=true\n');
+            }
+          })().catch((err) => {
+            console.error('❌ Hata:', err.message);
+            process.exit(1);
+          });
+          EOF
+
+      - name: Paylaşılan Maç Kaydını Güncelle
+        if: steps.publish.outputs.state_changed == 'true'
+        run: |
+          git config user.name "Uzunkoprude Yasam Bot"
+          git config user.email "bot@uzunkoprudeyasam.local"
+          git add data/last-published-match.json
+          git commit -m "chore: record published Uzunkopruspor match"
+          git push
