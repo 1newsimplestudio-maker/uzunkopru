@@ -1,0 +1,25 @@
+# İsteğe bağlı yedek tetikleyici (Vercel Cron zaten her sabah otomatik çalışır!)
+# GitHub'dan manuel tetiklemek veya Vercel Cron yerine tam dakikada GitHub Actions kullanmak isterseniz
+# GitHub Repo -> Settings -> Secrets -> Actions kısmına VERCEL_APP_URL ve CRON_SECRET ekleyebilirsiniz.
+name: Uzunkopru Gunluk Hava Durumu
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Paylaşım türü (both / post / story)"
+        required: true
+        default: "both"
+  # Vercel Cron yerine GitHub Actions Cron kullanmak isterseniz alttaki 2 satırın başındaki # işaretini kaldırın:
+  # schedule:
+  #   - cron: "0 5 * * *" # Her sabah Türkiye saati 08:00 (UTC 05:00)
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Vercel Paylaşım API'sini Tetikle
+        run: |
+          MODE="${{ github.event.inputs.mode || 'both' }}"
+          curl -f -X POST "${{ secrets.VERCEL_APP_URL }}/api/publish?mode=${MODE}" \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}"
