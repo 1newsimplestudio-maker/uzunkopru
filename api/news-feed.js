@@ -17,19 +17,83 @@ const RSS_FEEDS = [
 const BLOCKED_RE =
   /hava durumu|saatlik hava|namaz vakit|imsakiye|nöbetçi eczane|günlük burç|altın fiyat|döviz kuru|sayısal loto|şans topu|süper loto|on numara/i;
 
+const ABBR_END_RE = /(?:^|\s)(?:dr|prof|doç|av|sn|no|vb|vs|mah|cad|sok|blv|apt|st|t\.c|a\.ş|ltd|şti|b|m|a)\.$/i;
+
 function decodeEntities(str = '') {
   return str
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
-    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&nbsp;|&#160;/g, ' ')
     .replace(/&#8217;|&#039;|&apos;/g, "'")
     .replace(/&#8220;|&#8221;|&quot;/g, '"')
     .replace(/&#8211;|&#8212;/g, '–')
-    .replace(/&amp;/g, '&')
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
     .replace(/<[^>]+>/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+function extractFirstCompleteSentence(text = '', maxLen = 210) {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (!clean) return '';
+
+  // Cümle sonu noktalama işaretlerini tara (. ! ?), ancak "1. Amatör", "7. hafta", "Dr.", "B." gibi kısaltmaları atla
+  const re = /[.!?](?:\s+|$)/g;
+  let m;
+  while ((m = re.exec(clean)) !== null) {
+    const endIdx = m.index + 1;
+    const candidate = clean.slice(0, endIdx).trim();
+    const beforePunct = clean.slice(0, m.index);
+
+    // Sayı sonrası nokta (ör. "7. hafta", "1. Amatör") cümle sonu değildir
+    if (clean[m.index] === '.' && /\d$/.test(beforePunct)) continue;
+    // Bilinen Türkçe kısaltmalar cümle sonu değildir
+    if (clean[m.index] === '.' && ABBR_END_RE.test(candidate)) continue;
+    // Çok kısa parça (ör. tek harf) atla
+    if (candidate.length < 28) continue;
+
+    if (candidate.length <= maxLen) return candidate;
+    // Tek cümle 210 karakterden uzunsa noktalı virgül varsa ilk tam yargıyı al
+    const semi = candidate.indexOf(';');
+    if (semi >= 45 && semi <= maxLen) {
+      return candidate.slice(0, semi).trim() + '.';
+    }
+    return candidate.slice(0, maxLen).replace(/[,;:\-\s]+$/, '').trim();
+  }
+
+  return '';
+}
+
+function buildCardFields(title, desc, source, isGoogle) {
+  let cardTitle = title;
+  let cardSubtitle = '';
+
+  const titleLow = title.toLocaleLowerCase('tr-TR');
+  const descLow = desc.toLocaleLowerCase('tr-TR');
+  const descIsRepeat =
+    isGoogle ||
+    !desc ||
+    desc.length < 35 ||
+    descLow.startsWith(titleLow.slice(0, Math.min(30, titleLow.length)));
+
+  if (!descIsRepeat) {
+    cardSubtitle = extractFirstCompleteSentence(desc, 210);
+  }
+
+  // Eğer RSS açıklamasında tam cümle yoksa (ör. Google Haberler), başlığı "Başlık! Alt açıklama" veya "Başlık: Alt açıklama" olarak temiz böl
+  if (!cardSubtitle) {
+    const splitMatch = title.match(/^(.{12,70}?)[!:]\s+(.{12,140})$/);
+    if (splitMatch) {
+      cardTitle = splitMatch[1].trim();
+      const rawSub = splitMatch[2].trim();
+      cardSubtitle = /[.!?]$/.test(rawSub) ? rawSub : `${rawSub}.`;
+    } else {
+      cardSubtitle = '';
+    }
+  }
+
+  return { cardTitle, cardSubtitle };
 }
 
 function parseRssItems(xml, feed) {
@@ -65,14 +129,17 @@ function parseRssItems(xml, feed) {
     if (feed.isGoogle && (isClickbaitTitle(title) || isSocialNoiseSource(source))) continue;
 
     const ts = pubDate ? Date.parse(pubDate) : Date.now();
+    const { cardTitle, cardSubtitle } = buildCardFields(title, desc, source, feed.isGoogle);
     items.push({
       title,
+      cardTitle,
+      cardSubtitle,
       link,
       source,
       isGoogle: feed.isGoogle,
       pubDate,
       timestamp: Number.isNaN(ts) ? Date.now() : ts,
-      snippet: desc.slice(0, 320),
+      snippet: desc.slice(0, 420),
     });
   }
   return items;

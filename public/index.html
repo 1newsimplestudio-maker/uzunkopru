@@ -729,8 +729,8 @@ Operasyonu</textarea>
           btn.className = 'btn btn-ghost';
           btn.textContent = 'Karta Aktar';
           btn.onclick = () => {
-            document.getElementById('newsTitle').value = item.title;
-            document.getElementById('newsSub').value = (item.snippet || '').slice(0, 90);
+            document.getElementById('newsTitle').value = item.cardTitle || item.title;
+            document.getElementById('newsSub').value = item.cardSubtitle || '';
             renderNewsCards();
             window.scrollTo({ top: 0, behavior: 'smooth' });
           };

@@ -36,11 +36,11 @@ const BLOCKED_RE =
 function decodeEntities(str = '') {
   return str
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
-    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&nbsp;|&#160;/g, ' ')
     .replace(/&#8217;|&#039;|&apos;/g, "'")
     .replace(/&#8220;|&#8221;|&quot;/g, '"')
     .replace(/&#8211;|&#8212;/g, '–')
-    .replace(/&amp;/g, '&')
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
     .replace(/<[^>]+>/g, ' ')
@@ -164,7 +164,7 @@ async function callGeminiEditor(item, articleText, recentTitles) {
     '2. Haber, aşağıdaki SON PAYLAŞILAN BAŞLIKLAR listesindeki herhangi bir olayla AYNI olayı anlatıyorsa (farklı siteden gelmiş olsa bile) "shouldPublish": false ve "skipReason": "duplicate" yap.',
     '3. Haberde GEÇMEYEN hiçbir bilgi, sayı, isim veya detay UYDURMA. Sadece verilen metne sadık kalarak %100 özgün, akıcı, tarafsız, saygılı Türkçe bir haber metni yaz.',
     '4. "cardTitle": Görsel haber kartı için vurucu, sade ve okunaklı başlık (toplam 3-8 kelime, satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, normal başlık düzeninde ve %100 doğru Türkçe imla ile yaz; kısaltma/uydurma/bozuk kelime kullanma).',
-    '5. "cardSubtitle": Karttaki renkli alt başlık (tek kısa vurucu cümle, 4-10 kelime).',
+    '5. "cardSubtitle": Karttaki renkli alt başlık (mutlaka anlamlı, eksiksiz, yüklemi tam tek bir Türkçe cümle; 5-12 kelime, asla yarım veya virgülle biten ifade yazma).',
     '6. "accent": Haber türüne göre sadece biri: "red" (asayiş, kaza, operasyon, son dakika), "navy" (belediye, kaymakamlık, atama, resmi duyuru), "green" (spor, başarı, yatırım, müjde), "gold" (kültür, tarih, tarım, etkinlik).',
     '7. "facebookPost": Facebook gönderisi için 2 kısa paragraflık özgün Türkçe haber özeti + en alta uygun 4-5 yerel etiket (#Uzunköprü #UzunköprüdeYaşam #Edirne vb.).',
     '',
