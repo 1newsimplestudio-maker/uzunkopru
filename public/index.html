@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uzunköprü'de Yaşam — Hava Durumu Stüdyosu</title>
+  <link rel="icon" href="/assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-950: #081526;
+      --navy-900: #0c1f38;
+      --navy-800: #132d4f;
+      --gold: #f0ca75;
+      --gold-soft: rgba(240, 202, 117, 0.16);
+      --border: rgba(240, 202, 117, 0.22);
+      --text: #f3f7fc;
+      --muted: #a6bdd6;
+      --ok: #38d39f;
+      --warn: #f5b952;
+      --err: #ff7a7a;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at 80% 0%, #19385f 0%, var(--navy-950) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    .hero-banner {
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+      background:
+        linear-gradient(180deg, rgba(8, 21, 38, 0.72) 0%, rgba(8, 21, 38, 0.94) 100%),
+        url('/assets/bridge-bg.jpg') center/cover no-repeat;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 28px 20px;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand img {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      border: 2.5px solid var(--gold);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+    }
+
+    .brand h1 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #f8e2a5;
+      letter-spacing: 0.3px;
+    }
+
+    .brand p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      background: rgba(12, 31, 56, 0.85);
+      border: 1px solid var(--border);
+    }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--warn);
+    }
+
+    .dot.ok { background: var(--ok); box-shadow: 0 0 10px var(--ok); }
+
+    .weather-strip {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 14px;
+    }
+
+    .mini-stat {
+      background: rgba(12, 31, 56, 0.78);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+    }
+
+    .mini-stat span {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .mini-stat strong {
+      font-size: 1.28rem;
+      font-weight: 800;
+    }
+
+    .section-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #f8e2a5;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (max-width: 860px) {
+      .cards-grid { grid-template-columns: 1fr; }
+    }
+
+    .panel {
+      background: rgba(12, 31, 56, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+    }
+
+    .preview-frame {
+      width: 100%;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--navy-950);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 260px;
+    }
+
+    .preview-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .story-wrap {
+      max-width: 340px;
+      margin: 0 auto;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #f5da8e 0%, #dfb456 100%);
+      color: #0b1b30;
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(255, 255, 255, 0.16);
+      color: var(--text);
+    }
+
+    .btn-fb {
+      background: linear-gradient(135deg, #1b74e4 0%, #0f57b8 100%);
+      color: #ffffff;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 24px;
+    }
+
+    @media (max-width: 860px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 240px;
+      background: rgba(7, 18, 33, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.9rem;
+      padding: 14px;
+      resize: vertical;
+      line-height: 1.55;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .field label {
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .field input, .field select {
+      background: rgba(7, 18, 33, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 11px 14px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    .log-box {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.86rem;
+      background: rgba(7, 18, 33, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      white-space: pre-wrap;
+      word-break: break-word;
+      display: none;
+    }
+
+    .log-box.show { display: block; }
+    .log-box.ok { border-color: rgba(56, 211, 159, 0.5); color: #b9f5df; }
+    .log-box.err { border-color: rgba(255, 122, 122, 0.5); color: #ffd0d0; }
+
+    footer {
+      text-align: center;
+      padding: 26px 20px 40px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero-banner">
+    <div class="container">
+      <div class="topbar">
+        <div class="brand">
+          <img src="/assets/logo.jpg" alt="Uzunköprü'de Yaşam" />
+          <div>
+            <h1>Uzunköprü'de Yaşam • Hava Durumu Stüdyosu</h1>
+            <p>Trakya'da Osmanlılar tarafından kurulan ilk Türk şehri Uzunköprü — Günlük Otomatik Facebook Gönderi &amp; Hikaye Sistemi</p>
+          </div>
+        </div>
+        <div class="status-pill" id="fbStatus">
+          <span class="dot" id="fbDot"></span>
+          <span id="fbStatusText">Durum kontrol ediliyor...</span>
+        </div>
+      </div>
+
+      <div class="weather-strip">
+        <div class="mini-stat">
+          <span>Tarih</span>
+          <strong id="wDate">Yükleniyor...</strong>
+        </div>
+        <div class="mini-stat">
+          <span>Anlık Sıcaklık</span>
+          <strong id="wTemp">--°C</strong>
+        </div>
+        <div class="mini-stat">
+          <span>En Yüksek / En Düşük</span>
+          <strong id="wMinMax">--° / --°</strong>
+        </div>
+        <div class="mini-stat">
+          <span>Rüzgar • Nem • Yağış</span>
+          <strong id="wExtra">--</strong>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="cards-grid">
+      <section class="panel">
+        <div class="section-title">
+          <span>Normal Gönderi Kartı (1080×1350 • 4:5)</span>
+          <button class="btn btn-ghost" onclick="reloadCards()">Yenile</button>
+        </div>
+        <div class="preview-frame">
+          <img id="postImg" src="/api/card?type=post" alt="Uzunköprü Hava Durumu Gönderi Kartı" />
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="/api/card?type=post&download=1">Gönderi Kartını İndir (PNG)</a>
+          <a class="btn btn-ghost" href="/api/card?type=post" target="_blank">Tam Boyut Aç</a>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-title">
+          <span>Hikaye Kartı (1080×1920 • 9:16)</span>
+        </div>
+        <div class="story-wrap">
+          <div class="preview-frame">
+            <img id="storyImg" src="/api/card?type=story" alt="Uzunköprü Hava Durumu Hikaye Kartı" />
+          </div>
+        </div>
+        <div class="btn-row" style="justify-content: center;">
+          <a class="btn btn-gold" href="/api/card?type=story&download=1">Hikaye Kartını İndir (PNG)</a>
+          <a class="btn btn-ghost" href="/api/card?type=story" target="_blank">Tam Boyut Aç</a>
+        </div>
+      </section>
+    </div>
+
+    <div class="two-col">
+      <section class="panel">
+        <div class="section-title">
+          <span>Otomatik Gönderi Metni</span>
+          <button class="btn btn-ghost" id="copyBtn" onclick="copyCaption()">Metni Kopyala</button>
+        </div>
+        <textarea id="captionBox" readonly>Hava durumu metni hazırlanıyor...</textarea>
+      </section>
+
+      <section class="panel">
+        <div class="section-title">
+          <span>Facebook Otomasyon &amp; Manuel Test Paneli</span>
+        </div>
+        <p style="font-size: 0.88rem; color: var(--muted); margin-bottom: 16px;">
+          Sistem Vercel Cron ile her sabah otomatik paylaşım yapar. İstediğiniz zaman aşağıdaki alandan şifrenizle anında test edebilir veya manuel paylaşım tetikleyebilirsiniz.
+        </p>
+
+        <div class="field">
+          <label for="secretInput">Yönetici Şifresi (CRON_SECRET)</label>
+          <input id="secretInput" type="password" placeholder="Vercel'de tanımladığınız CRON_SECRET" />
+        </div>
+
+        <div class="field">
+          <label for="modeSelect">Paylaşım Türü</label>
+          <select id="modeSelect">
+            <option value="both">Normal Gönderi + Hikaye (İkisi Birden)</option>
+            <option value="post">Sadece Normal Gönderi</option>
+            <option value="story">Sadece Hikaye (Story)</option>
+          </select>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn btn-ghost" id="dryBtn" onclick="triggerPublish(true)">Güvenli Test (Paylaşmadan Dene)</button>
+          <button class="btn btn-fb" id="pubBtn" onclick="triggerPublish(false)">Şimdi Facebook'ta Paylaş</button>
+        </div>
+
+        <div class="log-box" id="logBox"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    Uzunköprü'de Yaşam • Hava durumu verileri Open-Meteo (Ücretsiz) üzerinden anlık alınır • Her sabah otomatik güncellenir
+  </footer>
+
+  <script>
+    async function loadWeather() {
+      try {
+        const res = await fetch('/api/weather');
+        const data = await res.json();
+        if (!data.ok) throw new Error(data.error || 'Veri alınamadı');
+
+        const w = data.weather;
+        document.getElementById('wDate').textContent = w.dateShort;
+        document.getElementById('wTemp').textContent = `${w.current.temp}°C • ${w.current.label}`;
+        document.getElementById('wMinMax').textContent = `${w.today.max}°C / ${w.today.min}°C`;
+        document.getElementById('wExtra').textContent = `${w.current.wind} km/s • %${w.current.humidity} • %${w.today.rainProb}`;
+        document.getElementById('captionBox').value = w.caption;
+
+        const dot = document.getElementById('fbDot');
+        const txt = document.getElementById('fbStatusText');
+        if (data.configured) {
+          dot.classList.add('ok');
+          txt.textContent = 'Facebook API Bağlı • Otomatik Yayın Aktif';
+        } else {
+          txt.textContent = 'Facebook Token Bekleniyor (Kartlar Hazır)';
+        }
+      } catch (e) {
+        document.getElementById('wDate').textContent = 'Bağlantı hatası';
+        document.getElementById('captionBox').value = 'Hata: ' + e.message;
+      }
+    }
+
+    function reloadCards() {
+      const ts = Date.now();
+      document.getElementById('postImg').src = `/api/card?type=post&t=${ts}`;
+      document.getElementById('storyImg').src = `/api/card?type=story&t=${ts}`;
+      loadWeather();
+    }
+
+    async function copyCaption() {
+      const text = document.getElementById('captionBox').value;
+      await navigator.clipboard.writeText(text);
+      const btn = document.getElementById('copyBtn');
+      const old = btn.textContent;
+      btn.textContent = 'Kopyalandı!';
+      setTimeout(() => (btn.textContent = old), 1800);
+    }
+
+    async function triggerPublish(dryRun) {
+      const secret = document.getElementById('secretInput').value.trim();
+      const mode = document.getElementById('modeSelect').value;
+      const logBox = document.getElementById('logBox');
+      const pubBtn = document.getElementById('pubBtn');
+      const dryBtn = document.getElementById('dryBtn');
+
+      if (!secret) {
+        logBox.className = 'log-box show err';
+        logBox.textContent = 'Lütfen önce CRON_SECRET şifrenizi girin.';
+        return;
+      }
+
+      if (!dryRun && !confirm("Uzunköprü'de Yaşam Facebook sayfasında hemen paylaşım yapılsın mı?")) {
+        return;
+      }
+
+      pubBtn.disabled = true;
+      dryBtn.disabled = true;
+      logBox.className = 'log-box show';
+      logBox.textContent = dryRun
+        ? 'Kartlar oluşturuluyor (Facebook paylaşımı yapılmayacak)...'
+        : 'Kartlar oluşturuluyor ve Facebook’a gönderiliyor, lütfen bekleyin...';
+
+      try {
+        const url = `/api/publish?mode=${encodeURIComponent(mode)}${dryRun ? '&dryRun=1' : ''}`;
+        const res = await fetch(url, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${secret}`,
+          },
+          body: JSON.stringify({ mode, dryRun }),
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) {
+          throw new Error(data.error || `HTTP ${res.status}`);
+        }
+        logBox.className = 'log-box show ok';
+        logBox.textContent =
+          (dryRun ? '✅ Test başarılı! Kartlar sorunsuz üretildi.\n\n' : '✅ Facebook paylaşımı başarıyla tamamlandı!\n\n') +
+          JSON.stringify(data, null, 2);
+      } catch (err) {
+        logBox.className = 'log-box show err';
+        logBox.textContent = '❌ Hata: ' + err.message;
+      } finally {
+        pubBtn.disabled = false;
+        dryBtn.disabled = false;
+      }
+    }
+
+    loadWeather();
+  </script>
+</body>
+</html>

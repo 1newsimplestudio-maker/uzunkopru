@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "api/*.js": {
+      "includeFiles": "assets/**",
+      "maxDuration": 30
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/publish?mode=both",
+      "schedule": "0 5 * * *"
+    }
+  ]
+}

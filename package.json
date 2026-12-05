@@ -1,0 +1,13 @@
+{
+  "name": "uzunkopru-hava-durumu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Uzunköprü'de Yaşam — Günlük Otomatik Hava Durumu Kartı Stüdyosu ve Facebook (Gönderi + Hikaye) Paylaşım Sistemi",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@vercel/og": "^0.6.3"
+  }
+}

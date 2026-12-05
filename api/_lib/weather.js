@@ -1,0 +1,188 @@
+// Uzunköprü (Edirne) canlı hava durumu servisi — Open-Meteo (Ücretsiz, API anahtarsız)
+const LAT = 41.2694;
+const LON = 26.6861;
+const TIMEZONE = 'Europe/Istanbul';
+
+const TR_DAYS = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+const TR_DAYS_SHORT = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
+const TR_MONTHS = [
+  'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran',
+  'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık',
+];
+
+export function describeWmoCode(code) {
+  if (code === 0) return { label: 'Açık ve Güneşli', icon: 'sun', theme: 'sunny', emoji: '☀️' };
+  if (code === 1) return { label: 'Az Bulutlu', icon: 'partly', theme: 'sunny', emoji: '🌤️' };
+  if (code === 2) return { label: 'Parçalı Bulutlu', icon: 'partly', theme: 'cloudy', emoji: '⛅' };
+  if (code === 3) return { label: 'Çok Bulutlu', icon: 'cloud', theme: 'cloudy', emoji: '☁️' };
+  if (code === 45 || code === 48) return { label: 'Sisli / Puslu', icon: 'fog', theme: 'fog', emoji: '🌫️' };
+  if ([51, 53, 55, 56, 57].includes(code)) return { label: 'Çiseleyen Yağmur', icon: 'rain', theme: 'rain', emoji: '🌦️' };
+  if ([61, 63, 65, 66, 67, 80, 81, 82].includes(code)) return { label: 'Yağmurlu', icon: 'rain', theme: 'rain', emoji: '🌧️' };
+  if ([71, 73, 75, 77, 85, 86].includes(code)) return { label: 'Kar Yağışlı', icon: 'snow', theme: 'snow', emoji: '❄️' };
+  if ([95, 96, 99].includes(code)) return { label: 'Gök Gürültülü Sağanak', icon: 'storm', theme: 'storm', emoji: '⛈️' };
+  return { label: 'Parçalı Bulutlu', icon: 'partly', theme: 'cloudy', emoji: '⛅' };
+}
+
+function parseIsoDateParts(isoDate) {
+  // isoDate: "YYYY-MM-DD"
+  const [y, m, d] = isoDate.split('-').map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+  return {
+    year: y,
+    monthName: TR_MONTHS[m - 1],
+    day: d,
+    dayName: TR_DAYS[dt.getUTCDay()],
+    dayShort: TR_DAYS_SHORT[dt.getUTCDay()],
+  };
+}
+
+function buildAdvice({ maxTemp, minTemp, rainProb, windSpeed, code }) {
+  if ([95, 96, 99].includes(code)) {
+    return 'Gök gürültülü sağanak bekleniyor; dışarı çıkarken tedbirli olun.';
+  }
+  if ([71, 73, 75, 77, 85, 86].includes(code)) {
+    return 'Kar yağışı ve buzlanmaya karşı yollarda dikkatli olun, sıkı giyinin.';
+  }
+  if (rainProb >= 55 || [61, 63, 65, 80, 81, 82].includes(code)) {
+    return 'Bugün yağış ihtimali yüksek; şemsiyenizi yanınıza almayı unutmayın.';
+  }
+  if (minTemp <= 2) {
+    return 'Sabah ve akşam saatlerinde ayaz etkili; sıkı giyinmekte fayda var.';
+  }
+  if (windSpeed >= 28) {
+    return 'Trakya rüzgarı bugün oldukça kuvvetli esiyor, rüzgarlık önerilir.';
+  }
+  if (maxTemp >= 30) {
+    return 'Öğle saatlerinde sıcaklık yüksek; bol su içmeyi ve gölgede kalmayı ihmal etmeyin.';
+  }
+  if (code <= 2 && maxTemp >= 14 && maxTemp <= 27) {
+    return 'Tarihi taş köprüde yürüyüş ve çay keyfi için harika bir Uzunköprü havası!';
+  }
+  return 'Tüm Uzunköprülü hemşehrilerimize huzurlu ve güzel bir gün dileriz.';
+}
+
+function buildCaption(weather) {
+  const { dateText, current, today, slots, advice } = weather;
+  const lines = [
+    `🌉 Günaydın Uzunköprü! | ${dateText}`,
+    '',
+    `${current.emoji} Hava Durumu: ${current.label}`,
+    `🌡️ Sıcaklık: ${current.temp}°C (Hissedilen: ${current.feelsLike}°C)`,
+    `📈 Gün İçi En Yüksek / En Düşük: ${today.max}°C / ${today.min}°C`,
+    `💧 Nem: %${current.humidity}  |  💨 Rüzgar: ${current.wind} km/s  |  ☔ Yağış İhtimali: %${today.rainProb}`,
+    '',
+    `🕒 Sabah: ${slots[0].temp}°C  •  Öğle: ${slots[1].temp}°C  •  Akşam: ${slots[2].temp}°C`,
+    '',
+    `💡 ${advice}`,
+    '',
+    `Trakya'da Osmanlılar tarafından kurulan ilk Türk şehri Uzunköprü'den herkese hayırlı ve bereketli bir gün! 💛`,
+    '',
+    '#Uzunköprü #UzunköprüdeYaşam #UzunköprüHavaDurumu #Edirne #Trakya #TarihiUzunköprü',
+  ];
+  return lines.join('\n');
+}
+
+export async function fetchUzunkopruWeather() {
+  const url =
+    `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}` +
+    `&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m` +
+    `&hourly=temperature_2m,weather_code,precipitation_probability` +
+    `&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,precipitation_probability_max` +
+    `&timezone=${encodeURIComponent(TIMEZONE)}&forecast_days=4`;
+
+  const response = await fetch(url, {
+    headers: { 'User-Agent': 'UzunkoprudeYasam-WeatherBot/1.0' },
+  });
+
+  if (!response.ok) {
+    throw new Error(`Open-Meteo API hatası: HTTP ${response.status}`);
+  }
+
+  const data = await response.json();
+  const todayIso = data.daily.time[0];
+  const dateParts = parseIsoDateParts(todayIso);
+
+  const currentInfo = describeWmoCode(data.current.weather_code);
+  const todayInfo = describeWmoCode(data.daily.weather_code[0]);
+
+  const pickHour = (hourStr, label) => {
+    const target = `${todayIso}T${hourStr}:00`;
+    const idx = data.hourly.time.indexOf(target);
+    const safeIdx = idx >= 0 ? idx : 0;
+    const info = describeWmoCode(data.hourly.weather_code[safeIdx]);
+    return {
+      label,
+      time: `${hourStr}:00`,
+      temp: Math.round(data.hourly.temperature_2m[safeIdx]),
+      rainProb: Math.round(data.hourly.precipitation_probability[safeIdx] ?? 0),
+      icon: info.icon,
+      emoji: info.emoji,
+      condition: info.label,
+    };
+  };
+
+  const slots = [
+    pickHour('09', 'Sabah'),
+    pickHour('14', 'Öğle'),
+    pickHour('20', 'Akşam'),
+  ];
+
+  const nextDays = [1, 2, 3].map((i) => {
+    const parts = parseIsoDateParts(data.daily.time[i]);
+    const info = describeWmoCode(data.daily.weather_code[i]);
+    return {
+      iso: data.daily.time[i],
+      dayName: parts.dayName,
+      dayShort: parts.dayShort,
+      dateShort: `${parts.day} ${parts.monthName}`,
+      max: Math.round(data.daily.temperature_2m_max[i]),
+      min: Math.round(data.daily.temperature_2m_min[i]),
+      rainProb: Math.round(data.daily.precipitation_probability_max[i] ?? 0),
+      icon: info.icon,
+      emoji: info.emoji,
+      label: info.label,
+    };
+  });
+
+  const current = {
+    temp: Math.round(data.current.temperature_2m),
+    feelsLike: Math.round(data.current.apparent_temperature),
+    humidity: Math.round(data.current.relative_humidity_2m),
+    wind: Math.round(data.current.wind_speed_10m),
+    code: data.current.weather_code,
+    ...currentInfo,
+  };
+
+  const today = {
+    iso: todayIso,
+    max: Math.round(data.daily.temperature_2m_max[0]),
+    min: Math.round(data.daily.temperature_2m_min[0]),
+    rainProb: Math.round(data.daily.precipitation_probability_max[0] ?? 0),
+    sunrise: (data.daily.sunrise[0] || '').slice(11, 16) || '07:30',
+    sunset: (data.daily.sunset[0] || '').slice(11, 16) || '18:00',
+    ...todayInfo,
+  };
+
+  const advice = buildAdvice({
+    maxTemp: today.max,
+    minTemp: today.min,
+    rainProb: today.rainProb,
+    windSpeed: current.wind,
+    code: today.code ?? current.code,
+  });
+
+  const weather = {
+    location: 'Uzunköprü',
+    dateIso: todayIso,
+    dateText: `${dateParts.day} ${dateParts.monthName} ${dateParts.year} • ${dateParts.dayName}`,
+    dateShort: `${dateParts.day} ${dateParts.monthName} ${dateParts.dayName}`,
+    current,
+    today,
+    slots,
+    nextDays,
+    advice,
+  };
+
+  weather.caption = buildCaption(weather);
+  return weather;
+}
