@@ -214,10 +214,11 @@
       </div>
 
       <div class="tabs">
-        <button class="tab-btn active" onclick="switchTab('weather', this)">🌤️ Günlük Hava Durumu</button>
-        <button class="tab-btn" onclick="switchTab('upcoming', this)">📅 Sıradaki Maç (Pazartesi)</button>
+        <button class="tab-btn active" onclick="switchTab('weather', this)">🌤️ Hava Durumu (08:00)</button>
+        <button class="tab-btn" onclick="switchTab('pharmacy', this)">💊 Nöbetçi Eczane (07:00)</button>
+        <button class="tab-btn" onclick="switchTab('upcoming', this)">📅 Sıradaki Maç (Pzt)</button>
         <button class="tab-btn" onclick="switchTab('match', this)">⚽ Maç Sonucu</button>
-        <button class="tab-btn" onclick="switchTab('standings', this)">🏆 Puan Durumu (Çarşamba)</button>
+        <button class="tab-btn" onclick="switchTab('standings', this)">🏆 Puan Durumu (Çar)</button>
       </div>
     </div>
   </header>
@@ -263,6 +264,49 @@
           <button class="btn btn-ghost" onclick="copyText('wCaption', this)">Metni Kopyala</button>
         </div>
         <textarea id="wCaption" readonly>Yükleniyor...</textarea>
+      </section>
+    </div>
+
+    <!-- TAB: NÖBETÇİ ECZANE -->
+    <div class="tab-panel" id="tab-pharmacy">
+      <div class="weather-strip">
+        <div class="mini-stat"><span>Nöbetçi Eczane</span><strong id="pName">Yükleniyor...</strong></div>
+        <div class="mini-stat"><span>Telefon</span><strong id="pPhone">--</strong></div>
+        <div class="mini-stat"><span>Nöbet Süresi</span><strong id="pPeriod">--</strong></div>
+        <div class="mini-stat"><span>Otomatik Paylaşım</span><strong>Her Sabah 07:00</strong></div>
+      </div>
+
+      <div class="cards-grid">
+        <section class="panel">
+          <div class="section-title">
+            <span>Nöbetçi Eczane Gönderi Kartı (4:5)</span>
+            <button class="btn btn-ghost" onclick="loadPharmacy(true)">Yenile</button>
+          </div>
+          <div class="preview-frame"><img id="pPostImg" alt="Nöbetçi Eczane Gönderi" /></div>
+          <div class="btn-row">
+            <a class="btn btn-gold" href="/api/pharmacy-card?type=post&download=1">Gönderi İndir (PNG)</a>
+            <a class="btn btn-ghost" href="/api/pharmacy-card?type=post" target="_blank">Tam Boyut</a>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="section-title"><span>Nöbetçi Eczane Hikaye Kartı (9:16)</span></div>
+          <div class="story-wrap">
+            <div class="preview-frame"><img id="pStoryImg" alt="Nöbetçi Eczane Hikaye" /></div>
+          </div>
+          <div class="btn-row" style="justify-content:center;">
+            <a class="btn btn-gold" href="/api/pharmacy-card?type=story&download=1">Hikaye İndir (PNG)</a>
+            <a class="btn btn-ghost" href="/api/pharmacy-card?type=story" target="_blank">Tam Boyut</a>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel">
+        <div class="section-title">
+          <span>Otomatik Nöbetçi Eczane Açıklaması</span>
+          <button class="btn btn-ghost" onclick="copyText('pCaption', this)">Metni Kopyala</button>
+        </div>
+        <textarea id="pCaption" readonly>Yükleniyor...</textarea>
       </section>
     </div>
 
@@ -396,15 +440,39 @@
 
   <script>
     let sportLoaded = false;
+    let pharmacyLoaded = false;
 
     function switchTab(id, btn) {
       document.querySelectorAll('.tab-panel').forEach((el) => el.classList.remove('active'));
       document.querySelectorAll('.tab-btn').forEach((el) => el.classList.remove('active'));
       document.getElementById('tab-' + id).classList.add('active');
       btn.classList.add('active');
+      if (id === 'pharmacy' && !pharmacyLoaded) {
+        pharmacyLoaded = true;
+        loadPharmacy(false);
+      }
       if ((id === 'upcoming' || id === 'match' || id === 'standings') && !sportLoaded) {
         sportLoaded = true;
         loadSport();
+      }
+    }
+
+    async function loadPharmacy(bust) {
+      try {
+        const res = await fetch('/api/pharmacy');
+        const data = await res.json();
+        if (!data.ok) throw new Error(data.error);
+        const p = data.pharmacy;
+        const first = p.pharmacies[0];
+        document.getElementById('pName').textContent = p.pharmacies.map((x) => x.name).join(' / ');
+        document.getElementById('pPhone').textContent = first ? first.phone : '--';
+        document.getElementById('pPeriod').textContent = p.dateShort;
+        document.getElementById('pCaption').value = p.caption;
+        const q = bust ? `&t=${Date.now()}` : '';
+        document.getElementById('pPostImg').src = `/api/pharmacy-card?type=post${q}`;
+        document.getElementById('pStoryImg').src = `/api/pharmacy-card?type=story${q}`;
+      } catch (e) {
+        document.getElementById('pCaption').value = 'Hata: ' + e.message;
       }
     }
 

@@ -1,0 +1,133 @@
+name: Uzunkopru Gunluk Nobetci Eczane (07:00)
+
+on:
+  schedule:
+    # Her sabah Türkiye saati 07:00 (UTC 04:00) otomatik paylaşır
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Paylaşım türü (both / post / story)"
+        required: true
+        default: "both"
+        type: choice
+        options:
+          - both
+          - post
+          - story
+      dry_run:
+        description: "Güvenli test (true = Facebook'a atmadan dene)"
+        required: true
+        default: false
+        type: boolean
+
+jobs:
+  publish-pharmacy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Uzunköprü Nöbetçi Eczane Kartlarını Üret ve Facebook'ta Paylaş
+        env:
+          APP_URL: ${{ secrets.VERCEL_APP_URL }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          MODE: ${{ github.event.inputs.mode || 'both' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: |
+          node << 'EOF'
+          const GRAPH_VERSION = 'v22.0';
+          const appUrl = (process.env.APP_URL || 'https://uzunkoprudeyasam.vercel.app').replace(/\/$/, '');
+          const pageId = process.env.FB_PAGE_ID;
+          const token = process.env.FB_PAGE_ACCESS_TOKEN;
+          const mode = process.env.MODE || 'both';
+          const dryRun = process.env.DRY_RUN === 'true';
+          const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+          async function fetchJson(url) {
+            const res = await fetch(url);
+            const data = await res.json();
+            if (!res.ok || data.ok === false) throw new Error(`API hatası: ${data.error || res.status}`);
+            return data;
+          }
+
+          async function fetchPng(url) {
+            const res = await fetch(url);
+            if (!res.ok) throw new Error(`Kart indirilemedi: HTTP ${res.status}`);
+            return Buffer.from(await res.arrayBuffer());
+          }
+
+          async function fbPostPhoto(pngBuffer, { message, published }) {
+            const form = new FormData();
+            form.append('source', new Blob([pngBuffer], { type: 'image/png' }), published ? 'nobetci-eczane-post.png' : 'nobetci-eczane-story.png');
+            form.append('published', published ? 'true' : 'false');
+            if (message) form.append('message', message);
+            form.append('access_token', token);
+
+            const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${pageId}/photos`, {
+              method: 'POST',
+              body: form,
+            });
+            const data = await res.json();
+            if (!res.ok || data.error) throw new Error(`Facebook fotoğraf hatası: ${data?.error?.message || res.status}`);
+            return data;
+          }
+
+          async function fbPublishStory(pngBuffer) {
+            const uploaded = await fbPostPhoto(pngBuffer, { published: false });
+            await sleep(2500);
+
+            const publishOnce = async () => {
+              const params = new URLSearchParams({ photo_id: uploaded.id, access_token: token });
+              const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${pageId}/photo_stories`, {
+                method: 'POST',
+                body: params,
+              });
+              const data = await res.json();
+              return { ok: res.ok && !data.error, status: res.status, data };
+            };
+
+            let attempt = await publishOnce();
+            if (!attempt.ok) {
+              await sleep(3000);
+              attempt = await publishOnce();
+            }
+            if (!attempt.ok) throw new Error(`Facebook hikaye hatası: ${attempt.data?.error?.message || attempt.status}`);
+            return { photoId: uploaded.id, ...attempt.data };
+          }
+
+          (async () => {
+            const res = await fetchJson(`${appUrl}/api/pharmacy`);
+            const p = res.pharmacy;
+            console.log(`Nöbetçi Eczane (${p.source}): ${p.pharmacies.map((x) => x.name).join(', ')} | ${p.period}`);
+
+            const ts = Date.now();
+            const doPost = mode === 'both' || mode === 'post';
+            const doStory = mode === 'both' || mode === 'story';
+
+            if (doPost) {
+              const postPng = await fetchPng(`${appUrl}/api/pharmacy-card?type=post&t=${ts}`);
+              console.log(`Nöbetçi eczane gönderi kartı hazır: ${postPng.length} bytes`);
+              if (dryRun) {
+                console.log('[DRY RUN] Nöbetçi eczane gönderisi atlandı.');
+              } else {
+                const postRes = await fbPostPhoto(postPng, { message: p.caption, published: true });
+                console.log('✅ Nöbetçi eczane gönderisi yayınlandı:', postRes.post_id || postRes.id);
+              }
+            }
+
+            if (doStory) {
+              const storyPng = await fetchPng(`${appUrl}/api/pharmacy-card?type=story&t=${ts}`);
+              console.log(`Nöbetçi eczane hikaye kartı hazır: ${storyPng.length} bytes`);
+              if (dryRun) {
+                console.log('[DRY RUN] Nöbetçi eczane hikayesi atlandı.');
+              } else {
+                const storyRes = await fbPublishStory(storyPng);
+                console.log('✅ Nöbetçi eczane hikayesi yayınlandı:', JSON.stringify(storyRes));
+              }
+            }
+
+            console.log('Günlük nöbetçi eczane paylaşımı tamamlandı!');
+          })().catch((err) => {
+            console.error('❌ Hata:', err.message);
+            process.exit(1);
+          });
+          EOF
