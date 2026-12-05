@@ -1065,3 +1065,395 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
   const imageResponse = new ImageResponse(element, { width, height, fonts: assets.fonts });
   return Buffer.from(await imageResponse.arrayBuffer());
 }
+
+function MatchInfoPill(label, value, accent = '#f4d03f') {
+  return h(
+    'div',
+    {
+      style: {
+        display: 'flex',
+        flexDirection: 'column',
+        flex: 1,
+        alignItems: 'center',
+        justifyContent: 'center',
+        backgroundColor: 'rgba(9, 23, 41, 0.80)',
+        border: '1.5px solid rgba(244, 208, 63, 0.28)',
+        borderRadius: 24,
+        padding: '22px 20px',
+        textAlign: 'center',
+      },
+    },
+    h(
+      'div',
+      { style: { display: 'flex', fontSize: 18, fontWeight: 800, color: accent, letterSpacing: '2px', marginBottom: 8 } },
+      label
+    ),
+    h(
+      'div',
+      { style: { display: 'flex', fontSize: 27, fontWeight: 800, color: '#ffffff', textAlign: 'center', lineHeight: 1.2 } },
+      value
+    )
+  );
+}
+
+export async function renderUpcomingCardBuffer(match, type = 'post') {
+  const isStory = type === 'story';
+  const width = 1080;
+  const height = isStory ? 1920 : 1350;
+
+  const [assets, homeLogoUri, awayLogoUri] = await Promise.all([
+    loadLocalAssets(),
+    loadTeamLogoDataUri(match.home.id),
+    loadTeamLogoDataUri(match.away.id),
+  ]);
+
+  const uzIsHome = match.uzIsHome;
+  const uzIsAway = !uzIsHome;
+  const padTop = isStory ? 150 : 52;
+  const padBottom = isStory ? 160 : 44;
+
+  const badgeText = uzIsHome ? 'MAÇ HAFTASI • EVİMİZDE MAÇ VAR' : 'MAÇ HAFTASI • DEPLASMAN';
+  const supportText = uzIsHome
+    ? "Tribünleri sarı-yeşile boyayıp Uzunköprüspor'umuza hep birlikte destek olalım!"
+    : "Sarı-yeşil sevdamız Uzunköprüspor'a deplasman mücadelesinde başarılar dileriz!";
+
+  const element = h(
+    'div',
+    {
+      style: {
+        position: 'relative',
+        width,
+        height,
+        display: 'flex',
+        flexDirection: 'column',
+        backgroundImage: 'linear-gradient(160deg, #071925 0%, #0d2c28 48%, #1d3528 100%)',
+        color: '#ffffff',
+        fontFamily: 'PlusJakarta',
+        overflow: 'hidden',
+      },
+    },
+    h('img', {
+      src: assets.bgUri,
+      width,
+      height: isStory ? 720 : 540,
+      style: {
+        position: 'absolute',
+        bottom: 0,
+        left: 0,
+        width,
+        height: isStory ? 720 : 540,
+        objectFit: 'cover',
+        opacity: 0.30,
+      },
+    }),
+    h('div', {
+      style: {
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        width,
+        height,
+        backgroundImage:
+          'linear-gradient(180deg, rgba(7, 22, 36, 0.72) 0%, rgba(7, 22, 36, 0.54) 50%, rgba(7, 22, 36, 0.90) 100%), radial-gradient(circle at 50% 28%, rgba(244, 208, 63, 0.25) 0%, rgba(24, 154, 78, 0.16) 42%, rgba(7, 25, 37, 0) 70%)',
+      },
+    }),
+
+    h(
+      'div',
+      {
+        style: {
+          position: 'relative',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          width: '100%',
+          height: '100%',
+          padding: `${padTop}px 58px ${padBottom}px 58px`,
+        },
+      },
+
+      // 1. HEADER
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flexDirection: 'row',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            width: '100%',
+          },
+        },
+        h(
+          'div',
+          { style: { display: 'flex', flexDirection: 'row', alignItems: 'center' } },
+          h('img', {
+            src: assets.brandLogoUri,
+            width: 84,
+            height: 84,
+            style: { borderRadius: 42, border: '3px solid #f4d03f', marginRight: 18 },
+          }),
+          h(
+            'div',
+            { style: { display: 'flex', flexDirection: 'column' } },
+            h(
+              'div',
+              { style: { fontSize: 30, fontWeight: 800, color: '#f7df9d', letterSpacing: '0.5px' } },
+              "UZUNKÖPRÜ'DE YAŞAM"
+            ),
+            h(
+              'div',
+              { style: { fontSize: 21, fontWeight: 600, color: '#c8d8ea', marginTop: 3 } },
+              match.competition
+            )
+          )
+        ),
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              alignItems: 'center',
+              backgroundColor: 'rgba(244, 208, 63, 0.16)',
+              border: '1.5px solid #f4d03f',
+              borderRadius: 999,
+              padding: '10px 24px',
+              fontSize: 21,
+              fontWeight: 800,
+              color: '#fdf3d4',
+            },
+          },
+          `${match.week}. Hafta`
+        )
+      ),
+
+      // 2. HERO MATCHUP CARD
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            width: '100%',
+            backgroundColor: 'rgba(9, 23, 41, 0.80)',
+            border: '2px solid rgba(244, 208, 63, 0.42)',
+            borderRadius: 36,
+            padding: isStory ? '54px 40px' : '40px 38px',
+          },
+        },
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              backgroundColor: 'rgba(24, 154, 78, 0.28)',
+              border: '1.5px solid #35d178',
+              borderRadius: 999,
+              padding: '10px 30px',
+              fontSize: 21,
+              fontWeight: 800,
+              letterSpacing: '2px',
+              color: '#c2ffd6',
+              marginBottom: isStory ? 46 : 34,
+            },
+          },
+          badgeText
+        ),
+
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              flexDirection: 'row',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              width: '100%',
+            },
+          },
+          // Home team
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                width: 330,
+                textAlign: 'center',
+              },
+            },
+            TeamCrestMedallion(homeLogoUri, isStory ? 164 : 148, uzIsHome),
+            h(
+              'div',
+              {
+                style: {
+                  display: 'flex',
+                  fontSize: 31,
+                  fontWeight: 800,
+                  color: uzIsHome ? '#f7df87' : '#ffffff',
+                  marginTop: 22,
+                  textAlign: 'center',
+                  lineHeight: 1.18,
+                },
+              },
+              match.home.name
+            ),
+            match.homeStanding
+              ? h(
+                  'div',
+                  {
+                    style: {
+                      display: 'flex',
+                      marginTop: 10,
+                      backgroundColor: 'rgba(255,255,255,0.08)',
+                      borderRadius: 999,
+                      padding: '6px 16px',
+                      fontSize: 18,
+                      fontWeight: 700,
+                      color: '#cde0f5',
+                    },
+                  },
+                  `${match.homeStanding.rank}. Sıra • ${match.homeStanding.points} Puan`
+                )
+              : null
+          ),
+
+          // Center VS medallion
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                justifyContent: 'center',
+                width: 170,
+              },
+            },
+            h(
+              'div',
+              {
+                style: {
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  width: 112,
+                  height: 112,
+                  borderRadius: 56,
+                  backgroundImage: 'linear-gradient(135deg, #f8e192 0%, #d9ad45 100%)',
+                  color: '#081a2c',
+                  fontSize: 44,
+                  fontWeight: 800,
+                  letterSpacing: '1px',
+                  boxShadow: '0 10px 28px rgba(244, 208, 63, 0.35)',
+                },
+              },
+              'VS'
+            )
+          ),
+
+          // Away team
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                width: 330,
+                textAlign: 'center',
+              },
+            },
+            TeamCrestMedallion(awayLogoUri, isStory ? 164 : 148, uzIsAway),
+            h(
+              'div',
+              {
+                style: {
+                  display: 'flex',
+                  fontSize: 31,
+                  fontWeight: 800,
+                  color: uzIsAway ? '#f7df87' : '#ffffff',
+                  marginTop: 22,
+                  textAlign: 'center',
+                  lineHeight: 1.18,
+                },
+              },
+              match.away.name
+            ),
+            match.awayStanding
+              ? h(
+                  'div',
+                  {
+                    style: {
+                      display: 'flex',
+                      marginTop: 10,
+                      backgroundColor: 'rgba(255,255,255,0.08)',
+                      borderRadius: 999,
+                      padding: '6px 16px',
+                      fontSize: 18,
+                      fontWeight: 700,
+                      color: '#cde0f5',
+                    },
+                  },
+                  `${match.awayStanding.rank}. Sıra • ${match.awayStanding.points} Puan`
+                )
+              : null
+          )
+        )
+      ),
+
+      // 3. MATCH INFO CARDS (TARİH, SAAT, STADYUM)
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flexDirection: 'column',
+            width: '100%',
+            gap: 18,
+          },
+        },
+        h(
+          'div',
+          { style: { display: 'flex', flexDirection: 'row', width: '100%', gap: 18 } },
+          MatchInfoPill('MAÇ TARİHİ', match.dateShort),
+          MatchInfoPill('BAŞLAMA SAATİ', match.kickoffTime)
+        ),
+        MatchInfoPill('STADYUM', match.stadium)
+      ),
+
+      // 4. SUPPORT BANNER + FOOTER
+      h(
+        'div',
+        { style: { display: 'flex', flexDirection: 'column', width: '100%', gap: 18 } },
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              backgroundColor: 'rgba(244, 208, 63, 0.15)',
+              border: '1.5px solid rgba(244, 208, 63, 0.45)',
+              borderRadius: 22,
+              padding: '20px 28px',
+              fontSize: 22,
+              fontWeight: 700,
+              color: '#fff4cf',
+              textAlign: 'center',
+            },
+          },
+          supportText
+        ),
+        FollowFooter('Uzunköprüspor maç duyuruları ve sonuçları için sayfamızı takip edin!')
+      )
+    )
+  );
+
+  const imageResponse = new ImageResponse(element, { width, height, fonts: assets.fonts });
+  return Buffer.from(await imageResponse.arrayBuffer());
+}

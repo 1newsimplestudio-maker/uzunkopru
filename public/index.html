@@ -215,8 +215,9 @@
 
       <div class="tabs">
         <button class="tab-btn active" onclick="switchTab('weather', this)">🌤️ Günlük Hava Durumu</button>
-        <button class="tab-btn" onclick="switchTab('match', this)">⚽ Uzunköprüspor Maç Sonucu</button>
-        <button class="tab-btn" onclick="switchTab('standings', this)">🏆 Lig Puan Durumu (Çarşamba)</button>
+        <button class="tab-btn" onclick="switchTab('upcoming', this)">📅 Sıradaki Maç (Pazartesi)</button>
+        <button class="tab-btn" onclick="switchTab('match', this)">⚽ Maç Sonucu</button>
+        <button class="tab-btn" onclick="switchTab('standings', this)">🏆 Puan Durumu (Çarşamba)</button>
       </div>
     </div>
   </header>
@@ -262,6 +263,46 @@
           <button class="btn btn-ghost" onclick="copyText('wCaption', this)">Metni Kopyala</button>
         </div>
         <textarea id="wCaption" readonly>Yükleniyor...</textarea>
+      </section>
+    </div>
+
+    <!-- TAB 1.5: SIRADAKİ MAÇ (PAZARTESİ) -->
+    <div class="tab-panel" id="tab-upcoming">
+      <div class="weather-strip">
+        <div class="mini-stat"><span>Karşılaşma</span><strong id="uMatch">Yükleniyor...</strong></div>
+        <div class="mini-stat"><span>Tarih &amp; Saat</span><strong id="uDate">--</strong></div>
+        <div class="mini-stat"><span>Stadyum</span><strong id="uStad">--</strong></div>
+        <div class="mini-stat"><span>Otomatik Paylaşım</span><strong>Her Pazartesi 12:00</strong></div>
+      </div>
+
+      <div class="cards-grid">
+        <section class="panel">
+          <div class="section-title"><span>Sıradaki Maç Gönderi Kartı (4:5)</span></div>
+          <div class="preview-frame"><img id="uPostImg" alt="Sıradaki Maç Gönderi" /></div>
+          <div class="btn-row">
+            <a class="btn btn-gold" href="/api/sport-card?kind=upcoming&type=post&download=1">Gönderi İndir (PNG)</a>
+            <a class="btn btn-ghost" href="/api/sport-card?kind=upcoming&type=post" target="_blank">Tam Boyut</a>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="section-title"><span>Sıradaki Maç Hikaye Kartı (9:16)</span></div>
+          <div class="story-wrap">
+            <div class="preview-frame"><img id="uStoryImg" alt="Sıradaki Maç Hikaye" /></div>
+          </div>
+          <div class="btn-row" style="justify-content:center;">
+            <a class="btn btn-gold" href="/api/sport-card?kind=upcoming&type=story&download=1">Hikaye İndir (PNG)</a>
+            <a class="btn btn-ghost" href="/api/sport-card?kind=upcoming&type=story" target="_blank">Tam Boyut</a>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel">
+        <div class="section-title">
+          <span>Otomatik Maç Duyurusu Açıklaması</span>
+          <button class="btn btn-ghost" onclick="copyText('uCaption', this)">Metni Kopyala</button>
+        </div>
+        <textarea id="uCaption" readonly>Yükleniyor...</textarea>
       </section>
     </div>
 
@@ -361,7 +402,7 @@
       document.querySelectorAll('.tab-btn').forEach((el) => el.classList.remove('active'));
       document.getElementById('tab-' + id).classList.add('active');
       btn.classList.add('active');
-      if ((id === 'match' || id === 'standings') && !sportLoaded) {
+      if ((id === 'upcoming' || id === 'match' || id === 'standings') && !sportLoaded) {
         sportLoaded = true;
         loadSport();
       }
@@ -414,9 +455,19 @@
         }
 
         if (data.nextMatch) {
-          document.getElementById('mNext').textContent = `${data.nextMatch.home.name} - ${data.nextMatch.away.name} (${data.nextMatch.dateShort})`;
+          const u = data.nextMatch;
+          document.getElementById('mNext').textContent = `${u.home.name} - ${u.away.name} (${u.dateShort})`;
+          document.getElementById('uMatch').textContent = `${u.home.name} vs ${u.away.name}`;
+          document.getElementById('uDate').textContent = `${u.dateShort} • ${u.kickoffTime}`;
+          document.getElementById('uStad').textContent = u.stadium || 'TFF Programı';
+          document.getElementById('uCaption').value = u.caption || '';
+          if (!document.getElementById('uPostImg').src) {
+            document.getElementById('uPostImg').src = '/api/sport-card?kind=upcoming&type=post';
+            document.getElementById('uStoryImg').src = '/api/sport-card?kind=upcoming&type=story';
+          }
         } else {
           document.getElementById('mNext').textContent = 'Yakında';
+          document.getElementById('uMatch').textContent = 'Yaklaşan maç yok';
         }
 
         const sel = document.getElementById('matchSelect');

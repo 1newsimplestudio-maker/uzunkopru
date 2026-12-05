@@ -1,9 +1,22 @@
-import { fetchUzunkopruGroupData, fetchMatchDetails } from './_lib/sport.js';
-import { renderMatchCardBuffer, renderStandingsCardBuffer } from './_lib/sportCard.js';
+import {
+  fetchUzunkopruGroupData,
+  fetchMatchDetails,
+  fetchUpcomingMatchDetails,
+} from './_lib/sport.js';
+import {
+  renderMatchCardBuffer,
+  renderStandingsCardBuffer,
+  renderUpcomingCardBuffer,
+} from './_lib/sportCard.js';
 
 export default async function handler(req, res) {
   try {
-    const kind = req.query?.kind === 'standings' ? 'standings' : 'match';
+    const kind =
+      req.query?.kind === 'standings'
+        ? 'standings'
+        : req.query?.kind === 'upcoming'
+        ? 'upcoming'
+        : 'match';
     const type = req.query?.type === 'story' ? 'story' : 'post';
     const download = req.query?.download === '1';
     const requestedMatchId = req.query?.matchId ? String(req.query.matchId).trim() : null;
@@ -16,6 +29,13 @@ export default async function handler(req, res) {
     if (kind === 'standings') {
       pngBuffer = await renderStandingsCardBuffer(groupData.standings, groupData.nextMatch, type);
       fileBase = `uzunkopruspor-puan-durumu-${type === 'story' ? 'hikaye' : 'gonderi'}`;
+    } else if (kind === 'upcoming') {
+      const upcoming = await fetchUpcomingMatchDetails(groupData.nextMatch, groupData.standings);
+      if (!upcoming) {
+        return res.status(404).json({ ok: false, error: 'Yaklaşan maç bulunamadı.' });
+      }
+      pngBuffer = await renderUpcomingCardBuffer(upcoming, type);
+      fileBase = `uzunkopruspor-siradaki-mac-${upcoming.matchId}-${type === 'story' ? 'hikaye' : 'gonderi'}`;
     } else {
       const targetSummary =
         (requestedMatchId && groupData.played.find((m) => m.matchId === requestedMatchId)) ||

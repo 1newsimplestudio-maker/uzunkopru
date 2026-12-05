@@ -457,3 +457,60 @@ export function buildStandingsCaption(standings, nextMatch) {
 
   return lines.join('\n');
 }
+
+export async function fetchUpcomingMatchDetails(nextMatchSummary, standings) {
+  if (!nextMatchSummary) return null;
+
+  let stadium = '';
+  try {
+    const html = await fetchTffHtml(nextMatchSummary.matchUrl);
+    const stadiumRaw = decodeHtml(html.match(/dtMacBilgisi_lnkStad"[^>]*>([^<]*)</)?.[1] || '');
+    if (stadiumRaw) stadium = toTurkishTitleCase(stadiumRaw.split(' - ')[0]);
+  } catch {
+    stadium = '';
+  }
+
+  const findStanding = (id) => standings?.rows?.find((r) => r.teamId === String(id)) || null;
+  const homeSt = findStanding(nextMatchSummary.home.id);
+  const awaySt = findStanding(nextMatchSummary.away.id);
+  const uzIsHome = nextMatchSummary.home.id === TFF_TEAM_ID;
+
+  const upcoming = {
+    ...nextMatchSummary,
+    uzIsHome,
+    stadium: stadium || (uzIsHome ? 'Ergene Şehir Stadı' : 'Deplasman'),
+    homeStanding: homeSt ? { rank: homeSt.rank, points: homeSt.points } : null,
+    awayStanding: awaySt ? { rank: awaySt.rank, points: awaySt.points } : null,
+  };
+
+  upcoming.caption = buildUpcomingCaption(upcoming);
+  return upcoming;
+}
+
+export function buildUpcomingCaption(match) {
+  const { home, away, uzIsHome, competition, week, dateFull, kickoffTime, stadium } = match;
+  const header = uzIsHome
+    ? `🏟️ MAÇ HAFTASI | EVİMİZDE MAÇ VAR!`
+    : `🚌 MAÇ HAFTASI | DEPLASMAN MÜCADELESİ!`;
+
+  const support = uzIsHome
+    ? `Tribünleri sarı-yeşile boyayıp Uzunköprüspor'umuza hep birlikte destek olalım! 💛💚`
+    : `Sarı-yeşil sevdamız Uzunköprüspor'a deplasmanda başarılar dileriz! 💛💚`;
+
+  const lines = [
+    header,
+    '',
+    `⚽ ${home.name} 🆚 ${away.name}`,
+    `🏆 ${competition} (${week}. Hafta)`,
+    `📅 Tarih: ${dateFull}`,
+    `⏰ Saat: ${kickoffTime}`,
+    `🏟️ Stat: ${stadium}`,
+    '',
+    support,
+    "Maç sonucu ve tüm Uzunköprü paylaşımları için sayfamızı takip etmeyi unutmayın!",
+    '',
+    '#Uzunköprüspor #MaçHaftası #Uzunköprü #UzunköprüdeYaşam #SarıYeşil #Edirne',
+  ];
+
+  return lines.join('\n');
+}

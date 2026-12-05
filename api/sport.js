@@ -1,4 +1,8 @@
-import { fetchUzunkopruGroupData, fetchMatchDetails } from './_lib/sport.js';
+import {
+  fetchUzunkopruGroupData,
+  fetchMatchDetails,
+  fetchUpcomingMatchDetails,
+} from './_lib/sport.js';
 
 export default async function handler(req, res) {
   try {
@@ -11,7 +15,10 @@ export default async function handler(req, res) {
         groupData.played.find((m) => m.matchId === requestedMatchId) || targetSummary;
     }
 
-    const latestMatch = targetSummary ? await fetchMatchDetails(targetSummary) : null;
+    const [latestMatch, upcomingMatch] = await Promise.all([
+      targetSummary ? fetchMatchDetails(targetSummary) : Promise.resolve(null),
+      fetchUpcomingMatchDetails(groupData.nextMatch, groupData.standings),
+    ]);
 
     res.setHeader('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=900');
     return res.status(200).json({
@@ -21,7 +28,7 @@ export default async function handler(req, res) {
         name: groupData.teamName,
       },
       latestMatch,
-      nextMatch: groupData.nextMatch,
+      nextMatch: upcomingMatch,
       playedMatches: groupData.played.map((m) => ({
         matchId: m.matchId,
         week: m.week,
