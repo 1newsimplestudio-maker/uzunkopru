@@ -348,33 +348,38 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
         )
       ),
 
-      // 2. SHIFT PERIOD BANNER
+      // 2 & 3. CENTERED SHIFT BANNER + PHARMACY HERO CARD(S)
       h(
         'div',
         {
           style: {
             display: 'flex',
-            flexDirection: 'row',
-            alignItems: 'center',
-            justifyContent: 'center',
+            flexDirection: 'column',
             width: '100%',
-            backgroundColor: 'rgba(244, 208, 63, 0.14)',
-            border: '1.5px solid rgba(244, 208, 63, 0.44)',
-            borderRadius: 20,
-            padding: '16px 26px',
-            fontSize: 23,
-            fontWeight: 700,
-            color: '#fff2cc',
-            textAlign: 'center',
+            gap: isStory ? 30 : 24,
           },
         },
-        data.period
-      ),
-
-      // 3. PHARMACY HERO CARD(S)
-      h(
-        'div',
-        { style: { display: 'flex', flexDirection: 'column', width: '100%', gap: 22 } },
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              flexDirection: 'row',
+              alignItems: 'center',
+              justifyContent: 'center',
+              width: '100%',
+              backgroundColor: 'rgba(244, 208, 63, 0.14)',
+              border: '1.5px solid rgba(244, 208, 63, 0.44)',
+              borderRadius: 20,
+              padding: '16px 26px',
+              fontSize: 23,
+              fontWeight: 700,
+              color: '#fff2cc',
+              textAlign: 'center',
+            },
+          },
+          data.period
+        ),
         ...list.map((p) => PharmacyCardBox(p, isSingle, isStory))
       ),
 

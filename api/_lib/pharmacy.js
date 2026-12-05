@@ -24,6 +24,31 @@ function decodeHtml(str = '') {
 }
 
 function toTurkishTitleCase(str = '') {
+  const asciiFixes = {
+    muradıye: 'Muradiye',
+    gazı: 'Gazi',
+    cumhurıyet: 'Cumhuriyet',
+    hurrıyet: 'Hürriyet',
+    hürrıyet: 'Hürriyet',
+    ıstasyon: 'İstasyon',
+    ınönü: 'İnönü',
+    habıb: 'Habib',
+    mescıt: 'Mescit',
+    demırtaş: 'Demirtaş',
+    demırtas: 'Demirtaş',
+    mıllî: 'Milli',
+    mıllı: 'Milli',
+    edırne: 'Edirne',
+    eczanesı: 'Eczanesi',
+    mahallesı: 'Mahallesi',
+    caddesı: 'Caddesi',
+    sokağı: 'Sokağı',
+    beledıyesı: 'Belediyesi',
+    hastanesı: 'Hastanesi',
+    karşısı: 'Karşısı',
+    karsısı: 'Karşısı',
+  };
+
   return str
     .trim()
     .split(/\s+/)
@@ -31,6 +56,9 @@ function toTurkishTitleCase(str = '') {
       if (!word) return '';
       if (/^no:/i.test(word)) return 'No:' + word.slice(3).toUpperCase();
       const lower = word.toLocaleLowerCase('tr-TR');
+      const cleanKey = lower.replace(/[.,;:]+$/, '');
+      const punct = lower.slice(cleanKey.length);
+      if (asciiFixes[cleanKey]) return asciiFixes[cleanKey] + punct;
       return lower.charAt(0).toLocaleUpperCase('tr-TR') + lower.slice(1);
     })
     .join(' ');
