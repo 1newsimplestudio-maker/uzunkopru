@@ -290,6 +290,16 @@ Operasyonu</textarea>
         </div>
       </section>
 
+      <section class="panel">
+        <div class="section-title">
+          <span>📡 Canlı Uzunköprü Son Dakika Haber Akışı (Tek Tıkla Karta Aktar)</span>
+          <button class="btn btn-ghost" onclick="loadNewsFeed()">Akışı Yenile</button>
+        </div>
+        <div id="newsFeedList" style="display:flex;flex-direction:column;gap:10px;font-size:0.9rem;color:var(--muted);">
+          Son haberler yükleniyor...
+        </div>
+      </section>
+
       <div class="cards-grid">
         <section class="panel">
           <div class="section-title"><span>Haber Gönderi Kartı (1080×1350 • 4:5)</span></div>
@@ -616,7 +626,43 @@ Operasyonu</textarea>
       document.getElementById('newsTitle').focus();
     }
 
+    async function loadNewsFeed() {
+      const box = document.getElementById('newsFeedList');
+      box.textContent = 'Son haberler yükleniyor...';
+      try {
+        const res = await fetch('/api/news-feed');
+        const data = await res.json();
+        if (!data.ok || !data.items || data.items.length === 0) {
+          box.textContent = 'Son 48 saatte yeni Uzunköprü haberi bulunamadı.';
+          return;
+        }
+        box.innerHTML = '';
+        data.items.slice(0, 8).forEach((item) => {
+          const row = document.createElement('div');
+          row.style.cssText = 'display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:12px;background:rgba(7,18,33,0.75);border:1px solid rgba(255,255,255,0.1);';
+          const left = document.createElement('div');
+          left.style.cssText = 'flex:1;min-width:220px;';
+          left.innerHTML = `<div style="font-weight:700;color:#f3f7fc;">${item.title.replace(/</g,'&lt;')}</div><div style="font-size:0.78rem;color:#9eb5cf;margin-top:3px;">${item.source.replace(/</g,'&lt;')}</div>`;
+          const btn = document.createElement('button');
+          btn.className = 'btn btn-ghost';
+          btn.textContent = 'Karta Aktar';
+          btn.onclick = () => {
+            document.getElementById('newsTitle').value = item.title;
+            document.getElementById('newsSub').value = (item.snippet || '').slice(0, 90);
+            renderNewsCards();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          };
+          row.appendChild(left);
+          row.appendChild(btn);
+          box.appendChild(row);
+        });
+      } catch (e) {
+        box.textContent = 'Haber akışı alınamadı: ' + e.message;
+      }
+    }
+
     renderNewsCards();
+    loadNewsFeed();
     loadWeather();
     }
 
@@ -730,7 +776,43 @@ Operasyonu</textarea>
       document.getElementById('newsTitle').focus();
     }
 
+    async function loadNewsFeed() {
+      const box = document.getElementById('newsFeedList');
+      box.textContent = 'Son haberler yükleniyor...';
+      try {
+        const res = await fetch('/api/news-feed');
+        const data = await res.json();
+        if (!data.ok || !data.items || data.items.length === 0) {
+          box.textContent = 'Son 48 saatte yeni Uzunköprü haberi bulunamadı.';
+          return;
+        }
+        box.innerHTML = '';
+        data.items.slice(0, 8).forEach((item) => {
+          const row = document.createElement('div');
+          row.style.cssText = 'display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:12px;background:rgba(7,18,33,0.75);border:1px solid rgba(255,255,255,0.1);';
+          const left = document.createElement('div');
+          left.style.cssText = 'flex:1;min-width:220px;';
+          left.innerHTML = `<div style="font-weight:700;color:#f3f7fc;">${item.title.replace(/</g,'&lt;')}</div><div style="font-size:0.78rem;color:#9eb5cf;margin-top:3px;">${item.source.replace(/</g,'&lt;')}</div>`;
+          const btn = document.createElement('button');
+          btn.className = 'btn btn-ghost';
+          btn.textContent = 'Karta Aktar';
+          btn.onclick = () => {
+            document.getElementById('newsTitle').value = item.title;
+            document.getElementById('newsSub').value = (item.snippet || '').slice(0, 90);
+            renderNewsCards();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          };
+          row.appendChild(left);
+          row.appendChild(btn);
+          box.appendChild(row);
+        });
+      } catch (e) {
+        box.textContent = 'Haber akışı alınamadı: ' + e.message;
+      }
+    }
+
     renderNewsCards();
+    loadNewsFeed();
     loadWeather();
   </script>
 </body>
