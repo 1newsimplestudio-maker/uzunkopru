@@ -1423,7 +1423,11 @@ export async function renderUpcomingCardBuffer(match, type = 'post') {
           MatchInfoPill('MAÇ TARİHİ', match.dateShort),
           MatchInfoPill('BAŞLAMA SAATİ', match.kickoffTime)
         ),
-        MatchInfoPill('STADYUM', match.stadium)
+        h(
+          'div',
+          { style: { display: 'flex', flexDirection: 'row', width: '100%' } },
+          MatchInfoPill('STADYUM', match.stadium)
+        )
       ),
 
       // 4. SUPPORT BANNER + FOOTER
