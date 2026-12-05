@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { dedupeNewsItems, isSameNewsEvent } from '../api/_lib/newsDedupe.js';
 
 const GRAPH_VERSION = 'v22.0';
 const STATE_FILE = 'data/published-news.json';
@@ -271,15 +272,13 @@ async function main() {
     })
   );
 
-  const candidates = feedResults
+  const rawCandidates = feedResults
     .filter((x) => x.status === 'fulfilled')
-    .flatMap((x) => x.value)
-    .sort((a, b) => {
-      if (a.isGoogle !== b.isGoogle) return a.isGoogle ? 1 : -1;
-      return b.timestamp - a.timestamp;
-    });
+    .flatMap((x) => x.value);
 
-  console.log(`Toplam aday Uzunköprü haberi: ${candidates.length}`);
+  const candidates = dedupeNewsItems(rawCandidates);
+
+  console.log(`Toplam taranan: ${rawCandidates.length} -> Tekil Uzunköprü olayı: ${candidates.length}`);
 
   let selected = null;
   let edited = null;
@@ -287,7 +286,13 @@ async function main() {
 
   for (const item of candidates.slice(0, 8)) {
     if (seenUrls.has(item.link)) continue;
-    const isDupLocal = state.published.some((p) => wordOverlap(p.title, item.title) >= 0.6);
+    const isDupLocal = state.published.some(
+      (p) =>
+        isSameNewsEvent(item, { title: p.title, link: p.link, timestamp: Date.parse(p.publishedAt || '') || 0 }) ||
+        (p.cardTitle &&
+          p.cardTitle !== 'SKIPPED' &&
+          isSameNewsEvent(item, { title: p.cardTitle, timestamp: Date.parse(p.publishedAt || '') || 0 }))
+    );
     if (isDupLocal) {
       console.log(`Benzer haber atlandı: ${item.title}`);
       continue;

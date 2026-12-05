@@ -1,14 +1,17 @@
-// Canlı Uzunköprü Haber Akışı (Google News + Yerel Edirne RSS)
+// Canlı Uzunköprü Haber Akışı (Yerel Edirne RSS + Google Haberler — Akıllı Olay Tekilleştirmeli)
+import { dedupeNewsItems } from './_lib/newsDedupe.js';
+
 const RSS_FEEDS = [
-  {
-    name: 'Google Haberler',
-    url: 'https://news.google.com/rss/search?q=Uzunk%C3%B6pr%C3%BC+when:2d&hl=tr&gl=TR&ceid=TR:tr',
-    isGoogle: true,
-  },
   { name: 'Hudut Gazetesi', url: 'https://www.hudutgazetesi.com/rss', isGoogle: false },
   { name: 'Edirne Haber', url: 'https://www.edirnehaber.org/rss', isGoogle: false },
   { name: 'Edirne Ahval', url: 'https://www.edirneahval.com/rss', isGoogle: false },
   { name: 'Batı Ekspres', url: 'https://www.batiekspres.com/rss', isGoogle: false },
+  { name: 'Edirne Sonhaber', url: 'https://www.edirnesonhaber.com/rss', isGoogle: false },
+  {
+    name: 'Google Haberler',
+    url: 'https://news.google.com/rss/search?q=Uzunk%C3%B6pr%C3%BC+when:5d&hl=tr&gl=TR&ceid=TR:tr',
+    isGoogle: true,
+  },
 ];
 
 const BLOCKED_RE =
@@ -58,12 +61,14 @@ function parseRssItems(xml, feed) {
     const titleLow = title.toLocaleLowerCase('tr-TR');
     if (BLOCKED_RE.test(titleLow)) continue;
     if (!titleLow.includes('uzunköprü') && !hay.includes('uzunköprü')) continue;
+    if (feed.isGoogle && !titleLow.includes('uzunköprü')) continue;
 
     const ts = pubDate ? Date.parse(pubDate) : Date.now();
     items.push({
       title,
       link,
       source,
+      isGoogle: feed.isGoogle,
       pubDate,
       timestamp: Number.isNaN(ts) ? Date.now() : ts,
       snippet: desc.slice(0, 320),
@@ -91,22 +96,12 @@ export default async function handler(req, res) {
 
     const all = results
       .filter((x) => x.status === 'fulfilled')
-      .flatMap((x) => x.value)
-      .sort((a, b) => b.timestamp - a.timestamp);
+      .flatMap((x) => x.value);
 
-    // Deduplicate identical titles
-    const seen = new Set();
-    const unique = [];
-    for (const item of all) {
-      const key = item.title.toLocaleLowerCase('tr-TR').replace(/[^a-zçğıöşü0-9]/g, '').slice(0, 45);
-      if (seen.has(key)) continue;
-      seen.add(key);
-      unique.push(item);
-      if (unique.length >= 15) break;
-    }
+    const unique = dedupeNewsItems(all).slice(0, 12);
 
     res.setHeader('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=900');
-    return res.status(200).json({ ok: true, count: unique.length, items: unique });
+    return res.status(200).json({ ok: true, count: unique.length, totalScanned: all.length, items: unique });
   } catch (err) {
     console.error('[api/news-feed] Error:', err);
     return res.status(500).json({ ok: false, error: err?.message || 'Haber akışı alınamadı.' });

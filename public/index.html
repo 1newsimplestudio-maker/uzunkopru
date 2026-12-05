@@ -594,76 +594,7 @@ Operasyonu</textarea>
       const ts = Date.now();
       document.getElementById('wPostImg').src = `/api/card?type=post&t=${ts}`;
       document.getElementById('wStoryImg').src = `/api/card?type=story&t=${ts}`;
-      function renderNewsCards() {
-      const title = document.getElementById('newsTitle').value.trim();
-      const subtitle = document.getElementById('newsSub').value.trim();
-      const tag = document.getElementById('newsTag').value.trim();
-      const accent = document.getElementById('newsAccent').value;
-
-      const params = new URLSearchParams({
-        title: title || 'Uzunköprü Gündem',
-        subtitle,
-        tag,
-        accent,
-        t: String(Date.now()),
-      });
-
-      const postUrl = `/api/news-card?type=post&${params.toString()}`;
-      const storyUrl = `/api/news-card?type=story&${params.toString()}`;
-
-      document.getElementById('nPostImg').src = postUrl;
-      document.getElementById('nStoryImg').src = storyUrl;
-      document.getElementById('nPostDl').href = `${postUrl}&download=1`;
-      document.getElementById('nPostOpen').href = postUrl;
-      document.getElementById('nStoryDl').href = `${storyUrl}&download=1`;
-      document.getElementById('nStoryOpen').href = storyUrl;
-    }
-
-    function clearNewsForm() {
-      document.getElementById('newsTitle').value = '';
-      document.getElementById('newsSub').value = '';
-      document.getElementById('newsTag').value = '';
-      document.getElementById('newsTitle').focus();
-    }
-
-    async function loadNewsFeed() {
-      const box = document.getElementById('newsFeedList');
-      box.textContent = 'Son haberler yükleniyor...';
-      try {
-        const res = await fetch('/api/news-feed');
-        const data = await res.json();
-        if (!data.ok || !data.items || data.items.length === 0) {
-          box.textContent = 'Son 48 saatte yeni Uzunköprü haberi bulunamadı.';
-          return;
-        }
-        box.innerHTML = '';
-        data.items.slice(0, 8).forEach((item) => {
-          const row = document.createElement('div');
-          row.style.cssText = 'display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:12px;background:rgba(7,18,33,0.75);border:1px solid rgba(255,255,255,0.1);';
-          const left = document.createElement('div');
-          left.style.cssText = 'flex:1;min-width:220px;';
-          left.innerHTML = `<div style="font-weight:700;color:#f3f7fc;">${item.title.replace(/</g,'&lt;')}</div><div style="font-size:0.78rem;color:#9eb5cf;margin-top:3px;">${item.source.replace(/</g,'&lt;')}</div>`;
-          const btn = document.createElement('button');
-          btn.className = 'btn btn-ghost';
-          btn.textContent = 'Karta Aktar';
-          btn.onclick = () => {
-            document.getElementById('newsTitle').value = item.title;
-            document.getElementById('newsSub').value = (item.snippet || '').slice(0, 90);
-            renderNewsCards();
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          };
-          row.appendChild(left);
-          row.appendChild(btn);
-          box.appendChild(row);
-        });
-      } catch (e) {
-        box.textContent = 'Haber akışı alınamadı: ' + e.message;
-      }
-    }
-
-    renderNewsCards();
-    loadNewsFeed();
-    loadWeather();
+      loadWeather();
     }
 
     async function loadSport(matchId) {
@@ -792,7 +723,8 @@ Operasyonu</textarea>
           row.style.cssText = 'display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:12px;background:rgba(7,18,33,0.75);border:1px solid rgba(255,255,255,0.1);';
           const left = document.createElement('div');
           left.style.cssText = 'flex:1;min-width:220px;';
-          left.innerHTML = `<div style="font-weight:700;color:#f3f7fc;">${item.title.replace(/</g,'&lt;')}</div><div style="font-size:0.78rem;color:#9eb5cf;margin-top:3px;">${item.source.replace(/</g,'&lt;')}</div>`;
+          const similarText = item.similarCount > 1 ? ` • ${item.similarCount} kaynak tekilleştirildi` : '';
+          left.innerHTML = `<div style="font-weight:700;color:#f3f7fc;">${item.title.replace(/</g,'&lt;')}</div><div style="font-size:0.78rem;color:#9eb5cf;margin-top:3px;">${item.source.replace(/</g,'&lt;')}${similarText}</div>`;
           const btn = document.createElement('button');
           btn.className = 'btn btn-ghost';
           btn.textContent = 'Karta Aktar';
