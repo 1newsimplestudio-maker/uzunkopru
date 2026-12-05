@@ -174,6 +174,28 @@
       max-width: 100%;
     }
 
+    input[type="text"] {
+      width: 100%;
+      background: rgba(7, 18, 33, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 10px;
+      padding: 10px 14px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.94rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 720px) { .form-grid { grid-template-columns: 1fr; } }
+
+    .form-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+    .form-field label { font-size: 0.82rem; font-weight: 700; color: var(--gold); letter-spacing: 0.4px; }
+
     textarea {
       width: 100%;
       min-height: 210px;
@@ -214,7 +236,8 @@
       </div>
 
       <div class="tabs">
-        <button class="tab-btn active" onclick="switchTab('weather', this)">🌤️ Hava Durumu (08:00)</button>
+        <button class="tab-btn active" onclick="switchTab('news', this)">📰 Haber Kartı Oluştur</button>
+        <button class="tab-btn" onclick="switchTab('weather', this)">🌤️ Hava Durumu (08:00)</button>
         <button class="tab-btn" onclick="switchTab('pharmacy', this)">💊 Nöbetçi Eczane (09:00)</button>
         <button class="tab-btn" onclick="switchTab('upcoming', this)">📅 Sıradaki Maç (Pzt)</button>
         <button class="tab-btn" onclick="switchTab('match', this)">⚽ Maç Sonucu</button>
@@ -224,8 +247,74 @@
   </header>
 
   <main class="container">
+    <!-- TAB 0: HABER KARTI OLUŞTURUCU -->
+    <div class="tab-panel active" id="tab-news">
+      <section class="panel">
+        <div class="section-title">
+          <span>📰 Özel Haber &amp; Duyuru Kartı Oluşturucu</span>
+          <span style="font-size:0.82rem;font-weight:500;color:var(--muted);">Başlık ve açıklamayı girip anında Gönderi (4:5) &amp; Hikaye (9:16) kartı indirin</span>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="newsTitle">Haber Başlığı (Satır kırmak için Enter kullanabilirsiniz)</label>
+            <textarea id="newsTitle" style="min-height:110px;" placeholder="Örn: Eskiköy Yolunda&#10;Göçmen Kaçakçılığı&#10;Operasyonu">Eskiköy Yolunda
+Göçmen Kaçakçılığı
+Operasyonu</textarea>
+          </div>
+          <div class="form-field">
+            <label for="newsSub">Açıklama / Alt Başlık</label>
+            <textarea id="newsSub" style="min-height:110px;" placeholder="Örn: 9 Düzensiz göçmen yakalandı">9 Düzensiz göçmen yakalandı</textarea>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="newsTag">Üst Etiket (İsteğe Bağlı — Boş bırakırsanız şık kırmızı çizgi görünür)</label>
+            <input id="newsTag" type="text" placeholder="Boş bırakılabilir (veya SON DAKİKA, DUYURU, GÜNDEM)" />
+          </div>
+          <div class="form-field">
+            <label for="newsAccent">Vurgu Rengi</label>
+            <select id="newsAccent">
+              <option value="red" selected>🔴 Kırmızı (Haber • Varsayılan)</option>
+              <option value="navy">🔵 Lacivert (Resmi / Duyuru)</option>
+              <option value="gold">🟡 Altın (Kültür / Özel)</option>
+              <option value="green">🟢 Yeşil (Spor / Müjde)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="btn-row" style="margin-top:4px;">
+          <button class="btn btn-gold" onclick="renderNewsCards()">✨ Kartları Oluştur / Güncelle</button>
+          <button class="btn btn-ghost" onclick="clearNewsForm()">Temizle</button>
+        </div>
+      </section>
+
+      <div class="cards-grid">
+        <section class="panel">
+          <div class="section-title"><span>Haber Gönderi Kartı (1080×1350 • 4:5)</span></div>
+          <div class="preview-frame"><img id="nPostImg" alt="Haber Gönderi Kartı" /></div>
+          <div class="btn-row">
+            <a class="btn btn-gold" id="nPostDl" href="#">Gönderi Kartını İndir (PNG)</a>
+            <a class="btn btn-ghost" id="nPostOpen" href="#" target="_blank">Tam Boyut Aç</a>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="section-title"><span>Haber Hikaye Kartı (1080×1920 • 9:16)</span></div>
+          <div class="story-wrap">
+            <div class="preview-frame"><img id="nStoryImg" alt="Haber Hikaye Kartı" /></div>
+          </div>
+          <div class="btn-row" style="justify-content:center;">
+            <a class="btn btn-gold" id="nStoryDl" href="#">Hikaye Kartını İndir (PNG)</a>
+            <a class="btn btn-ghost" id="nStoryOpen" href="#" target="_blank">Tam Boyut Aç</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
     <!-- TAB 1: HAVA DURUMU -->
-    <div class="tab-panel active" id="tab-weather">
+    <div class="tab-panel" id="tab-weather">
       <div class="weather-strip">
         <div class="mini-stat"><span>Tarih</span><strong id="wDate">Yükleniyor...</strong></div>
         <div class="mini-stat"><span>Anlık Hava</span><strong id="wTemp">--°C</strong></div>
@@ -495,7 +584,40 @@
       const ts = Date.now();
       document.getElementById('wPostImg').src = `/api/card?type=post&t=${ts}`;
       document.getElementById('wStoryImg').src = `/api/card?type=story&t=${ts}`;
-      loadWeather();
+      function renderNewsCards() {
+      const title = document.getElementById('newsTitle').value.trim();
+      const subtitle = document.getElementById('newsSub').value.trim();
+      const tag = document.getElementById('newsTag').value.trim();
+      const accent = document.getElementById('newsAccent').value;
+
+      const params = new URLSearchParams({
+        title: title || 'Uzunköprü Gündem',
+        subtitle,
+        tag,
+        accent,
+        t: String(Date.now()),
+      });
+
+      const postUrl = `/api/news-card?type=post&${params.toString()}`;
+      const storyUrl = `/api/news-card?type=story&${params.toString()}`;
+
+      document.getElementById('nPostImg').src = postUrl;
+      document.getElementById('nStoryImg').src = storyUrl;
+      document.getElementById('nPostDl').href = `${postUrl}&download=1`;
+      document.getElementById('nPostOpen').href = postUrl;
+      document.getElementById('nStoryDl').href = `${storyUrl}&download=1`;
+      document.getElementById('nStoryOpen').href = storyUrl;
+    }
+
+    function clearNewsForm() {
+      document.getElementById('newsTitle').value = '';
+      document.getElementById('newsSub').value = '';
+      document.getElementById('newsTag').value = '';
+      document.getElementById('newsTitle').focus();
+    }
+
+    renderNewsCards();
+    loadWeather();
     }
 
     async function loadSport(matchId) {
@@ -576,6 +698,39 @@
       setTimeout(() => (btn.textContent = old), 1600);
     }
 
+    function renderNewsCards() {
+      const title = document.getElementById('newsTitle').value.trim();
+      const subtitle = document.getElementById('newsSub').value.trim();
+      const tag = document.getElementById('newsTag').value.trim();
+      const accent = document.getElementById('newsAccent').value;
+
+      const params = new URLSearchParams({
+        title: title || 'Uzunköprü Gündem',
+        subtitle,
+        tag,
+        accent,
+        t: String(Date.now()),
+      });
+
+      const postUrl = `/api/news-card?type=post&${params.toString()}`;
+      const storyUrl = `/api/news-card?type=story&${params.toString()}`;
+
+      document.getElementById('nPostImg').src = postUrl;
+      document.getElementById('nStoryImg').src = storyUrl;
+      document.getElementById('nPostDl').href = `${postUrl}&download=1`;
+      document.getElementById('nPostOpen').href = postUrl;
+      document.getElementById('nStoryDl').href = `${storyUrl}&download=1`;
+      document.getElementById('nStoryOpen').href = storyUrl;
+    }
+
+    function clearNewsForm() {
+      document.getElementById('newsTitle').value = '';
+      document.getElementById('newsSub').value = '';
+      document.getElementById('newsTag').value = '';
+      document.getElementById('newsTitle').focus();
+    }
+
+    renderNewsCards();
     loadWeather();
   </script>
 </body>
