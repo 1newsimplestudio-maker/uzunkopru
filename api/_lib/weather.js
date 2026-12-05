@@ -75,7 +75,7 @@ function buildCaption(weather) {
     '',
     `💡 ${advice}`,
     '',
-    `Trakya'da Osmanlılar tarafından kurulan ilk Türk şehri Uzunköprü'den herkese hayırlı ve bereketli bir gün! 💛`,
+    `Uzunköprü'den herkese hayırlı ve bereketli bir gün! 💛`,
     '',
     '#Uzunköprü #UzunköprüdeYaşam #UzunköprüHavaDurumu #Edirne #Trakya #TarihiUzunköprü',
   ];
