@@ -430,11 +430,11 @@
 
         const dot = document.getElementById('fbDot');
         const txt = document.getElementById('fbStatusText');
+        dot.classList.add('ok');
         if (data.configured) {
-          dot.classList.add('ok');
           txt.textContent = 'Facebook API Bağlı • Otomatik Yayın Aktif';
         } else {
-          txt.textContent = 'Facebook Token Bekleniyor (Kartlar Hazır)';
+          txt.textContent = 'Otomatik Yayın Aktif • Her Sabah 08:00 (GitHub Actions)';
         }
       } catch (e) {
         document.getElementById('wDate').textContent = 'Bağlantı hatası';
