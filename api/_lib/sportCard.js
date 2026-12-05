@@ -33,21 +33,16 @@ async function loadLocalAssets() {
   return cachedAssets;
 }
 
-async function fetchLogoDataUri(url) {
-  if (!url) return null;
-  if (logoCache.has(url)) return logoCache.get(url);
+async function loadTeamLogoDataUri(teamId) {
+  if (!teamId) return null;
+  const key = String(teamId);
+  if (logoCache.has(key)) return logoCache.get(key);
 
   try {
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 5000);
-    const res = await fetch(url, { signal: controller.signal });
-    clearTimeout(timer);
-    if (!res.ok) return null;
-    const ct = res.headers.get('content-type') || 'image/png';
-    if (!ct.includes('png') && !ct.includes('jpeg') && !ct.includes('jpg')) return null;
-    const buf = Buffer.from(await res.arrayBuffer());
-    const uri = `data:${ct.split(';')[0]};base64,${buf.toString('base64')}`;
-    logoCache.set(url, uri);
+    const filePath = path.join(process.cwd(), 'assets', 'teams', `${key}.png`);
+    const buf = await fs.readFile(filePath);
+    const uri = `data:image/png;base64,${buf.toString('base64')}`;
+    logoCache.set(key, uri);
     return uri;
   } catch {
     return null;
@@ -269,8 +264,8 @@ export async function renderMatchCardBuffer(match, type = 'post') {
 
   const [assets, homeLogoUri, awayLogoUri] = await Promise.all([
     loadLocalAssets(),
-    fetchLogoDataUri(match.home.logo),
-    fetchLogoDataUri(match.away.logo),
+    loadTeamLogoDataUri(match.home.id),
+    loadTeamLogoDataUri(match.away.id),
   ]);
 
   const uzIsHome = match.home.name.toLowerCase().includes('uzunköprü');
@@ -702,14 +697,14 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
 
   const [assets, ...logoUris] = await Promise.all([
     loadLocalAssets(),
-    ...standings.rows.map((r) => fetchLogoDataUri(r.logo)),
+    ...standings.rows.map((r) => loadTeamLogoDataUri(r.teamId)),
   ]);
 
   const logoByTeamId = new Map();
   standings.rows.forEach((r, idx) => logoByTeamId.set(r.teamId, logoUris[idx]));
 
-  const nextHomeLogo = nextMatch ? await fetchLogoDataUri(nextMatch.home.logo) : null;
-  const nextAwayLogo = nextMatch ? await fetchLogoDataUri(nextMatch.away.logo) : null;
+  const nextHomeLogo = nextMatch ? await loadTeamLogoDataUri(nextMatch.home.id) : null;
+  const nextAwayLogo = nextMatch ? await loadTeamLogoDataUri(nextMatch.away.id) : null;
 
   const padTop = isStory ? 135 : 44;
   const padBottom = isStory ? 145 : 38;

@@ -1,13 +1,9 @@
-// Uzunköprüspor canlı maç sonuçları, gol atan oyuncular, takım logoları ve puan durumu servisi (Mackolik)
-const TEAM_ID = '2c90b8upxldv19s6x6x736iju';
-const MATCHES_URL = `https://www.mackolik.com/takim/uzunk%C3%B6pr%C3%BCspor/ma%C3%A7lar/${TEAM_ID}`;
-const STANDINGS_URL = `https://www.mackolik.com/takim/uzunk%C3%B6pr%C3%BCspor/puan-durumu/${TEAM_ID}`;
+// Uzunköprüspor resmi TFF.org canlı maç sonuçları, gol atan oyuncular (dakikalı!), ve lig puan durumu servisi
+const TFF_GROUP_ID = '3942'; // 2026-2027 Profesyonelliğe Geçiş Ligi 5. Grup
+const TFF_TEAM_ID = '46';    // UZUNKÖPRÜSPOR
 
-const HTTP_HEADERS = {
-  'User-Agent':
-    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
-  'Accept-Language': 'tr-TR,tr;q=0.9',
-};
+const GROUP_BASE_URL = `https://www.tff.org/Default.aspx?pageID=1596&grupID=${TFF_GROUP_ID}`;
+const MATCH_DETAIL_URL = (macId) => `https://www.tff.org/Default.aspx?pageId=29&macId=${macId}`;
 
 const TR_MONTHS = [
   'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran',
@@ -15,8 +11,24 @@ const TR_MONTHS = [
 ];
 const TR_DAYS = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
 
+// TFF'nin tümü büyük harf kulüp adlarını kartlarda şık görünecek temiz adlara eşler
+const CLEAN_TEAM_NAMES = {
+  '46': 'Uzunköprüspor',
+  '8186': 'Küçükçekmece İ.Y.',
+  '11183': 'Keşan Spor',
+  '9546': 'Küçükçekmecespor',
+  '38': 'Edirnespor',
+  '4385': 'Vizespor',
+  '7426': 'Göktürk Saray',
+  '7714': 'Levent FSK',
+  '45': 'Tekirdağspor',
+  '5034': 'Marmaraereğlisi Bld.',
+  '5050': 'Ergene Velimeşe',
+};
+
 function decodeHtml(str = '') {
   return str
+    .replace(/&nbsp;/g, ' ')
     .replace(/&#039;/g, "'")
     .replace(/&apos;/g, "'")
     .replace(/&quot;/g, '"')
@@ -27,249 +39,348 @@ function decodeHtml(str = '') {
     .trim();
 }
 
-function formatIstanbulDate(unixSeconds) {
-  const dt = new Date(unixSeconds * 1000 + 3 * 3600 * 1000); // UTC+3 (Turkey permanent TRT)
-  const day = dt.getUTCDate();
-  const month = TR_MONTHS[dt.getUTCMonth()];
-  const year = dt.getUTCFullYear();
-  const dayName = TR_DAYS[dt.getUTCDay()];
-  const hh = String(dt.getUTCHours()).padStart(2, '0');
-  const mm = String(dt.getUTCMinutes()).padStart(2, '0');
+function toTurkishTitleCase(str = '') {
+  return str
+    .trim()
+    .split(/\s+/)
+    .map((word) => {
+      if (!word) return '';
+      const lower = word.toLocaleLowerCase('tr-TR');
+      return lower.charAt(0).toLocaleUpperCase('tr-TR') + lower.slice(1);
+    })
+    .join(' ');
+}
+
+function cleanTeamName(kulupId, rawName) {
+  if (kulupId && CLEAN_TEAM_NAMES[String(kulupId)]) {
+    return CLEAN_TEAM_NAMES[String(kulupId)];
+  }
+  const clean = decodeHtml(rawName).replace(/^\d+\./, '').trim();
+  return toTurkishTitleCase(clean);
+}
+
+function parseTrDate(dateStr, timeStr = '14:00') {
+  // dateStr: "29.11.2026", timeStr: "14:00"
+  const parts = dateStr.trim().split('.').map(Number);
+  if (parts.length !== 3) {
+    return { timestamp: 0, full: dateStr, short: dateStr, time: timeStr };
+  }
+  const [d, m, y] = parts;
+  const [hh, mm] = (timeStr || '14:00').split(':').map((x) => Number(x) || 0);
+  // Turkey is UTC+3 permanently
+  const utcMs = Date.UTC(y, m - 1, d, hh - 3, mm, 0);
+  const trDate = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+  const dayName = TR_DAYS[trDate.getUTCDay()];
+  const monthName = TR_MONTHS[m - 1] || '';
   return {
-    full: `${day} ${month} ${year} • ${dayName}`,
-    short: `${day} ${month} ${dayName}`,
-    time: `${hh}:${mm}`,
+    timestamp: Math.floor(utcMs / 1000),
+    full: `${d} ${monthName} ${y} • ${dayName}`,
+    short: `${d} ${monthName} ${dayName}`,
+    time: `${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}`,
   };
 }
 
 function formatTodayTr() {
-  return formatIstanbulDate(Math.floor(Date.now() / 1000));
+  const tr = new Date(Date.now() + 3 * 3600 * 1000);
+  const d = tr.getUTCDate();
+  const m = TR_MONTHS[tr.getUTCMonth()];
+  const y = tr.getUTCFullYear();
+  const dayName = TR_DAYS[tr.getUTCDay()];
+  return {
+    full: `${d} ${m} ${y} • ${dayName}`,
+    short: `${d} ${m} ${dayName}`,
+  };
 }
 
-export function teamLogoUrl(teamId) {
-  return teamId ? `https://file.mackolikfeeds.com/teams/${teamId}` : null;
-}
-
-async function fetchHtml(url) {
-  const res = await fetch(url, { headers: HTTP_HEADERS });
+async function fetchTffHtml(url) {
+  const res = await fetch(url, {
+    headers: {
+      'User-Agent': 'Mozilla/5.0 (compatible; UzunkoprudeYasam/1.0)',
+      'Accept-Language': 'tr-TR,tr;q=0.9',
+    },
+  });
   if (!res.ok) {
-    throw new Error(`Mackolik sayfası alınamadı (HTTP ${res.status}): ${url}`);
+    throw new Error(`TFF sayfası alınamadı (HTTP ${res.status}): ${url}`);
   }
-  return res.text();
+  const buf = await res.arrayBuffer();
+  return new TextDecoder('windows-1254').decode(buf);
 }
 
-export async function fetchUzunkopruMatches() {
-  const html = await fetchHtml(MATCHES_URL);
-
-  // League header blocks & match rows appear in order inside the table
+function parseWeekMatchesFromHtml(html, weekNumber, competition) {
   const matches = [];
-  let currentCompetition = 'Profesyonelliğe Geçiş Ligi';
+  const blockRe =
+    /kupaMaclari_ctl(\d+)_lblTarih">([^<]+)<\/span>(?:&nbsp;|\s)*<span[^>]*lbSaat">([^<]*)<\/span>[\s\S]*?lblTakim1"[^>]*kulupID=(\d+)">([^<]+)<\/a>[\s\S]*?lblSkor"[^>]*macId=(\d+)"[^>]*>([\s\S]*?)<\/a>[\s\S]*?lblTakim2"[^>]*kulupID=(\d+)">([^<]+)<\/a>/g;
 
-  const rowRegex = /<tr class="p0c-team-matches__row"([^>]*)>([\s\S]*?)<\/tr>/g;
   let m;
-  while ((m = rowRegex.exec(html)) !== null) {
-    const attrs = m[1] || '';
-    const inner = m[2] || '';
+  while ((m = blockRe.exec(html)) !== null) {
+    const dateStr = decodeHtml(m[2]);
+    const timeStr = decodeHtml(m[3]) || '14:00';
+    const homeId = m[4];
+    const homeRaw = m[5];
+    const macId = m[6];
+    const scoreRaw = decodeHtml(m[7].replace(/<[^>]+>/g, ''));
+    const awayId = m[8];
+    const awayRaw = m[9];
 
-    if (inner.includes('p0c-team-matches__league-link')) {
-      const compMatch = inner.match(/p0c-team-matches__league-link"[^>]*>([\s\S]*?)<\/a>/);
-      if (compMatch) currentCompetition = decodeHtml(compMatch[1]);
-      continue;
-    }
+    if (homeId !== TFF_TEAM_ID && awayId !== TFF_TEAM_ID) continue;
 
-    if (!attrs.includes('data-match-type=')) continue;
-
-    const hrefMatch = inner.match(/href="(https:\/\/www\.mackolik\.com\/mac\/[^"]+)"/);
-    const tsMatch = inner.match(/data-start-timestamp="(\d+)"/);
-    if (!hrefMatch || !tsMatch) continue;
-
-    const matchUrl = hrefMatch[1];
-    const matchId = matchUrl.split('/').filter(Boolean).pop();
-    const timestamp = Number(tsMatch[1]);
-    const dateInfo = formatIstanbulDate(timestamp);
-
-    const homeBlock = inner.match(/p0c-team-matches__team--home"[\s\S]*?(?=<div class="p0c-team-matches__score-separator")/)?.[0] || '';
-    const awayBlock = inner.match(/p0c-team-matches__team--away"[\s\S]*$/)?.[0] || '';
-
-    const parseTeam = (block) => {
-      const name = decodeHtml(block.match(/p0c-team-matches__team-full-name"[^>]*>([\s\S]*?)<\/span>/)?.[1] || '');
-      const id = block.match(/\/takim\/[^/]+\/[^/]+\/([a-z0-9]+)/i)?.[1] || null;
-      const scoreRaw = decodeHtml(block.match(/p0c-team-matches__score"[^>]*>([\s\S]*?)<\/span>/)?.[1] || '');
-      const score = /^\d+$/.test(scoreRaw) ? Number(scoreRaw) : null;
-      return { name, id, logo: teamLogoUrl(id), score };
-    };
-
-    const home = parseTeam(homeBlock);
-    const away = parseTeam(awayBlock);
-    const hasScores = home.score !== null && away.score !== null;
+    const scoreParts = scoreRaw.match(/^(\d+)\s*-\s*(\d+)$/);
+    const hasScores = Boolean(scoreParts);
+    const homeScore = hasScores ? Number(scoreParts[1]) : null;
+    const awayScore = hasScores ? Number(scoreParts[2]) : null;
 
     let outcome = 'upcoming';
     if (hasScores) {
-      const uzIsHome = home.id === TEAM_ID || home.name.toLowerCase().includes('uzunköprü');
-      const uzScore = uzIsHome ? home.score : away.score;
-      const oppScore = uzIsHome ? away.score : home.score;
+      const uzScore = homeId === TFF_TEAM_ID ? homeScore : awayScore;
+      const oppScore = homeId === TFF_TEAM_ID ? awayScore : homeScore;
       outcome = uzScore > oppScore ? 'win' : uzScore < oppScore ? 'lose' : 'draw';
     }
 
+    const dInfo = parseTrDate(dateStr, timeStr);
     matches.push({
-      matchId,
-      matchUrl,
-      competition: currentCompetition,
-      timestamp,
-      dateFull: dateInfo.full,
-      dateShort: dateInfo.short,
-      kickoffTime: dateInfo.time,
-      home,
-      away,
+      matchId: macId,
+      matchUrl: MATCH_DETAIL_URL(macId),
+      week: weekNumber,
+      competition,
+      timestamp: dInfo.timestamp,
+      dateFull: dInfo.full,
+      dateShort: dInfo.short,
+      kickoffTime: dInfo.time,
+      home: {
+        id: homeId,
+        name: cleanTeamName(homeId, homeRaw),
+        score: homeScore,
+      },
+      away: {
+        id: awayId,
+        name: cleanTeamName(awayId, awayRaw),
+        score: awayScore,
+      },
       hasScores,
       outcome,
     });
   }
+  return matches;
+}
 
-  const played = matches
-    .filter((x) => x.hasScores)
+function parseStandingsFromHtml(html) {
+  const compMatch = html.match(/class="moduleTitle">([^<]*Lig[^<]*|[^<]*LİG[^<]*)</i);
+  const competition = compMatch
+    ? decodeHtml(compMatch[1]).replace(/\s*20\d\d-20\d\d\s*Sezonu\s*Fikstürü/i, '').trim()
+    : 'Profesyonelliğe Geçiş Ligi';
+
+  const tableHtml = html.match(/<table[^>]*class="s-table"[\s\S]*?<\/table>/)?.[0] || '';
+  const rows = [];
+
+  const rowRe = /<tr[^>]*>([\s\S]*?)<\/tr>/g;
+  let rm;
+  while ((rm = rowRe.exec(tableHtml)) !== null) {
+    const tr = rm[1];
+    if (!tr.includes('lnkTakim')) continue;
+
+    const teamMatch = tr.match(/kulupID=(\d+)">([^<]+)<\/a>/);
+    if (!teamMatch) continue;
+
+    const teamId = teamMatch[1];
+    const rawLabel = decodeHtml(teamMatch[2]);
+    const rankMatch = rawLabel.match(/^(\d+)\./);
+    const rank = rankMatch ? Number(rankMatch[1]) : rows.length + 1;
+
+    const nums = [];
+    const spanRe = /<span[^>]*>([^<]+)<\/span>/g;
+    let sm;
+    while ((sm = spanRe.exec(tr)) !== null) {
+      const val = decodeHtml(sm[1]);
+      if (/^-?\d+$/.test(val)) nums.push(Number(val));
+    }
+
+    // Order in TFF s-table: O, G, B, M, A, Y, AV, P
+    if (nums.length >= 8) {
+      rows.push({
+        rank,
+        teamId,
+        teamName: cleanTeamName(teamId, rawLabel),
+        played: nums[0],
+        won: nums[1],
+        drawn: nums[2],
+        lost: nums[3],
+        gf: nums[4],
+        ga: nums[5],
+        gd: nums[6],
+        points: nums[7],
+        isUzunkopru: teamId === TFF_TEAM_ID,
+      });
+    }
+  }
+
+  rows.sort((a, b) => a.rank - b.rank);
+  const today = formatTodayTr();
+  return {
+    competition,
+    dateFull: today.full,
+    dateShort: today.short,
+    totalTeams: rows.length,
+    uzunkopru: rows.find((r) => r.isUzunkopru) || null,
+    rows,
+  };
+}
+
+function detectCurrentWeek(html) {
+  // TFF marks current week link with #grp (whereas other weeks use #mac)
+  const m = html.match(/grupID=3942&(?:amp;)?hafta=(\d+)#grpctl00_MPane_m_1596_12584/i);
+  if (m) return Number(m[1]);
+  // Fallback: max played games in standings
+  return 7;
+}
+
+export async function fetchUzunkopruGroupData() {
+  const defaultHtml = await fetchTffHtml(GROUP_BASE_URL);
+  const standings = parseStandingsFromHtml(defaultHtml);
+  const currentWeek = detectCurrentWeek(defaultHtml);
+  const maxWeekToCheck = Math.min(22, currentWeek + 2);
+
+  // Fetch all weeks 1..maxWeekToCheck in parallel (fast: ~500ms total!)
+  const weekNumbers = [];
+  for (let w = 1; w <= maxWeekToCheck; w++) {
+    weekNumbers.push(w);
+  }
+
+  const weekHtmls = await Promise.all(
+    weekNumbers.map((w) =>
+      w === currentWeek
+        ? Promise.resolve(defaultHtml)
+        : fetchTffHtml(`${GROUP_BASE_URL}&hafta=${w}`).catch(() => '')
+    )
+  );
+
+  const allMatches = [];
+  const seenIds = new Set();
+  weekNumbers.forEach((w, idx) => {
+    const found = parseWeekMatchesFromHtml(weekHtmls[idx], w, standings.competition);
+    for (const item of found) {
+      if (!seenIds.has(item.matchId)) {
+        seenIds.add(item.matchId);
+        allMatches.push(item);
+      }
+    }
+  });
+
+  const played = allMatches
+    .filter((m) => m.hasScores)
     .sort((a, b) => b.timestamp - a.timestamp);
 
   const nowSec = Math.floor(Date.now() / 1000);
-  const upcoming = matches
-    .filter((x) => !x.hasScores && x.timestamp >= nowSec - 7200)
+  const upcoming = allMatches
+    .filter((m) => !m.hasScores && m.timestamp >= nowSec - 14400)
     .sort((a, b) => a.timestamp - b.timestamp);
 
+  const nextMatch = upcoming[0] || null;
+  standings.caption = buildStandingsCaption(standings, nextMatch);
+
   return {
-    teamId: TEAM_ID,
+    teamId: TFF_TEAM_ID,
     teamName: 'Uzunköprüspor',
-    teamLogo: teamLogoUrl(TEAM_ID),
+    currentWeek,
     played,
     upcoming,
     latestPlayed: played[0] || null,
-    nextMatch: upcoming[0] || null,
+    nextMatch,
+    standings,
   };
 }
 
-function parseTeamGoalsFromHtml(blockHtml) {
-  const scorers = [];
-  const rowRe = /<tr class="widget-match-stats__row"[\s\S]*?<\/tr>/g;
-  let r;
-  while ((r = rowRe.exec(blockHtml)) !== null) {
-    const row = r[0];
-    if (!row.includes('icon--goal') && !row.includes('icon--penalty-goal') && !row.includes('icon--own-goal')) {
-      continue;
-    }
+function parseTffGoalList(html, gridPrefix) {
+  const goals = [];
+  const re = new RegExp(`${gridPrefix}_rptGoller_ctl\\d+_lblGol"[^>]*>([^<]+)<`, 'g');
+  let m;
+  while ((m = re.exec(html)) !== null) {
+    // Example: "ALP MUSTAFA YAZICI,57.dk (F)" or "ERKAN BÜKÜLMEZ,42.dk (K)" or "AHMET YILMAZ,80.dk (P)"
+    const raw = decodeHtml(m[1]);
+    const parts = raw.split(',');
+    const playerName = toTurkishTitleCase(parts[0] || '');
+    const rest = (parts[1] || '').trim();
+    const minMatch = rest.match(/(\d+(?:\+\d+)?)\s*\.?\s*dk/i);
+    const typeMatch = rest.match(/\(([A-Z])\)/i);
 
-    const name = decodeHtml(
-      row.match(/widget-match-stats__person-name"[^>]*>([\s\S]*?)<\/a>/)?.[1] || ''
-    );
-    if (!name) continue;
+    const minute = minMatch ? `${minMatch[1]}'` : '';
+    const goalType = typeMatch ? typeMatch[1].toUpperCase() : 'F';
+    const isOwnGoal = goalType === 'K';
+    const isPenalty = goalType === 'P';
 
-    // Extract every goal icon inside this player's events container
-    const eventsHtml = row.split('widget-match-stats__events-container')[1] || row;
-    const iconRe = /<span class="widget-match-stats__icon widget-match-stats__icon--(goal|penalty-goal|own-goal)"[^>]*>([\s\S]*?)<\/span>(?:\s*<\/span>)?/g;
-    let im;
-    let count = 0;
-    const notes = [];
-    let isOwnGoal = false;
+    let tag = minute;
+    if (isPenalty) tag = minute ? `${minute} (P)` : '(P)';
+    if (isOwnGoal) tag = minute ? `${minute} (KK)` : '(KK)';
 
-    while ((im = iconRe.exec(eventsHtml)) !== null) {
-      const kind = im[1];
-      const inner = im[2] || '';
-      const timeRaw = decodeHtml(inner.match(/widget-match-stats__event-time"[^>]*>([\s\S]*?)<\/span>/)?.[1] || '');
+    goals.push({ name: playerName, detail: tag, isOwnGoal, minuteNum: minMatch ? Number(minMatch[1].split('+')[0]) : 99 });
+  }
+  return goals;
+}
 
-      if (kind === 'own-goal') {
-        isOwnGoal = true;
-        notes.push(timeRaw ? `${timeRaw} (KK)` : '(KK)');
-        count += 1;
-      } else if (kind === 'penalty-goal') {
-        notes.push(timeRaw ? `${timeRaw} (P)` : '(P)');
-        count += 1;
-      } else {
-        if (/^x(\d+)$/i.test(timeRaw)) {
-          const n = Number(timeRaw.slice(1));
-          count += n;
-          notes.push(`x${n}`);
-        } else if (timeRaw) {
-          count += 1;
-          notes.push(timeRaw);
-        } else {
-          count += 1;
-        }
-      }
-    }
-
-    if (count > 0) {
-      let detail = '';
-      if (notes.length > 0) {
-        detail = notes.join(', ');
-      } else if (count > 1) {
-        detail = `x${count}`;
-      }
-      scorers.push({ name, detail, count, isOwnGoal });
+function groupPlayerGoals(goalEntries) {
+  // Combine multiple goals by the same player (e.g., "Yasin Kasal 56', 77'")
+  const map = new Map();
+  for (const g of goalEntries) {
+    const key = `${g.name}|${g.isOwnGoal ? 'og' : 'reg'}`;
+    if (!map.has(key)) {
+      map.set(key, { name: g.name, details: g.detail ? [g.detail] : [], firstMin: g.minuteNum, count: 1 });
+    } else {
+      const existing = map.get(key);
+      if (g.detail) existing.details.push(g.detail);
+      existing.count += 1;
+      existing.firstMin = Math.min(existing.firstMin, g.minuteNum);
     }
   }
-  return scorers;
+  return Array.from(map.values())
+    .sort((a, b) => a.firstMin - b.firstMin)
+    .map((x) => ({
+      name: x.name,
+      detail: x.details.join(', '),
+      count: x.count,
+    }));
 }
 
 export async function fetchMatchDetails(matchSummary) {
-  const html = await fetchHtml(matchSummary.matchUrl);
+  const html = await fetchTffHtml(matchSummary.matchUrl);
 
-  const statusText = decodeHtml(
-    html.match(/data-slot="status-box"[^>]*>([\s\S]*?)<\/div>/)?.[1] || ''
-  );
-  const isFullTime =
-    html.includes('p0c-soccer-match-details-header__match-status--fullTime') ||
-    statusText.toUpperCase() === 'MS';
+  const score1Raw = decodeHtml(html.match(/dtMacBilgisi_lblTakim1Skor"[^>]*>([^<]*)</)?.[1] || '');
+  const score2Raw = decodeHtml(html.match(/dtMacBilgisi_Label12"[^>]*>([^<]*)</)?.[1] || '');
+  const stadiumRaw = decodeHtml(html.match(/dtMacBilgisi_lnkStad"[^>]*>([^<]*)</)?.[1] || '');
 
-  const halfTime = decodeHtml(
-    html.match(/p0c-soccer-match-details-header__detailed-score"[^>]*>([\s\S]*?)<\/div>/)?.[1] || ''
-  ).replace(/^\(|\)$/g, '').trim();
+  const homeScore = /^\d+$/.test(score1Raw) ? Number(score1Raw) : matchSummary.home.score;
+  const awayScore = /^\d+$/.test(score2Raw) ? Number(score2Raw) : matchSummary.away.score;
+  const isFullTime = homeScore !== null && awayScore !== null;
 
-  // Split match stats by home vs away team containers (İlk 11 + Yedekler)
-  const sections = html.split(/<div class="widget-match-stats__team-container\s+/);
-  const homeBlocks = [];
-  const awayBlocks = [];
-  for (let i = 1; i < sections.length; i++) {
-    const sec = sections[i];
-    if (sec.startsWith('widget-match-stats__team-container--home')) {
-      homeBlocks.push(sec);
-    } else if (sec.startsWith('widget-match-stats__team-container--away')) {
-      awayBlocks.push(sec);
-    }
-  }
+  const rawHomeGoals = parseTffGoalList(html, 'grdTakim1');
+  const rawAwayGoals = parseTffGoalList(html, 'grdTakim2');
 
-  const rawHomeGoals = parseTeamGoalsFromHtml(homeBlocks.join('\n'));
-  const rawAwayGoals = parseTeamGoalsFromHtml(awayBlocks.join('\n'));
-
-  // Own goals scored by home players count for away team, and vice versa
-  const homeScorers = [
+  // Own goals (K) listed under Team 1 count for Team 2, and vice versa
+  const homeScorers = groupPlayerGoals([
     ...rawHomeGoals.filter((g) => !g.isOwnGoal),
     ...rawAwayGoals.filter((g) => g.isOwnGoal),
-  ];
-  const awayScorers = [
+  ]);
+  const awayScorers = groupPlayerGoals([
     ...rawAwayGoals.filter((g) => !g.isOwnGoal),
     ...rawHomeGoals.filter((g) => g.isOwnGoal),
-  ];
+  ]);
 
-  // Ensure team IDs/logos also pulled from detail header if missing
-  const headerHomeId = html.match(/p0c-soccer-match-details-header__team-crest--home"[^>]*href="[^"]*\/([a-z0-9]+)"/i)?.[1];
-  const headerAwayId = html.match(/p0c-soccer-match-details-header__team-crest--away"[^>]*href="[^"]*\/([a-z0-9]+)"/i)?.[1];
+  let outcome = matchSummary.outcome;
+  if (isFullTime) {
+    const uzScore = matchSummary.home.id === TFF_TEAM_ID ? homeScore : awayScore;
+    const oppScore = matchSummary.home.id === TFF_TEAM_ID ? awayScore : homeScore;
+    outcome = uzScore > oppScore ? 'win' : uzScore < oppScore ? 'lose' : 'draw';
+  }
 
-  const home = {
-    ...matchSummary.home,
-    id: matchSummary.home.id || headerHomeId || null,
-    logo: matchSummary.home.logo || teamLogoUrl(headerHomeId),
-  };
-  const away = {
-    ...matchSummary.away,
-    id: matchSummary.away.id || headerAwayId || null,
-    logo: matchSummary.away.logo || teamLogoUrl(headerAwayId),
-  };
+  const stadium = stadiumRaw ? toTurkishTitleCase(stadiumRaw.split(' - ')[0]) : '';
 
   const fullMatch = {
     ...matchSummary,
-    home,
-    away,
-    statusText: statusText || (isFullTime ? 'MS' : ''),
+    home: { ...matchSummary.home, score: homeScore },
+    away: { ...matchSummary.away, score: awayScore },
+    outcome,
     isFullTime,
-    halfTime,
+    statusText: isFullTime ? 'MS' : '',
+    halfTime: stadium || `${matchSummary.week}. Hafta`,
+    stadium,
     homeScorers,
     awayScorers,
     totalScorersFound: homeScorers.length + awayScorers.length,
@@ -279,101 +390,8 @@ export async function fetchMatchDetails(matchSummary) {
   return fullMatch;
 }
 
-export async function fetchUzunkopruStandings() {
-  const html = await fetchHtml(STANDINGS_URL);
-
-  const competition =
-    decodeHtml(
-      html.match(/class="[^"]*p0c-competition-tables__caption[^"]*"[^>]*>([\s\S]*?)<\/[a-z0-9]+>/i)?.[1] ||
-        html.match(/<h[23][^>]*>([^<]*LİG[^<]*|[^<]*Lig[^<]*)<\/h[23]>/i)?.[1] ||
-        ''
-    ) || 'Profesyonelliğe Geçiş Ligi';
-
-  const rows = [];
-  const trRe = /<tr[^>]*class="[^"]*p0c-competition-tables__row[^"]*"[^>]*data-team-id="([^"]+)"[^>]*>([\s\S]*?)<\/tr>/g;
-  let m;
-  while ((m = trRe.exec(html)) !== null) {
-    const teamId = m[1];
-    const trOpen = m[0].slice(0, m[0].indexOf('>') + 1);
-    const inner = m[2];
-
-    const teamName = decodeHtml(
-      trOpen.match(/data-team-name="([^"]+)"/)?.[1] ||
-        inner.match(/p0c-competition-tables__team-name--full"[^>]*>([\s\S]*?)<\/span>/)?.[1] ||
-        ''
-    );
-
-    const rank = Number(
-      decodeHtml(inner.match(/p0c-competition-tables__rank"[^>]*>([\s\S]*?)<\/span>/)?.[1] || '0')
-    );
-
-    // Extract all <td> cell text values after the team cell
-    const tdValues = [];
-    const tdRe = /<td[^>]*>([\s\S]*?)<\/td>/g;
-    let td;
-    while ((td = tdRe.exec(inner)) !== null) {
-      const clean = decodeHtml(td[1].replace(/<[^>]+>/g, ' '));
-      tdValues.push(clean);
-    }
-
-    // Mackolik standings <td> order:
-    // [0]=rank, [1]=rank-change, [2]=team, [3]=O, [4]=plus-minus(mobile), [5]=G, [6]=B, [7]=M, [8]=A, [9]=Y, [10]=AV, [11]=P
-    const played = Number(tdValues[3] || 0);
-    const won = Number(tdValues[5] || 0);
-    const drawn = Number(tdValues[6] || 0);
-    const lost = Number(tdValues[7] || 0);
-    const gf = Number(tdValues[8] || 0);
-    const ga = Number(tdValues[9] || 0);
-    const gd = Number(tdValues[10] || 0);
-    const points = Number(tdValues[11] || 0);
-
-    if (rank > 0 && teamName) {
-      rows.push({
-        rank,
-        teamId,
-        teamName,
-        logo: teamLogoUrl(teamId),
-        played,
-        won,
-        drawn,
-        lost,
-        gf,
-        ga,
-        gd,
-        points,
-        isUzunkopru: teamId === TEAM_ID || teamName.toLowerCase().includes('uzunköprü'),
-      });
-    }
-  }
-
-  // Deduplicate by teamId (in case Mackolik renders both overall and compact tables)
-  const seen = new Set();
-  const uniqueRows = rows
-    .filter((r) => {
-      if (seen.has(r.teamId)) return false;
-      seen.add(r.teamId);
-      return true;
-    })
-    .sort((a, b) => a.rank - b.rank);
-
-  const uzRow = uniqueRows.find((r) => r.isUzunkopru) || null;
-  const today = formatTodayTr();
-
-  const standings = {
-    competition,
-    dateFull: today.full,
-    dateShort: today.short,
-    totalTeams: uniqueRows.length,
-    uzunkopru: uzRow,
-    rows: uniqueRows,
-  };
-
-  standings.caption = buildStandingsCaption(standings, null);
-  return standings;
-}
-
 export function buildMatchCaption(match) {
-  const { home, away, outcome, competition, dateFull, halfTime, homeScorers, awayScorers } = match;
+  const { home, away, outcome, competition, dateFull, stadium, homeScorers, awayScorers, week } = match;
   let headline = `⚽ MAÇ SONUCU | ${home.name} ${home.score} - ${away.score} ${away.name}`;
   let closing = `Sahada ter döken Uzunköprüspor'umuza mücadeleleri için teşekkürler! 💛💚`;
 
@@ -385,8 +403,8 @@ export function buildMatchCaption(match) {
     closing = `Zorlu mücadelede puanı hanesine yazdıran Uzunköprüspor'umuzu tebrik ederiz! 💛💚`;
   }
 
-  const lines = [headline, `🏆 ${competition} • ${dateFull}`];
-  if (halfTime) lines.push(`⏱️ ${halfTime}`);
+  const lines = [headline, `🏆 ${competition} (${week}. Hafta) • ${dateFull}`];
+  if (stadium) lines.push(`🏟️ ${stadium}`);
 
   const fmtList = (list) =>
     list.map((g) => (g.detail ? `${g.name} (${g.detail})` : g.name)).join(', ');
@@ -400,7 +418,7 @@ export function buildMatchCaption(match) {
 
   lines.push('');
   lines.push(closing);
-  lines.push("Uzunköprü'den tüm spor ve yaşam haberleri için sayfamızı takip etmeyi unutmayın!");
+  lines.push("Uzunköprü'den tüm spor ve yaşam paylaşımları için sayfamızı takip etmeyi unutmayın!");
   lines.push('');
   lines.push('#Uzunköprüspor #Uzunköprü #UzunköprüdeYaşam #SarıYeşil #TrakyaFutbol #Edirne');
 

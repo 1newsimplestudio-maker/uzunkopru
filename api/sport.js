@@ -1,25 +1,14 @@
-import {
-  fetchUzunkopruMatches,
-  fetchMatchDetails,
-  fetchUzunkopruStandings,
-  buildStandingsCaption,
-} from './_lib/sport.js';
+import { fetchUzunkopruGroupData, fetchMatchDetails } from './_lib/sport.js';
 
 export default async function handler(req, res) {
   try {
     const requestedMatchId = req.query?.matchId ? String(req.query.matchId).trim() : null;
+    const groupData = await fetchUzunkopruGroupData();
 
-    const [matchesData, standings] = await Promise.all([
-      fetchUzunkopruMatches(),
-      fetchUzunkopruStandings(),
-    ]);
-
-    standings.caption = buildStandingsCaption(standings, matchesData.nextMatch);
-
-    let targetSummary = matchesData.latestPlayed;
+    let targetSummary = groupData.latestPlayed;
     if (requestedMatchId) {
       targetSummary =
-        matchesData.played.find((m) => m.matchId === requestedMatchId) || targetSummary;
+        groupData.played.find((m) => m.matchId === requestedMatchId) || targetSummary;
     }
 
     const latestMatch = targetSummary ? await fetchMatchDetails(targetSummary) : null;
@@ -28,19 +17,19 @@ export default async function handler(req, res) {
     return res.status(200).json({
       ok: true,
       team: {
-        id: matchesData.teamId,
-        name: matchesData.teamName,
-        logo: matchesData.teamLogo,
+        id: groupData.teamId,
+        name: groupData.teamName,
       },
       latestMatch,
-      nextMatch: matchesData.nextMatch,
-      playedMatches: matchesData.played.map((m) => ({
+      nextMatch: groupData.nextMatch,
+      playedMatches: groupData.played.map((m) => ({
         matchId: m.matchId,
+        week: m.week,
         dateShort: m.dateShort,
-        label: `${m.home.name} ${m.home.score}-${m.away.score} ${m.away.name} (${m.dateShort})`,
+        label: `${m.week}. Hafta: ${m.home.name} ${m.home.score}-${m.away.score} ${m.away.name}`,
         outcome: m.outcome,
       })),
-      standings,
+      standings: groupData.standings,
     });
   } catch (err) {
     console.error('[api/sport] Error:', err);

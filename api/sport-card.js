@@ -1,12 +1,5 @@
-import {
-  fetchUzunkopruMatches,
-  fetchMatchDetails,
-  fetchUzunkopruStandings,
-} from './_lib/sport.js';
-import {
-  renderMatchCardBuffer,
-  renderStandingsCardBuffer,
-} from './_lib/sportCard.js';
+import { fetchUzunkopruGroupData, fetchMatchDetails } from './_lib/sport.js';
+import { renderMatchCardBuffer, renderStandingsCardBuffer } from './_lib/sportCard.js';
 
 export default async function handler(req, res) {
   try {
@@ -15,21 +8,18 @@ export default async function handler(req, res) {
     const download = req.query?.download === '1';
     const requestedMatchId = req.query?.matchId ? String(req.query.matchId).trim() : null;
 
+    const groupData = await fetchUzunkopruGroupData();
+
     let pngBuffer;
     let fileBase;
 
     if (kind === 'standings') {
-      const [matchesData, standings] = await Promise.all([
-        fetchUzunkopruMatches(),
-        fetchUzunkopruStandings(),
-      ]);
-      pngBuffer = await renderStandingsCardBuffer(standings, matchesData.nextMatch, type);
+      pngBuffer = await renderStandingsCardBuffer(groupData.standings, groupData.nextMatch, type);
       fileBase = `uzunkopruspor-puan-durumu-${type === 'story' ? 'hikaye' : 'gonderi'}`;
     } else {
-      const matchesData = await fetchUzunkopruMatches();
       const targetSummary =
-        (requestedMatchId && matchesData.played.find((m) => m.matchId === requestedMatchId)) ||
-        matchesData.latestPlayed;
+        (requestedMatchId && groupData.played.find((m) => m.matchId === requestedMatchId)) ||
+        groupData.latestPlayed;
 
       if (!targetSummary) {
         return res.status(404).json({ ok: false, error: 'Tamamlanmış maç bulunamadı.' });
