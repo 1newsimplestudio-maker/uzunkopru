@@ -283,6 +283,7 @@ async function main() {
 
   let selected = null;
   let edited = null;
+  let skippedAdded = false;
 
   for (const item of candidates.slice(0, 8)) {
     if (seenUrls.has(item.link)) continue;
@@ -305,6 +306,7 @@ async function main() {
           cardTitle: 'SKIPPED',
           publishedAt: new Date().toISOString(),
         });
+        skippedAdded = true;
       }
       continue;
     }
@@ -315,6 +317,15 @@ async function main() {
   }
 
   if (!selected || !edited) {
+    if (!dryRun && skippedAdded) {
+      state.published = state.published.slice(-80);
+      state.lastUpdated = new Date().toISOString();
+      fs.mkdirSync('data', { recursive: true });
+      fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2) + '\n', 'utf8');
+      if (process.env.GITHUB_OUTPUT) {
+        fs.appendFileSync(process.env.GITHUB_OUTPUT, 'state_changed=true\n');
+      }
+    }
     console.log('Paylaşılacak yeni Uzunköprü haberi bulunamadı.');
     return;
   }
