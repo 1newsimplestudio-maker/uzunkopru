@@ -12,12 +12,12 @@ async function loadAssets() {
   if (cachedAssets) return cachedAssets;
 
   const base = path.join(process.cwd(), 'assets');
-  const [f500, f700, f800, logoBuf, bgBuf] = await Promise.all([
+  const [f500, f700, f800, logoBuf, wmBuf] = await Promise.all([
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-500.ttf')),
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-700.ttf')),
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-800.ttf')),
-    fs.readFile(path.join(base, 'img', 'logo.jpg')),
-    fs.readFile(path.join(base, 'img', 'bridge-bg.jpg')),
+    fs.readFile(path.join(base, 'img', 'logo-hd.jpg')),
+    fs.readFile(path.join(base, 'img', 'bridge-watermark.jpg')),
   ]);
 
   cachedAssets = {
@@ -27,7 +27,7 @@ async function loadAssets() {
       { name: 'PlusJakarta', data: toArrayBuffer(f800), weight: 800, style: 'normal' },
     ],
     logoUri: `data:image/jpeg;base64,${logoBuf.toString('base64')}`,
-    bgUri: `data:image/jpeg;base64,${bgBuf.toString('base64')}`,
+    wmUri: `data:image/jpeg;base64,${wmBuf.toString('base64')}`,
   };
   return cachedAssets;
 }
@@ -46,28 +46,52 @@ function h(type, props, ...children) {
 function PharmacyESign(size = 86) {
   const s = String(size);
   return h(
-    'svg',
-    { width: s, height: s, viewBox: '0 0 80 80', fill: 'none' },
-    h('rect', { x: '4', y: '4', width: '72', height: '72', rx: '18', fill: '#d92638', stroke: '#ffffff', strokeWidth: '4' }),
-    h('path', {
-      d: 'M24 20H56V30H35V35.5H52V45H35V50.5H56V60.5H24V20Z',
-      fill: '#ffffff',
-    })
+    'div',
+    {
+      style: {
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        width: size,
+        height: size,
+        borderRadius: Math.round(size * 0.25),
+        backgroundImage: 'linear-gradient(145deg, #ef233c 0%, #c81d32 100%)',
+        boxShadow: '0 10px 24px rgba(225, 29, 72, 0.26)',
+        border: '3px solid #ffffff',
+      },
+    },
+    h(
+      'svg',
+      { width: s, height: s, viewBox: '0 0 80 80', fill: 'none' },
+      h('rect', {
+        x: '7',
+        y: '7',
+        width: '66',
+        height: '66',
+        rx: '15',
+        stroke: 'rgba(255,255,255,0.45)',
+        strokeWidth: '2.5',
+      }),
+      h('path', {
+        d: 'M25 20H56V30H36V35.5H52.5V45H36V50.5H56V60.5H25V20Z',
+        fill: '#ffffff',
+      })
+    )
   );
 }
 
-function PinIcon(size = 30) {
+function PinIcon(size = 28) {
   const s = String(size);
   return h(
     'svg',
     { width: s, height: s, viewBox: '0 0 24 24', fill: 'none' },
     h('path', {
       d: 'M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2Z',
-      stroke: '#ff6b78',
+      stroke: '#e11d48',
       strokeWidth: '2.2',
-      fill: 'rgba(255, 107, 120, 0.16)',
+      fill: 'rgba(225, 29, 72, 0.12)',
     }),
-    h('circle', { cx: '12', cy: '9', r: '2.6', fill: '#ffffff' })
+    h('circle', { cx: '12', cy: '9', r: '2.6', fill: '#e11d48' })
   );
 }
 
@@ -91,11 +115,12 @@ function PharmacyCardBox(p, isSingle, isStory) {
         display: 'flex',
         flexDirection: 'column',
         width: '100%',
-        backgroundColor: 'rgba(11, 24, 42, 0.84)',
-        border: '2px solid rgba(255, 92, 108, 0.45)',
+        backgroundColor: 'rgba(255, 255, 255, 0.96)',
+        border: '2px solid #dde8f3',
         borderRadius: isStory ? 34 : 28,
-        padding: isSingle ? (isStory ? '52px 46px' : '30px 38px') : isStory ? '28px 34px' : '18px 26px',
-        gap: isSingle ? (isStory ? 34 : 20) : isStory ? 16 : 10,
+        padding: isSingle ? (isStory ? '50px 46px' : '30px 38px') : isStory ? '28px 34px' : '18px 26px',
+        gap: isSingle ? (isStory ? 32 : 20) : isStory ? 16 : 10,
+        boxShadow: '0 22px 50px rgba(15, 41, 74, 0.09)',
       },
     },
     // Pharmacy Name Header
@@ -118,10 +143,10 @@ function PharmacyCardBox(p, isSingle, isStory) {
           {
             style: {
               display: 'flex',
-              fontSize: isSingle ? (isStory ? 20 : 18) : isStory ? 17 : 15,
+              fontSize: isSingle ? (isStory ? 20 : 17) : isStory ? 17 : 15,
               fontWeight: 800,
-              color: '#ff7a86',
-              letterSpacing: '2.4px',
+              color: '#e11d48',
+              letterSpacing: '2.2px',
               marginBottom: isStory ? 6 : 4,
             },
           },
@@ -134,7 +159,7 @@ function PharmacyCardBox(p, isSingle, isStory) {
               display: 'flex',
               fontSize: isSingle ? (isStory ? 62 : 48) : isStory ? 40 : 32,
               fontWeight: 800,
-              color: '#ffffff',
+              color: '#0b1f38',
               lineHeight: 1.08,
             },
           },
@@ -148,7 +173,7 @@ function PharmacyCardBox(p, isSingle, isStory) {
       style: {
         width: '100%',
         height: 2,
-        backgroundImage: 'linear-gradient(90deg, rgba(217, 38, 56, 0.85) 0%, rgba(244, 208, 63, 0.65) 60%, rgba(255, 255, 255, 0.08) 100%)',
+        backgroundImage: 'linear-gradient(90deg, #e11d48 0%, #fb7185 38%, #e2ecf5 100%)',
       },
     }),
 
@@ -159,30 +184,44 @@ function PharmacyCardBox(p, isSingle, isStory) {
         style: {
           display: 'flex',
           flexDirection: 'row',
-          alignItems: 'flex-start',
-          gap: isStory ? 18 : 14,
-          backgroundColor: 'rgba(255, 255, 255, 0.055)',
-          border: '1px solid rgba(255, 255, 255, 0.12)',
+          alignItems: 'center',
+          gap: isStory ? 18 : 16,
+          backgroundColor: '#f4f8fc',
+          border: '1.5px solid #dce7f3',
           borderRadius: isStory ? 22 : 18,
-          padding: isSingle ? (isStory ? '26px 28px' : '18px 24px') : isStory ? '18px 22px' : '12px 18px',
+          padding: isSingle ? (isStory ? '24px 28px' : '18px 24px') : isStory ? '18px 22px' : '12px 18px',
         },
       },
-      h('div', { style: { display: 'flex', marginTop: 3 } }, PinIcon(isSingle ? (isStory ? 34 : 30) : isStory ? 28 : 24)),
       h(
         'div',
-        { style: { display: 'flex', flexDirection: 'column', flex: 1, gap: isStory ? 6 : 4 } },
+        {
+          style: {
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            width: isSingle ? (isStory ? 54 : 46) : 38,
+            height: isSingle ? (isStory ? 54 : 46) : 38,
+            borderRadius: 999,
+            backgroundColor: '#ffe4e8',
+          },
+        },
+        PinIcon(isSingle ? (isStory ? 30 : 26) : 22)
+      ),
+      h(
+        'div',
+        { style: { display: 'flex', flexDirection: 'column', flex: 1, gap: isStory ? 5 : 3 } },
         h(
           'div',
           {
             style: {
               display: 'flex',
-              fontSize: isSingle ? (isStory ? 18 : 16) : 14,
+              fontSize: isSingle ? (isStory ? 17 : 15) : 14,
               fontWeight: 800,
-              color: '#f4d03f',
+              color: '#647d99',
               letterSpacing: '2px',
             },
           },
-          'ADRES'
+          'ADRES BİLGİSİ'
         ),
         h(
           'div',
@@ -190,8 +229,8 @@ function PharmacyCardBox(p, isSingle, isStory) {
             style: {
               display: 'flex',
               fontSize: isSingle ? (isStory ? 32 : 25) : isStory ? 23 : 19,
-              fontWeight: 600,
-              color: '#f2f7fd',
+              fontWeight: 700,
+              color: '#122844',
               lineHeight: 1.32,
             },
           },
@@ -210,11 +249,10 @@ function PharmacyCardBox(p, isSingle, isStory) {
           alignItems: 'center',
           justifyContent: 'center',
           gap: isStory ? 18 : 14,
-          backgroundImage: 'linear-gradient(135deg, #d92638 0%, #a91928 100%)',
-          border: '1.5px solid rgba(255, 168, 176, 0.5)',
+          backgroundImage: 'linear-gradient(135deg, #e11d48 0%, #be123c 100%)',
           borderRadius: isStory ? 22 : 18,
           padding: isSingle ? (isStory ? '24px 30px' : '18px 26px') : isStory ? '16px 24px' : '12px 20px',
-          boxShadow: '0 10px 28px rgba(217, 38, 56, 0.35)',
+          boxShadow: '0 12px 28px rgba(225, 29, 72, 0.25)',
         },
       },
       PhoneIcon(isSingle ? (isStory ? 36 : 30) : isStory ? 28 : 24),
@@ -243,8 +281,8 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
 
   const list = data.pharmacies.slice(0, 2);
   const isSingle = list.length === 1;
-  const padTop = isStory ? 150 : 38;
-  const padBottom = isStory ? 160 : 32;
+  const padTop = isStory ? 145 : 42;
+  const padBottom = isStory ? 150 : 32;
 
   const element = h(
     'div',
@@ -255,26 +293,28 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
         height,
         display: 'flex',
         flexDirection: 'column',
-        backgroundImage: 'linear-gradient(160deg, #09182b 0%, #161d34 50%, #2a1826 100%)',
-        color: '#ffffff',
+        backgroundImage: 'linear-gradient(180deg, #ffffff 0%, #f6f9fd 52%, #eaf2fa 100%)',
+        color: '#0d213a',
         fontFamily: 'PlusJakarta',
         overflow: 'hidden',
       },
     },
+    // Subtle Uzunköprü stone bridge watermark across lower canvas
     h('img', {
-      src: assets.bgUri,
-      width,
-      height: isStory ? 720 : 460,
+      src: assets.wmUri,
+      width: 1080,
+      height: 608,
       style: {
         position: 'absolute',
-        bottom: 0,
+        bottom: isStory ? 70 : 0,
         left: 0,
-        width,
-        height: isStory ? 720 : 460,
+        width: 1080,
+        height: 608,
         objectFit: 'cover',
-        opacity: 0.30,
+        opacity: 0.78,
       },
     }),
+    // Soft ambient light tint overlay
     h('div', {
       style: {
         position: 'absolute',
@@ -283,7 +323,18 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
         width,
         height,
         backgroundImage:
-          'linear-gradient(180deg, rgba(9, 24, 43, 0.72) 0%, rgba(14, 22, 40, 0.56) 50%, rgba(9, 20, 36, 0.90) 100%), radial-gradient(circle at 80% 14%, rgba(217, 38, 56, 0.28) 0%, rgba(9, 24, 43, 0) 58%)',
+          'radial-gradient(circle at 86% 10%, rgba(225, 29, 72, 0.08) 0%, rgba(14, 165, 233, 0.05) 42%, rgba(255, 255, 255, 0) 70%)',
+      },
+    }),
+    // Crisp top medical-red & Uzunköprü-navy accent strip
+    h('div', {
+      style: {
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        width: 1080,
+        height: isStory ? 10 : 8,
+        backgroundImage: 'linear-gradient(90deg, #e11d48 0%, #f43f5e 48%, #0f294a 100%)',
       },
     }),
 
@@ -318,21 +369,26 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
           { style: { display: 'flex', flexDirection: 'row', alignItems: 'center' } },
           h('img', {
             src: assets.logoUri,
-            width: isStory ? 86 : 72,
-            height: isStory ? 86 : 72,
-            style: { borderRadius: 43, border: '3px solid #f4d03f', marginRight: 16 },
+            width: isStory ? 86 : 74,
+            height: isStory ? 86 : 74,
+            style: {
+              borderRadius: 43,
+              border: '3px solid #0f294a',
+              marginRight: 16,
+              boxShadow: '0 8px 20px rgba(15, 41, 74, 0.16)',
+            },
           }),
           h(
             'div',
             { style: { display: 'flex', flexDirection: 'column' } },
             h(
               'div',
-              { style: { fontSize: isStory ? 31 : 27, fontWeight: 800, color: '#f7df9d', letterSpacing: '0.5px' } },
+              { style: { fontSize: isStory ? 31 : 27, fontWeight: 800, color: '#0d213a', letterSpacing: '0.4px' } },
               "UZUNKÖPRÜ'DE YAŞAM"
             ),
             h(
               'div',
-              { style: { fontSize: isStory ? 21 : 19, fontWeight: 600, color: '#cbd9eb', marginTop: 2 } },
+              { style: { fontSize: isStory ? 21 : 19, fontWeight: 600, color: '#4c6684', marginTop: 2 } },
               'Günlük Nöbetçi Eczane Bilgilendirmesi'
             )
           )
@@ -342,17 +398,27 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
           {
             style: {
               display: 'flex',
+              flexDirection: 'row',
               alignItems: 'center',
-              backgroundColor: 'rgba(217, 38, 56, 0.24)',
-              border: '1.5px solid #ff6b78',
+              gap: 10,
+              backgroundColor: '#fff1f3',
+              border: '1.5px solid #fecdd3',
               borderRadius: 999,
               padding: isStory ? '11px 24px' : '9px 20px',
               fontSize: isStory ? 21 : 19,
               fontWeight: 800,
-              color: '#ffe5e8',
+              color: '#be123c',
             },
           },
-          data.dateShort
+          h('div', {
+            style: {
+              width: 10,
+              height: 10,
+              borderRadius: 5,
+              backgroundColor: '#e11d48',
+            },
+          }),
+          h('div', { style: { display: 'flex' } }, data.dateShort)
         )
       ),
 
@@ -364,7 +430,7 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
             display: 'flex',
             flexDirection: 'column',
             width: '100%',
-            gap: isStory ? 30 : isSingle ? 18 : 12,
+            gap: isStory ? 28 : isSingle ? 18 : 12,
           },
         },
         h(
@@ -375,18 +441,28 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
               flexDirection: 'row',
               alignItems: 'center',
               justifyContent: 'center',
+              gap: 10,
               width: '100%',
-              backgroundColor: 'rgba(244, 208, 63, 0.14)',
-              border: '1.5px solid rgba(244, 208, 63, 0.44)',
+              backgroundColor: 'rgba(255, 255, 255, 0.92)',
+              border: '1.5px solid #d7e4f2',
               borderRadius: isStory ? 20 : 16,
               padding: isStory ? '16px 26px' : '11px 22px',
-              fontSize: isStory ? 23 : 20,
+              fontSize: isStory ? 22 : 19,
               fontWeight: 700,
-              color: '#fff2cc',
+              color: '#1b3656',
               textAlign: 'center',
+              boxShadow: '0 6px 18px rgba(15, 41, 74, 0.04)',
             },
           },
-          data.period
+          h('div', {
+            style: {
+              width: 10,
+              height: 10,
+              borderRadius: 5,
+              backgroundColor: '#0ea5e9',
+            },
+          }),
+          h('div', { style: { display: 'flex' } }, data.period)
         ),
         ...list.map((p) => PharmacyCardBox(p, isSingle, isStory))
       ),
@@ -402,13 +478,13 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              backgroundColor: 'rgba(255, 255, 255, 0.06)',
-              border: '1px solid rgba(255, 255, 255, 0.14)',
+              backgroundColor: 'rgba(255, 255, 255, 0.90)',
+              border: '1.5px solid #d8e5f2',
               borderRadius: isStory ? 18 : 15,
               padding: isStory ? '15px 24px' : '11px 20px',
               fontSize: isStory ? 20 : 18,
-              fontWeight: 600,
-              color: '#dce8f6',
+              fontWeight: 700,
+              color: '#2c4666',
               textAlign: 'center',
             },
           },
@@ -427,7 +503,7 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
           },
           h(
             'div',
-            { style: { display: 'flex', fontSize: isStory ? 20 : 18, fontWeight: 700, color: '#f5d787' } },
+            { style: { display: 'flex', fontSize: isStory ? 20 : 18, fontWeight: 800, color: '#0f294a' } },
             'Her sabah güncel nöbetçi eczane ve şehir bilgileri için takip edin!'
           ),
           h(
@@ -440,8 +516,8 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
                 gap: 10,
                 fontSize: isStory ? 17 : 15,
                 fontWeight: 700,
-                letterSpacing: '1.1px',
-                color: '#d8e6f6',
+                letterSpacing: '0.8px',
+                color: '#3e5a7a',
               },
             },
             h(
