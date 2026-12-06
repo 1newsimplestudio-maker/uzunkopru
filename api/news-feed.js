@@ -12,10 +12,18 @@ const RSS_FEEDS = [
     url: 'https://news.google.com/rss/search?q=Uzunk%C3%B6pr%C3%BC+when:5d&hl=tr&gl=TR&ceid=TR:tr',
     isGoogle: true,
   },
+  {
+    name: 'Google Haberler',
+    url: 'https://news.google.com/rss/search?q=(Edirne+OR+Ke%C5%9Fan+OR+%C4%B0psala+OR+Havsa+OR+Meri%C3%A7+OR+Enez)+when:2d&hl=tr&gl=TR&ceid=TR:tr',
+    isGoogle: true,
+  },
 ];
 
 const BLOCKED_RE =
-  /hava durumu|saatlik hava|namaz vakit|imsakiye|nöbetçi eczane|günlük burç|altın fiyat|döviz kuru|sayısal loto|şans topu|süper loto|on numara/i;
+  /hava durumu|saatlik hava|namaz vakit|imsakiye|nöbetçi eczane|günlük burç|altın fiyat|döviz kuru|sayısal loto|şans topu|süper loto|on numara|vefat ve başsağlığı|vefat ilanı/i;
+
+const EDIRNE_REGION_RE =
+  /uzunköprü|edirne|keşan|ipsala|havsa|meriç|enez|lalapaşa|süloğlu|karaağaç|kapıkule|pazarkule|hamzabeyli|saros|erikli|trakya üniversitesi|selimiye/;
 
 const ABBR_END_RE = /(?:^|\s)(?:dr|prof|doç|av|sn|no|vb|vs|mah|cad|sok|blv|apt|st|t\.c|a\.ş|ltd|şti|b|m|a)\.$/i;
 
@@ -124,8 +132,8 @@ function parseRssItems(xml, feed) {
     const hay = `${title} ${desc}`.toLocaleLowerCase('tr-TR');
     const titleLow = title.toLocaleLowerCase('tr-TR');
     if (BLOCKED_RE.test(titleLow)) continue;
-    if (!titleLow.includes('uzunköprü') && !hay.includes('uzunköprü')) continue;
-    if (feed.isGoogle && !titleLow.includes('uzunköprü')) continue;
+    if (!EDIRNE_REGION_RE.test(titleLow) && !EDIRNE_REGION_RE.test(hay)) continue;
+    if (feed.isGoogle && !EDIRNE_REGION_RE.test(titleLow)) continue;
     if (feed.isGoogle && (isClickbaitTitle(title) || isSocialNoiseSource(source))) continue;
 
     const ts = pubDate ? Date.parse(pubDate) : Date.now();

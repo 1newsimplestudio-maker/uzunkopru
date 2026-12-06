@@ -4,6 +4,7 @@ import { fetchRecentPagePosts, getIstanbulNow, runScheduledTask } from './daily-
 
 const GRAPH_VERSION = 'v22.0';
 const STATE_FILE = 'data/published-news.json';
+const FB_PAGES_STATE_FILE = 'data/published-fb-pages.json';
 const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash-lite'];
 
 const TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
@@ -43,10 +44,18 @@ const RSS_FEEDS = [
     url: 'https://news.google.com/rss/search?q=Uzunk%C3%B6pr%C3%BC+when:1d&hl=tr&gl=TR&ceid=TR:tr',
     isGoogle: true,
   },
+  {
+    name: 'Google Haberler',
+    url: 'https://news.google.com/rss/search?q=(Edirne+OR+Ke%C5%9Fan+OR+%C4%B0psala+OR+Havsa+OR+Meri%C3%A7+OR+Enez)+when:1d&hl=tr&gl=TR&ceid=TR:tr',
+    isGoogle: true,
+  },
 ];
 
 const BLOCKED_RE =
-  /hava durumu|saatlik hava|namaz vakit|imsakiye|nöbetçi eczane|günlük burç|altın fiyat|döviz kuru|sayısal loto|şans topu|süper loto|uzunköprüspor.*puan durumu/i;
+  /hava durumu|saatlik hava|namaz vakit|imsakiye|nöbetçi eczane|günlük burç|altın fiyat|döviz kuru|sayısal loto|şans topu|süper loto|uzunköprüspor.*puan durumu|vefat ve başsağlığı|vefat ilanı|vefat etti/i;
+
+const EDIRNE_REGION_RE =
+  /uzunköprü|edirne|keşan|ipsala|havsa|meriç|enez|lalapaşa|süloğlu|karaağaç|kapıkule|pazarkule|hamzabeyli|saros|erikli|trakya üniversitesi|selimiye/;
 
 function decodeEntities(str = '') {
   return str
@@ -116,8 +125,8 @@ function parseRssItems(xml, feed) {
     const titleLow = title.toLocaleLowerCase('tr-TR');
     const descLow = desc.toLocaleLowerCase('tr-TR');
     if (BLOCKED_RE.test(titleLow)) continue;
-    if (!titleLow.includes('uzunköprü') && !descLow.includes('uzunköprü')) continue;
-    if (feed.isGoogle && !titleLow.includes('uzunköprü')) continue;
+    if (!EDIRNE_REGION_RE.test(titleLow) && !EDIRNE_REGION_RE.test(descLow)) continue;
+    if (feed.isGoogle && !EDIRNE_REGION_RE.test(titleLow)) continue;
     if (feed.isGoogle && (isClickbaitTitle(title) || isSocialNoiseSource(source))) continue;
 
     const ts = pubDate ? Date.parse(pubDate) : Date.now();
@@ -188,16 +197,16 @@ async function callGeminiEditor(item, articleText, recentTitles) {
     `• HABERİN KAYNAKTA YAYINLANMA TARİHİ: ${pubStr} (yaklaşık ${ageHoursRounded} saat önce)`,
     '',
     'KURALLAR:',
-    '1. Haber doğrudan Edirne\'nin Uzunköprü ilçesini ilgilendirmiyorsa veya hava durumu/nöbetçi eczane/reklam/spam niteliğindeyse "shouldPublish": false yap.',
-    '2. UZUNKÖPRÜSPOR MAÇ KARTI KURALI (ÇOK ÖNEMLİ): Uzunköprüspor\'un oynayacağı sıradaki maç duyuruları / haftanın maç programı / hakem atamaları ("karşılaşacak, konuk ediyor, konuk oluyor, düdük çalacak, derbi heyecanı"), oynanan maç sonuçları/skorları ve puan durumu haberleri için ASLA buradan haber kartı üretme; bunlar sistemdeki özel logolu "Sıradaki Maç / Maç Sonucu / Puan Durumu" modülleri tarafından paylaşılmaktadır. Bu tür maç önü, fikstür, skor veya puan durumu haberlerinde kesinlikle "shouldPublish": false ve "skipReason": "handled_by_sport_cards" döndür! (Yalnızca transfer, kulüp yönetimi açıklaması, tesis/kongre gibi saha dışı özel kulüp haberleri paylaşılabilir.)',
+    '1. BÖLGE KAPSAMI: Haber Uzunköprü, Edirne il merkezi veya Edirne\'nin ilçelerinden birini (Keşan, İpsala, Havsa, Meriç, Enez, Lalapaşa, Süloğlu) ilgilendiriyorsa (gündem, belediye, asayiş, ulaşım, tarım, ekonomi, eğitim, kültür, yerel spor, önemli duyuru vb.) "shouldPublish": true yap. Yalnızca Edirne iliyle hiçbir ilgisi olmayan ulusal/dünya haberlerinde veya hava durumu/nöbetçi eczane/vefat-taziye/reklam/spam niteliğindeki içeriklerde "shouldPublish": false yap.',
+    '2. UZUNKÖPRÜSPOR MAÇ KARTI KURALI (ÇOK ÖNEMLİ): Yalnızca UZUNKÖPRÜSPOR\'un oynayacağı sıradaki maç duyuruları / hakem atamaları, oynanan maç sonuçları/skorları ve puan durumu haberleri için buradan kart üretme ("shouldPublish": false, "skipReason": "handled_by_sport_cards"); çünkü Uzunköprüspor maç kartları özel modülümüzce paylaşılmaktadır. (Buna karşılık Edirnespor, Keşanspor gibi diğer Edirne takımlarının maç haberleri ile Uzunköprüspor\'un saha dışı haberleri paylaşılabilir!)',
     '3. Haber, aşağıdaki SON PAYLAŞILAN BAŞLIKLAR VE GÖNDERİLER listesindeki herhangi bir olayla AYNI olayı anlatıyorsa "shouldPublish": false ve "skipReason": "duplicate" yap.',
-    '3. GÖRELİ ZAMAN DÜZELTMESİ (KRİTİK): Haberde geçen "yarın", "bugün", "dün", "bu akşam", "bu hafta sonu" gibi ifadeleri HABERİN YAYINLANMA TARİHİNE göre hesapla ve ŞU ANKİ TARİHE göre mutlaka düzelt! Örneğin dün (Cumartesi) yayınlanan bir haberde "yarın saat 14.00\'te oynanacak" yazıyorsa, bugün (Pazar) paylaşırken ASLA "yarın" yazma; "bugün saat 14.00\'te" veya net gün adıyla ("Pazar günü saat 14.00\'te") yaz. Emin olamadığın durumlarda göreli kelime yerine doğrudan gün/tarih kullan.',
-    '4. ZAMANI GEÇMİŞ DUYURU ENGELİ: Haber henüz gerçekleşmemiş bir maç/etkinlik ön duyurusuysa ("oynanacak", "başlayacak", "yapılacak") ancak hesaplanan başlangıç saati ŞU ANKİ SAATTEN ÖNCEYSE (etkinlik başlamış veya bitmişse), "shouldPublish": false ve "skipReason": "stale_event" yap.',
-    '5. YEREL DOĞRULUK VE DİKKAT: Haberde GEÇMEYEN hiçbir bilgi, sayı veya isim UYDURMA. Metinde başka ilçe/takımlara (ör. Edirnespor, Keşanspor) ait bilgileri Uzunköprü veya Uzunköprüspor ile KARIŞTIRMA. Önemli yerel bilgi: "Ergene Stadı" (Ergene Şehir Stadı), Uzunköprüspor\'un Uzunköprü\'deki kendi iç saha (ev) stadıdır; Ergene Stadı\'ndaki Uzunköprüspor maçlarına asla "deplasman" veya "konuk oluyor" yazma (fikstürde ilk yazılan takım ev sahibidir). "Uzunköprü" özel adını her zaman birleşik yaz.',
-    '6. "cardTitle": Görsel haber kartı için vurucu, sade ve okunaklı başlık (toplam 3-8 kelime, satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, normal başlık düzeninde ve %100 doğru Türkçe imla ile yaz; kısaltma/uydurma/bozuk kelime kullanma).',
-    '7. "cardSubtitle": Karttaki renkli alt başlık (mutlaka anlamlı, eksiksiz, yüklemi tam tek bir Türkçe cümle; 5-12 kelime, asla yarım veya virgülle biten ifade yazma).',
-    '8. "accent": Haber türüne göre sadece biri: "red" (asayiş, kaza, operasyon, son dakika), "navy" (belediye, kaymakamlık, atama, resmi duyuru), "green" (spor, başarı, yatırım, müjde), "gold" (kültür, tarih, tarım, etkinlik).',
-    '9. "facebookPost": Facebook gönderisi için 2 kısa paragraflık %100 özgün, akıcı, tarafsız Türkçe haber özeti + en alta uygun 4-5 yerel etiket (#Uzunköprü #UzunköprüdeYaşam #Edirne vb.).',
+    '4. GÖRELİ ZAMAN DÜZELTMESİ (KRİTİK): Haberde geçen "yarın", "bugün", "dün", "bu akşam", "bu hafta sonu" gibi ifadeleri HABERİN YAYINLANMA TARİHİNE göre hesapla ve ŞU ANKİ TARİHE göre mutlaka düzelt! Emin olamadığın durumlarda göreli kelime yerine doğrudan gün/tarih kullan.',
+    '5. ZAMANI GEÇMİŞ DUYURU ENGELİ: Haber henüz gerçekleşmemiş bir etkinlik ön duyurusuysa ("oynanacak", "başlayacak", "yapılacak") ancak hesaplanan başlangıç saati ŞU ANKİ SAATTEN ÖNCEYSE, "shouldPublish": false ve "skipReason": "stale_event" yap.',
+    '6. YEREL DOĞRULUK VE TARAFSIZLIK: Haberde GEÇMEYEN hiçbir bilgi, sayı veya isim UYDURMA. Haberin geçtiği ilçeyi doğru belirt (ör. Keşan, İpsala, Havsa veya Edirne merkez haberini asla Uzunköprü\'de olmuş gibi yazma). Siyasi parti haberlerinde taraf tutmadan haber diliyle ve kaynağa atfederek aktar. "Ergene Stadı", Uzunköprüspor\'un kendi ev stadıdır. "Uzunköprü" özel adını her zaman birleşik yaz.',
+    '7. "cardTitle": Görsel haber kartı için vurucu, sade ve okunaklı başlık (toplam 3-8 kelime, satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, normal başlık düzeninde ve %100 doğru Türkçe imla ile yaz).',
+    '8. "cardSubtitle": Karttaki renkli alt başlık (mutlaka anlamlı, eksiksiz, yüklemi tam tek bir Türkçe cümle; 5-12 kelime, asla yarım veya virgülle biten ifade yazma).',
+    '9. "accent": Haber türüne göre sadece biri: "red" (asayiş, kaza, operasyon, son dakika), "navy" (belediye, valilik, kaymakamlık, resmi duyuru, siyaset), "green" (spor, başarı, yatırım, müjde), "gold" (kültür, tarih, tarım, etkinlik).',
+    '10. "facebookPost": Facebook gönderisi için 2 kısa paragraflık %100 özgün, akıcı Türkçe haber özeti + en alta haberin geçtiği ilçeye uygun 4-5 yerel etiket (#UzunköprüdeYaşam #Edirne #Uzunköprü #Keşan #Havsa #İpsala vb.).',
     '',
     'SON PAYLAŞILAN BAŞLIKLAR VE GÖNDERİLER:',
     recentTitles.length > 0 ? recentTitles.map((t, i) => `${i + 1}. ${t}`).join('\n') : '(Henüz yok)',
@@ -335,12 +344,19 @@ async function runDailyWatchdog() {
 async function main() {
   await runDailyWatchdog();
   const state = readState();
+  let fbPagePublished = [];
+  try {
+    const fbRaw = JSON.parse(fs.readFileSync(FB_PAGES_STATE_FILE, 'utf8'));
+    fbPagePublished = (fbRaw.items || []).filter((x) => x.status === 'PUBLISHED');
+  } catch {}
+
   const liveFbPosts = !dryRun && pageId && fbToken ? await fetchRecentPagePosts(pageId, fbToken, 15) : [];
   const fbRecentSummaries = liveFbPosts
     .map((p) => (p.message || '').split('\n').slice(0, 2).join(' — ').trim())
     .filter(Boolean);
   const recentTitles = [
     ...state.published.slice(-25).map((p) => `${p.title} / ${p.cardTitle || ''}`),
+    ...fbPagePublished.slice(-15).map((p) => `[${p.pageName}] ${p.cardTitle || p.snippet || ''}`),
     ...fbRecentSummaries,
   ];
   const seenUrls = new Set(state.published.map((p) => p.link));
@@ -363,9 +379,14 @@ async function main() {
     .filter((x) => x.status === 'fulfilled')
     .flatMap((x) => x.value);
 
-  const candidates = dedupeNewsItems(rawCandidates);
+  const candidates = dedupeNewsItems(rawCandidates).sort((a, b) => {
+    const aUzk = a.title.toLocaleLowerCase('tr-TR').includes('uzunköprü') ? 0 : 1;
+    const bUzk = b.title.toLocaleLowerCase('tr-TR').includes('uzunköprü') ? 0 : 1;
+    if (aUzk !== bUzk) return aUzk - bUzk;
+    return b.timestamp - a.timestamp;
+  });
 
-  console.log(`Toplam taranan: ${rawCandidates.length} -> Tekil Uzunköprü olayı: ${candidates.length}`);
+  console.log(`Toplam taranan: ${rawCandidates.length} -> Tekil Edirne & İlçeleri olayı: ${candidates.length}`);
 
   let selected = null;
   let edited = null;

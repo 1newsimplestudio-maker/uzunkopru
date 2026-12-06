@@ -326,19 +326,8 @@ function preFilterPost(post, nowMs) {
 
   const ageHours = (nowMs - post.timestamp) / 3600000;
   if (ageHours > maxAgeHours) return { ok: false, reason: 'older_than_window' };
-  // Komşu ilçe belediyeleri ve genel Edirne gazetelerinde Uzunköprü veya bölge geneli bağlantısı ara
-  if (post.scope === 'regional') {
-    const hasLinkToUzunkopruOrRegion =
-      low.includes('uzunköprü') ||
-      low.includes('ergene') ||
-      low.includes('kırcasalih') ||
-      low.includes('meriç') ||
-      low.includes('trakya') ||
-      low.includes('edirne genel');
-    if (!hasLinkToUzunkopruOrRegion) {
-      return { ok: false, reason: 'other_district_local_only' };
-    }
-  }
+
+  // Uzunköprü yanı sıra Edirne merkez ve tüm ilçelerin (Keşan, Havsa, İpsala, Meriç, Enez, Lalapaşa, Süloğlu) paylaşımları filtreyi geçer
   return { ok: true };
 }
 
@@ -378,7 +367,7 @@ async function evaluateWithGemini(post, imagePart, recentSummaries) {
     `• GÖNDERİNİN PAYLAŞILMA ZAMANI: ${pubStr} (yaklaşık ${ageHoursRounded} saat önce)`,
     '',
     'EDİTORYAL KURALLAR:',
-    '1. UYGUNLUK VE HABER DEĞERİ: Gönderi Uzunköprü halkını ilgilendiren somut bir duyuru, belediye/valilik/üniversite/milli eğitim/UTSO bilgilendirmesi, ulaşım/altyapı haberi, yerel başarı, esnaf/kulüp dayanışması veya önemli bir kamuoyu açıklamasıysa "shouldPublish": true yap. Sıradan kutlama, taziye/vefat, reklam, tek cümlelik fotoğraf altı veya Uzunköprü ile ilgisiz başka ilçe içi sokak duyurularında "shouldPublish": false yap.',
+    '1. BÖLGE KAPSAMI VE HABER DEĞERİ: Gönderi Uzunköprü, Edirne il merkezi veya Edirne\'nin tüm ilçelerini (Keşan, Havsa, İpsala, Meriç, Enez, Lalapaşa, Süloğlu) ilgilendiren somut bir duyuru, belediye/valilik/üniversite/milli eğitim/UTSO bilgilendirmesi, ulaşım/altyapı haberi, gündem/asayiş gelişmesi, yerel başarı, esnaf/kulüp dayanışması veya önemli bir kamuoyu açıklamasıysa "shouldPublish": true yap. Sıradan gün kutlaması, taziye/vefat, reklam, tek cümlelik fotoğraf altı veya Edirne ili dışındaki alakasız içeriklerde "shouldPublish": false yap. Haberin geçtiği ilçe/kurum adını doğru belirt (başka bir ilçenin haberini Uzunköprü\'de olmuş gibi yazma).',
     '2. ÖZEL MODÜL ÇAKIŞMA ENGELİ: Hava durumu, nöbetçi eczane, Uzunköprüspor sıradaki maç saati/hakem duyurusu, oynanan maç skoru veya puan durumu paylaşımlarında kesinlikle "shouldPublish": false ve "skipReason": "handled_by_dedicated_module" döndür! (Ancak Uzunköprüspor\'a esnaf desteği/kahvaltı ikramı, transfer, altyapı başarısı veya yönetim açıklaması gibi saha dışı kulüp gelişmeleri PAYLAŞILABİLİR!)',
     '3. MÜKERRER ENGELİ: Aşağıdaki SON PAYLAŞILAN GÖNDERİLER listesindeki herhangi bir konuyla aynı olayı anlatıyorsa "shouldPublish": false ve "skipReason": "duplicate" döndür.',
     '4. SİYASİ TARAFSIZLIK KURALI (KRİTİK): Kaynak bir siyasi parti veya siyasi aktörse ("category": "party" veya siyasi tartışma içeriyorsa):',
@@ -395,7 +384,7 @@ async function evaluateWithGemini(post, imagePart, recentSummaries) {
     '   - "cardTitle": 3-8 kelimelik sade, vurucu başlık (satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA).',
     '   - "cardSubtitle": Eksiksiz, yüklemi tam tek bir Türkçe cümle (5-12 kelime).',
     '   - "accent": "navy" | "red" | "green" | "gold".',
-    '   - "facebookPost": 2 kısa paragraflık %100 özgün, akıcı Türkçe paylaşım metni + en altta 4-5 yerel etiket (#Uzunköprü #UzunköprüdeYaşam #Edirne vb.).',
+    '   - "facebookPost": 2 kısa paragraflık %100 özgün, akıcı Türkçe paylaşım metni + en altta haberin geçtiği ilçeye uygun 4-5 yerel etiket (#UzunköprüdeYaşam #Edirne #Uzunköprü #Keşan #Havsa #İpsala vb.).',
     '',
     'SON PAYLAŞILAN GÖNDERİLER:',
     recentSummaries.length > 0 ? recentSummaries.map((s, i) => `${i + 1}. ${s}`).join('\n') : '(Yok)',
