@@ -16,9 +16,9 @@ on:
           - post
           - story
       max_age_hours:
-        description: "Son kaç saatteki gönderiler taransın (varsayılan: 12)"
+        description: "Son kaç saatteki gönderiler taransın (varsayılan: 4)"
         required: false
-        default: "12"
+        default: "4"
         type: string
       target_query:
         description: "İsteğe bağlı özel gönderi anahtar kelimesi (boş = tüm yeni gönderiler)"
@@ -54,7 +54,7 @@ jobs:
           GEMINI_FB_API_KEY: ${{ secrets.GEMINI_FB_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MODE: ${{ github.event.inputs.mode || 'both' }}
-          MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '12' }}
+          MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '4' }}
           TARGET_QUERY: ${{ github.event.inputs.target_query || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: node scripts/fb-pages-monitor.mjs

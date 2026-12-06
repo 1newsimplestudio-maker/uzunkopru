@@ -24,7 +24,7 @@ const pageId = process.env.FB_PAGE_ID;
 const fbToken = process.env.FB_PAGE_ACCESS_TOKEN;
 const mode = process.env.MODE || 'both';
 const dryRun = process.env.DRY_RUN === 'true';
-const maxAgeHours = Number(process.env.MAX_AGE_HOURS || 12);
+const maxAgeHours = Number(process.env.MAX_AGE_HOURS || 4);
 const targetQuery = (process.env.TARGET_QUERY || '').trim().toLocaleLowerCase('tr-TR');
 
 // Önce özel GEMINI_FB_API_KEY anahtarını kullan, gerekirse genel GEMINI_API_KEY yedek olsun
