@@ -1,5 +1,5 @@
-// Manuel Haber Kartı & Facebook Metni Üretici (Gemini 3.5 Flash-Lite)
-const GEMINI_MODEL = 'gemini-3.5-flash-lite';
+// Manuel Haber Kartı & Facebook Metni Üretici (Gemini Fallback Destekli)
+const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash-lite'];
 
 function decodeEntities(str = '') {
   return str
@@ -132,39 +132,41 @@ export default async function handler(req, res) {
 
     let lastErr = null;
     for (const key of geminiKeys) {
-      try {
-        const gRes = await fetch(
-          `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(key)}`,
-          {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              contents: [{ parts: [{ text: prompt }] }],
-              generationConfig: {
-                temperature: 0.3,
-                responseMimeType: 'application/json',
-              },
-            }),
+      for (const modelName of GEMINI_MODELS) {
+        try {
+          const gRes = await fetch(
+            `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${encodeURIComponent(key)}`,
+            {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                contents: [{ parts: [{ text: prompt }] }],
+                generationConfig: {
+                  temperature: 0.3,
+                  responseMimeType: 'application/json',
+                },
+              }),
+            }
+          );
+          const data = await gRes.json();
+          if (!gRes.ok || data.error) {
+            throw new Error(data?.error?.message || `HTTP ${gRes.status}`);
           }
-        );
-        const data = await gRes.json();
-        if (!gRes.ok || data.error) {
-          throw new Error(data?.error?.message || `HTTP ${gRes.status}`);
-        }
-        const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
-        const cleaned = rawText.replace(/^```json\s*/i, '').replace(/\s*```$/, '').trim();
-        const parsed = JSON.parse(cleaned);
+          const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+          const cleaned = rawText.replace(/^```json\s*/i, '').replace(/\s*```$/, '').trim();
+          const parsed = JSON.parse(cleaned);
 
-        const validAccent = ['red', 'navy', 'gold', 'green'].includes(parsed.accent) ? parsed.accent : 'red';
-        return res.status(200).json({
-          ok: true,
-          cardTitle: String(parsed.cardTitle || title).trim(),
-          cardSubtitle: String(parsed.cardSubtitle || '').trim(),
-          accent: validAccent,
-          facebookPost: String(parsed.facebookPost || '').trim(),
-        });
-      } catch (err) {
-        lastErr = err;
+          const validAccent = ['red', 'navy', 'gold', 'green'].includes(parsed.accent) ? parsed.accent : 'red';
+          return res.status(200).json({
+            ok: true,
+            cardTitle: String(parsed.cardTitle || title).trim(),
+            cardSubtitle: String(parsed.cardSubtitle || '').trim(),
+            accent: validAccent,
+            facebookPost: String(parsed.facebookPost || '').trim(),
+          });
+        } catch (err) {
+          lastErr = err;
+        }
       }
     }
 

@@ -1,9 +1,10 @@
 import fs from 'node:fs';
 import { dedupeNewsItems, isSameNewsEvent, isClickbaitTitle, isSocialNoiseSource } from '../api/_lib/newsDedupe.js';
+import { getIstanbulNow, runScheduledTask } from './daily-tasks.mjs';
 
 const GRAPH_VERSION = 'v22.0';
 const STATE_FILE = 'data/published-news.json';
-const GEMINI_MODEL = 'gemini-3.5-flash-lite';
+const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash-lite'];
 
 const appUrl = (process.env.APP_URL || 'https://uzunkoprudeyasam.vercel.app').replace(/\/$/, '');
 const pageId = process.env.FB_PAGE_ID;
@@ -182,30 +183,39 @@ async function callGeminiEditor(item, articleText, recentTitles) {
 
   let lastErr = null;
   for (const key of geminiKeys) {
-    try {
-      const res = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(key)}`,
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: {
-              temperature: 0.3,
-              responseMimeType: 'application/json',
-            },
-          }),
+    for (const modelName of GEMINI_MODELS) {
+      for (let attempt = 0; attempt < 2; attempt++) {
+        try {
+          const res = await fetch(
+            `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${encodeURIComponent(key)}`,
+            {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                contents: [{ parts: [{ text: prompt }] }],
+                generationConfig: {
+                  temperature: 0.3,
+                  responseMimeType: 'application/json',
+                },
+              }),
+            }
+          );
+          const data = await res.json();
+          if (!res.ok || data.error) {
+            const msg = data?.error?.message || `HTTP ${res.status}`;
+            if ((res.status === 503 || res.status === 429 || /high demand|overloaded|quota/i.test(msg)) && attempt === 0) {
+              await sleep(2500);
+              continue;
+            }
+            throw new Error(`${modelName}: ${msg}`);
+          }
+          const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+          const cleaned = rawText.replace(/^```json\s*/i, '').replace(/\s*```$/, '').trim();
+          return JSON.parse(cleaned);
+        } catch (err) {
+          lastErr = err;
         }
-      );
-      const data = await res.json();
-      if (!res.ok || data.error) {
-        throw new Error(data?.error?.message || `HTTP ${res.status}`);
       }
-      const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
-      const cleaned = rawText.replace(/^```json\s*/i, '').replace(/\s*```$/, '').trim();
-      return JSON.parse(cleaned);
-    } catch (err) {
-      lastErr = err;
     }
   }
   throw new Error(`Gemini API hatası: ${lastErr?.message || 'Bilinmeyen hata'}`);
@@ -254,7 +264,45 @@ async function fbPublishStory(pngBuffer) {
   return { photoId: uploaded.id, ...attempt.data };
 }
 
+async function runDailyWatchdog() {
+  if (dryRun || !pageId || !fbToken) return;
+  const tr = getIstanbulNow();
+  // Sabah 08:05 sonrası hava durumu henüz paylaşılmamışsa otomatik telafi et
+  if (tr.hour >= 8 && tr.hour <= 15) {
+    try {
+      await runScheduledTask('weather', { quietIfDone: true });
+    } catch (err) {
+      console.warn('[Watchdog] Hava durumu telafi uyarısı:', err.message);
+    }
+  }
+  // Sabah 09:05 sonrası nöbetçi eczane henüz paylaşılmamışsa otomatik telafi et
+  if ((tr.hour === 9 && tr.minute >= 5) || (tr.hour >= 10 && tr.hour <= 16)) {
+    try {
+      await runScheduledTask('pharmacy', { quietIfDone: true });
+    } catch (err) {
+      console.warn('[Watchdog] Nöbetçi eczane telafi uyarısı:', err.message);
+    }
+  }
+  // Pazartesi 12:10 sonrası sıradaki maç duyurusu paylaşılmamışsa otomatik telafi et
+  if (tr.dayOfWeek === 1 && tr.hour >= 12 && tr.hour <= 18) {
+    try {
+      await runScheduledTask('upcoming', { quietIfDone: true });
+    } catch (err) {
+      console.warn('[Watchdog] Sıradaki maç telafi uyarısı:', err.message);
+    }
+  }
+  // Çarşamba 12:10 sonrası puan durumu paylaşılmamışsa otomatik telafi et
+  if (tr.dayOfWeek === 3 && tr.hour >= 12 && tr.hour <= 18) {
+    try {
+      await runScheduledTask('standings', { quietIfDone: true });
+    } catch (err) {
+      console.warn('[Watchdog] Puan durumu telafi uyarısı:', err.message);
+    }
+  }
+}
+
 async function main() {
+  await runDailyWatchdog();
   const state = readState();
   const recentTitles = state.published.slice(-25).map((p) => `${p.title} / ${p.cardTitle || ''}`);
   const seenUrls = new Set(state.published.map((p) => p.link));
@@ -301,7 +349,13 @@ async function main() {
 
     const articleText = await fetchArticleBody(item);
     console.log(`Gemini inceliyor: [${item.source}] ${item.title}`);
-    const ai = await callGeminiEditor(item, articleText, recentTitles);
+    let ai;
+    try {
+      ai = await callGeminiEditor(item, articleText, recentTitles);
+    } catch (err) {
+      console.warn(`Gemini geçici hatası, sonraki aday denenecek (${err.message})`);
+      continue;
+    }
 
     if (!ai.shouldPublish) {
       console.log(`Gemini atladı (${ai.skipReason || 'uygun değil'}): ${item.title}`);

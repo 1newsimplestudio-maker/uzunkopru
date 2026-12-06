@@ -2,8 +2,11 @@ name: Uzunkopru Gunluk Hava Durumu
 
 on:
   schedule:
-    # Her sabah Türkiye saati 08:00 (UTC 05:00) otomatik çalışır
-    - cron: "0 5 * * *"
+    # GitHub Actions saat başı (:00) yoğunluğunda iş düşürmemesi için yoğunluk dışı dakikalarda + yedek telafi pencereleriyle çalışır.
+    # Mükerrer paylaşım koruması sayesinde günde yalnızca 1 kez paylaşır (~08:00 TR hedefli).
+    - cron: "48 4 * * *"
+    - cron: "13 5 * * *"
+    - cron: "41 5 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -15,135 +18,34 @@ on:
           - both
           - post
           - story
+      force:
+        description: "Bugün paylaşılmış olsa bile tekrar paylaş"
+        required: true
+        default: false
+        type: boolean
       dry_run:
         description: "Güvenli test (true = Facebook'a atmadan dene)"
         required: true
         default: false
         type: boolean
 
+concurrency:
+  group: uzunkopru-facebook-publisher
+  cancel-in-progress: false
+
 jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
       - name: Uzunköprü Hava Durumu Kartlarını Üret ve Facebook'ta Paylaş
         env:
           APP_URL: ${{ secrets.VERCEL_APP_URL }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           MODE: ${{ github.event.inputs.mode || 'both' }}
+          FORCE: ${{ github.event.inputs.force || 'false' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
-        run: |
-          node << 'EOF'
-          const GRAPH_VERSION = 'v22.0';
-          const appUrl = (process.env.APP_URL || 'https://uzunkoprudeyasam.vercel.app').replace(/\/$/, '');
-          const pageId = process.env.FB_PAGE_ID;
-          const token = process.env.FB_PAGE_ACCESS_TOKEN;
-          const mode = process.env.MODE || 'both';
-          const dryRun = process.env.DRY_RUN === 'true';
-
-          const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-
-          if (!dryRun && (!pageId || !token)) {
-            throw new Error('FB_PAGE_ID veya FB_PAGE_ACCESS_TOKEN GitHub Secret eksik!');
-          }
-
-          async function fetchJson(url) {
-            const res = await fetch(url);
-            const data = await res.json();
-            if (!res.ok || data.ok === false) {
-              throw new Error(`API hatası (${url}): ${data.error || res.status}`);
-            }
-            return data;
-          }
-
-          async function fetchPng(url) {
-            const res = await fetch(url);
-            if (!res.ok) throw new Error(`Kart indirilemedi (${url}): HTTP ${res.status}`);
-            const ab = await res.arrayBuffer();
-            return Buffer.from(ab);
-          }
-
-          async function fbPostPhoto(pngBuffer, { message, published }) {
-            const form = new FormData();
-            form.append('source', new Blob([pngBuffer], { type: 'image/png' }), published ? 'uzunkopru-post.png' : 'uzunkopru-story.png');
-            form.append('published', published ? 'true' : 'false');
-            if (message) form.append('message', message);
-            form.append('access_token', token);
-
-            const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${pageId}/photos`, {
-              method: 'POST',
-              body: form,
-            });
-            const data = await res.json();
-            if (!res.ok || data.error) {
-              throw new Error(`Facebook fotoğraf hatası: ${data?.error?.message || res.status}`);
-            }
-            return data;
-          }
-
-          async function fbPublishStory(pngBuffer) {
-            const uploaded = await fbPostPhoto(pngBuffer, { published: false });
-            const photoId = uploaded.id;
-            if (!photoId) throw new Error('Hikaye için photo_id alınamadı');
-
-            await sleep(2500);
-
-            const publishOnce = async () => {
-              const params = new URLSearchParams({ photo_id: photoId, access_token: token });
-              const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${pageId}/photo_stories`, {
-                method: 'POST',
-                body: params,
-              });
-              const data = await res.json();
-              return { ok: res.ok && !data.error, status: res.status, data };
-            };
-
-            let attempt = await publishOnce();
-            if (!attempt.ok) {
-              await sleep(3000);
-              attempt = await publishOnce();
-            }
-            if (!attempt.ok) {
-              throw new Error(`Facebook hikaye hatası: ${attempt.data?.error?.message || attempt.status}`);
-            }
-            return { photoId, ...attempt.data };
-          }
-
-          (async () => {
-            console.log(`Başlatılıyor | mode=${mode} | dryRun=${dryRun} | app=${appUrl}`);
-            const wRes = await fetchJson(`${appUrl}/api/weather`);
-            const weather = wRes.weather;
-            console.log(`Hava durumu: ${weather.dateText} | ${weather.current.temp}°C (${weather.current.label})`);
-
-            const ts = Date.now();
-            const doPost = mode === 'both' || mode === 'post';
-            const doStory = mode === 'both' || mode === 'story';
-
-            if (doPost) {
-              const postPng = await fetchPng(`${appUrl}/api/card?type=post&t=${ts}`);
-              console.log(`Gönderi kartı hazır: ${postPng.length} bytes`);
-              if (dryRun) {
-                console.log('[DRY RUN] Normal gönderi atlandı.');
-              } else {
-                const postRes = await fbPostPhoto(postPng, { message: weather.caption, published: true });
-                console.log('✅ Normal gönderi yayınlandı:', postRes.post_id || postRes.id);
-              }
-            }
-
-            if (doStory) {
-              const storyPng = await fetchPng(`${appUrl}/api/card?type=story&t=${ts}`);
-              console.log(`Hikaye kartı hazır: ${storyPng.length} bytes`);
-              if (dryRun) {
-                console.log('[DRY RUN] Hikaye atlandı.');
-              } else {
-                const storyRes = await fbPublishStory(storyPng);
-                console.log('✅ Hikaye yayınlandı:', JSON.stringify(storyRes));
-              }
-            }
-
-            console.log('İşlem başarıyla tamamlandı!');
-          })().catch((err) => {
-            console.error('❌ Hata:', err.message);
-            process.exit(1);
-          });
-          EOF
+        run: node scripts/daily-tasks.mjs weather

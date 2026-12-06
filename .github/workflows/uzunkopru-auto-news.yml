@@ -2,8 +2,9 @@ name: Uzunkopru Otomatik Haber (Gemini AI)
 
 on:
   schedule:
-    # 7/24 her saat başı kontrol eder (~720 dk/ay, Private repo 2000 dk/ay kotasına tam uyumlu)
-    - cron: "0 * * * *"
+    # Saat başı (:00) GitHub kuyruk yoğunluğunu aşmak için her saatin 37. dakikasında çalışır;
+    # ayrıca kaçan sabah hava durumu / nöbetçi eczane paylaşımlarını otomatik telafi eder.
+    - cron: "37 * * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -23,6 +24,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: uzunkopru-facebook-publisher
+  cancel-in-progress: false
 
 jobs:
   auto-news:
@@ -47,6 +52,6 @@ jobs:
         run: |
           git config user.name "Uzunkoprude Yasam Bot"
           git config user.email "bot@uzunkoprudeyasam.local"
+          git pull --rebase origin main || true
           git add data/published-news.json
-          git commit -m "chore: record published Uzunkopru news item"
-          git push
+          git diff --cached --quiet || (git commit -m "chore: record published Uzunkopru news item" && git push)

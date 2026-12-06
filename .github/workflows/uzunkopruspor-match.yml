@@ -2,8 +2,8 @@ name: Uzunkopruspor Mac Sonucu Otomasyonu
 
 on:
   schedule:
-    # Maç günleri (Cumartesi, Pazar, Çarşamba) Türkiye saati 16:00, 18:00, 20:00, 22:00, 00:00 kontrol eder
-    - cron: "0 13,15,17,19,21 * * 0,3,6"
+    # Maç günleri (Cumartesi, Pazar, Çarşamba) yoğunluk dışı 14. dakikada kontrol eder
+    - cron: "14 13,15,17,19,21 * * 0,3,6"
   workflow_dispatch:
     inputs:
       mode:
@@ -32,6 +32,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: uzunkopru-facebook-publisher
+  cancel-in-progress: false
 
 jobs:
   check-and-publish:
