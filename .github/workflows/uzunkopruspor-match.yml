@@ -171,11 +171,11 @@ jobs:
               } catch {}
             }
 
-            // Gol olan maç yeni bittiyse (<3.5 saat) ve Mackolik golcüleri henüz girmediyse bir sonraki kontrole bırak
+            // TFF golcüleri geç girebildiği için maç bittikten sonra en fazla ~40 dk (başlangıçtan 2.5 saat) bekle, sonra skoru bekletmeden paylaş
             const totalGoals = (match.home.score || 0) + (match.away.score || 0);
             const ageSec = Math.floor(Date.now() / 1000) - match.timestamp;
-            if (!force && !dryRun && totalGoals > 0 && match.totalScorersFound === 0 && ageSec < 3.5 * 3600) {
-              console.log('Gol atan oyuncular Mackolik tarafında henüz işlenmemiş; bir sonraki kontrolde tekrar denenecek.');
+            if (!force && !dryRun && totalGoals > 0 && match.totalScorersFound === 0 && ageSec < 2.5 * 3600) {
+              console.log('Gol atan oyuncular TFF tarafında henüz işlenmemiş; kısa süre sonra tekrar denenecek.');
               return;
             }
 

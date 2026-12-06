@@ -4,6 +4,8 @@ const TFF_TEAM_ID = '46';    // UZUNKÖPRÜSPOR
 
 const GROUP_BASE_URL = `https://www.tff.org/Default.aspx?pageID=1596&grupID=${TFF_GROUP_ID}`;
 const MATCH_DETAIL_URL = (macId) => `https://www.tff.org/Default.aspx?pageId=29&macId=${macId}`;
+const MACKOLIK_TEAM_ID = '2c90b8upxldv19s6x6x736iju';
+const MACKOLIK_MATCHES_URL = `https://www.mackolik.com/takim/uzunk%C3%B6pr%C3%BCspor/ma%C3%A7lar/${MACKOLIK_TEAM_ID}`;
 
 const TR_MONTHS = [
   'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran',
@@ -265,11 +267,22 @@ export async function fetchUzunkopruGroupData() {
     }
   });
 
+  const nowSec = Math.floor(Date.now() / 1000);
+
+  // TFF amatör lig skorlarını geç girdiğinde, bitmiş maçların skorunu canlı Mackolik sayfasından tamamla
+  const pendingFinished = allMatches.filter((m) => !m.hasScores && m.timestamp <= nowSec - 5400);
+  if (pendingFinished.length > 0) {
+    try {
+      await enrichPendingMatchesFromMackolik(pendingFinished);
+    } catch (err) {
+      console.warn('[sport] Mackolik canlı skor yedek kontrolü uyarısı:', err.message);
+    }
+  }
+
   const played = allMatches
     .filter((m) => m.hasScores)
     .sort((a, b) => b.timestamp - a.timestamp);
 
-  const nowSec = Math.floor(Date.now() / 1000);
   const upcoming = allMatches
     .filter((m) => !m.hasScores && m.timestamp >= nowSec - 6600)
     .sort((a, b) => a.timestamp - b.timestamp);
@@ -339,6 +352,74 @@ function groupPlayerGoals(goalEntries) {
     }));
 }
 
+async function enrichPendingMatchesFromMackolik(pendingMatches) {
+  const res = await fetch(MACKOLIK_MATCHES_URL, {
+    headers: {
+      'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0',
+      'Accept-Language': 'tr-TR,tr;q=0.9',
+    },
+  });
+  if (!res.ok) return;
+  const html = await res.text();
+
+  const mkMatches = [];
+  const rowRe = /<tr class="p0c-team-matches__row"([^>]*)>([\s\S]*?)<\/tr>/g;
+  let m;
+  while ((m = rowRe.exec(html)) !== null) {
+    const attrs = m[1] || '';
+    const inner = m[2] || '';
+    if (!attrs.includes('data-match-type=')) continue;
+    const href = inner.match(/href="(https:\/\/www\.mackolik\.com\/mac\/[^"]+)"/)?.[1];
+    const ts = Number(inner.match(/data-start-timestamp="(\d+)"/)?.[1] || 0);
+    if (!href || !ts) continue;
+
+    const homeBlock = inner.match(/p0c-team-matches__team--home"[\s\S]*?(?=<div class="p0c-team-matches__score-separator")/)?.[0] || '';
+    const awayBlock = inner.match(/p0c-team-matches__team--away"[\s\S]*$/)?.[0] || '';
+    const hScoreRaw = decodeHtml(homeBlock.match(/p0c-team-matches__score"[^>]*>([\s\S]*?)<\/span>/)?.[1] || '');
+    const aScoreRaw = decodeHtml(awayBlock.match(/p0c-team-matches__score"[^>]*>([\s\S]*?)<\/span>/)?.[1] || '');
+    if (!/^\d+$/.test(hScoreRaw) || !/^\d+$/.test(aScoreRaw)) continue;
+
+    mkMatches.push({
+      href,
+      timestamp: ts,
+      homeScore: Number(hScoreRaw),
+      awayScore: Number(aScoreRaw),
+    });
+  }
+
+  for (const tffMatch of pendingMatches) {
+    const hit = mkMatches.find((mk) => Math.abs(mk.timestamp - tffMatch.timestamp) <= 36 * 3600);
+    if (!hit) continue;
+
+    // Maçın gerçekten bittiğini (MS = FullTime) Mackolik detay sayfasından doğrula
+    const detRes = await fetch(hit.href, {
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0',
+        'Accept-Language': 'tr-TR,tr;q=0.9',
+      },
+    });
+    if (!detRes.ok) continue;
+    const detHtml = await detRes.text();
+    const isFullTime =
+      detHtml.includes('p0c-soccer-match-details-header__match-status--fullTime') ||
+      />\s*MS\s*</.test(detHtml);
+    if (!isFullTime) continue;
+
+    const htRaw = decodeHtml(
+      detHtml.match(/p0c-soccer-match-details-header__detailed-score"[^>]*>([\s\S]*?)<\//)?.[1] || ''
+    ).replace(/^\(|\)$/g, '').trim();
+
+    tffMatch.home.score = hit.homeScore;
+    tffMatch.away.score = hit.awayScore;
+    tffMatch.hasScores = true;
+    tffMatch.mackolikHalfTime = htRaw;
+
+    const uzScore = tffMatch.home.id === TFF_TEAM_ID ? hit.homeScore : hit.awayScore;
+    const oppScore = tffMatch.home.id === TFF_TEAM_ID ? hit.awayScore : hit.homeScore;
+    tffMatch.outcome = uzScore > oppScore ? 'win' : uzScore < oppScore ? 'lose' : 'draw';
+  }
+}
+
 export async function fetchMatchDetails(matchSummary) {
   const html = await fetchTffHtml(matchSummary.matchUrl);
 
@@ -370,7 +451,9 @@ export async function fetchMatchDetails(matchSummary) {
     outcome = uzScore > oppScore ? 'win' : uzScore < oppScore ? 'lose' : 'draw';
   }
 
-  const stadium = stadiumRaw ? toTurkishTitleCase(stadiumRaw.split(' - ')[0]) : '';
+  const defaultStadium = matchSummary.home.id === TFF_TEAM_ID ? 'Ergene Stadı' : '';
+  const stadium = stadiumRaw ? toTurkishTitleCase(stadiumRaw.split(' - ')[0]) : defaultStadium;
+  const htExtra = matchSummary.mackolikHalfTime ? ` • ${matchSummary.mackolikHalfTime}` : '';
 
   const fullMatch = {
     ...matchSummary,
@@ -379,7 +462,7 @@ export async function fetchMatchDetails(matchSummary) {
     outcome,
     isFullTime,
     statusText: isFullTime ? 'MS' : '',
-    halfTime: stadium || `${matchSummary.week}. Hafta`,
+    halfTime: (stadium || `${matchSummary.week}. Hafta`) + htExtra,
     stadium,
     homeScorers,
     awayScorers,
