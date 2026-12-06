@@ -25,6 +25,7 @@ const fbToken = process.env.FB_PAGE_ACCESS_TOKEN;
 const mode = process.env.MODE || 'both';
 const dryRun = process.env.DRY_RUN === 'true';
 const maxAgeHours = Number(process.env.MAX_AGE_HOURS || 12);
+const targetQuery = (process.env.TARGET_QUERY || '').trim().toLocaleLowerCase('tr-TR');
 
 // Önce özel GEMINI_FB_API_KEY anahtarını kullan, gerekirse genel GEMINI_API_KEY yedek olsun
 const geminiKeys = [
@@ -270,12 +271,45 @@ async function fetchViaHeadlessChrome(page, chromeBin) {
   }
 }
 
+function getImageDimensions(buf) {
+  if (!buf || buf.length < 24) return { width: 0, height: 0 };
+  // PNG IHDR
+  if (buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) {
+    return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+  }
+  // JPEG SOF0 / SOF1 / SOF2
+  if (buf[0] === 0xff && buf[1] === 0xd8) {
+    let offset = 2;
+    while (offset + 9 < buf.length) {
+      if (buf[offset] !== 0xff) {
+        offset++;
+        continue;
+      }
+      const marker = buf[offset + 1];
+      if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
+        return {
+          height: buf.readUInt16BE(offset + 5),
+          width: buf.readUInt16BE(offset + 7),
+        };
+      }
+      if (marker === 0xd8 || marker === 0xd9 || (marker >= 0xd0 && marker <= 0xd7)) {
+        offset += 2;
+      } else {
+        const segLen = buf.readUInt16BE(offset + 2);
+        if (segLen < 2) break;
+        offset += 2 + segLen;
+      }
+    }
+  }
+  return { width: 0, height: 0 };
+}
+
 // Eğer gönderi plugin üzerinden seçildiyse ve orijinal fotoğraf kullanılacaksa, tam çözünürlüklü görseli Chrome ile yükseltmeyi dene
 async function tryUpgradePhotoResolution(post, chromeBin) {
   if (!post.photoUrl || !chromeBin) return post.photoUrl;
-  const assetMatch = post.photoUrl.match(/\/(\d+_\d+_\d+_n)\./);
-  if (!assetMatch) return post.photoUrl;
-  const assetBase = assetMatch[1].split('_').slice(0, 2).join('_');
+  const assetMatch = post.photoUrl.match(/\/(\d+_\d+)_\d+_n\./);
+  const assetBase = assetMatch ? assetMatch[1] : null;
+  const msgAnchor = post.message.replace(/\s+/g, ' ').trim().slice(0, 28);
 
   try {
     const { stdout: dom } = await execFileAsync(
@@ -286,22 +320,40 @@ async function tryUpgradePhotoResolution(post, chromeBin) {
         '--no-sandbox',
         '--disable-dev-shm-usage',
         '--blink-settings=imagesEnabled=false',
-        '--virtual-time-budget=3200',
+        '--virtual-time-budget=3500',
         '--dump-dom',
         post.pageUrl,
       ],
-      { encoding: 'utf8', maxBuffer: 25 * 1024 * 1024, timeout: 14000 }
+      { encoding: 'utf8', maxBuffer: 25 * 1024 * 1024, timeout: 15000 }
     );
-    const uris = [...dom.matchAll(/"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/g)]
-      .map((m) => {
-        try {
-          return JSON.parse(`"${m[1]}"`);
-        } catch {
-          return null;
-        }
-      })
-      .filter((u) => u && u.includes(assetBase) && !u.includes('s526x395') && !u.includes('p526x296'));
-    if (uris[0]) return uris[0];
+
+    const scripts = [...dom.matchAll(/<script type="application\/json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+    for (const sc of scripts) {
+      const decoded = sc.replace(/\\u([0-9a-fA-F]{4})/g, (_, h) => String.fromCharCode(parseInt(h, 16)));
+      const matchesTime = post.createdSec && sc.includes(`"creation_time":${post.createdSec}`);
+      const matchesMsg = msgAnchor.length >= 15 && decoded.includes(msgAnchor);
+      if (!matchesTime && !matchesMsg && !(assetBase && sc.includes(assetBase))) continue;
+
+      const uris = [...sc.matchAll(/"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/g)]
+        .map((m) => {
+          try {
+            return JSON.parse(`"${m[1]}"`);
+          } catch {
+            return null;
+          }
+        })
+        .filter(
+          (u) =>
+            u &&
+            !u.includes('t39.30808-1') &&
+            !u.includes('s40x40') &&
+            !u.includes('p50x50') &&
+            !u.includes('s261x260') &&
+            !u.includes('p261x260') &&
+            !u.includes('s526x395')
+        );
+      if (uris[0]) return uris[0];
+    }
   } catch {
     // Mevcut URL ile devam et
   }
@@ -546,6 +598,10 @@ async function main() {
   const scopeRank = { uzunkopru: 0, province: 1, regional: 2 };
   const candidates = allPosts
     .filter((post) => {
+      if (targetQuery) {
+        const hay = `${post.pageName} ${post.message}`.toLocaleLowerCase('tr-TR');
+        return hay.includes(targetQuery) && (nowMs - post.timestamp) / 3600000 <= maxAgeHours;
+      }
       if (seenKeys.has(post.key)) return false;
       const check = preFilterPost(post, nowMs);
       if (!check.ok) return false;
@@ -651,9 +707,18 @@ async function main() {
       const hdUrl = await tryUpgradePhotoResolution(winner, chromeBin);
       const hdImg = hdUrl !== winner.photoUrl ? await fetchImageInlinePart(hdUrl) : winnerImage;
       const chosen = hdImg || winnerImage;
-      postBuffer = chosen.buffer;
-      postMime = chosen.mimeType;
-      console.log(`Orijinal fotoğraf hazır: ${postBuffer.length} bytes (${postMime})`);
+      const dims = getImageDimensions(chosen.buffer);
+      console.log(`İncelenen orijinal fotoğraf boyutu: ${dims.width}x${dims.height} (${chosen.buffer.length} bytes)`);
+
+      // Eğer Facebook'tan çekilebilen görsel 500px altında küçük bir albüm önizlemesiyse bulanık görünmemesi için 1080x1080 kurumsal karta geç
+      if (dims.width >= 500 && dims.height >= 360) {
+        postBuffer = chosen.buffer;
+        postMime = chosen.mimeType;
+      } else {
+        console.log('⚠️ Görsel küçük önizleme boyutunda olduğu için sayfa kalitesi adına 1080x1080 kurumsal kart üretiliyor.');
+        postBuffer = await fetchCardPng(`${appUrl}/api/news-card?type=post&${cardParams.toString()}`);
+        postMime = 'image/png';
+      }
     } else {
       postBuffer = await fetchCardPng(`${appUrl}/api/news-card?type=post&${cardParams.toString()}`);
       console.log(`Kurumsal 1080x1080 kart hazır: ${postBuffer.length} bytes`);

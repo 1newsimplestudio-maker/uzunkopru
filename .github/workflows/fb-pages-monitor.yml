@@ -20,6 +20,11 @@ on:
         required: false
         default: "12"
         type: string
+      target_query:
+        description: "İsteğe bağlı özel gönderi anahtar kelimesi (boş = tüm yeni gönderiler)"
+        required: false
+        default: ""
+        type: string
       dry_run:
         description: "Güvenli test (true = Facebook'a atmadan dene)"
         required: true
@@ -50,6 +55,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MODE: ${{ github.event.inputs.mode || 'both' }}
           MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '12' }}
+          TARGET_QUERY: ${{ github.event.inputs.target_query || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: node scripts/fb-pages-monitor.mjs
 
