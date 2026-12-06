@@ -172,8 +172,13 @@ async function fetchViaPagePlugin(page) {
     const createdSec = Number(raw?.createdTime) || Math.floor(Date.now() / 1000);
     const photoUrl =
       (Array.isArray(raw?.albumPhotoURLs) && raw.albumPhotoURLs[0]) ||
-      raw?.photoURL ||
-      null;
+    const photoUrls =
+      Array.isArray(raw?.albumPhotoURLs) && raw.albumPhotoURLs.length > 0
+        ? raw.albumPhotoURLs.slice(0, 4)
+        : raw?.photoURL
+        ? [raw.photoURL]
+        : [];
+    const photoUrl = photoUrls[0] || null;
     posts.push({
       key: makePostKey(page.url, message, createdSec),
       pageName: page.name,
@@ -184,6 +189,7 @@ async function fetchViaPagePlugin(page) {
       timestamp: createdSec * 1000,
       createdSec,
       photoUrl,
+      photoUrls,
       photoWidth: Number(raw?.photoWidth) || 0,
       photoHeight: Number(raw?.photoHeight) || 0,
       attachmentType: raw?.attachmentType || null,
@@ -220,7 +226,21 @@ async function fetchViaHeadlessChrome(page, chromeBin) {
       if (msgMatches.length === 0) continue;
 
       const times = [...sc.matchAll(/"creation_time"\s*:\s*(\d{10})/g)].map((m) => Number(m[1]));
-      const postPhotos = [...sc.matchAll(/"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/g)]
+      // Önce Facebook'un 4K "viewer_image" orijinal fotoğraflarını yakala (çoklu albümler dahil!)
+      const viewerPhotos = [
+        ...new Set(
+          [...sc.matchAll(/"viewer_image"\s*:\s*\{[^}]*"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/g)]
+            .map((m) => {
+              try {
+                return JSON.parse(`"${m[1]}"`);
+              } catch {
+                return null;
+              }
+            })
+            .filter(Boolean)
+        ),
+      ];
+      const fallbackPhotos = [...sc.matchAll(/"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/g)]
         .map((m) => {
           try {
             return JSON.parse(`"${m[1]}"`);
@@ -248,6 +268,11 @@ async function fetchViaHeadlessChrome(page, chromeBin) {
         seenMsgs.add(message);
 
         const createdSec = times[idx] || times[0] || Math.floor(Date.now() / 1000);
+        const albumList =
+          msgMatches.length === 1 && viewerPhotos.length > 0
+            ? viewerPhotos.slice(0, 4)
+            : [viewerPhotos[idx] || fallbackPhotos[idx] || fallbackPhotos[0]].filter(Boolean);
+
         posts.push({
           key: makePostKey(page.url, message, createdSec),
           pageName: page.name,
@@ -257,10 +282,12 @@ async function fetchViaHeadlessChrome(page, chromeBin) {
           message,
           timestamp: createdSec * 1000,
           createdSec,
-          photoUrl: postPhotos[idx] || postPhotos[0] || null,
-          photoWidth: postPhotos[0] ? 1080 : 0,
-          photoHeight: postPhotos[0] ? 1080 : 0,
-          attachmentType: postPhotos[0] ? 'photo' : null,
+          photoUrl: albumList[0] || null,
+          photoUrls: albumList,
+          isPreUpgradedHd: viewerPhotos.length > 0 && msgMatches.length === 1,
+          photoWidth: albumList[0] ? 2048 : 0,
+          photoHeight: albumList[0] ? 1365 : 0,
+          attachmentType: albumList.length > 1 ? 'album' : albumList[0] ? 'photo' : null,
         });
       });
     }
@@ -304,10 +331,19 @@ function getImageDimensions(buf) {
   return { width: 0, height: 0 };
 }
 
-// Eğer gönderi plugin üzerinden seçildiyse ve orijinal fotoğraf kullanılacaksa, tam çözünürlüklü görseli Chrome ile yükseltmeyi dene
-async function tryUpgradePhotoResolution(post, chromeBin) {
-  if (!post.photoUrl || !chromeBin) return post.photoUrl;
-  const assetMatch = post.photoUrl.match(/\/(\d+_\d+)_\d+_n\./);
+// Seçilen gönderinin 4K "viewer_image" orijinal fotoğraflarını (çoklu albüm ise en fazla 4 adet!) Chrome ile yakala
+async function resolveFullHdPhotoUrls(post, chromeBin) {
+  const initialList = Array.isArray(post.photoUrls) && post.photoUrls.length > 0
+    ? post.photoUrls.slice(0, 4)
+    : post.photoUrl
+    ? [post.photoUrl]
+    : [];
+
+  if (post.isPreUpgradedHd || initialList.length === 0 || !chromeBin) {
+    return initialList;
+  }
+
+  const assetMatch = (post.photoUrl || '').match(/\/(\d+_\d+)_\d+_n\./);
   const assetBase = assetMatch ? assetMatch[1] : null;
   const msgAnchor = post.message.replace(/\s+/g, ' ').trim().slice(0, 28);
 
@@ -320,7 +356,7 @@ async function tryUpgradePhotoResolution(post, chromeBin) {
         '--no-sandbox',
         '--disable-dev-shm-usage',
         '--blink-settings=imagesEnabled=false',
-        '--virtual-time-budget=3500',
+        '--virtual-time-budget=3800',
         '--dump-dom',
         post.pageUrl,
       ],
@@ -334,30 +370,51 @@ async function tryUpgradePhotoResolution(post, chromeBin) {
       const matchesMsg = msgAnchor.length >= 15 && decoded.includes(msgAnchor);
       if (!matchesTime && !matchesMsg && !(assetBase && sc.includes(assetBase))) continue;
 
-      const uris = [...sc.matchAll(/"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/g)]
-        .map((m) => {
-          try {
-            return JSON.parse(`"${m[1]}"`);
-          } catch {
-            return null;
-          }
-        })
-        .filter(
-          (u) =>
-            u &&
-            !u.includes('t39.30808-1') &&
-            !u.includes('s40x40') &&
-            !u.includes('p50x50') &&
-            !u.includes('s261x260') &&
-            !u.includes('p261x260') &&
-            !u.includes('s526x395')
-        );
-      if (uris[0]) return uris[0];
+      // 1. Öncelik: 4096px 4K viewer_image dizisi (çoklu albüm kolajının tüm kareleri!)
+      const viewerUris = [
+        ...new Set(
+          [...sc.matchAll(/"viewer_image"\s*:\s*\{[^}]*"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/g)]
+            .map((m) => {
+              try {
+                return JSON.parse(`"${m[1]}"`);
+              } catch {
+                return null;
+              }
+            })
+            .filter(Boolean)
+        ),
+      ];
+      if (viewerUris.length > 0) return viewerUris.slice(0, 4);
+
+      // 2. Yedek: standart büyük scontent görselleri
+      const uris = [
+        ...new Set(
+          [...sc.matchAll(/"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/g)]
+            .map((m) => {
+              try {
+                return JSON.parse(`"${m[1]}"`);
+              } catch {
+                return null;
+              }
+            })
+            .filter(
+              (u) =>
+                u &&
+                !u.includes('t39.30808-1') &&
+                !u.includes('s40x40') &&
+                !u.includes('p50x50') &&
+                !u.includes('s261x260') &&
+                !u.includes('p261x260') &&
+                !u.includes('s526x395')
+            )
+        ),
+      ];
+      if (uris.length > 0) return uris.slice(0, 4);
     }
   } catch {
-    // Mevcut URL ile devam et
+    // Mevcut URL listesiyle devam et
   }
-  return post.photoUrl;
+  return initialList;
 }
 
 function readJsonState(filePath, keyName) {
@@ -522,6 +579,32 @@ async function fbPostImage(imgBuffer, mimeType, { message, published }) {
   const data = await res.json();
   if (!res.ok || data.error) {
     throw new Error(`Facebook fotoğraf hatası: ${data?.error?.message || res.status}`);
+  }
+  return data;
+}
+
+async function fbPostMultiPhotoAlbum(photoItems, message) {
+  const mediaFbIds = [];
+  for (const item of photoItems) {
+    const uploaded = await fbPostImage(item.buffer, item.mimeType, { published: false });
+    if (uploaded?.id) mediaFbIds.push(uploaded.id);
+  }
+  if (mediaFbIds.length === 0) throw new Error('Çoklu fotoğraf yüklenemedi');
+
+  const params = new URLSearchParams();
+  params.append('message', message);
+  params.append('access_token', fbToken);
+  mediaFbIds.forEach((id, idx) => {
+    params.append(`attached_media[${idx}]`, JSON.stringify({ media_fbid: id }));
+  });
+
+  const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/feed`, {
+    method: 'POST',
+    body: params,
+  });
+  const data = await res.json();
+  if (!res.ok || data.error) {
+    throw new Error(`Facebook çoklu fotoğraf albüm hatası: ${data?.error?.message || res.status}`);
   }
   return data;
 }
@@ -700,38 +783,58 @@ async function main() {
   const doStory = mode === 'both' || mode === 'story';
 
   if (doPost) {
-    let postBuffer;
-    let postMime = 'image/png';
-
     if (useOriginalPhoto) {
-      const hdUrl = await tryUpgradePhotoResolution(winner, chromeBin);
-      const hdImg = hdUrl !== winner.photoUrl ? await fetchImageInlinePart(hdUrl) : winnerImage;
-      const chosen = hdImg || winnerImage;
-      const dims = getImageDimensions(chosen.buffer);
-      console.log(`İncelenen orijinal fotoğraf boyutu: ${dims.width}x${dims.height} (${chosen.buffer.length} bytes)`);
+      const candidateUrls = await resolveFullHdPhotoUrls(winner, chromeBin);
+      const downloaded = (await Promise.all(candidateUrls.map((u) => fetchImageInlinePart(u)))).filter(Boolean);
+      const validPhotos = downloaded.filter((img) => {
+        const dims = getImageDimensions(img.buffer);
+        console.log(`İncelenen orijinal fotoğraf boyutu: ${dims.width}x${dims.height} (${img.buffer.length} bytes)`);
+        return dims.width >= 500 && dims.height >= 360;
+      });
 
-      // Eğer Facebook'tan çekilebilen görsel 500px altında küçük bir albüm önizlemesiyse bulanık görünmemesi için 1080x1080 kurumsal karta geç
-      if (dims.width >= 500 && dims.height >= 360) {
-        postBuffer = chosen.buffer;
-        postMime = chosen.mimeType;
+      if (validPhotos.length >= 2) {
+        console.log(`📸 Çoklu yüksek çözünürlüklü albüm hazır: ${validPhotos.length} adet fotoğraf kolaj olarak paylaşılacak.`);
+        if (dryRun) {
+          console.log('[DRY RUN] Çoklu fotoğraf albüm gönderisi atlandı.');
+        } else {
+          const albumRes = await fbPostMultiPhotoAlbum(validPhotos, edited.facebookPost);
+          console.log('✅ Çoklu fotoğraflı Facebook gönderisi yayınlandı:', albumRes.id);
+        }
+      } else if (validPhotos.length === 1) {
+        if (dryRun) {
+          console.log('[DRY RUN] Tekli orijinal fotoğraf gönderisi atlandı.');
+        } else {
+          const postRes = await fbPostImage(validPhotos[0].buffer, validPhotos[0].mimeType, {
+            message: edited.facebookPost,
+            published: true,
+          });
+          console.log('✅ Orijinal fotoğraflı Facebook gönderisi yayınlandı:', postRes.post_id || postRes.id);
+        }
       } else {
         console.log('⚠️ Görsel küçük önizleme boyutunda olduğu için sayfa kalitesi adına 1080x1080 kurumsal kart üretiliyor.');
-        postBuffer = await fetchCardPng(`${appUrl}/api/news-card?type=post&${cardParams.toString()}`);
-        postMime = 'image/png';
+        const cardBuf = await fetchCardPng(`${appUrl}/api/news-card?type=post&${cardParams.toString()}`);
+        if (dryRun) {
+          console.log('[DRY RUN] Facebook kart gönderisi atlandı.');
+        } else {
+          const postRes = await fbPostImage(cardBuf, 'image/png', {
+            message: edited.facebookPost,
+            published: true,
+          });
+          console.log('✅ Facebook kart gönderisi yayınlandı:', postRes.post_id || postRes.id);
+        }
       }
     } else {
-      postBuffer = await fetchCardPng(`${appUrl}/api/news-card?type=post&${cardParams.toString()}`);
+      const postBuffer = await fetchCardPng(`${appUrl}/api/news-card?type=post&${cardParams.toString()}`);
       console.log(`Kurumsal 1080x1080 kart hazır: ${postBuffer.length} bytes`);
-    }
-
-    if (dryRun) {
-      console.log('[DRY RUN] Facebook gönderisi atlandı.');
-    } else {
-      const postRes = await fbPostImage(postBuffer, postMime, {
-        message: edited.facebookPost,
-        published: true,
-      });
-      console.log('✅ Facebook gönderisi yayınlandı:', postRes.post_id || postRes.id);
+      if (dryRun) {
+        console.log('[DRY RUN] Facebook gönderisi atlandı.');
+      } else {
+        const postRes = await fbPostImage(postBuffer, 'image/png', {
+          message: edited.facebookPost,
+          published: true,
+        });
+        console.log('✅ Facebook gönderisi yayınlandı:', postRes.post_id || postRes.id);
+      }
     }
   }
 
