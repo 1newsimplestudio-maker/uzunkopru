@@ -320,12 +320,12 @@ function readJsonState(filePath, keyName) {
 function preFilterPost(post, nowMs) {
   const text = post.message.trim();
   if (text.length < 30) return { ok: false, reason: 'too_short' };
-  if (ROUTINE_NOISE_RE.test(text)) return { ok: false, reason: 'routine_obituary_or_greeting' };
+
+  const low = text.toLocaleLowerCase('tr-TR');
+  if (ROUTINE_NOISE_RE.test(low)) return { ok: false, reason: 'routine_obituary_or_greeting' };
 
   const ageHours = (nowMs - post.timestamp) / 3600000;
   if (ageHours > maxAgeHours) return { ok: false, reason: 'older_than_window' };
-
-  const low = text.toLocaleLowerCase('tr-TR');
   // Komşu ilçe belediyeleri ve genel Edirne gazetelerinde Uzunköprü veya bölge geneli bağlantısı ara
   if (post.scope === 'regional') {
     const hasLinkToUzunkopruOrRegion =

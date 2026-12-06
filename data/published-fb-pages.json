@@ -1,4 +1,656 @@
 {
-  "items": [],
-  "lastUpdated": null
+  "items": [
+    {
+      "key": "b68b9962df1ad45d",
+      "pageName": "Edirne Gazetesi",
+      "status": "BASELINE",
+      "snippet": "Vali Karakaya, Edirne’nin Tarihî ve Kültürel Mekânlarını Ziyaret Etti Edirne Valisi Ahmet ",
+      "checkedAt": "2026-12-06T21:49:03.364Z"
+    },
+    {
+      "key": "6312cf23bfcd7811",
+      "pageName": "Edirne Gazetesi",
+      "status": "BASELINE",
+      "snippet": "Trakya Derbisi Beraberlikle Sonuçlandı Profesyonel Gelişim Ligi'nde (PGL) mücadele eden Ed",
+      "checkedAt": "2026-12-06T21:49:03.364Z"
+    },
+    {
+      "key": "daa0fdeffde04290",
+      "pageName": "Edirne Gazetesi",
+      "status": "BASELINE",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-nin-uzunkopru-ilcesinde-10-duzensiz-gocmen-yakala",
+      "checkedAt": "2026-12-06T21:49:03.365Z"
+    },
+    {
+      "key": "4bcb038b815b468d",
+      "pageName": "Edirne Gazetesi",
+      "status": "BASELINE",
+      "snippet": "FİLİZ GENCAN’DAN KADIN HAKLARI GÜNÜ MESAJI Filiz Gencan, 5 Aralık Dünya Kadın Hakları Günü",
+      "checkedAt": "2026-12-06T21:49:03.365Z"
+    },
+    {
+      "key": "aada4f6cbb629da2",
+      "pageName": "Edirne Medya",
+      "status": "BASELINE",
+      "snippet": "Edirne Tahmis Meydanı'nda lokantanın çatısında çıkan yangın bitişik iş yerlerine sıçramada",
+      "checkedAt": "2026-12-06T21:49:03.380Z"
+    },
+    {
+      "key": "51dc8a1c96380cf2",
+      "pageName": "Edirne Medya",
+      "status": "BASELINE",
+      "snippet": "Edirne’de kar yağışını fırsat bilen çocuklar ve gençler, beyaza bürünen yokuşlardan kayara",
+      "checkedAt": "2026-12-06T21:49:03.380Z"
+    },
+    {
+      "key": "7afae1a62078d273",
+      "pageName": "Edirne Medya",
+      "status": "BASELINE",
+      "snippet": "Edirne’de olumsuz hava koşulları nedeniyle Edirne Merkez, Havsa ve Uzunköprü ilçelerinde 3",
+      "checkedAt": "2026-12-06T21:49:03.380Z"
+    },
+    {
+      "key": "dad754885f0cc28f",
+      "pageName": "Edirne Medya",
+      "status": "BASELINE",
+      "snippet": "Edirne’de akşam saatlerinde başlayan ve kentte etkili olan kar yağışıyla birlikte ulaşımın",
+      "checkedAt": "2026-12-06T21:49:03.380Z"
+    },
+    {
+      "key": "2cae7b9fbb293213",
+      "pageName": "Uzunköprüspor Kulübü 1970",
+      "status": "BASELINE",
+      "snippet": "Uzunköprü Spor - Levent Spor maçı başlıyor",
+      "checkedAt": "2026-12-06T21:49:03.384Z"
+    },
+    {
+      "key": "8c7fdcc774121b27",
+      "pageName": "Uzunköprüspor Kulübü 1970",
+      "status": "BASELINE",
+      "snippet": "Kardelen Kır Bahçesi'ne Teşekkürlerimizle Bugün oynayacağımız Profesyonelliğe Geçiş Ligi k",
+      "checkedAt": "2026-12-06T21:49:03.384Z"
+    },
+    {
+      "key": "3edfb481ecea8cdb",
+      "pageName": "Uzunköprüspor Kulübü 1970",
+      "status": "BASELINE",
+      "snippet": "Uzunköprüspor Yönetim Kurulu Üyemiz Huzeyfe Dağlı, kulübümüzün 2 kombine bilet kartını Efe",
+      "checkedAt": "2026-12-06T21:49:03.384Z"
+    },
+    {
+      "key": "6c29b9456cb2cda4",
+      "pageName": "Uzunköprüspor Kulübü 1970",
+      "status": "BASELINE",
+      "snippet": "Uzunköprüspor Yönetim Kurulu Üyemiz Huzeyfe Dağlı, kulübümüzün kombine bilet kartını Tayfu",
+      "checkedAt": "2026-12-06T21:49:03.384Z"
+    },
+    {
+      "key": "18c2ea3383c14acc",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "BASELINE",
+      "snippet": "Edirne Valisi Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte Edirne huzurevin",
+      "checkedAt": "2026-12-06T21:49:03.389Z"
+    },
+    {
+      "key": "a2c680ca834f5915",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "BASELINE",
+      "snippet": "3 Aralık Dünya Engelliler Günü Kapsamında Özel Gereksinimli Bireylerimize Yönelik Etkinlik",
+      "checkedAt": "2026-12-06T21:49:03.389Z"
+    },
+    {
+      "key": "6b47f127725be72d",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "BASELINE",
+      "snippet": "İl Müdürümüz Harun TOHUMCU, İl Müdürlüğümüze bağlı Çocuk Evleri Koordinasyon Merkezini ziy",
+      "checkedAt": "2026-12-06T21:49:03.389Z"
+    },
+    {
+      "key": "4b0b0e2f6fc23a3e",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "BASELINE",
+      "snippet": "İl Müdür Yardımcısı Sezgin YAVAŞ, Özel Eğitim Topluluğu koordinasyonunda 3 Aralık Dünya En",
+      "checkedAt": "2026-12-06T21:49:03.389Z"
+    },
+    {
+      "key": "1356d112401de92d",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "BASELINE",
+      "snippet": "Bakanlığımız ile Sebilürreşad Vakfı iş birliğinde yürütülen “Akif’in Sesi, Çocuklarımızın ",
+      "checkedAt": "2026-12-06T21:49:03.389Z"
+    },
+    {
+      "key": "e9641637f8c1a869",
+      "pageName": "Edirne'nin Sesi",
+      "status": "BASELINE",
+      "snippet": "Yerleşim Alanları İçin Taşkın Önlemi Edirne merkezde bulunan Palavur Deresi’nde taşkın ris",
+      "checkedAt": "2026-12-06T21:49:03.390Z"
+    },
+    {
+      "key": "3a9c171e5ef56651",
+      "pageName": "Edirne'nin Sesi",
+      "status": "BASELINE",
+      "snippet": "İstanbuldan Geldiler İşletmeye Kurşun Yağdırdılar Edirne Cumhuriyet Mahallesi Kuvayi Milli",
+      "checkedAt": "2026-12-06T21:49:03.390Z"
+    },
+    {
+      "key": "0c8f26ba7b3cbd98",
+      "pageName": "Edirne'nin Sesi",
+      "status": "BASELINE",
+      "snippet": "İstanbul’da işlenen cinayetin şüphelisi olarak aranan ve Edirne’de kaldığı apart dairesind",
+      "checkedAt": "2026-12-06T21:49:03.390Z"
+    },
+    {
+      "key": "bceff31c2ef382f5",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "BASELINE",
+      "snippet": "TUNÇ GEZER’E GURUR VERİCİ ÖDÜL Bölgemiz iş insanlarından Tunç Gezer, Edirne, Tekirdağ, Çor",
+      "checkedAt": "2026-12-06T21:49:03.392Z"
+    },
+    {
+      "key": "5b2af203d6990f5d",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "BASELINE",
+      "snippet": "TARIMDA İŞ BİRLİĞİ MESAJI Uzunköprü Ticaret Borsası'ndan tarım kurumlarına ziyaret turu Uz",
+      "checkedAt": "2026-12-06T21:49:03.393Z"
+    },
+    {
+      "key": "56ff58dbdd23f02e",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "BASELINE",
+      "snippet": "ZİRAAT ODASI DELEGE SEÇİMLERİ 6 ARALIK DA YAPILACAK Uzunköprü Ziraat Odası Başkanlığı tara",
+      "checkedAt": "2026-12-06T21:49:03.393Z"
+    },
+    {
+      "key": "7797cd6070e1e9ff",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "BASELINE",
+      "snippet": "UZUNKÖPRÜ'DEN DART TURNUVASINDA BÜYÜK BAŞARI Kemal Unakıtan İmam Hatip Lisesi, İl Birincil",
+      "checkedAt": "2026-12-06T21:49:03.393Z"
+    },
+    {
+      "key": "6be359268432cab7",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "BASELINE",
+      "snippet": "\"Sağlıklı Çocuk, Sağlıklı Gelecek\" Projesi İçin Geri Sayım Başladı Uzunköprü İlçe Sağlık M",
+      "checkedAt": "2026-12-06T21:49:03.393Z"
+    },
+    {
+      "key": "3fd57d1aa69f199b",
+      "pageName": "Trakya Üniversitesi",
+      "status": "BASELINE",
+      "snippet": "REKTÖR PROF. DR. MUSTAFA HATİPLER’DEN EDİRNE VALİSİ AHMET KARAKAYA’YA HAYIRLI OLSUN ZİYARE",
+      "checkedAt": "2026-12-06T21:49:03.394Z"
+    },
+    {
+      "key": "3468de5541dbbccf",
+      "pageName": "Trakya Üniversitesi",
+      "status": "BASELINE",
+      "snippet": "🚀 Milli Teknoloji Atölyemizde geleceğin teknolojileri şekilleniyor! ⚙️ Rektörümüz Prof. D",
+      "checkedAt": "2026-12-06T21:49:03.394Z"
+    },
+    {
+      "key": "32039df07efa58aa",
+      "pageName": "Trakya Üniversitesi",
+      "status": "BASELINE",
+      "snippet": "REKTÖR PROF. DR. MUSTAFA HATİPLER, MİLLİ TEKNOLOJİ ATÖLYESİNİ ZİYARET EDEREK ÖĞRENCİLERLE ",
+      "checkedAt": "2026-12-06T21:49:03.395Z"
+    },
+    {
+      "key": "f14bb8a1db344b5d",
+      "pageName": "Trakya Üniversitesi",
+      "status": "BASELINE",
+      "snippet": "TRAKYA ÜNİVERSİTESİ MİMARLIK FAKÜLTESİ ÖĞRENCİSİ HELİN İNCE’DEN COP31’DE ULUSLARARASI BAŞA",
+      "checkedAt": "2026-12-06T21:49:03.395Z"
+    },
+    {
+      "key": "16c092189f4b8e9c",
+      "pageName": "Trakya Üniversitesi",
+      "status": "BASELINE",
+      "snippet": "🚀 Trakya Üniversitesinde Teknoloji ve Endüstri Buluşması: TRETEK 2026 ⚙️ IEEE Trakya Topl",
+      "checkedAt": "2026-12-06T21:49:03.395Z"
+    },
+    {
+      "key": "be940632615457ee",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "BASELINE",
+      "snippet": "EDİRNE'DE CİNAYET ŞÜPHELİSİNİN ÖLDÜRÜLMESİNE İLİŞKİN 2 KİŞİ TUTUKLANDI İstanbul'da cinayet",
+      "checkedAt": "2026-12-06T21:49:03.396Z"
+    },
+    {
+      "key": "99784ca0cf2d94a1",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "BASELINE",
+      "snippet": "KENDİLERİNİ YATIRIM DANIŞMANI OLARAK TANITTILAR: 40 MİLYON LİRA DOLANDIRDILAR Kırklareli m",
+      "checkedAt": "2026-12-06T21:49:03.396Z"
+    },
+    {
+      "key": "d45a9fbd72b169b2",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "BASELINE",
+      "snippet": "KÖPRÜDE SIKIŞAN AT İTFAİYE TARAFINDAN KURTARILDI Edirne'de beton köprünün genleşme derzine",
+      "checkedAt": "2026-12-06T21:49:03.396Z"
+    },
+    {
+      "key": "63cb2948ce5830e5",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "BASELINE",
+      "snippet": "KIRKLARELİ'NDE 6. TARIM, HAYVANCILIK, GIDA, SANAYİ VE OTOMOTİV FUARI AÇILDI Kırklareli'nde",
+      "checkedAt": "2026-12-06T21:49:03.396Z"
+    },
+    {
+      "key": "c758392fdde17a17",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "BASELINE",
+      "snippet": "PAZARKULE SINIR KAPISI’NDA 6 KİLO 800 GRAM SKUNK ELE GEÇİRİLDİ Edirne’de Pazarkule Gümrük ",
+      "checkedAt": "2026-12-06T21:49:03.396Z"
+    },
+    {
+      "key": "24cbbb86f47dbdcf",
+      "pageName": "Uzunköprü Ülkü Ocağı",
+      "status": "BASELINE",
+      "snippet": "Hain teröristlerce düzenlenen saldırıda ağır yaralanan ve kaldırıldığı hastanede şehit ola",
+      "checkedAt": "2026-12-06T21:49:03.424Z"
+    },
+    {
+      "key": "416818cab2dcc0c1",
+      "pageName": "Uzunköprü Ülkü Ocağı",
+      "status": "BASELINE",
+      "snippet": "Şehidimiz Fırat Yılmaz Çakıroğlu'nu doğum gününde rahmetle ve minnetle anıyoruz. Emaneti e",
+      "checkedAt": "2026-12-06T21:49:03.424Z"
+    },
+    {
+      "key": "a016c58cbcf68431",
+      "pageName": "Uzunköprü Ülkü Ocağı",
+      "status": "BASELINE",
+      "snippet": "Cumhuriyetimizin kurucusu, Milli Mücadele’nin kutup yıldızı GAZİ MUSTAFA KEMAL ATATÜRK’ü v",
+      "checkedAt": "2026-12-06T21:49:03.424Z"
+    },
+    {
+      "key": "ef1becdcb6fa0160",
+      "pageName": "Uzunköprü Ülkü Ocağı",
+      "status": "BASELINE",
+      "snippet": "Mücadelesiyle en çok da aynı savaşın mücadelecilerine umut olan, 9 yıllık zorlu sürecin so",
+      "checkedAt": "2026-12-06T21:49:03.424Z"
+    },
+    {
+      "key": "3776dd58b7cf3669",
+      "pageName": "Uzunköprü Ülkü Ocağı",
+      "status": "BASELINE",
+      "snippet": "9 Kasım 2010 tarihinde Kütahya Dumlupınar Üniversitesi'nde öğrenci görünümlü teröristlerin",
+      "checkedAt": "2026-12-06T21:49:03.424Z"
+    },
+    {
+      "key": "9b29db4307e72e9d",
+      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "Anahtar Parti Tekirdağ İl Başkanlığı 1. Olağanüstü Kongresinde İl Başkanlığına tekrardan s",
+      "checkedAt": "2026-12-06T21:49:03.449Z"
+    },
+    {
+      "key": "53bbc722a8bccad7",
+      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "5 ARALIK TÜRK KADININA SEÇME VE SEÇİLME HAKKININ VERİLİŞİNİN 92. YIL DÖNÜMÜ KUTLU OLSUN! T",
+      "checkedAt": "2026-12-06T21:49:03.449Z"
+    },
+    {
+      "key": "ec09139ba663b960",
+      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "4 ARALIK DÜNYA MADENCİLER GÜNÜ Yer altında, yer üstünde; alın teriyle, emeğiyle ve kimi za",
+      "checkedAt": "2026-12-06T21:49:03.449Z"
+    },
+    {
+      "key": "e14aedffdd4b80c8",
+      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "ÇORUM’DA DEPREMDEN ETKİLENEN VATANDAŞLARIMIZA GEÇMİŞ OLSUN Çorum’da meydana gelen depremde",
+      "checkedAt": "2026-12-06T21:49:03.449Z"
+    },
+    {
+      "key": "f99a65fe8717d4e1",
+      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "Engelleri sevgiyle, dayanışmayla ve fırsat eşitliğiyle aşabiliriz. Hiçbir vatandaşımızın e",
+      "checkedAt": "2026-12-06T21:49:03.449Z"
+    },
+    {
+      "key": "2bebb311d08026e7",
+      "pageName": "Edirne Valiliği",
+      "status": "BASELINE",
+      "snippet": "Valimiz Ahmet Karakaya ve eşi Özlem Karakaya Hanımefendi, Edirne’nin tarihî, kültürel ve s",
+      "checkedAt": "2026-12-06T21:49:03.450Z"
+    },
+    {
+      "key": "f6f0ab1344a66d82",
+      "pageName": "Edirne Valiliği",
+      "status": "BASELINE",
+      "snippet": "Valimiz Ahmet Karakaya ve eşi Özlem Karakaya Hanımefendi, Melahat Hulusi Datenin Çocuk Evi",
+      "checkedAt": "2026-12-06T21:49:03.450Z"
+    },
+    {
+      "key": "30e70cebe70cbf02",
+      "pageName": "Edirne Valiliği",
+      "status": "BASELINE",
+      "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte Edirne huzurevinde kal",
+      "checkedAt": "2026-12-06T21:49:03.450Z"
+    },
+    {
+      "key": "ed4d5d71fbfc29a0",
+      "pageName": "Edirne Valiliği",
+      "status": "BASELINE",
+      "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte; 📌Selimiye Cami 📌Taş",
+      "checkedAt": "2026-12-06T21:49:03.450Z"
+    },
+    {
+      "key": "81c2a055cd4e12dc",
+      "pageName": "Edirne Valiliği",
+      "status": "BASELINE",
+      "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte, Edirne müdafi Şükrü P",
+      "checkedAt": "2026-12-06T21:49:03.450Z"
+    },
+    {
+      "key": "17c88b48436f9e50",
+      "pageName": "Edirne SYDV",
+      "status": "BASELINE",
+      "snippet": "#Repost T.C. Edirne Valiliği with Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ",
+      "checkedAt": "2026-12-06T21:49:03.451Z"
+    },
+    {
+      "key": "ab6e56158cedc278",
+      "pageName": "Edirne SYDV",
+      "status": "BASELINE",
+      "snippet": "🤲 Paylaşmanın Bereketi, Gönül Sofrası Vakfımız tarafından yürütülen “Paylaşmanın Bereketi",
+      "checkedAt": "2026-12-06T21:49:03.451Z"
+    },
+    {
+      "key": "49aa09388c927b74",
+      "pageName": "Edirne SYDV",
+      "status": "BASELINE",
+      "snippet": "🥀Şehidimiz Özer CAMCI’yı Rahmet, Minnet ve Dualarla Andık Sosyal Dayanışma Merkezimize ad",
+      "checkedAt": "2026-12-06T21:49:03.451Z"
+    },
+    {
+      "key": "58a34ef3d70065be",
+      "pageName": "Edirne SYDV",
+      "status": "BASELINE",
+      "snippet": "25 Kasım Kadına Yönelik Uluslararası Şiddetle Mücadele Günü dolayısıyla Vakfımıza bağlı SO",
+      "checkedAt": "2026-12-06T21:49:03.451Z"
+    },
+    {
+      "key": "cd64891a3c87a324",
+      "pageName": "Edirne SYDV",
+      "status": "BASELINE",
+      "snippet": "24 Kasım Öğretmenler Günü dolayısıyla Vakfımıza bağlı Merkez Sosyal Dayanışma Merkezimizi ",
+      "checkedAt": "2026-12-06T21:49:03.451Z"
+    },
+    {
+      "key": "73602d275adda578",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "BASELINE",
+      "snippet": "🇹🇷 5 Aralık Dünya Kadın Hakları Günü Kutlu Olsun! Cumhuriyetimizin kurucusu Gazi Mustafa",
+      "checkedAt": "2026-12-06T21:49:03.455Z"
+    },
+    {
+      "key": "117d921d7a7462d5",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "BASELINE",
+      "snippet": "❄️ KAR YAĞIŞINA KARŞI TEYAKKUZDAYIZ! 🚜 Kar yağışının ilk başladığı andan itibaren ekipler",
+      "checkedAt": "2026-12-06T21:49:03.455Z"
+    },
+    {
+      "key": "38fb89e01a8a1c7f",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "BASELINE",
+      "snippet": "Kar yağışının şehrimizde etkisini göstermesiyle birlikte, güvenli ulaşımın sağlanması amac",
+      "checkedAt": "2026-12-06T21:49:03.455Z"
+    },
+    {
+      "key": "f059e8edbc1cd99e",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "BASELINE",
+      "snippet": "İSKİ Genel Müdürü Sayın Şafak Başa ile bir araya geldik. Uzunköprü’müze gösterdiği ilgi, d",
+      "checkedAt": "2026-12-06T21:49:03.455Z"
+    },
+    {
+      "key": "84a725158075f257",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "BASELINE",
+      "snippet": "🚜 BELEDİYEMİZ FİLOSUNA YENİ BİR GÜÇ KATTIK! 💪✨ Belediyemizin öz kaynaklarıyla satın aldı",
+      "checkedAt": "2026-12-06T21:49:03.455Z"
+    },
+    {
+      "key": "60ccd6d5649f54e9",
+      "pageName": "İYİ Parti Uzunköprü İlçe Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "Mustafa Kemal Atatürk'e şükranlarımızı sunuyoruz, Kadınlarımızın eşitlik ve özgürlük mücad",
+      "checkedAt": "2026-12-06T21:49:03.477Z"
+    },
+    {
+      "key": "fd230c08127411aa",
+      "pageName": "İYİ Parti Uzunköprü İlçe Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "İlk şehidlerimiz ve Açılış / süreç / sonuç",
+      "checkedAt": "2026-12-06T21:49:03.477Z"
+    },
+    {
+      "key": "b3596e75d1bce099",
+      "pageName": "Edirne Postası",
+      "status": "BASELINE",
+      "snippet": "REKTÖR HATİPLER, MİLLİ TEKNOLOJİ ATÖLYESİNİ İNCELEDİ… Trakya Üniversitesi Rektörü Prof. Dr",
+      "checkedAt": "2026-12-06T21:49:03.481Z"
+    },
+    {
+      "key": "6fa346930e8bc2b3",
+      "pageName": "Edirne Postası",
+      "status": "BASELINE",
+      "snippet": "ÇOCUKLAR TOPRAKLA HAŞIR NEŞİR OLDU… Lider Çocuk Tarım Kampı’nda 4. sınıf öğrencileri tarım",
+      "checkedAt": "2026-12-06T21:49:03.481Z"
+    },
+    {
+      "key": "dead554316b207d2",
+      "pageName": "Edirne Postası",
+      "status": "BASELINE",
+      "snippet": "EDİRNE SARAYI, TARİHİNE DÖNÜYOR… Osmanlı İmparatorluğu’nun görkemli miraslarından Edirne S",
+      "checkedAt": "2026-12-06T21:49:03.481Z"
+    },
+    {
+      "key": "b6d847ef57b24c1a",
+      "pageName": "Edirne Postası",
+      "status": "BASELINE",
+      "snippet": "AK PARTİLİ YEŞİLKURT: “KADINLARIN SÖZÜ, EMEĞİ VE İRADESİ SİYASETİN MERKEZİNDE OLMALI”… AK ",
+      "checkedAt": "2026-12-06T21:49:03.481Z"
+    },
+    {
+      "key": "0f389cadc0f03df7",
+      "pageName": "Edirne Postası",
+      "status": "BASELINE",
+      "snippet": "KADINLARDAN BAŞKAN GENCAN’A ANLAMLI ZİYARET… 5 Aralık Dünya Kadın Hakları ve Türk kadınına",
+      "checkedAt": "2026-12-06T21:49:03.481Z"
+    },
+    {
+      "key": "88ec9ad9ceda8a8c",
+      "pageName": "Hür Gazete",
+      "status": "BASELINE",
+      "snippet": "Yeni Partili kadınlardan 5 Aralık’ta eşit temsil çağrısı Yeni Partili kadınlar, Türkiye’de",
+      "checkedAt": "2026-12-06T21:49:03.487Z"
+    },
+    {
+      "key": "28713333078a0ec5",
+      "pageName": "Hür Gazete",
+      "status": "BASELINE",
+      "snippet": "İRTİBAT TEL:0541 765 66 46",
+      "checkedAt": "2026-12-06T21:49:03.487Z"
+    },
+    {
+      "key": "e474fdc59b1648b2",
+      "pageName": "Hür Gazete",
+      "status": "BASELINE",
+      "snippet": "#CANLI Yeni Parti Uzunköprü İlçe Başkanlığı 5 Aralık Basın Açıklaması",
+      "checkedAt": "2026-12-06T21:49:03.487Z"
+    },
+    {
+      "key": "b71df2883dd14c09",
+      "pageName": "Hür Gazete",
+      "status": "BASELINE",
+      "snippet": "ZÜBEYDE HANIM’IN İYİLİK VE VEFA MİRASI UZUNKÖPRÜ’DE YAŞATILDI Cumhuriyetimizin kurucusu Ga",
+      "checkedAt": "2026-12-06T21:49:03.487Z"
+    },
+    {
+      "key": "f7768600fddceb61",
+      "pageName": "Hür Gazete",
+      "status": "BASELINE",
+      "snippet": "SİGORTACILIK SEKTÖRÜNÜN GELECEĞİ UZUNKÖPRÜ’DE KONUŞULDU Trakya Üniversitesi Uzunköprü Uygu",
+      "checkedAt": "2026-12-06T21:49:03.487Z"
+    },
+    {
+      "key": "541fe9958df71faa",
+      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "status": "BASELINE",
+      "snippet": "📍E-Defter, Bütçe ve Muhasebe Yönetmeliği Bilgilendirme Semineri Genel Sekreterimiz Hasan ",
+      "checkedAt": "2026-12-06T21:49:03.492Z"
+    },
+    {
+      "key": "ddca586a512f7d5b",
+      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "status": "BASELINE",
+      "snippet": "📢Mülkiyeti odamıza ait eski hizmet binamızda yer alan 3 (üç) ayrı katın kiralanması ve Ye",
+      "checkedAt": "2026-12-06T21:49:03.493Z"
+    },
+    {
+      "key": "9662087cda8264e9",
+      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "status": "BASELINE",
+      "snippet": "📌 Yönetim Kurulu Başkanımız İsmail Akalın'ın TOBB'a Özel Verdiği Röportaj İsmail Akalın",
+      "checkedAt": "2026-12-06T21:49:03.493Z"
+    },
+    {
+      "key": "677edb1b9537f3c6",
+      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "status": "BASELINE",
+      "snippet": "🇹🇷 Daima izinde, sevgi ve minnetle! İsmail Akalın",
+      "checkedAt": "2026-12-06T21:49:03.493Z"
+    },
+    {
+      "key": "678e89fdf17200f6",
+      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "status": "BASELINE",
+      "snippet": "📍İçişleri Bakan Yardımcımız Sayın Bülent Turan’a Ziyaret Uzunköprü Ticaret ve Sanayi Odas",
+      "checkedAt": "2026-12-06T21:49:03.493Z"
+    },
+    {
+      "key": "67419635f1937b7e",
+      "pageName": "Uzunköprüspor Futbol Akademisi 1970",
+      "status": "BASELINE",
+      "snippet": "🏆U14 LİGİ MAÇ SONUCU 🟢🟡 KEŞAN İDMAN YURDU 0 - 1 UZUNKÖPRÜSPOR 📢Sağanak yağış altında o",
+      "checkedAt": "2026-12-06T21:49:03.596Z"
+    },
+    {
+      "key": "c81b449afd42d36f",
+      "pageName": "Uzunköprüspor Futbol Akademisi 1970",
+      "status": "BASELINE",
+      "snippet": "🟢🟡UZUNKÖPRÜSPOR FUTBOL AKADEMİSİ MİLLİ GURUR👏 TÜRKİYE geneli U14 milli takımı için yapı",
+      "checkedAt": "2026-12-06T21:49:03.596Z"
+    },
+    {
+      "key": "fd851d97f4b0b050",
+      "pageName": "Uzunköprüspor Futbol Akademisi 1970",
+      "status": "BASELINE",
+      "snippet": "UZUNKÖPRÜSPOR'un her kademesinde izi olan değerli hocamız KADİR ACAR 'ın aramızdan ayrılış",
+      "checkedAt": "2026-12-06T21:49:03.597Z"
+    },
+    {
+      "key": "01505ac1fef9b31c",
+      "pageName": "Uzunköprüspor Futbol Akademisi 1970",
+      "status": "BASELINE",
+      "snippet": "🔰ŞAMPİYON UZUNKÖPRÜSPOR U12⚽🟡🟢 Oynadığı 6 maçıda kazanan çocuklarımız ligin bitimine 1 ",
+      "checkedAt": "2026-12-06T21:49:03.597Z"
+    },
+    {
+      "key": "de216585f5ed9933",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "BİZE BU HAKKI CUMHURİYET KAZANDIRDI, ONU YAŞATMAK BİZİM MÜCADELEMİZ! 🇹🇷 Atatürk’ün açtığ",
+      "checkedAt": "2026-12-06T21:49:03.612Z"
+    },
+    {
+      "key": "181db0936e7a40a0",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "3 Aralık Dünya Engelliler Günü dolayısıyla, Uzunköprü Kaymakamlığımız ve Uzunköprü Özel Eğ",
+      "checkedAt": "2026-12-06T21:49:03.612Z"
+    },
+    {
+      "key": "34ed908cd1b09a4d",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "6 ay sonra yeniden zamlanmak şartıyla 1 Ocak 2027 itibarıyla; En düşük emekli maaşı en az ",
+      "checkedAt": "2026-12-06T21:49:03.613Z"
+    },
+    {
+      "key": "d1ecf531c7dda763",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "Cumhuriyet Halk Partisi Uzunköprü İlçe Örgütü olarak, Gülten Öztürk’ün ilçemize kazandırdı",
+      "checkedAt": "2026-12-06T21:49:03.613Z"
+    },
+    {
+      "key": "65251d972355b863",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "Sayın Osman Aydın, Atanmış olmakla seçilmiş olmak arasındaki farkı anlatmaya çalışırken, s",
+      "checkedAt": "2026-12-06T21:49:03.613Z"
+    },
+    {
+      "key": "dfb6ffcb6e0e7167",
+      "pageName": "Uzunköprü Uygulamalı Bilimler Yüksekokulu",
+      "status": "BASELINE",
+      "snippet": "Hepiyi Sigorta Genel Müdür Yardımcısı Burç Özer, Trakya Üniversitesi Öğrencileriyle Buluşt",
+      "checkedAt": "2026-12-06T21:49:03.916Z"
+    },
+    {
+      "key": "22b6ef686a29a9ef",
+      "pageName": "Uzunköprü Uygulamalı Bilimler Yüksekokulu",
+      "status": "BASELINE",
+      "snippet": "Yerleşkemizde İş Sağlığı ve Güvenliği Eğitimi ve Yangın Söndürme Tatbikatı Gerçekleştirild",
+      "checkedAt": "2026-12-06T21:49:03.916Z"
+    },
+    {
+      "key": "4af56b0afc6368d3",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "❄️ Edirne Belediyesi olarak kışa hazırız! Kar yağışı ve olumsuz hava koşullarına karşı eki",
+      "checkedAt": "2026-12-06T21:49:04.000Z"
+    },
+    {
+      "key": "1c1ec2f8d158bdeb",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "BASELINE",
+      "snippet": "⚠️ Meteorolojik Uyarı Meteoroloji Genel Müdürlüğünden alınan bilgilere göre, 6 Aralık Paza",
+      "checkedAt": "2026-12-06T21:49:04.000Z"
+    },
+    {
+      "key": "4294572ebfc866cc",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "BASELINE",
+      "snippet": "6 Aralık 2026 Pazar (Vefat İlanı) -EMİN ARIKAN -İLKNUR ÇAPKIN Vefat edenlere Allah'tan rah",
+      "checkedAt": "2026-12-06T21:49:09.922Z"
+    },
+    {
+      "key": "fad5d9d0ee336bc3",
+      "pageName": "Keşan Belediyesi",
+      "status": "BASELINE",
+      "snippet": "VEFAT VE BAŞSAĞLIĞI HAVVA AĞIRBASAN VEFAT ETTİ Lalacık Köyü halkından Ahmet Ağırbasan’ın e",
+      "checkedAt": "2026-12-06T21:49:32.453Z"
+    },
+    {
+      "key": "48f63a41f7ad2b54",
+      "pageName": "Havsa Belediyesi",
+      "status": "BASELINE",
+      "snippet": "Değerli Hemşehrilerimiz, Havsa – Edirne otobüsümüz 07.12.2026 pazartesi günü (yarın) itiba",
+      "checkedAt": "2026-12-06T21:49:40.650Z"
+    }
+  ],
+  "lastUpdated": "2026-12-06T21:49:40.651Z"
 }
