@@ -2,8 +2,8 @@ name: Uzunkopruspor Mac Sonucu Otomasyonu
 
 on:
   schedule:
-    # Maç günleri (Cumartesi, Pazar, Çarşamba) yoğunluk dışı 14. dakikada kontrol eder
-    - cron: "14 13,15,17,19,21 * * 0,3,6"
+    # Maç günleri (Cumartesi, Pazar, Çarşamba) 16:08'den itibaren ~28 dakikada bir TFF'yi kontrol eder
+    - cron: "8,36 13,14,15,16,17,19,21 * * 0,3,6"
   workflow_dispatch:
     inputs:
       mode:
@@ -154,6 +154,23 @@ jobs:
               return;
             }
 
+            // Facebook sayfasında bu haftanın maç sonucu kartı zaten paylaşılmış mı kontrol et (çift güvenlik)
+            if (!force && !dryRun && pageId && token) {
+              try {
+                const fbRes = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/published_posts?fields=id,message&limit=15&access_token=${encodeURIComponent(token)}`);
+                const fbData = await fbRes.json();
+                const weekMarker = `(${match.week}. Hafta)`;
+                const alreadyOnFb = (fbData.data || []).find((p) => {
+                  const m = p.message || '';
+                  return m.includes(weekMarker) && (m.includes('MAÇ SONUCU |') || m.includes('GALİBİYET! |'));
+                });
+                if (alreadyOnFb) {
+                  console.log(`Bu maç sonucu zaten Facebook sayfasında mevcut (${alreadyOnFb.id}), tekrar paylaşılmayacak.`);
+                  return;
+                }
+              } catch {}
+            }
+
             // Gol olan maç yeni bittiyse (<3.5 saat) ve Mackolik golcüleri henüz girmediyse bir sonraki kontrole bırak
             const totalGoals = (match.home.score || 0) + (match.away.score || 0);
             const ageSec = Math.floor(Date.now() / 1000) - match.timestamp;
@@ -206,6 +223,6 @@ jobs:
         run: |
           git config user.name "Uzunkoprude Yasam Bot"
           git config user.email "bot@uzunkoprudeyasam.local"
+          git pull --rebase origin main || true
           git add data/last-published-match.json
-          git commit -m "chore: record published Uzunkopruspor match"
-          git push
+          git diff --cached --quiet || (git commit -m "chore: record published Uzunkopruspor match" && git push)
