@@ -189,7 +189,8 @@ async function callGeminiEditor(item, articleText, recentTitles) {
     '',
     'KURALLAR:',
     '1. Haber doğrudan Edirne\'nin Uzunköprü ilçesini ilgilendirmiyorsa veya hava durumu/nöbetçi eczane/reklam/spam niteliğindeyse "shouldPublish": false yap.',
-    '2. Haber, aşağıdaki SON PAYLAŞILAN BAŞLIKLAR VE GÖNDERİLER listesindeki herhangi bir olayla veya maç duyurusuyla AYNI olayı anlatıyorsa "shouldPublish": false ve "skipReason": "duplicate" yap.',
+    '2. UZUNKÖPRÜSPOR MAÇ KARTI KURALI (ÇOK ÖNEMLİ): Uzunköprüspor\'un oynayacağı sıradaki maç duyuruları / haftanın maç programı / hakem atamaları ("karşılaşacak, konuk ediyor, konuk oluyor, düdük çalacak, derbi heyecanı"), oynanan maç sonuçları/skorları ve puan durumu haberleri için ASLA buradan haber kartı üretme; bunlar sistemdeki özel logolu "Sıradaki Maç / Maç Sonucu / Puan Durumu" modülleri tarafından paylaşılmaktadır. Bu tür maç önü, fikstür, skor veya puan durumu haberlerinde kesinlikle "shouldPublish": false ve "skipReason": "handled_by_sport_cards" döndür! (Yalnızca transfer, kulüp yönetimi açıklaması, tesis/kongre gibi saha dışı özel kulüp haberleri paylaşılabilir.)',
+    '3. Haber, aşağıdaki SON PAYLAŞILAN BAŞLIKLAR VE GÖNDERİLER listesindeki herhangi bir olayla AYNI olayı anlatıyorsa "shouldPublish": false ve "skipReason": "duplicate" yap.',
     '3. GÖRELİ ZAMAN DÜZELTMESİ (KRİTİK): Haberde geçen "yarın", "bugün", "dün", "bu akşam", "bu hafta sonu" gibi ifadeleri HABERİN YAYINLANMA TARİHİNE göre hesapla ve ŞU ANKİ TARİHE göre mutlaka düzelt! Örneğin dün (Cumartesi) yayınlanan bir haberde "yarın saat 14.00\'te oynanacak" yazıyorsa, bugün (Pazar) paylaşırken ASLA "yarın" yazma; "bugün saat 14.00\'te" veya net gün adıyla ("Pazar günü saat 14.00\'te") yaz. Emin olamadığın durumlarda göreli kelime yerine doğrudan gün/tarih kullan.',
     '4. ZAMANI GEÇMİŞ DUYURU ENGELİ: Haber henüz gerçekleşmemiş bir maç/etkinlik ön duyurusuysa ("oynanacak", "başlayacak", "yapılacak") ancak hesaplanan başlangıç saati ŞU ANKİ SAATTEN ÖNCEYSE (etkinlik başlamış veya bitmişse), "shouldPublish": false ve "skipReason": "stale_event" yap.',
     '5. YEREL DOĞRULUK VE DİKKAT: Haberde GEÇMEYEN hiçbir bilgi, sayı veya isim UYDURMA. Metinde başka ilçe/takımlara (ör. Edirnespor, Keşanspor) ait bilgileri Uzunköprü veya Uzunköprüspor ile KARIŞTIRMA. Önemli yerel bilgi: "Ergene Stadı" (Ergene Şehir Stadı), Uzunköprüspor\'un Uzunköprü\'deki kendi iç saha (ev) stadıdır; Ergene Stadı\'ndaki Uzunköprüspor maçlarına asla "deplasman" veya "konuk oluyor" yazma (fikstürde ilk yazılan takım ev sahibidir). "Uzunköprü" özel adını her zaman birleşik yaz.',
@@ -313,8 +314,8 @@ async function runDailyWatchdog() {
       console.warn('[Watchdog] Nöbetçi eczane telafi uyarısı:', err.message);
     }
   }
-  // Pazartesi 12:10 sonrası sıradaki maç duyurusu paylaşılmamışsa otomatik telafi et
-  if (tr.dayOfWeek === 1 && tr.hour >= 12 && tr.hour <= 18) {
+  // Pazartesi 12:00 sonrası (veya hafta içinde henüz duyurulmamış yaklaşan maç varsa) logolu Sıradaki Maç kartını otomatik telafi et
+  if ((tr.dayOfWeek === 1 && tr.hour >= 12) || (tr.dayOfWeek >= 2 && tr.dayOfWeek <= 6 && tr.hour >= 10 && tr.hour <= 18)) {
     try {
       await runScheduledTask('upcoming', { quietIfDone: true });
     } catch (err) {

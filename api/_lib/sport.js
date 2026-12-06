@@ -271,7 +271,7 @@ export async function fetchUzunkopruGroupData() {
 
   const nowSec = Math.floor(Date.now() / 1000);
   const upcoming = allMatches
-    .filter((m) => !m.hasScores && m.timestamp >= nowSec - 14400)
+    .filter((m) => !m.hasScores && m.timestamp >= nowSec - 6600)
     .sort((a, b) => a.timestamp - b.timestamp);
 
   const nextMatch = upcoming[0] || null;

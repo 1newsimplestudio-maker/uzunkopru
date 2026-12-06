@@ -237,8 +237,16 @@ export async function runScheduledTask(taskName, opts = {}) {
     }
 
     const daysUntil = (nextMatch.timestamp - Math.floor(Date.now() / 1000)) / 86400;
+    if (!force && !dryRun && daysUntil <= 0.04) {
+      if (!quietIfDone) {
+        console.log('Maç saati gelmiş veya başlamış; Sıradaki Maç duyurusu atlandı.');
+      }
+      return { skipped: true, reason: 'already_started' };
+    }
     if (!force && !dryRun && daysUntil > 10) {
-      console.log('Bu hafta Uzunköprüspor maçı yok (10 günden uzak), paylaşım atlandı.');
+      if (!quietIfDone) {
+        console.log('Bu hafta Uzunköprüspor maçı yok (10 günden uzak), paylaşım atlandı.');
+      }
       return { skipped: true, reason: 'too_far' };
     }
 
