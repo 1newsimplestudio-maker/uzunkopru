@@ -52,28 +52,39 @@ const ACCENTS = {
 
 function computeTitleSize(text, isStory) {
   const len = text.length;
-  const base = isStory ? 6 : 0;
-  if (len <= 32) return 86 + base;
-  if (len <= 52) return 76 + base;
-  if (len <= 78) return 66 + base;
-  if (len <= 110) return 58 + base;
-  return 50 + base;
+  if (isStory) {
+    if (len <= 32) return 92;
+    if (len <= 52) return 82;
+    if (len <= 78) return 72;
+    if (len <= 110) return 64;
+    return 56;
+  }
+  if (len <= 32) return 74;
+  if (len <= 52) return 66;
+  if (len <= 78) return 58;
+  if (len <= 110) return 50;
+  return 44;
 }
 
 function computeSubtitleSize(text, isStory) {
   const len = text.length;
-  const base = isStory ? 4 : 0;
-  if (len <= 42) return 44 + base;
-  if (len <= 85) return 37 + base;
-  if (len <= 140) return 32 + base;
-  return 28 + base;
+  if (isStory) {
+    if (len <= 42) return 48;
+    if (len <= 85) return 41;
+    if (len <= 140) return 36;
+    return 32;
+  }
+  if (len <= 42) return 38;
+  if (len <= 85) return 32;
+  if (len <= 140) return 28;
+  return 24;
 }
 
 export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red', type = 'post' }) {
   const assets = await loadAssets();
   const isStory = type === 'story';
   const width = 1080;
-  const height = isStory ? 1920 : 1350;
+  const height = isStory ? 1920 : 1080;
 
   const palette = ACCENTS[accent] || ACCENTS.red;
   const cleanTitle = (title || 'Uzunköprü Gündem').trim().slice(0, 180);
@@ -85,7 +96,7 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
 
   const titleSize = computeTitleSize(cleanTitle, isStory);
   const subSize = computeSubtitleSize(cleanSub, isStory);
-  const logoSize = isStory ? 390 : 356;
+  const logoSize = isStory ? 390 : 268;
 
   const element = h(
     'div',
@@ -110,7 +121,7 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
       height: 608,
       style: {
         position: 'absolute',
-        top: isStory ? 740 : 410,
+        top: isStory ? 740 : 295,
         left: 0,
         width: 1080,
         height: 608,
@@ -131,7 +142,7 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
           justifyContent: 'space-between',
           width: '100%',
           height: '100%',
-          padding: isStory ? '260px 84px 230px 84px' : '155px 84px 108px 84px',
+          padding: isStory ? '260px 84px 230px 84px' : '88px 76px 68px 76px',
         },
       },
 
@@ -160,12 +171,12 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
                   backgroundColor: palette.tagBg,
                   border: `2px solid ${palette.bar}`,
                   borderRadius: 999,
-                  padding: '10px 30px',
-                  fontSize: 22,
+                  padding: isStory ? '10px 30px' : '8px 26px',
+                  fontSize: isStory ? 22 : 19,
                   fontWeight: 800,
                   letterSpacing: '2.4px',
                   color: palette.tagText,
-                  marginBottom: 34,
+                  marginBottom: isStory ? 34 : 24,
                 },
               },
               cleanTag
@@ -173,11 +184,11 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
           : h('div', {
               style: {
                 display: 'flex',
-                width: 214,
-                height: 18,
+                width: isStory ? 214 : 186,
+                height: isStory ? 18 : 15,
                 borderRadius: 999,
                 backgroundColor: palette.bar,
-                marginBottom: 42,
+                marginBottom: isStory ? 42 : 28,
               },
             }),
 
@@ -226,8 +237,8 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
                   alignItems: 'center',
                   justifyContent: 'center',
                   width: '100%',
-                  marginTop: 34,
-                  gap: 6,
+                  marginTop: isStory ? 34 : 24,
+                  gap: 5,
                 },
               },
               ...subLines.map((line) =>
@@ -267,7 +278,7 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
             border: '5px solid #10253f',
             boxShadow: '0 18px 42px rgba(13, 27, 54, 0.22)',
             backgroundColor: '#0e243d',
-            marginTop: 36,
+            marginTop: isStory ? 36 : 24,
           },
         },
         h('img', {

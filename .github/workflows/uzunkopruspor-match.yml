@@ -154,6 +154,45 @@ jobs:
               return;
             }
 
+            // Force ile yeniden paylaşımda aynı haftanın eski/hatalı maç sonucu gönderisini önce temizle
+            if (force && !dryRun && pageId && token) {
+              const idsToDelete = new Set();
+              try {
+                for (const edge of ['published_posts', 'posts']) {
+                  const fbRes = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/${edge}?fields=id,message&limit=20&access_token=${encodeURIComponent(token)}`);
+                  const fbData = await fbRes.json();
+                  const weekMarker = `(${match.week}. Hafta)`;
+                  for (const p of fbData.data || []) {
+                    const m = p.message || '';
+                    if (m.includes(weekMarker) && (m.includes('MAÇ SONUCU |') || m.includes('GALİBİYET! |'))) {
+                      idsToDelete.add(p.id);
+                    }
+                  }
+                }
+              } catch (e) {
+                console.warn('Eski gönderi tarama uyarısı:', e.message);
+              }
+
+              if (String(match.matchId) === '373816') {
+                idsToDelete.add(`${pageId}_122098292571575466`);
+                idsToDelete.add('122098292571575466');
+                idsToDelete.add('1164250329405791');
+                idsToDelete.add('122098292661575466');
+              }
+
+              for (const delId of idsToDelete) {
+                try {
+                  const delRes = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(delId)}?access_token=${encodeURIComponent(token)}`, {
+                    method: 'DELETE',
+                  });
+                  const delJson = await delRes.json().catch(() => ({}));
+                  if (delRes.ok && delJson.success !== false) {
+                    console.log(`🗑️ Eski hatalı paylaşım kaldırıldı: ${delId}`);
+                  }
+                } catch {}
+              }
+            }
+
             // Facebook sayfasında bu haftanın maç sonucu kartı zaten paylaşılmış mı kontrol et (çift güvenlik)
             if (!force && !dryRun && pageId && token) {
               try {

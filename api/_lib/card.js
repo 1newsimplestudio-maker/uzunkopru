@@ -154,7 +154,7 @@ function WeatherIcon(type, size = 120) {
   return h('svg', { width: s, height: s, viewBox: '0 0 64 64', fill: 'none' }, cloudPath('#e7f0fa', 2));
 }
 
-function StatBox(label, value, accent) {
+function StatBox(label, value, accent, compact = false) {
   return h(
     'div',
     {
@@ -164,26 +164,38 @@ function StatBox(label, value, accent) {
         flex: 1,
         backgroundColor: 'rgba(9, 23, 41, 0.72)',
         border: '1px solid rgba(240, 202, 117, 0.24)',
-        borderRadius: 22,
-        padding: '20px 22px',
+        borderRadius: compact ? 18 : 22,
+        padding: compact ? '13px 18px' : '20px 22px',
         alignItems: 'center',
         justifyContent: 'center',
       },
     },
-    h('div', { style: { fontSize: 20, fontWeight: 700, color: accent, letterSpacing: '1.6px', marginBottom: 8 } }, label),
-    h('div', { style: { fontSize: 36, fontWeight: 800, color: '#ffffff' } }, value)
+    h(
+      'div',
+      {
+        style: {
+          fontSize: compact ? 16 : 20,
+          fontWeight: 700,
+          color: accent,
+          letterSpacing: '1.6px',
+          marginBottom: compact ? 4 : 8,
+        },
+      },
+      label
+    ),
+    h('div', { style: { fontSize: compact ? 28 : 36, fontWeight: 800, color: '#ffffff' } }, value)
   );
 }
 
 function buildLayout(weather, type, assets) {
   const isStory = type === 'story';
   const width = 1080;
-  const height = isStory ? 1920 : 1350;
+  const height = isStory ? 1920 : 1080;
   const colors = getThemeColors(weather.current.theme);
 
-  const padTop = isStory ? 150 : 54;
-  const padBottom = isStory ? 160 : 48;
-  const padX = 60;
+  const padTop = isStory ? 150 : 34;
+  const padBottom = isStory ? 160 : 28;
+  const padX = isStory ? 60 : 50;
 
   return h(
     'div',
@@ -260,12 +272,12 @@ function buildLayout(weather, type, assets) {
           { style: { display: 'flex', flexDirection: 'row', alignItems: 'center' } },
           h('img', {
             src: assets.logoUri,
-            width: 88,
-            height: 88,
+            width: isStory ? 88 : 70,
+            height: isStory ? 88 : 70,
             style: {
               borderRadius: 44,
               border: `3px solid ${colors.accent}`,
-              marginRight: 20,
+              marginRight: isStory ? 20 : 16,
             },
           }),
           h(
@@ -273,12 +285,12 @@ function buildLayout(weather, type, assets) {
             { style: { display: 'flex', flexDirection: 'column' } },
             h(
               'div',
-              { style: { fontSize: 32, fontWeight: 800, color: '#f7df9d', letterSpacing: '0.6px' } },
+              { style: { fontSize: isStory ? 32 : 27, fontWeight: 800, color: '#f7df9d', letterSpacing: '0.6px' } },
               "UZUNKÖPRÜ'DE YAŞAM"
             ),
             h(
               'div',
-              { style: { fontSize: 22, fontWeight: 500, color: '#cbd9eb', marginTop: 4 } },
+              { style: { fontSize: isStory ? 22 : 18, fontWeight: 500, color: '#cbd9eb', marginTop: 2 } },
               'Günlük Hava Durumu Raporu'
             )
           )
@@ -292,8 +304,8 @@ function buildLayout(weather, type, assets) {
               backgroundColor: colors.accentSoft,
               border: `1.5px solid ${colors.accent}`,
               borderRadius: 999,
-              padding: '12px 24px',
-              fontSize: 22,
+              padding: isStory ? '12px 24px' : '9px 20px',
+              fontSize: isStory ? 22 : 19,
               fontWeight: 700,
               color: '#fdf3d4',
             },
@@ -312,8 +324,8 @@ function buildLayout(weather, type, assets) {
             width: '100%',
             backgroundColor: 'rgba(10, 25, 44, 0.72)',
             border: '1.5px solid rgba(240, 202, 117, 0.32)',
-            borderRadius: 34,
-            padding: isStory ? '48px 44px' : '34px 42px',
+            borderRadius: isStory ? 34 : 28,
+            padding: isStory ? '48px 44px' : '22px 32px',
           },
         },
         h(
@@ -332,7 +344,15 @@ function buildLayout(weather, type, assets) {
             { style: { display: 'flex', flexDirection: 'column' } },
             h(
               'div',
-              { style: { fontSize: 22, fontWeight: 700, color: colors.accent, letterSpacing: '2.4px', marginBottom: 8 } },
+              {
+                style: {
+                  fontSize: isStory ? 22 : 18,
+                  fontWeight: 700,
+                  color: colors.accent,
+                  letterSpacing: '2.4px',
+                  marginBottom: isStory ? 8 : 4,
+                },
+              },
               'UZUNKÖPRÜ • ANLIK HAVA'
             ),
             h(
@@ -340,18 +360,26 @@ function buildLayout(weather, type, assets) {
               { style: { display: 'flex', flexDirection: 'row', alignItems: 'flex-start' } },
               h(
                 'div',
-                { style: { fontSize: isStory ? 148 : 132, fontWeight: 800, lineHeight: 0.96, color: '#ffffff' } },
+                { style: { fontSize: isStory ? 148 : 98, fontWeight: 800, lineHeight: 0.96, color: '#ffffff' } },
                 `${weather.current.temp}°`
               ),
               h(
                 'div',
-                { style: { fontSize: 44, fontWeight: 700, color: colors.accent, marginTop: 14, marginLeft: 4 } },
+                {
+                  style: {
+                    fontSize: isStory ? 44 : 34,
+                    fontWeight: 700,
+                    color: colors.accent,
+                    marginTop: isStory ? 14 : 8,
+                    marginLeft: 4,
+                  },
+                },
                 'C'
               )
             ),
             h(
               'div',
-              { style: { fontSize: 38, fontWeight: 700, color: '#f4f8fd', marginTop: 14 } },
+              { style: { fontSize: isStory ? 38 : 28, fontWeight: 700, color: '#f4f8fd', marginTop: isStory ? 14 : 8 } },
               weather.current.label
             )
           ),
@@ -362,14 +390,14 @@ function buildLayout(weather, type, assets) {
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                width: isStory ? 210 : 185,
-                height: isStory ? 210 : 185,
+                width: isStory ? 210 : 144,
+                height: isStory ? 210 : 144,
                 borderRadius: 110,
                 backgroundColor: 'rgba(255, 255, 255, 0.06)',
                 border: '1px solid rgba(255, 255, 255, 0.12)',
               },
             },
-            WeatherIcon(weather.current.icon, isStory ? 148 : 130)
+            WeatherIcon(weather.current.icon, isStory ? 148 : 102)
           )
         ),
         // Sub-info bar inside hero
@@ -381,10 +409,10 @@ function buildLayout(weather, type, assets) {
               flexDirection: 'row',
               justifyContent: 'space-between',
               alignItems: 'center',
-              marginTop: 28,
-              paddingTop: 22,
+              marginTop: isStory ? 28 : 14,
+              paddingTop: isStory ? 22 : 12,
               borderTop: '1px solid rgba(255, 255, 255, 0.12)',
-              fontSize: 24,
+              fontSize: isStory ? 24 : 20,
               fontWeight: 500,
               color: '#d4e2f3',
             },
@@ -403,12 +431,12 @@ function buildLayout(weather, type, assets) {
             display: 'flex',
             flexDirection: 'row',
             width: '100%',
-            gap: 20,
+            gap: isStory ? 20 : 16,
           },
         },
-        StatBox('RÜZGAR', `${weather.current.wind} km/s`, colors.accent),
-        StatBox('NEM ORANI', `%${weather.current.humidity}`, colors.accent),
-        StatBox('YAĞIŞ İHTİMALİ', `%${weather.today.rainProb}`, colors.accent)
+        StatBox('RÜZGAR', `${weather.current.wind} km/s`, colors.accent, !isStory),
+        StatBox('NEM ORANI', `%${weather.current.humidity}`, colors.accent, !isStory),
+        StatBox('YAĞIŞ İHTİMALİ', `%${weather.today.rainProb}`, colors.accent, !isStory)
       ),
 
       // 4. GÜN İÇİ TAHMİN (Sabah / Öğle / Akşam)
@@ -421,18 +449,26 @@ function buildLayout(weather, type, assets) {
             width: '100%',
             backgroundColor: 'rgba(9, 23, 41, 0.72)',
             border: '1px solid rgba(255, 255, 255, 0.14)',
-            borderRadius: 28,
-            padding: isStory ? '30px 34px' : '22px 30px',
+            borderRadius: isStory ? 28 : 22,
+            padding: isStory ? '30px 34px' : '15px 24px',
           },
         },
         h(
           'div',
-          { style: { fontSize: 20, fontWeight: 700, color: colors.accent, letterSpacing: '2px', marginBottom: 18 } },
+          {
+            style: {
+              fontSize: isStory ? 20 : 16,
+              fontWeight: 700,
+              color: colors.accent,
+              letterSpacing: '2px',
+              marginBottom: isStory ? 18 : 10,
+            },
+          },
           'GÜN İÇİ SAATLİK TAHMİN'
         ),
         h(
           'div',
-          { style: { display: 'flex', flexDirection: 'row', justifyContent: 'space-between', gap: 18 } },
+          { style: { display: 'flex', flexDirection: 'row', justifyContent: 'space-between', gap: isStory ? 18 : 14 } },
           ...weather.slots.map((slot) =>
             h(
               'div',
@@ -444,18 +480,18 @@ function buildLayout(weather, type, assets) {
                   justifyContent: 'space-between',
                   flex: 1,
                   backgroundColor: 'rgba(255, 255, 255, 0.05)',
-                  borderRadius: 20,
-                  padding: isStory ? '22px 24px' : '16px 20px',
+                  borderRadius: isStory ? 20 : 16,
+                  padding: isStory ? '22px 24px' : '11px 16px',
                 },
               },
               h(
                 'div',
                 { style: { display: 'flex', flexDirection: 'column' } },
-                h('div', { style: { fontSize: 22, fontWeight: 700, color: '#ffffff' } }, slot.label),
-                h('div', { style: { fontSize: 18, fontWeight: 500, color: '#a8bed7', marginTop: 2 } }, slot.time),
-                h('div', { style: { fontSize: 36, fontWeight: 800, color: '#f7df9d', marginTop: 8 } }, `${slot.temp}°`)
+                h('div', { style: { fontSize: isStory ? 22 : 18, fontWeight: 700, color: '#ffffff' } }, slot.label),
+                h('div', { style: { fontSize: isStory ? 18 : 15, fontWeight: 500, color: '#a8bed7', marginTop: 1 } }, slot.time),
+                h('div', { style: { fontSize: isStory ? 36 : 28, fontWeight: 800, color: '#f7df9d', marginTop: isStory ? 8 : 4 } }, `${slot.temp}°`)
               ),
-              WeatherIcon(slot.icon, 64)
+              WeatherIcon(slot.icon, isStory ? 64 : 50)
             )
           )
         )
@@ -469,7 +505,7 @@ function buildLayout(weather, type, assets) {
             display: 'flex',
             flexDirection: 'row',
             width: '100%',
-            gap: 18,
+            gap: isStory ? 18 : 14,
           },
         },
         ...weather.nextDays.map((d) =>
@@ -484,22 +520,22 @@ function buildLayout(weather, type, assets) {
                 flex: 1,
                 backgroundColor: 'rgba(9, 23, 41, 0.72)',
                 border: '1px solid rgba(255, 255, 255, 0.13)',
-                borderRadius: 22,
-                padding: isStory ? '24px 24px' : '16px 22px',
+                borderRadius: isStory ? 22 : 18,
+                padding: isStory ? '24px 24px' : '11px 18px',
               },
             },
             h(
               'div',
               { style: { display: 'flex', flexDirection: 'column' } },
-              h('div', { style: { fontSize: 22, fontWeight: 700, color: '#ffffff' } }, d.dayName),
-              h('div', { style: { fontSize: 18, fontWeight: 500, color: '#a8bed7', marginTop: 2 } }, d.dateShort),
+              h('div', { style: { fontSize: isStory ? 22 : 18, fontWeight: 700, color: '#ffffff' } }, d.dayName),
+              h('div', { style: { fontSize: isStory ? 18 : 15, fontWeight: 500, color: '#a8bed7', marginTop: 1 } }, d.dateShort),
               h(
                 'div',
-                { style: { fontSize: 24, fontWeight: 800, color: '#f7df9d', marginTop: 6 } },
+                { style: { fontSize: isStory ? 24 : 20, fontWeight: 800, color: '#f7df9d', marginTop: isStory ? 6 : 3 } },
                 `${d.max}° / ${d.min}°`
               )
             ),
-            WeatherIcon(d.icon, 54)
+            WeatherIcon(d.icon, isStory ? 54 : 44)
           )
         )
       ),
@@ -512,7 +548,7 @@ function buildLayout(weather, type, assets) {
             display: 'flex',
             flexDirection: 'column',
             width: '100%',
-            gap: 18,
+            gap: isStory ? 18 : 10,
           },
         },
         h(
@@ -524,9 +560,9 @@ function buildLayout(weather, type, assets) {
               justifyContent: 'center',
               backgroundColor: 'rgba(245, 207, 118, 0.14)',
               border: '1px solid rgba(245, 207, 118, 0.42)',
-              borderRadius: 20,
-              padding: '18px 26px',
-              fontSize: 23,
+              borderRadius: isStory ? 20 : 16,
+              padding: isStory ? '18px 26px' : '11px 22px',
+              fontSize: isStory ? 23 : 19,
               fontWeight: 700,
               color: '#fdf2d0',
               textAlign: 'center',
@@ -542,13 +578,13 @@ function buildLayout(weather, type, assets) {
               flexDirection: 'column',
               alignItems: 'center',
               justifyContent: 'center',
-              gap: 6,
-              paddingTop: 6,
+              gap: isStory ? 6 : 4,
+              paddingTop: isStory ? 6 : 2,
             },
           },
           h(
             'div',
-            { style: { display: 'flex', fontSize: 21, fontWeight: 700, color: '#f5d787' } },
+            { style: { display: 'flex', fontSize: isStory ? 21 : 18, fontWeight: 700, color: '#f5d787' } },
             'Her gün güncel Uzunköprü paylaşımları için sayfamızı takip edin!'
           ),
           h(
@@ -559,7 +595,7 @@ function buildLayout(weather, type, assets) {
                 flexDirection: 'row',
                 alignItems: 'center',
                 gap: 10,
-                fontSize: 17,
+                fontSize: isStory ? 17 : 15,
                 fontWeight: 700,
                 letterSpacing: '1.2px',
                 color: '#d8e6f6',
@@ -572,12 +608,12 @@ function buildLayout(weather, type, assets) {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  width: 24,
-                  height: 24,
+                  width: isStory ? 24 : 22,
+                  height: isStory ? 24 : 22,
                   borderRadius: 12,
                   backgroundColor: '#1877f2',
                   color: '#ffffff',
-                  fontSize: 16,
+                  fontSize: isStory ? 16 : 14,
                   fontWeight: 800,
                 },
               },
@@ -598,7 +634,7 @@ export async function renderWeatherCardBuffer(weather, type = 'post') {
 
   const imageResponse = new ImageResponse(element, {
     width: 1080,
-    height: isStory ? 1920 : 1350,
+    height: isStory ? 1920 : 1080,
     fonts: assets.fonts,
   });
 

@@ -150,7 +150,7 @@
       justify-content: center;
       min-height: 240px;
     }
-    .preview-frame img { width: 100%; height: auto; display: block; }
+    .preview-frame img { width: 100%; max-height: 72vh; object-fit: contain; height: auto; display: block; }
     .story-wrap { max-width: 340px; margin: 0 auto; }
 
     .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
@@ -290,7 +290,7 @@
       <section class="panel">
         <div class="section-title">
           <span>📰 Özel Haber &amp; Duyuru Kartı Oluşturucu</span>
-          <span style="font-size:0.82rem;font-weight:500;color:var(--muted);">Başlık ve açıklamayı girip anında Gönderi (4:5) &amp; Hikaye (9:16) kartı indirin</span>
+          <span style="font-size:0.82rem;font-weight:500;color:var(--muted);">Başlık ve açıklamayı girip anında Gönderi (1:1) &amp; Hikaye (9:16) kartı indirin</span>
         </div>
 
         <div class="form-grid">
@@ -337,7 +337,7 @@ Operasyonu</textarea>
         <div class="publish-bar">
           <select id="newsPublishMode" aria-label="Paylaşım Türü">
             <option value="both" selected>Gönderi + Hikaye (Önerilen)</option>
-            <option value="post">Sadece Gönderi (4:5)</option>
+            <option value="post">Sadece Gönderi (1:1)</option>
             <option value="story">Sadece Hikaye (9:16)</option>
           </select>
           <button class="btn btn-fb" id="btnFbPublish" onclick="publishNewsManual()">🚀 Tek Tıkla Facebook'ta Paylaş</button>
@@ -391,7 +391,7 @@ Operasyonu</textarea>
 
       <div class="cards-grid">
         <section class="panel">
-          <div class="section-title"><span>Haber Gönderi Kartı (1080×1350 • 4:5)</span></div>
+          <div class="section-title"><span>Haber Gönderi Kartı (1080×1080 • 1:1)</span></div>
           <div class="preview-frame"><img id="nPostImg" alt="Haber Gönderi Kartı" /></div>
           <div class="btn-row">
             <a class="btn btn-gold" id="nPostDl" href="#">Gönderi Kartını İndir (PNG)</a>
@@ -424,7 +424,7 @@ Operasyonu</textarea>
       <div class="cards-grid">
         <section class="panel">
           <div class="section-title">
-            <span>Hava Durumu Gönderi Kartı (4:5)</span>
+            <span>Hava Durumu Gönderi Kartı (1:1)</span>
             <button class="btn btn-ghost" onclick="reloadWeather()">Yenile</button>
           </div>
           <div class="preview-frame"><img id="wPostImg" src="/api/card?type=post" alt="Hava Durumu Gönderi" /></div>
@@ -467,7 +467,7 @@ Operasyonu</textarea>
       <div class="cards-grid">
         <section class="panel">
           <div class="section-title">
-            <span>Nöbetçi Eczane Gönderi Kartı (4:5)</span>
+            <span>Nöbetçi Eczane Gönderi Kartı (1:1)</span>
             <button class="btn btn-ghost" onclick="loadPharmacy(true)">Yenile</button>
           </div>
           <div class="preview-frame"><img id="pPostImg" alt="Nöbetçi Eczane Gönderi" /></div>
@@ -509,7 +509,7 @@ Operasyonu</textarea>
 
       <div class="cards-grid">
         <section class="panel">
-          <div class="section-title"><span>Sıradaki Maç Gönderi Kartı (4:5)</span></div>
+          <div class="section-title"><span>Sıradaki Maç Gönderi Kartı (1:1)</span></div>
           <div class="preview-frame"><img id="uPostImg" alt="Sıradaki Maç Gönderi" /></div>
           <div class="btn-row">
             <a class="btn btn-gold" href="/api/sport-card?kind=upcoming&type=post&download=1">Gönderi İndir (PNG)</a>
@@ -550,7 +550,7 @@ Operasyonu</textarea>
       <div class="cards-grid">
         <section class="panel">
           <div class="section-title">
-            <span>Maç Sonucu Gönderi Kartı (4:5)</span>
+            <span>Maç Sonucu Gönderi Kartı (1:1)</span>
             <select id="matchSelect" onchange="onMatchChange()"></select>
           </div>
           <div class="preview-frame"><img id="mPostImg" alt="Maç Sonucu Gönderi" /></div>
@@ -592,7 +592,7 @@ Operasyonu</textarea>
 
       <div class="cards-grid">
         <section class="panel">
-          <div class="section-title"><span>Puan Durumu Gönderi Kartı (4:5)</span></div>
+          <div class="section-title"><span>Puan Durumu Gönderi Kartı (1:1)</span></div>
           <div class="preview-frame"><img id="sPostImg" alt="Puan Durumu Gönderi" /></div>
           <div class="btn-row">
             <a class="btn btn-gold" href="/api/sport-card?kind=standings&type=post&download=1">Gönderi İndir (PNG)</a>
