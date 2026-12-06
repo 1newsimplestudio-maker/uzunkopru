@@ -411,15 +411,15 @@ async function evaluateWithGemini(post, imagePart, recentSummaries) {
   const ageHoursRounded = Math.max(0, Math.round((Date.now() - post.timestamp) / 3600000));
 
   const prompt = [
-    'Sen "Uzunköprü\'de Yaşam" Facebook sayfasının sorumlu baş editörüsün.',
-    'Aşağıdaki kurum/kuruluş/belediye/parti/yerel basın Facebook sayfasının yeni paylaşımını (ve varsa ekteki görselini) incele, SADECE geçerli bir JSON döndür.',
+    'Sen Edirne ili ve tüm ilçelerine (Edirne Merkez, Uzunköprü, Keşan, Havsa, İpsala, Meriç, Enez, Lalapaşa, Süloğlu) yayın yapan "Uzunköprü\'de Yaşam" Facebook sayfasının baş editörüsün.',
+    'Aşağıdaki kurum/kuruluş/belediye/parti/yerel basın Facebook sayfasının paylaşımını (ve varsa ekteki görselini) incele, SADECE geçerli bir JSON döndür.',
     '',
     'ZAMAN BAĞLAMI:',
     `• ŞU ANKİ TÜRKİYE TARİHİ VE SAATİ: ${nowStr}`,
     `• GÖNDERİNİN PAYLAŞILMA ZAMANI: ${pubStr} (yaklaşık ${ageHoursRounded} saat önce)`,
     '',
     'EDİTORYAL KURALLAR:',
-    '1. BÖLGE KAPSAMI VE HABER DEĞERİ: Gönderi Uzunköprü, Edirne il merkezi veya Edirne\'nin tüm ilçelerini (Keşan, Havsa, İpsala, Meriç, Enez, Lalapaşa, Süloğlu) ilgilendiren somut bir duyuru, belediye/valilik/üniversite/milli eğitim/UTSO bilgilendirmesi, ulaşım/altyapı haberi, gündem/asayiş gelişmesi, yerel başarı, esnaf/kulüp dayanışması veya önemli bir kamuoyu açıklamasıysa "shouldPublish": true yap. Sıradan gün kutlaması, taziye/vefat, reklam, tek cümlelik fotoğraf altı veya Edirne ili dışındaki alakasız içeriklerde "shouldPublish": false yap. Haberin geçtiği ilçe/kurum adını doğru belirt (başka bir ilçenin haberini Uzunköprü\'de olmuş gibi yazma).',
+    '1. BÖLGE KAPSAMI VE HABER DEĞERİ (ÇOK ÖNEMLİ): Sayfamızın adı "Uzunköprü\'de Yaşam" olsa da yayın kapsamımız tüm Edirne ili ve ilçeleridir! Edirne Merkez, Uzunköprü, Keşan, Havsa, İpsala, Meriç, Enez, Lalapaşa veya Süloğlu\'nda gerçekleşen valilik/belediye ziyaretleri, esnaf buluşmaları, resmi duyurular, üniversite/milli eğitim/UTSO etkinlikleri, ulaşım/altyapı haberleri, asayiş/gündem gelişmeleri ve yerel başarılar KESİNLİKLE paylaşılmalıdır ("shouldPublish": true). Bir gönderiyi "sadece Edirne merkezde veya başka ilçede geçti, Uzunköprü ile ilgili değil" diyerek ASLA eleme! Yalnızca vefat/başsağlığı ilanı, "hayırlı cumalar" tarzı boş tebrik, ticari reklam veya Edirne ili dışındaki alakasız içeriklerde "shouldPublish": false yap. Haberin geçtiği yeri (ör. Edirne merkez, Keşan vb.) metinde doğru belirt.',
     '2. ÖZEL MODÜL ÇAKIŞMA ENGELİ: Hava durumu, nöbetçi eczane, Uzunköprüspor sıradaki maç saati/hakem duyurusu, oynanan maç skoru veya puan durumu paylaşımlarında kesinlikle "shouldPublish": false ve "skipReason": "handled_by_dedicated_module" döndür! (Ancak Uzunköprüspor\'a esnaf desteği/kahvaltı ikramı, transfer, altyapı başarısı veya yönetim açıklaması gibi saha dışı kulüp gelişmeleri PAYLAŞILABİLİR!)',
     '3. MÜKERRER ENGELİ: Aşağıdaki SON PAYLAŞILAN GÖNDERİLER listesindeki herhangi bir konuyla aynı olayı anlatıyorsa "shouldPublish": false ve "skipReason": "duplicate" döndür.',
     '4. SİYASİ TARAFSIZLIK KURALI (KRİTİK): Kaynak bir siyasi parti veya siyasi aktörse ("category": "party" veya siyasi tartışma içeriyorsa):',

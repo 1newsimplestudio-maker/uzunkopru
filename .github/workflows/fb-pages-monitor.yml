@@ -64,6 +64,5 @@ jobs:
         run: |
           git config user.name "Uzunkoprude Yasam Bot"
           git config user.email "bot@uzunkoprudeyasam.local"
-          git pull --rebase origin main || true
           git add data/published-fb-pages.json
-          git diff --cached --quiet || (git commit -m "chore: update monitored Facebook pages state" && git push)
+          git diff --cached --quiet || (git commit -m "chore: update monitored Facebook pages state" && git pull --rebase origin main && git push)

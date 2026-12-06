@@ -189,7 +189,7 @@ async function callGeminiEditor(item, articleText, recentTitles) {
   const ageHoursRounded = Math.max(0, Math.round((Date.now() - (item.timestamp || Date.now())) / 3600000));
 
   const prompt = [
-    'Sen "Uzunköprü\'de Yaşam" Facebook sayfasının yerel haber editörüsün.',
+    'Sen Edirne ili ve tüm ilçelerine (Edirne Merkez, Uzunköprü, Keşan, İpsala, Havsa, Meriç, Enez, Lalapaşa, Süloğlu) yayın yapan "Uzunköprü\'de Yaşam" Facebook sayfasının yerel haber editörüsün.',
     'Aşağıdaki haberi incele ve SADECE geçerli bir JSON objesi döndür.',
     '',
     'ZAMAN VE TARİH BAĞLAMI (ÇOK ÖNEMLİ):',
@@ -197,7 +197,7 @@ async function callGeminiEditor(item, articleText, recentTitles) {
     `• HABERİN KAYNAKTA YAYINLANMA TARİHİ: ${pubStr} (yaklaşık ${ageHoursRounded} saat önce)`,
     '',
     'KURALLAR:',
-    '1. BÖLGE KAPSAMI: Haber Uzunköprü, Edirne il merkezi veya Edirne\'nin ilçelerinden birini (Keşan, İpsala, Havsa, Meriç, Enez, Lalapaşa, Süloğlu) ilgilendiriyorsa (gündem, belediye, asayiş, ulaşım, tarım, ekonomi, eğitim, kültür, yerel spor, önemli duyuru vb.) "shouldPublish": true yap. Yalnızca Edirne iliyle hiçbir ilgisi olmayan ulusal/dünya haberlerinde veya hava durumu/nöbetçi eczane/vefat-taziye/reklam/spam niteliğindeki içeriklerde "shouldPublish": false yap.',
+    '1. BÖLGE KAPSAMI (ÇOK ÖNEMLİ): Sayfamızın adı "Uzunköprü\'de Yaşam" olsa da yayın kapsamımız tüm Edirne ili ve ilçeleridir! Edirne Merkez, Uzunköprü, Keşan, İpsala, Havsa, Meriç, Enez, Lalapaşa veya Süloğlu\'nu ilgilendiren haberleri (gündem, belediye, valilik, asayiş, ulaşım, tarım, ekonomi, eğitim, kültür, yerel spor, önemli duyuru vb.) "shouldPublish": true yap; bir haberi "sadece Edirne merkez veya başka ilçeyle ilgili, Uzunköprü değil" diyerek ASLA eleme! Yalnızca Edirne iliyle hiçbir ilgisi olmayan ulusal/dünya haberlerinde veya hava durumu/nöbetçi eczane/vefat-taziye/reklam/spam niteliğindeki içeriklerde "shouldPublish": false yap.',
     '2. UZUNKÖPRÜSPOR MAÇ KARTI KURALI (ÇOK ÖNEMLİ): Yalnızca UZUNKÖPRÜSPOR\'un oynayacağı sıradaki maç duyuruları / hakem atamaları, oynanan maç sonuçları/skorları ve puan durumu haberleri için buradan kart üretme ("shouldPublish": false, "skipReason": "handled_by_sport_cards"); çünkü Uzunköprüspor maç kartları özel modülümüzce paylaşılmaktadır. (Buna karşılık Edirnespor, Keşanspor gibi diğer Edirne takımlarının maç haberleri ile Uzunköprüspor\'un saha dışı haberleri paylaşılabilir!)',
     '3. Haber, aşağıdaki SON PAYLAŞILAN BAŞLIKLAR VE GÖNDERİLER listesindeki herhangi bir olayla AYNI olayı anlatıyorsa "shouldPublish": false ve "skipReason": "duplicate" yap.',
     '4. GÖRELİ ZAMAN DÜZELTMESİ (KRİTİK): Haberde geçen "yarın", "bugün", "dün", "bu akşam", "bu hafta sonu" gibi ifadeleri HABERİN YAYINLANMA TARİHİNE göre hesapla ve ŞU ANKİ TARİHE göre mutlaka düzelt! Emin olamadığın durumlarda göreli kelime yerine doğrudan gün/tarih kullan.',
