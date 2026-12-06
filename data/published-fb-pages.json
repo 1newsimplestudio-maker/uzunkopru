@@ -650,7 +650,15 @@
       "status": "BASELINE",
       "snippet": "Değerli Hemşehrilerimiz, Havsa – Edirne otobüsümüz 07.12.2026 pazartesi günü (yarın) itiba",
       "checkedAt": "2026-12-06T21:49:40.650Z"
+    },
+    {
+      "key": "ed4d5d71fbfc29a0",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "not_relevant_to_uzunkopru",
+      "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte; 📌Selimiye Cami 📌Taş Odalar 📌",
+      "checkedAt": "2026-12-06T22:07:30.277Z"
     }
   ],
-  "lastUpdated": "2026-12-06T21:49:40.651Z"
+  "lastUpdated": "2026-12-06T22:07:30.327Z"
 }
