@@ -1,0 +1,720 @@
+// 2 Saatte Bir Çalışan Kurum, Belediye, Oda, Kulüp, Parti ve Yerel Basın Facebook Sayfa Takipçisi
+// Hibrit Mimari: Hızlı Facebook Page Plugin JSON (21 sayfa) + Headless Chrome Comet Relay JSON (4 resmi sayfa)
+// Görsel Seçici Multimodal Gemini AI Editör (Orijinal kaliteli fotoğraf veya 1080x1080 kurumsal kart)
+
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import { isSameNewsEvent } from '../api/_lib/newsDedupe.js';
+import { fetchRecentPagePosts } from './daily-tasks.mjs';
+
+const execFileAsync = promisify(execFile);
+
+const GRAPH_VERSION = 'v22.0';
+const STATE_FILE = 'data/published-fb-pages.json';
+const RSS_STATE_FILE = 'data/published-news.json';
+const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash-lite'];
+
+const TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+const TR_DAYS = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+
+const appUrl = (process.env.APP_URL || 'https://uzunkoprudeyasam.vercel.app').replace(/\/$/, '');
+const pageId = process.env.FB_PAGE_ID;
+const fbToken = process.env.FB_PAGE_ACCESS_TOKEN;
+const mode = process.env.MODE || 'both';
+const dryRun = process.env.DRY_RUN === 'true';
+const maxAgeHours = Number(process.env.MAX_AGE_HOURS || 12);
+
+// Önce özel GEMINI_FB_API_KEY anahtarını kullan, gerekirse genel GEMINI_API_KEY yedek olsun
+const geminiKeys = [
+  ...(process.env.GEMINI_FB_API_KEY || '').split(','),
+  ...(process.env.GEMINI_API_KEY || '').split(','),
+]
+  .map((k) => k.trim())
+  .filter((k, idx, arr) => Boolean(k) && arr.indexOf(k) === idx);
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Kitap1.xlsx listesi (Sonhaber ve Kent Konseyi çıkarıldı, UBYO/Trakya Üni. çapraz linkleri düzeltildi)
+const MONITORED_PAGES = [
+  // --- Doğrudan Uzunköprü Kurum, Belediye, Oda, Eğitim ve Kulüpleri (1. Öncelik) ---
+  { name: 'Uzunköprü Belediyesi', url: 'https://www.facebook.com/uzunkoprubel', category: 'municipality', scope: 'uzunkopru', method: 'chrome' },
+  { name: 'Ediz Martin (Uzunköprü Belediye Başkanı)', url: 'https://www.facebook.com/ediz.martin.9', category: 'mayor', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Uzunköprü İlçe Milli Eğitim Müdürlüğü', url: 'https://www.facebook.com/profile.php?id=100093362911248', category: 'education', scope: 'uzunkopru', method: 'chrome' },
+  { name: 'Uzunköprü Uygulamalı Bilimler Yüksekokulu', url: 'https://www.facebook.com/uubyobvs', category: 'education', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Uzunköprü Ticaret ve Sanayi Odası (UTSO)', url: 'https://www.facebook.com/UTSO22', category: 'chamber', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Uzunköprüspor Kulübü 1970', url: 'https://www.facebook.com/profile.php?id=61550648086680', category: 'sport', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Uzunköprüspor Futbol Akademisi 1970', url: 'https://www.facebook.com/22UZKOP22', category: 'sport', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Hür Gazete', url: 'https://www.facebook.com/UzunkopruHurGazete', category: 'media', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Uzunköprü Gazetesi', url: 'https://www.facebook.com/profile.php?id=61581123808995', category: 'media', scope: 'uzunkopru', method: 'plugin' },
+
+  // --- Uzunköprü ve Edirne Siyasi Parti / Teşkilat Sayfaları (Kesin Tarafsızlık Kuralına Tabi) ---
+  { name: 'CHP Uzunköprü İlçe Başkanlığı', url: 'https://www.facebook.com/ChpUzunkopru', category: 'party', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'İYİ Parti Uzunköprü İlçe Başkanlığı', url: 'https://www.facebook.com/iyipartiuzunkopru22', category: 'party', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Uzunköprü Ülkü Ocağı', url: 'https://www.facebook.com/UzunkopruUlkuOcagi', category: 'party', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Anahtar Parti Edirne İl Başkanlığı', url: 'https://www.facebook.com/profile.php?id=61574275223635', category: 'party', scope: 'regional', method: 'plugin' },
+
+  // --- Edirne İl Geneli Resmi Kurumlar ve Üniversite (Uzunköprü'yü de kapsayan duyurular) ---
+  { name: 'Edirne Valiliği', url: 'https://www.facebook.com/evalilik22', category: 'institution', scope: 'province', method: 'plugin' },
+  { name: 'Trakya Üniversitesi', url: 'https://www.facebook.com/trakyauniversitesirektorlugu', category: 'education', scope: 'province', method: 'plugin' },
+  { name: 'T.C. Edirne Belediye Başkanlığı', url: 'https://www.facebook.com/edirnebelediyebaskanligi', category: 'municipality', scope: 'regional', method: 'plugin' },
+  { name: 'Edirne SYDV', url: 'https://www.facebook.com/edirne.sydv', category: 'institution', scope: 'province', method: 'plugin' },
+  { name: 'Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü', url: 'https://www.facebook.com/EdirneAileveSosyalHizmetler', category: 'institution', scope: 'province', method: 'plugin' },
+
+  // --- Komşu İlçe Belediyeleri ve Edirne Yerel Basını (Uzunköprü/Bölge bağlantılı konular) ---
+  { name: 'Keşan Belediyesi', url: 'https://www.facebook.com/kesanbeltr', category: 'municipality', scope: 'regional', method: 'chrome' },
+  { name: 'Havsa Belediyesi', url: 'https://www.facebook.com/havsabelediyesi22', category: 'municipality', scope: 'regional', method: 'chrome' },
+  { name: 'Edirne Gazetesi', url: 'https://www.facebook.com/edirnegazetem', category: 'media', scope: 'regional', method: 'plugin' },
+  { name: 'İlkhaber Gazetesi', url: 'https://www.facebook.com/ilkhabergazetesi.com.tr', category: 'media', scope: 'regional', method: 'plugin' },
+  { name: "Edirne'nin Sesi", url: 'https://www.facebook.com/edirneninsesi22', category: 'media', scope: 'regional', method: 'plugin' },
+  { name: 'Edirne Medya', url: 'https://www.facebook.com/edirnemedyatv', category: 'media', scope: 'regional', method: 'plugin' },
+  { name: 'Edirne Postası', url: 'https://www.facebook.com/edirnepostasi.net', category: 'media', scope: 'regional', method: 'plugin' },
+];
+
+const ROUTINE_NOISE_RE =
+  /vefat\s+ve\s+başsağlığı|vefat\s+ilanı|vefat\s+etti|cenazesi\s+.*toprağa\s+veril|hayırlı\s+cumalar|cumamız\s+mübarek|nöbetçi\s+eczaneler?\b|günlük\s+burç/i;
+
+function formatIstanbulDateTime(ms = Date.now()) {
+  const tr = new Date(ms + 3 * 3600 * 1000);
+  const d = tr.getUTCDate();
+  const m = TR_MONTHS[tr.getUTCMonth()];
+  const y = tr.getUTCFullYear();
+  const dayName = TR_DAYS[tr.getUTCDay()];
+  const hh = String(tr.getUTCHours()).padStart(2, '0');
+  const mm = String(tr.getUTCMinutes()).padStart(2, '0');
+  return `${d} ${m} ${y} ${dayName}, Saat ${hh}:${mm}`;
+}
+
+function findChromeBinary() {
+  const candidates = [
+    process.env.CHROME_PATH,
+    '/usr/bin/google-chrome',
+    '/usr/bin/google-chrome-stable',
+    '/usr/bin/chromium-browser',
+    '/usr/bin/chromium',
+    'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+    'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
+    'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
+  ].filter(Boolean);
+  return candidates.find((p) => fs.existsSync(p)) || null;
+}
+
+function makePostKey(pageUrl, message, createdTimeSec) {
+  const normMsg = String(message || '')
+    .toLocaleLowerCase('tr-TR')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, 140);
+  return crypto
+    .createHash('sha1')
+    .update(`${pageUrl}|${normMsg}`)
+    .digest('hex')
+    .slice(0, 16);
+}
+
+function extractJsonArrayAfterMarker(str, marker) {
+  const idx = str.indexOf(marker);
+  if (idx === -1) return null;
+  const start = str.indexOf('[', idx + marker.length - 1);
+  if (start === -1) return null;
+
+  let depth = 0;
+  let inStr = false;
+  let escaped = false;
+  for (let i = start; i < str.length; i++) {
+    const ch = str[i];
+    if (inStr) {
+      if (escaped) escaped = false;
+      else if (ch === '\\') escaped = true;
+      else if (ch === '"') inStr = false;
+    } else {
+      if (ch === '"') inStr = true;
+      else if (ch === '[') depth++;
+      else if (ch === ']') {
+        depth--;
+        if (depth === 0) {
+          try {
+            return JSON.parse(str.slice(start, i + 1));
+          } catch {
+            return null;
+          }
+        }
+      }
+    }
+  }
+  return null;
+}
+
+async function fetchViaPagePlugin(page) {
+  const pluginUrl =
+    `https://www.facebook.com/plugins/page.php?href=${encodeURIComponent(page.url)}` +
+    `&tabs=timeline&width=500&height=800&small_header=true`;
+  const res = await fetch(pluginUrl, {
+    headers: {
+      'User-Agent':
+        'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
+      Accept: 'text/html,application/xhtml+xml',
+      'Accept-Language': 'tr-TR,tr;q=0.9',
+    },
+    signal: AbortSignal.timeout(9000),
+  });
+  if (!res.ok) return [];
+  const html = await res.text();
+  const arr = extractJsonArrayAfterMarker(html, '"timelinePosts":');
+  if (!Array.isArray(arr)) return [];
+
+  const posts = [];
+  for (const raw of arr) {
+    const message = String(raw?.message || '').trim();
+    if (!message) continue;
+    const createdSec = Number(raw?.createdTime) || Math.floor(Date.now() / 1000);
+    const photoUrl =
+      (Array.isArray(raw?.albumPhotoURLs) && raw.albumPhotoURLs[0]) ||
+      raw?.photoURL ||
+      null;
+    posts.push({
+      key: makePostKey(page.url, message, createdSec),
+      pageName: page.name,
+      pageUrl: page.url,
+      category: page.category,
+      scope: page.scope,
+      message,
+      timestamp: createdSec * 1000,
+      createdSec,
+      photoUrl,
+      photoWidth: Number(raw?.photoWidth) || 0,
+      photoHeight: Number(raw?.photoHeight) || 0,
+      attachmentType: raw?.attachmentType || null,
+    });
+  }
+  return posts;
+}
+
+async function fetchViaHeadlessChrome(page, chromeBin) {
+  if (!chromeBin) return [];
+  try {
+    const { stdout: dom } = await execFileAsync(
+      chromeBin,
+      [
+        '--headless=new',
+        '--disable-gpu',
+        '--no-sandbox',
+        '--disable-dev-shm-usage',
+        '--blink-settings=imagesEnabled=false',
+        '--virtual-time-budget=3800',
+        '--dump-dom',
+        page.url,
+      ],
+      { encoding: 'utf8', maxBuffer: 25 * 1024 * 1024, timeout: 16000 }
+    );
+
+    const posts = [];
+    const seenMsgs = new Set();
+    const scripts = [...dom.matchAll(/<script type="application\/json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+
+    for (const sc of scripts) {
+      if (!sc.includes('"message":{"text":')) continue;
+      const msgMatches = [...sc.matchAll(/"message"\s*:\s*\{\s*"text"\s*:\s*"((?:\\.|[^"\\]){20,})"/g)];
+      if (msgMatches.length === 0) continue;
+
+      const times = [...sc.matchAll(/"creation_time"\s*:\s*(\d{10})/g)].map((m) => Number(m[1]));
+      const postPhotos = [...sc.matchAll(/"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/g)]
+        .map((m) => {
+          try {
+            return JSON.parse(`"${m[1]}"`);
+          } catch {
+            return null;
+          }
+        })
+        .filter(
+          (u) =>
+            u &&
+            !u.includes('t39.30808-1') &&
+            !u.includes('s40x40') &&
+            !u.includes('p50x50') &&
+            !u.includes('s100x100')
+        );
+
+      msgMatches.forEach((mm, idx) => {
+        let message = '';
+        try {
+          message = JSON.parse(`"${mm[1]}"`).trim();
+        } catch {
+          return;
+        }
+        if (!message || seenMsgs.has(message)) return;
+        seenMsgs.add(message);
+
+        const createdSec = times[idx] || times[0] || Math.floor(Date.now() / 1000);
+        posts.push({
+          key: makePostKey(page.url, message, createdSec),
+          pageName: page.name,
+          pageUrl: page.url,
+          category: page.category,
+          scope: page.scope,
+          message,
+          timestamp: createdSec * 1000,
+          createdSec,
+          photoUrl: postPhotos[idx] || postPhotos[0] || null,
+          photoWidth: postPhotos[0] ? 1080 : 0,
+          photoHeight: postPhotos[0] ? 1080 : 0,
+          attachmentType: postPhotos[0] ? 'photo' : null,
+        });
+      });
+    }
+    return posts;
+  } catch (err) {
+    console.warn(`[Chrome] ${page.name} okunamadı: ${err.message.slice(0, 100)}`);
+    return [];
+  }
+}
+
+// Eğer gönderi plugin üzerinden seçildiyse ve orijinal fotoğraf kullanılacaksa, tam çözünürlüklü görseli Chrome ile yükseltmeyi dene
+async function tryUpgradePhotoResolution(post, chromeBin) {
+  if (!post.photoUrl || !chromeBin) return post.photoUrl;
+  const assetMatch = post.photoUrl.match(/\/(\d+_\d+_\d+_n)\./);
+  if (!assetMatch) return post.photoUrl;
+  const assetBase = assetMatch[1].split('_').slice(0, 2).join('_');
+
+  try {
+    const { stdout: dom } = await execFileAsync(
+      chromeBin,
+      [
+        '--headless=new',
+        '--disable-gpu',
+        '--no-sandbox',
+        '--disable-dev-shm-usage',
+        '--blink-settings=imagesEnabled=false',
+        '--virtual-time-budget=3200',
+        '--dump-dom',
+        post.pageUrl,
+      ],
+      { encoding: 'utf8', maxBuffer: 25 * 1024 * 1024, timeout: 14000 }
+    );
+    const uris = [...dom.matchAll(/"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/g)]
+      .map((m) => {
+        try {
+          return JSON.parse(`"${m[1]}"`);
+        } catch {
+          return null;
+        }
+      })
+      .filter((u) => u && u.includes(assetBase) && !u.includes('s526x395') && !u.includes('p526x296'));
+    if (uris[0]) return uris[0];
+  } catch {
+    // Mevcut URL ile devam et
+  }
+  return post.photoUrl;
+}
+
+function readJsonState(filePath, keyName) {
+  try {
+    const raw = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+    return Array.isArray(raw[keyName]) ? raw[keyName] : [];
+  } catch {
+    return [];
+  }
+}
+
+function preFilterPost(post, nowMs) {
+  const text = post.message.trim();
+  if (text.length < 30) return { ok: false, reason: 'too_short' };
+  if (ROUTINE_NOISE_RE.test(text)) return { ok: false, reason: 'routine_obituary_or_greeting' };
+
+  const ageHours = (nowMs - post.timestamp) / 3600000;
+  if (ageHours > maxAgeHours) return { ok: false, reason: 'older_than_window' };
+
+  const low = text.toLocaleLowerCase('tr-TR');
+  // Komşu ilçe belediyeleri ve genel Edirne gazetelerinde Uzunköprü veya bölge geneli bağlantısı ara
+  if (post.scope === 'regional') {
+    const hasLinkToUzunkopruOrRegion =
+      low.includes('uzunköprü') ||
+      low.includes('ergene') ||
+      low.includes('kırcasalih') ||
+      low.includes('meriç') ||
+      low.includes('trakya') ||
+      low.includes('edirne genel');
+    if (!hasLinkToUzunkopruOrRegion) {
+      return { ok: false, reason: 'other_district_local_only' };
+    }
+  }
+  return { ok: true };
+}
+
+async function fetchImageInlinePart(photoUrl) {
+  if (!photoUrl) return null;
+  try {
+    const res = await fetch(photoUrl, {
+      headers: { 'User-Agent': 'Mozilla/5.0 Chrome/126.0.0.0' },
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!res.ok) return null;
+    const ct = (res.headers.get('content-type') || 'image/jpeg').split(';')[0].trim();
+    if (!ct.startsWith('image/')) return null;
+    const buf = Buffer.from(await res.arrayBuffer());
+    if (buf.length < 12000 || buf.length > 8 * 1024 * 1024) return null;
+    return { mimeType: ct, buffer: buf, base64: buf.toString('base64') };
+  } catch {
+    return null;
+  }
+}
+
+async function evaluateWithGemini(post, imagePart, recentSummaries) {
+  if (geminiKeys.length === 0) {
+    throw new Error('GEMINI_FB_API_KEY veya GEMINI_API_KEY tanımlı değil!');
+  }
+
+  const nowStr = formatIstanbulDateTime(Date.now());
+  const pubStr = formatIstanbulDateTime(post.timestamp);
+  const ageHoursRounded = Math.max(0, Math.round((Date.now() - post.timestamp) / 3600000));
+
+  const prompt = [
+    'Sen "Uzunköprü\'de Yaşam" Facebook sayfasının sorumlu baş editörüsün.',
+    'Aşağıdaki kurum/kuruluş/belediye/parti/yerel basın Facebook sayfasının yeni paylaşımını (ve varsa ekteki görselini) incele, SADECE geçerli bir JSON döndür.',
+    '',
+    'ZAMAN BAĞLAMI:',
+    `• ŞU ANKİ TÜRKİYE TARİHİ VE SAATİ: ${nowStr}`,
+    `• GÖNDERİNİN PAYLAŞILMA ZAMANI: ${pubStr} (yaklaşık ${ageHoursRounded} saat önce)`,
+    '',
+    'EDİTORYAL KURALLAR:',
+    '1. UYGUNLUK VE HABER DEĞERİ: Gönderi Uzunköprü halkını ilgilendiren somut bir duyuru, belediye/valilik/üniversite/milli eğitim/UTSO bilgilendirmesi, ulaşım/altyapı haberi, yerel başarı, esnaf/kulüp dayanışması veya önemli bir kamuoyu açıklamasıysa "shouldPublish": true yap. Sıradan kutlama, taziye/vefat, reklam, tek cümlelik fotoğraf altı veya Uzunköprü ile ilgisiz başka ilçe içi sokak duyurularında "shouldPublish": false yap.',
+    '2. ÖZEL MODÜL ÇAKIŞMA ENGELİ: Hava durumu, nöbetçi eczane, Uzunköprüspor sıradaki maç saati/hakem duyurusu, oynanan maç skoru veya puan durumu paylaşımlarında kesinlikle "shouldPublish": false ve "skipReason": "handled_by_dedicated_module" döndür! (Ancak Uzunköprüspor\'a esnaf desteği/kahvaltı ikramı, transfer, altyapı başarısı veya yönetim açıklaması gibi saha dışı kulüp gelişmeleri PAYLAŞILABİLİR!)',
+    '3. MÜKERRER ENGELİ: Aşağıdaki SON PAYLAŞILAN GÖNDERİLER listesindeki herhangi bir konuyla aynı olayı anlatıyorsa "shouldPublish": false ve "skipReason": "duplicate" döndür.',
+    '4. SİYASİ TARAFSIZLIK KURALI (KRİTİK): Kaynak bir siyasi parti veya siyasi aktörse ("category": "party" veya siyasi tartışma içeriyorsa):',
+    '   - Kişisel hakaret, kanıtsız itham veya salt parti propagandası içeren paylaşımları "shouldPublish": false ile ele.',
+    '   - Kamuoyunu ilgilendiren somut açıklamalarda KESİNLİKLE TARAF TUTMA, kendi yorumunu katma; "... İlçe Başkanlığı tarafından yapılan açıklamada ... ifadelerine yer verildi" şeklinde tamamen dengeli, tarafsız haber diliyle ve kaynağına açıkça atfederek aktar ("accent": "navy").',
+    '5. ŞEHRİN VEFASI VE POZİTİF DİL: Siyasi olmayan yerel başarılar, öğrenci/sporcu ödülleri, Uzunköprüspor\'a veya ilçeye destek olan esnaf/kurum paylaşımlarında birleştirici, takdir edici, samimi bir şehir dili kullan ("accent": "green" veya "gold").',
+    '6. GÖRELİ ZAMAN KONTROLÜ: Metindeki "yarın", "bugün", "bu akşam" gibi ifadeleri gönderinin atıldığı tarihe göre hesapla ve ŞU ANKİ TARİHE göre düzelt. Başlangıç saati geçmiş etkinlik duyurularını "shouldPublish": false ("stale_event") ile ele. "Uzunköprü" özel adını her zaman birleşik yaz.',
+    '7. GÖRSEL SEÇİMİ ("visualMode"): ',
+    imagePart
+      ? '   - Ekte gönderinin orijinal görseli yer alıyor. Görseli dikkatle incele:\n   - EĞER görsel net, yüksek kaliteli gerçek bir fotoğraf ise (etkinlik, çalışma sahası, tören, ziyaret, proje, takım/öğrenci fotoğrafı vb.), üzerinde başka bir haber sitesinin kaba logosu/reklam bandı veya karmaşık afiş tasarımı YOKSA ve konuyu doğrudan yansıtıyorsa "visualMode": "original_photo" seç.\n   - EĞER görsel düşük kaliteli/bulanıksa, sadece metin/afiş tasarımından ibaretse, üzerinde başka sayfanın büyük logosu/çerçevesi varsa veya sayfa kalitemize uymuyorsa "visualMode": "custom_card" seç.'
+      : '   - Bu gönderide kullanılabilir fotoğraf bulunmadığı için kesinlikle "visualMode": "custom_card" seç.',
+    '8. KART METİNLERİ (Hem kart hem hikaye için her zaman doldur):',
+    '   - "cardTag": Kısa üst etiket ("DUYURU", "EĞİTİM", "BELEDİYE", "GÜNDEM", "SPOR", "ŞEHRİN VEFASI" vb., en fazla 2 kelime).',
+    '   - "cardTitle": 3-8 kelimelik sade, vurucu başlık (satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA).',
+    '   - "cardSubtitle": Eksiksiz, yüklemi tam tek bir Türkçe cümle (5-12 kelime).',
+    '   - "accent": "navy" | "red" | "green" | "gold".',
+    '   - "facebookPost": 2 kısa paragraflık %100 özgün, akıcı Türkçe paylaşım metni + en altta 4-5 yerel etiket (#Uzunköprü #UzunköprüdeYaşam #Edirne vb.).',
+    '',
+    'SON PAYLAŞILAN GÖNDERİLER:',
+    recentSummaries.length > 0 ? recentSummaries.map((s, i) => `${i + 1}. ${s}`).join('\n') : '(Yok)',
+    '',
+    'ADAY FACEBOOK GÖNDERİSİ:',
+    `Kaynak Sayfa: ${post.pageName} (Kategori: ${post.category})`,
+    `Paylaşım Zamanı: ${pubStr}`,
+    `Gönderi Metni:\n${post.message.slice(0, 2500)}`,
+    '',
+    'İSTENEN JSON FORMATI:',
+    '{"shouldPublish":true,"skipReason":"","visualMode":"custom_card","visualReason":"","cardTag":"DUYURU","cardTitle":"Satır 1\\nSatır 2","cardSubtitle":"Tam cümle alt başlık.","accent":"navy","facebookPost":"Paylaşım metni..."}',
+  ].join('\n');
+
+  const parts = [{ text: prompt }];
+  if (imagePart) {
+    parts.push({
+      inlineData: {
+        mimeType: imagePart.mimeType,
+        data: imagePart.base64,
+      },
+    });
+  }
+
+  let lastErr = null;
+  for (const key of geminiKeys) {
+    for (const modelName of GEMINI_MODELS) {
+      for (let attempt = 0; attempt < 2; attempt++) {
+        try {
+          const res = await fetch(
+            `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${encodeURIComponent(key)}`,
+            {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                contents: [{ role: 'user', parts }],
+                generationConfig: {
+                  temperature: 0.25,
+                  responseMimeType: 'application/json',
+                },
+              }),
+              signal: AbortSignal.timeout(25000),
+            }
+          );
+          const data = await res.json();
+          if (!res.ok || data.error) {
+            const msg = data?.error?.message || `HTTP ${res.status}`;
+            if ((res.status === 503 || res.status === 429 || /high demand|overloaded|quota/i.test(msg)) && attempt === 0) {
+              await sleep(2500);
+              continue;
+            }
+            throw new Error(`${modelName}: ${msg}`);
+          }
+          const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+          const cleaned = rawText.replace(/^```json\s*/i, '').replace(/\s*```$/, '').trim();
+          return JSON.parse(cleaned);
+        } catch (err) {
+          lastErr = err;
+        }
+      }
+    }
+  }
+  throw new Error(`Gemini API hatası: ${lastErr?.message || 'Bilinmeyen hata'}`);
+}
+
+async function fetchCardPng(url) {
+  const res = await fetch(url, { signal: AbortSignal.timeout(20000) });
+  if (!res.ok) throw new Error(`Kart üretilemedi: HTTP ${res.status}`);
+  return Buffer.from(await res.arrayBuffer());
+}
+
+async function fbPostImage(imgBuffer, mimeType, { message, published }) {
+  const ext = mimeType === 'image/png' ? 'png' : 'jpg';
+  const form = new FormData();
+  form.append('source', new Blob([imgBuffer], { type: mimeType }), `uzunkopru-${published ? 'post' : 'story'}.${ext}`);
+  form.append('published', published ? 'true' : 'false');
+  if (message) form.append('message', message);
+  form.append('access_token', fbToken);
+
+  const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/photos`, {
+    method: 'POST',
+    body: form,
+  });
+  const data = await res.json();
+  if (!res.ok || data.error) {
+    throw new Error(`Facebook fotoğraf hatası: ${data?.error?.message || res.status}`);
+  }
+  return data;
+}
+
+async function fbPublishStory(pngBuffer) {
+  const uploaded = await fbPostImage(pngBuffer, 'image/png', { published: false });
+  await sleep(2500);
+  const publishOnce = async () => {
+    const params = new URLSearchParams({ photo_id: uploaded.id, access_token: fbToken });
+    const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/photo_stories`, {
+      method: 'POST',
+      body: params,
+    });
+    const data = await res.json();
+    return { ok: res.ok && !data.error, status: res.status, data };
+  };
+  let attempt = await publishOnce();
+  if (!attempt.ok) {
+    await sleep(3000);
+    attempt = await publishOnce();
+  }
+  if (!attempt.ok) throw new Error(`Facebook hikaye hatası: ${attempt.data?.error?.message || attempt.status}`);
+  return { photoId: uploaded.id, ...attempt.data };
+}
+
+async function main() {
+  const nowMs = Date.now();
+  const chromeBin = findChromeBinary();
+  console.log(`Facebook kaynak taraması başlıyor (${MONITORED_PAGES.length} sayfa | Chrome: ${chromeBin ? 'Aktif' : 'Yok'})...`);
+
+  const stateItems = readJsonState(STATE_FILE, 'items');
+  const rssItems = readJsonState(RSS_STATE_FILE, 'published');
+  const seenKeys = new Set(stateItems.map((x) => x.key));
+
+  const liveFbPosts = !dryRun && pageId && fbToken ? await fetchRecentPagePosts(pageId, fbToken, 20) : [];
+  const recentSummaries = [
+    ...stateItems
+      .filter((x) => x.status === 'PUBLISHED')
+      .slice(-20)
+      .map((x) => `[${x.pageName}] ${x.cardTitle || x.snippet}`),
+    ...rssItems
+      .filter((x) => x.cardTitle && x.cardTitle !== 'SKIPPED')
+      .slice(-15)
+      .map((x) => `${x.title} / ${x.cardTitle}`),
+    ...liveFbPosts.map((p) => (p.message || '').split('\n').slice(0, 2).join(' — ').trim()).filter(Boolean),
+  ];
+
+  // 1. Plugin destekli sayfaları paralel çek (~2.5 sn)
+  const pluginPages = MONITORED_PAGES.filter((p) => p.method === 'plugin');
+  const chromePages = MONITORED_PAGES.filter((p) => p.method === 'chrome');
+
+  const pluginResults = await Promise.allSettled(pluginPages.map((p) => fetchViaPagePlugin(p)));
+  const allPosts = [];
+  const fallbackToChrome = [...chromePages];
+
+  pluginResults.forEach((res, idx) => {
+    const page = pluginPages[idx];
+    if (res.status === 'fulfilled' && res.value.length > 0) {
+      allPosts.push(...res.value);
+    } else {
+      fallbackToChrome.push(page);
+    }
+  });
+
+  // 2. Chrome gerektiren kurumsal sayfaları sırayla hızlıca oku
+  for (const page of fallbackToChrome) {
+    const found = await fetchViaHeadlessChrome(page, chromeBin);
+    allPosts.push(...found);
+  }
+
+  console.log(`Toplam çekilen ham gönderi: ${allPosts.length}`);
+
+  // 3. Ön eleme + Öncelik sıralaması (Önce doğrudan Uzunköprü sayfaları, sonra en yeni tarihli olanlar)
+  const scopeRank = { uzunkopru: 0, province: 1, regional: 2 };
+  const candidates = allPosts
+    .filter((post) => {
+      if (seenKeys.has(post.key)) return false;
+      const check = preFilterPost(post, nowMs);
+      if (!check.ok) return false;
+      // Mevcut RSS ve önceki paylaşımlarla metin benzerliği kontrolü
+      const fakeTitle = post.message.split('\n')[0].slice(0, 110);
+      const dupRss = rssItems.some(
+        (r) =>
+          r.cardTitle !== 'SKIPPED' &&
+          isSameNewsEvent(
+            { title: fakeTitle, timestamp: post.timestamp },
+            { title: r.cardTitle || r.title, timestamp: Date.parse(r.publishedAt || '') || 0 }
+          )
+      );
+      if (dupRss) return false;
+      return true;
+    })
+    .sort((a, b) => {
+      const sr = (scopeRank[a.scope] ?? 2) - (scopeRank[b.scope] ?? 2);
+      if (sr !== 0) return sr;
+      return b.timestamp - a.timestamp;
+    });
+
+  console.log(`Son ${maxAgeHours} saatteki yeni aday gönderi sayısı: ${candidates.length}`);
+
+  let stateDirty = false;
+  let winner = null;
+  let edited = null;
+  let winnerImage = null;
+
+  for (const post of candidates.slice(0, 6)) {
+    const previewImg = await fetchImageInlinePart(post.photoUrl);
+    console.log(`Gemini inceliyor: [${post.pageName}] ${post.message.replace(/\s+/g, ' ').slice(0, 85)}...`);
+
+    let ai;
+    try {
+      ai = await evaluateWithGemini(post, previewImg, recentSummaries);
+    } catch (err) {
+      console.warn(`Gemini geçici uyarısı (${err.message}), sonraki aday denenecek.`);
+      continue;
+    }
+
+    if (!ai.shouldPublish) {
+      console.log(`⏭️ Atlandı (${ai.skipReason || 'uygun değil'}): [${post.pageName}]`);
+      if (!dryRun) {
+        stateItems.push({
+          key: post.key,
+          pageName: post.pageName,
+          status: 'SKIPPED',
+          skipReason: ai.skipReason || 'not_relevant',
+          snippet: post.message.replace(/\s+/g, ' ').slice(0, 100),
+          checkedAt: new Date().toISOString(),
+        });
+        stateDirty = true;
+      }
+      continue;
+    }
+
+    winner = post;
+    edited = ai;
+    winnerImage = previewImg;
+    break;
+  }
+
+  if (!winner || !edited) {
+    if (!dryRun && stateDirty) {
+      fs.mkdirSync('data', { recursive: true });
+      fs.writeFileSync(
+        STATE_FILE,
+        JSON.stringify({ items: stateItems.slice(-250), lastUpdated: new Date().toISOString() }, null, 2) + '\n',
+        'utf8'
+      );
+      if (process.env.GITHUB_OUTPUT) {
+        fs.appendFileSync(process.env.GITHUB_OUTPUT, 'state_changed=true\n');
+      }
+    }
+    console.log('Bu turda paylaşılacak yeni haber/duyuru bulunamadı.');
+    return;
+  }
+
+  const useOriginalPhoto = edited.visualMode === 'original_photo' && Boolean(winnerImage);
+  console.log('=== YAKALANAN YENİ FACEBOOK HABERİ ===');
+  console.log(`Kaynak      : ${winner.pageName}`);
+  console.log(`Görsel Modu : ${useOriginalPhoto ? 'ORİJİNAL FOTOĞRAF' : '1080x1080 KURUMSAL KART'} (${edited.visualReason || '-'})`);
+  console.log(`Kart Başlık : ${(edited.cardTitle || '').replace(/\n/g, ' / ')}`);
+  console.log(`Metin       :\n${edited.facebookPost}`);
+
+  const cardParams = new URLSearchParams({
+    title: edited.cardTitle || 'Uzunköprü Gündem',
+    subtitle: edited.cardSubtitle || '',
+    tag: edited.cardTag || '',
+    accent: edited.accent || 'navy',
+    t: String(Date.now()),
+  });
+
+  const doPost = mode === 'both' || mode === 'post';
+  const doStory = mode === 'both' || mode === 'story';
+
+  if (doPost) {
+    let postBuffer;
+    let postMime = 'image/png';
+
+    if (useOriginalPhoto) {
+      const hdUrl = await tryUpgradePhotoResolution(winner, chromeBin);
+      const hdImg = hdUrl !== winner.photoUrl ? await fetchImageInlinePart(hdUrl) : winnerImage;
+      const chosen = hdImg || winnerImage;
+      postBuffer = chosen.buffer;
+      postMime = chosen.mimeType;
+      console.log(`Orijinal fotoğraf hazır: ${postBuffer.length} bytes (${postMime})`);
+    } else {
+      postBuffer = await fetchCardPng(`${appUrl}/api/news-card?type=post&${cardParams.toString()}`);
+      console.log(`Kurumsal 1080x1080 kart hazır: ${postBuffer.length} bytes`);
+    }
+
+    if (dryRun) {
+      console.log('[DRY RUN] Facebook gönderisi atlandı.');
+    } else {
+      const postRes = await fbPostImage(postBuffer, postMime, {
+        message: edited.facebookPost,
+        published: true,
+      });
+      console.log('✅ Facebook gönderisi yayınlandı:', postRes.post_id || postRes.id);
+    }
+  }
+
+  if (doStory) {
+    const storyPng = await fetchCardPng(`${appUrl}/api/news-card?type=story&${cardParams.toString()}`);
+    console.log(`Hikaye kartı hazır: ${storyPng.length} bytes`);
+    if (dryRun) {
+      console.log('[DRY RUN] Facebook hikayesi atlandı.');
+    } else {
+      const storyRes = await fbPublishStory(storyPng);
+      console.log('✅ Facebook hikayesi yayınlandı:', JSON.stringify(storyRes));
+    }
+  }
+
+  if (!dryRun) {
+    stateItems.push({
+      key: winner.key,
+      pageName: winner.pageName,
+      status: 'PUBLISHED',
+      visualMode: useOriginalPhoto ? 'original_photo' : 'custom_card',
+      cardTitle: (edited.cardTitle || '').replace(/\n/g, ' '),
+      snippet: winner.message.replace(/\s+/g, ' ').slice(0, 120),
+      checkedAt: new Date().toISOString(),
+    });
+    fs.mkdirSync('data', { recursive: true });
+    fs.writeFileSync(
+      STATE_FILE,
+      JSON.stringify({ items: stateItems.slice(-250), lastUpdated: new Date().toISOString() }, null, 2) + '\n',
+      'utf8'
+    );
+    if (process.env.GITHUB_OUTPUT) {
+      fs.appendFileSync(process.env.GITHUB_OUTPUT, 'state_changed=true\n');
+    }
+  }
+}
+
+main().catch((err) => {
+  console.error('❌ Hata:', err.message);
+  process.exit(1);
+});

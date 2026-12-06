@@ -1,0 +1,63 @@
+name: Kurum ve Basın Facebook Sayfa Takipçisi (2 Saatte Bir)
+
+on:
+  schedule:
+    # Yoğunluk dışı dakikalarda her 2 saatte bir 25 yerel kurum, belediye, oda, kulüp, parti ve basın sayfasını tarar
+    - cron: "23 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Paylaşım türü (both / post / story)"
+        required: true
+        default: "both"
+        type: choice
+        options:
+          - both
+          - post
+          - story
+      max_age_hours:
+        description: "Son kaç saatteki gönderiler taransın (varsayılan: 12)"
+        required: false
+        default: "12"
+        type: string
+      dry_run:
+        description: "Güvenli test (true = Facebook'a atmadan dene)"
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: uzunkopru-facebook-publisher
+  cancel-in-progress: false
+
+jobs:
+  monitor-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Facebook Sayfalarını Tara ve Uygun Haberi Paylaş
+        id: monitor
+        env:
+          APP_URL: ${{ secrets.VERCEL_APP_URL }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          GEMINI_FB_API_KEY: ${{ secrets.GEMINI_FB_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MODE: ${{ github.event.inputs.mode || 'both' }}
+          MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '12' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: node scripts/fb-pages-monitor.mjs
+
+      - name: İşlenen Gönderi Hafızasını Kaydet
+        if: steps.monitor.outputs.state_changed == 'true'
+        run: |
+          git config user.name "Uzunkoprude Yasam Bot"
+          git config user.email "bot@uzunkoprudeyasam.local"
+          git pull --rebase origin main || true
+          git add data/published-fb-pages.json
+          git diff --cached --quiet || (git commit -m "chore: update monitored Facebook pages state" && git push)
