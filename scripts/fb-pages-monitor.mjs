@@ -170,8 +170,6 @@ async function fetchViaPagePlugin(page) {
     const message = String(raw?.message || '').trim();
     if (!message) continue;
     const createdSec = Number(raw?.createdTime) || Math.floor(Date.now() / 1000);
-    const photoUrl =
-      (Array.isArray(raw?.albumPhotoURLs) && raw.albumPhotoURLs[0]) ||
     const photoUrls =
       Array.isArray(raw?.albumPhotoURLs) && raw.albumPhotoURLs.length > 0
         ? raw.albumPhotoURLs.slice(0, 4)
