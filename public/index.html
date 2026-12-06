@@ -140,17 +140,19 @@
     }
 
     .preview-frame {
-      width: 100%;
+      width: fit-content;
+      max-width: 100%;
+      margin: 0 auto;
       border-radius: 14px;
       overflow: hidden;
       background: var(--navy-950);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.12);
       display: flex;
       align-items: center;
       justify-content: center;
-      min-height: 240px;
+      min-height: 200px;
     }
-    .preview-frame img { width: 100%; max-height: 72vh; object-fit: contain; height: auto; display: block; }
+    .preview-frame img { max-width: 100%; max-height: 74vh; width: auto; height: auto; display: block; }
     .story-wrap { max-width: 340px; margin: 0 auto; }
 
     .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }

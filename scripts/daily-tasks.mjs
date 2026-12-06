@@ -262,9 +262,13 @@ export async function runScheduledTask(taskName, opts = {}) {
       return { skipped: true, reason: 'already_published', postId: existing.id };
     }
 
+    console.log(`Sıradaki Maç (${nextMatch.week}. Hafta): ${nextMatch.home.name} vs ${nextMatch.away.name} | ${nextMatch.dateShort} ${nextMatch.kickoffTime} | ${nextMatch.stadium}`);
+
     if (doPost) {
       const postPng = await fetchPng(`${appUrl}/api/sport-card?kind=upcoming&type=post&t=${ts}`);
-      if (!dryRun) {
+      if (dryRun) {
+        console.log(`[DRY RUN] Sıradaki maç gönderi kartı hazır (${postPng.length} bytes), atlandı.`);
+      } else {
         const postRes = await fbPostPhoto(pageId, token, postPng, {
           filename: 'siradaki-mac-post.png',
           message: nextMatch.caption,
@@ -275,7 +279,9 @@ export async function runScheduledTask(taskName, opts = {}) {
     }
     if (doStory) {
       const storyPng = await fetchPng(`${appUrl}/api/sport-card?kind=upcoming&type=story&t=${ts}`);
-      if (!dryRun) {
+      if (dryRun) {
+        console.log(`[DRY RUN] Sıradaki maç hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
+      } else {
         const storyRes = await fbPublishStory(pageId, token, storyPng, 'siradaki-mac-story.png');
         console.log('✅ Sıradaki maç hikayesi yayınlandı:', JSON.stringify(storyRes));
       }
