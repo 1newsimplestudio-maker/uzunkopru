@@ -25,6 +25,11 @@ on:
         required: false
         default: ""
         type: string
+      replace_post_id:
+        description: "İsteğe bağlı silinecek eski gönderi ID (yeniden paylaşımda)"
+        required: false
+        default: ""
+        type: string
       dry_run:
         description: "Güvenli test (true = Facebook'a atmadan dene)"
         required: true
@@ -56,6 +61,7 @@ jobs:
           MODE: ${{ github.event.inputs.mode || 'both' }}
           MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '4' }}
           TARGET_QUERY: ${{ github.event.inputs.target_query || '' }}
+          REPLACE_POST_ID: ${{ github.event.inputs.replace_post_id || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: node scripts/fb-pages-monitor.mjs
 

@@ -26,6 +26,7 @@ const mode = process.env.MODE || 'both';
 const dryRun = process.env.DRY_RUN === 'true';
 const maxAgeHours = Number(process.env.MAX_AGE_HOURS || 4);
 const targetQuery = (process.env.TARGET_QUERY || '').trim().toLocaleLowerCase('tr-TR');
+const replacePostId = (process.env.REPLACE_POST_ID || '').trim();
 
 // Önce özel GEMINI_FB_API_KEY anahtarını kullan, gerekirse genel GEMINI_API_KEY yedek olsun
 const geminiKeys = [
@@ -412,6 +413,69 @@ async function resolveFullHdPhotoUrls(post, chromeBin) {
   } catch {
     // Mevcut URL listesiyle devam et
   }
+
+  // Edirne Valiliği paylaşımlarında Facebook albümü eski sıraya düşmüşse resmi edirne.gov.tr basın galerisinden tam boy fotoğrafları çek
+  if (post.pageUrl.includes('evalilik22')) {
+    try {
+      const listRes = await fetch('https://www.edirne.gov.tr/haberler', {
+        headers: { 'User-Agent': 'Mozilla/5.0 Chrome/126.0.0.0' },
+        signal: AbortSignal.timeout(8000),
+      });
+      if (listRes.ok) {
+        const listHtml = await listRes.text();
+        const toSlugAscii = (s) =>
+          s
+            .replace(/ç/g, 'c')
+            .replace(/ğ/g, 'g')
+            .replace(/ı/g, 'i')
+            .replace(/ö/g, 'o')
+            .replace(/ş/g, 's')
+            .replace(/ü/g, 'u');
+        const words = [
+          ...new Set(
+            toSlugAscii(post.message.toLocaleLowerCase('tr-TR'))
+              .replace(/[^a-z0-9\s]/g, ' ')
+              .split(/\s+/)
+              .filter((w) => w.length >= 5 && !['valimiz', 'ahmet', 'karakaya', 'birlikte', 'edirne'].includes(w))
+          ),
+        ];
+        const hrefs = [
+          ...new Set(
+            [...listHtml.matchAll(/href="((?:https?:)?\/\/www\.edirne\.gov\.tr\/[a-z0-9-]{25,})"/gi)].map((m) =>
+              m[1].startsWith('//') ? 'https:' + m[1] : m[1]
+            )
+          ),
+        ];
+        let bestHref = null;
+        let bestScore = 0;
+        for (const h of hrefs) {
+          const score = words.filter((w) => h.includes(w)).length;
+          if (score > bestScore) {
+            bestScore = score;
+            bestHref = h;
+          }
+        }
+        if (bestHref && bestScore >= 2) {
+          const detRes = await fetch(bestHref, {
+            headers: { 'User-Agent': 'Mozilla/5.0 Chrome/126.0.0.0' },
+            signal: AbortSignal.timeout(8000),
+          });
+          if (detRes.ok) {
+            const detHtml = await detRes.text();
+            const rawImgs = [
+              ...new Set(
+                [...detHtml.matchAll(/(?:href|src)="(\/kurumlar\/edirne\.gov\.tr\/basin_haberler\/[^"?]+\.(?:jpg|jpeg|png))"/gi)].map(
+                  (m) => `https://www.edirne.gov.tr${m[1]}`
+                )
+              ),
+            ];
+            if (rawImgs.length > 0) return rawImgs.slice(0, 4);
+          }
+        }
+      }
+    } catch {}
+  }
+
   return initialList;
 }
 
@@ -633,6 +697,21 @@ async function main() {
   const chromeBin = findChromeBinary();
   console.log(`Facebook kaynak taraması başlıyor (${MONITORED_PAGES.length} sayfa | Chrome: ${chromeBin ? 'Aktif' : 'Yok'})...`);
 
+  if (!dryRun && replacePostId && pageId && fbToken) {
+    for (const delId of new Set([replacePostId, `${pageId}_${replacePostId}`])) {
+      try {
+        const delRes = await fetch(
+          `https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(delId)}?access_token=${encodeURIComponent(fbToken)}`,
+          { method: 'DELETE' }
+        );
+        const delJson = await delRes.json().catch(() => ({}));
+        if (delRes.ok && delJson.success !== false) {
+          console.log(`🗑️ Eski gönderi kaldırıldı: ${delId}`);
+        }
+      } catch {}
+    }
+  }
+
   const stateItems = readJsonState(STATE_FILE, 'items');
   const rssItems = readJsonState(RSS_STATE_FILE, 'published');
   const seenKeys = new Set(stateItems.map((x) => x.key));
@@ -718,7 +797,7 @@ async function main() {
 
     let ai;
     try {
-      ai = await evaluateWithGemini(post, previewImg, recentSummaries);
+      ai = await evaluateWithGemini(post, previewImg, targetQuery ? [] : recentSummaries);
     } catch (err) {
       console.warn(`Gemini geçici uyarısı (${err.message}), sonraki aday denenecek.`);
       continue;
