@@ -25,6 +25,7 @@ const fbToken = process.env.FB_PAGE_ACCESS_TOKEN;
 const mode = process.env.MODE || 'both';
 const dryRun = process.env.DRY_RUN === 'true';
 const maxAgeHours = Number(process.env.MAX_AGE_HOURS || 4);
+const maxAlbumPhotos = Number(process.env.MAX_ALBUM_PHOTOS || 10);
 const targetQuery = (process.env.TARGET_QUERY || '').trim().toLocaleLowerCase('tr-TR');
 const replacePostId = (process.env.REPLACE_POST_ID || '').trim();
 
@@ -173,7 +174,7 @@ async function fetchViaPagePlugin(page) {
     const createdSec = Number(raw?.createdTime) || Math.floor(Date.now() / 1000);
     const photoUrls =
       Array.isArray(raw?.albumPhotoURLs) && raw.albumPhotoURLs.length > 0
-        ? raw.albumPhotoURLs.slice(0, 4)
+        ? raw.albumPhotoURLs.slice(0, maxAlbumPhotos)
         : raw?.photoURL
         ? [raw.photoURL]
         : [];
@@ -269,7 +270,7 @@ async function fetchViaHeadlessChrome(page, chromeBin) {
         const createdSec = times[idx] || times[0] || Math.floor(Date.now() / 1000);
         const albumList =
           msgMatches.length === 1 && viewerPhotos.length > 0
-            ? viewerPhotos.slice(0, 4)
+            ? viewerPhotos.slice(0, maxAlbumPhotos)
             : [viewerPhotos[idx] || fallbackPhotos[idx] || fallbackPhotos[0]].filter(Boolean);
 
         posts.push({
@@ -333,7 +334,7 @@ function getImageDimensions(buf) {
 // Seçilen gönderinin 4K "viewer_image" orijinal fotoğraflarını (çoklu albüm ise en fazla 4 adet!) Chrome ile yakala
 async function resolveFullHdPhotoUrls(post, chromeBin) {
   const initialList = Array.isArray(post.photoUrls) && post.photoUrls.length > 0
-    ? post.photoUrls.slice(0, 4)
+    ? post.photoUrls.slice(0, maxAlbumPhotos)
     : post.photoUrl
     ? [post.photoUrl]
     : [];
@@ -383,7 +384,7 @@ async function resolveFullHdPhotoUrls(post, chromeBin) {
             .filter(Boolean)
         ),
       ];
-      if (viewerUris.length > 0) return viewerUris.slice(0, 4);
+      if (viewerUris.length > 0) return viewerUris.slice(0, maxAlbumPhotos);
 
       // 2. Yedek: standart büyük scontent görselleri
       const uris = [
@@ -408,7 +409,7 @@ async function resolveFullHdPhotoUrls(post, chromeBin) {
             )
         ),
       ];
-      if (uris.length > 0) return uris.slice(0, 4);
+      if (uris.length > 0) return uris.slice(0, maxAlbumPhotos);
     }
   } catch {
     // Mevcut URL listesiyle devam et
@@ -469,7 +470,7 @@ async function resolveFullHdPhotoUrls(post, chromeBin) {
                 )
               ),
             ];
-            if (rawImgs.length > 0) return rawImgs.slice(0, 4);
+            if (rawImgs.length > 0) return rawImgs.slice(0, maxAlbumPhotos);
           }
         }
       }
