@@ -1,0 +1,90 @@
+name: Ozel Yuksek Cozunurluklu Fotograf Paylasimi
+
+on:
+  workflow_dispatch:
+    inputs:
+      photo_path:
+        description: "Depo içindeki görsel yolu (ör. assets/posts/ornek.jpg)"
+        required: true
+        type: string
+      caption_path:
+        description: "Depo içindeki açıklama metni dosyası yolu (ör. assets/posts/ornek.txt)"
+        required: true
+        type: string
+      dry_run:
+        description: "Güvenli test (true = Facebook'a atmadan dene)"
+        required: true
+        default: false
+        type: boolean
+
+concurrency:
+  group: uzunkopru-facebook-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish-custom-photo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Yuksek Cozunurluklu Fotografi Facebook Sayfasinda Paylas
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          PHOTO_PATH: ${{ github.event.inputs.photo_path }}
+          CAPTION_PATH: ${{ github.event.inputs.caption_path }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: |
+          node << 'EOF'
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const GRAPH_VERSION = 'v22.0';
+
+          const pageId = process.env.FB_PAGE_ID;
+          const token = process.env.FB_PAGE_ACCESS_TOKEN;
+          const photoPath = process.env.PHOTO_PATH;
+          const captionPath = process.env.CAPTION_PATH;
+          const dryRun = process.env.DRY_RUN === 'true';
+
+          (async () => {
+            if (!fs.existsSync(photoPath)) throw new Error(`Görsel bulunamadı: ${photoPath}`);
+            if (!fs.existsSync(captionPath)) throw new Error(`Açıklama dosyası bulunamadı: ${captionPath}`);
+
+            const imgBuf = fs.readFileSync(photoPath);
+            const caption = fs.readFileSync(captionPath, 'utf8').trim();
+            const ext = path.extname(photoPath).toLowerCase();
+            const mime = ext === '.png' ? 'image/png' : 'image/jpeg';
+
+            console.log(`Görsel hazır: ${photoPath} (${imgBuf.length} bytes, ${mime})`);
+            console.log(`Açıklama uzunluğu: ${caption.length} karakter`);
+
+            if (dryRun) {
+              console.log('[DRY RUN] Paylaşım atlandı.');
+              return;
+            }
+
+            if (!pageId || !token) {
+              throw new Error('FB_PAGE_ID veya FB_PAGE_ACCESS_TOKEN eksik!');
+            }
+
+            const form = new FormData();
+            form.append('source', new Blob([imgBuf], { type: mime }), path.basename(photoPath));
+            form.append('published', 'true');
+            form.append('message', caption);
+            form.append('access_token', token);
+
+            const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/photos`, {
+              method: 'POST',
+              body: form,
+            });
+            const data = await res.json();
+            if (!res.ok || data.error) {
+              throw new Error(`Facebook paylaşım hatası: ${data?.error?.message || res.status}`);
+            }
+            console.log('✅ Özel yüksek çözünürlüklü fotoğraf yayınlandı:', data.post_id || data.id);
+          })().catch((err) => {
+            console.error('❌ Hata:', err.message);
+            process.exit(1);
+          });
+          EOF
