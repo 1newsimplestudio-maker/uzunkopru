@@ -900,9 +900,10 @@ Operasyonu</textarea>
         : selectedNewsContext.snippet || document.getElementById('newsSub').value.trim() || document.getElementById('newsPostText').value.trim();
       const link = itemOverride ? itemOverride.link || '' : selectedNewsContext.link || '';
       const source = itemOverride ? itemOverride.source || '' : selectedNewsContext.source || 'Manuel Giriş';
+      const pubDate = itemOverride ? itemOverride.pubDate || '' : selectedNewsContext.pubDate || '';
 
       if (itemOverride) {
-        selectedNewsContext = { link, source, snippet };
+        selectedNewsContext = { link, source, snippet, pubDate };
       }
 
       const btn = document.getElementById('btnAiGen');
@@ -919,7 +920,7 @@ Operasyonu</textarea>
         const res = await fetch('/api/news-ai', {
           method: 'POST',
           headers,
-          body: JSON.stringify({ title, snippet, link, source }),
+          body: JSON.stringify({ title, snippet, link, source, pubDate }),
         });
         const data = await res.json();
         if (!res.ok || !data.ok) throw new Error(data.error || 'AI yanıtı alınamadı.');

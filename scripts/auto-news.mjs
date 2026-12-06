@@ -1,10 +1,24 @@
 import fs from 'node:fs';
 import { dedupeNewsItems, isSameNewsEvent, isClickbaitTitle, isSocialNoiseSource } from '../api/_lib/newsDedupe.js';
-import { getIstanbulNow, runScheduledTask } from './daily-tasks.mjs';
+import { fetchRecentPagePosts, getIstanbulNow, runScheduledTask } from './daily-tasks.mjs';
 
 const GRAPH_VERSION = 'v22.0';
 const STATE_FILE = 'data/published-news.json';
 const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash-lite'];
+
+const TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+const TR_DAYS = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+
+function formatIstanbulDateTime(ms = Date.now()) {
+  const tr = new Date(ms + 3 * 3600 * 1000);
+  const d = tr.getUTCDate();
+  const m = TR_MONTHS[tr.getUTCMonth()];
+  const y = tr.getUTCFullYear();
+  const dayName = TR_DAYS[tr.getUTCDay()];
+  const hh = String(tr.getUTCHours()).padStart(2, '0');
+  const mm = String(tr.getUTCMinutes()).padStart(2, '0');
+  return `${d} ${m} ${y} ${dayName}, Saat ${hh}:${mm}`;
+}
 
 const appUrl = (process.env.APP_URL || 'https://uzunkoprudeyasam.vercel.app').replace(/\/$/, '');
 const pageId = process.env.FB_PAGE_ID;
@@ -115,6 +129,7 @@ function parseRssItems(xml, feed) {
       link,
       source,
       isGoogle: feed.isGoogle,
+      pubDateRaw: pubDate || '',
       timestamp: Number.isNaN(ts) ? Date.now() : ts,
       body: desc.slice(0, 2600),
     });
@@ -134,7 +149,11 @@ async function fetchArticleBody(item) {
     });
     clearTimeout(t);
     if (!r.ok) return item.body || item.title;
-    const html = await r.text();
+    const rawHtml = await r.text();
+    const html = rawHtml
+      .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+      .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+      .replace(/<(?:nav|header|footer|aside)[\s\S]*?<\/(?:nav|header|footer|aside)>/gi, ' ');
     const ps = [];
     const pRe = /<p[^>]*>([\s\S]*?)<\/p>/gi;
     let pm;
@@ -156,24 +175,35 @@ async function callGeminiEditor(item, articleText, recentTitles) {
     throw new Error('GEMINI_API_KEY GitHub Secret tanımlı değil!');
   }
 
+  const nowStr = formatIstanbulDateTime(Date.now());
+  const pubStr = item.timestamp ? formatIstanbulDateTime(item.timestamp) : 'Bilinmiyor';
+  const ageHoursRounded = Math.max(0, Math.round((Date.now() - (item.timestamp || Date.now())) / 3600000));
+
   const prompt = [
     'Sen "Uzunköprü\'de Yaşam" Facebook sayfasının yerel haber editörüsün.',
     'Aşağıdaki haberi incele ve SADECE geçerli bir JSON objesi döndür.',
     '',
+    'ZAMAN VE TARİH BAĞLAMI (ÇOK ÖNEMLİ):',
+    `• ŞU ANKİ TÜRKİYE TARİHİ VE SAATİ (Paylaşım Anı): ${nowStr}`,
+    `• HABERİN KAYNAKTA YAYINLANMA TARİHİ: ${pubStr} (yaklaşık ${ageHoursRounded} saat önce)`,
+    '',
     'KURALLAR:',
     '1. Haber doğrudan Edirne\'nin Uzunköprü ilçesini ilgilendirmiyorsa veya hava durumu/nöbetçi eczane/reklam/spam niteliğindeyse "shouldPublish": false yap.',
-    '2. Haber, aşağıdaki SON PAYLAŞILAN BAŞLIKLAR listesindeki herhangi bir olayla AYNI olayı anlatıyorsa (farklı siteden gelmiş olsa bile) "shouldPublish": false ve "skipReason": "duplicate" yap.',
-    '3. Haberde GEÇMEYEN hiçbir bilgi, sayı, isim veya detay UYDURMA. Sadece verilen metne sadık kalarak %100 özgün, akıcı, tarafsız, saygılı Türkçe bir haber metni yaz.',
-    '4. "cardTitle": Görsel haber kartı için vurucu, sade ve okunaklı başlık (toplam 3-8 kelime, satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, normal başlık düzeninde ve %100 doğru Türkçe imla ile yaz; kısaltma/uydurma/bozuk kelime kullanma).',
-    '5. "cardSubtitle": Karttaki renkli alt başlık (mutlaka anlamlı, eksiksiz, yüklemi tam tek bir Türkçe cümle; 5-12 kelime, asla yarım veya virgülle biten ifade yazma).',
-    '6. "accent": Haber türüne göre sadece biri: "red" (asayiş, kaza, operasyon, son dakika), "navy" (belediye, kaymakamlık, atama, resmi duyuru), "green" (spor, başarı, yatırım, müjde), "gold" (kültür, tarih, tarım, etkinlik).',
-    '7. "facebookPost": Facebook gönderisi için 2 kısa paragraflık özgün Türkçe haber özeti + en alta uygun 4-5 yerel etiket (#Uzunköprü #UzunköprüdeYaşam #Edirne vb.).',
+    '2. Haber, aşağıdaki SON PAYLAŞILAN BAŞLIKLAR VE GÖNDERİLER listesindeki herhangi bir olayla veya maç duyurusuyla AYNI olayı anlatıyorsa "shouldPublish": false ve "skipReason": "duplicate" yap.',
+    '3. GÖRELİ ZAMAN DÜZELTMESİ (KRİTİK): Haberde geçen "yarın", "bugün", "dün", "bu akşam", "bu hafta sonu" gibi ifadeleri HABERİN YAYINLANMA TARİHİNE göre hesapla ve ŞU ANKİ TARİHE göre mutlaka düzelt! Örneğin dün (Cumartesi) yayınlanan bir haberde "yarın saat 14.00\'te oynanacak" yazıyorsa, bugün (Pazar) paylaşırken ASLA "yarın" yazma; "bugün saat 14.00\'te" veya net gün adıyla ("Pazar günü saat 14.00\'te") yaz. Emin olamadığın durumlarda göreli kelime yerine doğrudan gün/tarih kullan.',
+    '4. ZAMANI GEÇMİŞ DUYURU ENGELİ: Haber henüz gerçekleşmemiş bir maç/etkinlik ön duyurusuysa ("oynanacak", "başlayacak", "yapılacak") ancak hesaplanan başlangıç saati ŞU ANKİ SAATTEN ÖNCEYSE (etkinlik başlamış veya bitmişse), "shouldPublish": false ve "skipReason": "stale_event" yap.',
+    '5. YEREL DOĞRULUK VE DİKKAT: Haberde GEÇMEYEN hiçbir bilgi, sayı veya isim UYDURMA. Metinde başka ilçe/takımlara (ör. Edirnespor, Keşanspor) ait bilgileri Uzunköprü veya Uzunköprüspor ile KARIŞTIRMA. Önemli yerel bilgi: "Ergene Stadı" (Ergene Şehir Stadı), Uzunköprüspor\'un Uzunköprü\'deki kendi iç saha (ev) stadıdır; Ergene Stadı\'ndaki Uzunköprüspor maçlarına asla "deplasman" veya "konuk oluyor" yazma (fikstürde ilk yazılan takım ev sahibidir). "Uzunköprü" özel adını her zaman birleşik yaz.',
+    '6. "cardTitle": Görsel haber kartı için vurucu, sade ve okunaklı başlık (toplam 3-8 kelime, satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, normal başlık düzeninde ve %100 doğru Türkçe imla ile yaz; kısaltma/uydurma/bozuk kelime kullanma).',
+    '7. "cardSubtitle": Karttaki renkli alt başlık (mutlaka anlamlı, eksiksiz, yüklemi tam tek bir Türkçe cümle; 5-12 kelime, asla yarım veya virgülle biten ifade yazma).',
+    '8. "accent": Haber türüne göre sadece biri: "red" (asayiş, kaza, operasyon, son dakika), "navy" (belediye, kaymakamlık, atama, resmi duyuru), "green" (spor, başarı, yatırım, müjde), "gold" (kültür, tarih, tarım, etkinlik).',
+    '9. "facebookPost": Facebook gönderisi için 2 kısa paragraflık %100 özgün, akıcı, tarafsız Türkçe haber özeti + en alta uygun 4-5 yerel etiket (#Uzunköprü #UzunköprüdeYaşam #Edirne vb.).',
     '',
-    'SON PAYLAŞILAN BAŞLIKLAR:',
+    'SON PAYLAŞILAN BAŞLIKLAR VE GÖNDERİLER:',
     recentTitles.length > 0 ? recentTitles.map((t, i) => `${i + 1}. ${t}`).join('\n') : '(Henüz yok)',
     '',
     'ADAY HABER:',
     `Kaynak: ${item.source}`,
+    `Haber Yayın Tarihi: ${pubStr}`,
     `Başlık: ${item.title}`,
     `Metin: ${articleText}`,
     '',
@@ -304,7 +334,14 @@ async function runDailyWatchdog() {
 async function main() {
   await runDailyWatchdog();
   const state = readState();
-  const recentTitles = state.published.slice(-25).map((p) => `${p.title} / ${p.cardTitle || ''}`);
+  const liveFbPosts = !dryRun && pageId && fbToken ? await fetchRecentPagePosts(pageId, fbToken, 15) : [];
+  const fbRecentSummaries = liveFbPosts
+    .map((p) => (p.message || '').split('\n').slice(0, 2).join(' — ').trim())
+    .filter(Boolean);
+  const recentTitles = [
+    ...state.published.slice(-25).map((p) => `${p.title} / ${p.cardTitle || ''}`),
+    ...fbRecentSummaries,
+  ];
   const seenUrls = new Set(state.published.map((p) => p.link));
 
   const feedResults = await Promise.allSettled(

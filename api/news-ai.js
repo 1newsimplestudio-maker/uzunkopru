@@ -1,5 +1,12 @@
-// Manuel Haber Kartı & Facebook Metni Üretici (Gemini Fallback Destekli)
+// Manuel Haber Kartı & Facebook Metni Üretici (Gemini Fallback + Tarih Bağlamı Destekli)
 const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash-lite'];
+const TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+const TR_DAYS = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+
+function formatIstanbulDateTime(ms = Date.now()) {
+  const tr = new Date(ms + 3 * 3600 * 1000);
+  return `${tr.getUTCDate()} ${TR_MONTHS[tr.getUTCMonth()]} ${tr.getUTCFullYear()} ${TR_DAYS[tr.getUTCDay()]}, Saat ${String(tr.getUTCHours()).padStart(2, '0')}:${String(tr.getUTCMinutes()).padStart(2, '0')}`;
+}
 
 function decodeEntities(str = '') {
   return str
@@ -50,7 +57,11 @@ async function fetchArticleBody(link, fallbackText) {
     });
     clearTimeout(timer);
     if (!r.ok) return fallbackText || '';
-    const html = await r.text();
+    const rawHtml = await r.text();
+    const html = rawHtml
+      .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+      .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+      .replace(/<(?:nav|header|footer|aside)[\s\S]*?<\/(?:nav|header|footer|aside)>/gi, ' ');
     const ps = [];
     const pRe = /<p[^>]*>([\s\S]*?)<\/p>/gi;
     let pm;
@@ -109,20 +120,30 @@ export default async function handler(req, res) {
       .map((k) => k.trim())
       .filter(Boolean);
 
+    const pubDate = String(body.pubDate || '').trim();
+    const pubMs = pubDate ? Date.parse(pubDate) : NaN;
+    const nowStr = formatIstanbulDateTime(Date.now());
+    const pubStr = !Number.isNaN(pubMs) ? formatIstanbulDateTime(pubMs) : 'Belirtilmedi';
+
     const articleText = await fetchArticleBody(link, snippet || title);
 
     const prompt = [
       'Sen "Uzunköprü\'de Yaşam" Facebook sayfasının yerel haber editörüsün.',
       'Aşağıdaki haberden kart ve Facebook paylaşım içeriği üret; SADECE geçerli bir JSON objesi döndür.',
       '',
+      `ŞU ANKİ TÜRKİYE TARİHİ VE SAATİ: ${nowStr}`,
+      `HABERİN KAYNAK YAYIN TARİHİ: ${pubStr}`,
+      '',
       'KURALLAR:',
-      '1. Haberde GEÇMEYEN hiçbir bilgi, sayı, isim veya detay UYDURMA. Verilen bilgiye sadık kalarak %100 özgün, akıcı, tarafsız ve saygılı Türkçe yaz.',
-      '2. "cardTitle": Görsel haber kartı için vurucu, sade ve okunaklı başlık (toplam 3-8 kelime, satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, normal başlık düzeninde ve %100 doğru Türkçe imla ile yaz).',
-      '3. "cardSubtitle": Karttaki renkli alt başlık (mutlaka anlamlı, eksiksiz, yüklemi tam tek bir Türkçe cümle; 5-12 kelime, asla yarım veya virgülle biten ifade yazma).',
-      '4. "accent": Haber türüne göre sadece biri: "red" (asayiş, kaza, operasyon, son dakika), "navy" (belediye, kaymakamlık, atama, resmi duyuru), "green" (spor, başarı, yatırım, müjde), "gold" (kültür, tarih, tarım, etkinlik).',
-      '5. "facebookPost": Facebook gönderisi için 2 kısa paragraflık özgün Türkçe haber özeti + en alta uygun 4-5 yerel etiket (#Uzunköprü #UzunköprüdeYaşam #Edirne vb.).',
+      '1. Haberde GEÇMEYEN hiçbir bilgi, sayı, isim veya detay UYDURMA. Metinde başka ilçe/takımlara ait bilgileri Uzunköprü veya Uzunköprüspor ile karıştırma ("Ergene Stadı", Uzunköprüspor\'un Uzunköprü\'deki kendi iç saha stadıdır; iç saha maçına asla deplasman/konuk oluyor yazma).',
+      '2. GÖRELİ ZAMAN DÜZELTMESİ: Haberde geçen "yarın", "bugün", "dün", "bu akşam" gibi ifadeleri haberin yayın tarihine göre hesaplayıp ŞU ANKİ TARİHE göre düzelt (ör. dün yayınlanan haberdeki "yarın" ifadesi bugün paylaşılırken "bugün" olur).',
+      '3. "cardTitle": Görsel haber kartı için vurucu, sade ve okunaklı başlık (toplam 3-8 kelime, satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, normal başlık düzeninde ve %100 doğru Türkçe imla ile yaz).',
+      '4. "cardSubtitle": Karttaki renkli alt başlık (mutlaka anlamlı, eksiksiz, yüklemi tam tek bir Türkçe cümle; 5-12 kelime, asla yarım veya virgülle biten ifade yazma).',
+      '5. "accent": Haber türüne göre sadece biri: "red" (asayiş, kaza, operasyon, son dakika), "navy" (belediye, kaymakamlık, atama, resmi duyuru), "green" (spor, başarı, yatırım, müjde), "gold" (kültür, tarih, tarım, etkinlik).',
+      '6. "facebookPost": Facebook gönderisi için 2 kısa paragraflık özgün Türkçe haber özeti + en alta uygun 4-5 yerel etiket (#Uzunköprü #UzunköprüdeYaşam #Edirne vb.).',
       '',
       `Kaynak: ${source}`,
+      `Haber Yayın Tarihi: ${pubStr}`,
       `Başlık: ${title}`,
       `Metin / Notlar: ${articleText}`,
       '',
