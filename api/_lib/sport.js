@@ -1,4 +1,6 @@
 // Uzunköprüspor resmi TFF.org canlı maç sonuçları, gol atan oyuncular (dakikalı!), ve lig puan durumu servisi
+import { VERIFIED_MATCH_FALLBACKS } from './matchFallbacks.js';
+
 const TFF_GROUP_ID = '3942'; // 2026-2027 Profesyonelliğe Geçiş Ligi 5. Grup
 const TFF_TEAM_ID = '46';    // UZUNKÖPRÜSPOR
 
@@ -434,6 +436,7 @@ async function fetchMackolikMatchesIndex() {
       'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0',
       'Accept-Language': 'tr-TR,tr;q=0.9',
     },
+    signal: AbortSignal.timeout(3500),
   });
   if (!res.ok) return [];
   const html = await res.text();
@@ -479,6 +482,7 @@ async function enrichPendingMatchesFromMackolik(pendingMatches) {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0',
         'Accept-Language': 'tr-TR,tr;q=0.9',
       },
+      signal: AbortSignal.timeout(3500),
     });
     if (!detRes.ok) continue;
     const detHtml = await detRes.text();
@@ -508,8 +512,13 @@ export async function fetchMatchDetails(matchSummary) {
   const score2Raw = decodeHtml(html.match(/dtMacBilgisi_Label12"[^>]*>([^<]*)</)?.[1] || '');
   const stadiumRaw = decodeHtml(html.match(/dtMacBilgisi_lnkStad"[^>]*>([^<]*)</)?.[1] || '');
 
-  const homeScore = /^\d+$/.test(score1Raw) ? Number(score1Raw) : matchSummary.home.score;
-  const awayScore = /^\d+$/.test(score2Raw) ? Number(score2Raw) : matchSummary.away.score;
+  const fallback = VERIFIED_MATCH_FALLBACKS[String(matchSummary.matchId)] || null;
+  const homeScore = /^\d+$/.test(score1Raw)
+    ? Number(score1Raw)
+    : matchSummary.home.score ?? fallback?.homeScore ?? null;
+  const awayScore = /^\d+$/.test(score2Raw)
+    ? Number(score2Raw)
+    : matchSummary.away.score ?? fallback?.awayScore ?? null;
   const isFullTime = homeScore !== null && awayScore !== null;
 
   const rawHomeGoals = parseTffGoalList(html, 'grdTakim1');
@@ -525,19 +534,24 @@ export async function fetchMatchDetails(matchSummary) {
     ...rawHomeGoals.filter((g) => g.isOwnGoal),
   ]);
 
-  // TFF gol atan oyuncuları geç girdiğinde Mackolik maç detayından golcüleri tamamla
+  // TFF gol atan oyuncuları geç girdiğinde önce doğrulanmış yedeği, yoksa canlı Mackolik detayını kullan
   const totalScore = (homeScore || 0) + (awayScore || 0);
   if (isFullTime && totalScore > 0 && homeScorers.length === 0 && awayScorers.length === 0) {
-    if (!matchSummary.mackolikChecked) {
-      try {
-        await enrichPendingMatchesFromMackolik([matchSummary]);
-      } catch (err) {
-        console.warn('[sport] Mackolik golcü yedek kontrolü uyarısı:', err.message);
+    if (fallback && (fallback.homeScorers?.length || fallback.awayScorers?.length)) {
+      homeScorers = fallback.homeScorers || [];
+      awayScorers = fallback.awayScorers || [];
+    } else {
+      if (!matchSummary.mackolikChecked) {
+        try {
+          await enrichPendingMatchesFromMackolik([matchSummary]);
+        } catch (err) {
+          console.warn('[sport] Mackolik golcü yedek kontrolü uyarısı:', err.message);
+        }
       }
-    }
-    if ((matchSummary.mackolikHomeScorers?.length || 0) + (matchSummary.mackolikAwayScorers?.length || 0) > 0) {
-      homeScorers = matchSummary.mackolikHomeScorers || [];
-      awayScorers = matchSummary.mackolikAwayScorers || [];
+      if ((matchSummary.mackolikHomeScorers?.length || 0) + (matchSummary.mackolikAwayScorers?.length || 0) > 0) {
+        homeScorers = matchSummary.mackolikHomeScorers || [];
+        awayScorers = matchSummary.mackolikAwayScorers || [];
+      }
     }
   }
 
@@ -548,11 +562,12 @@ export async function fetchMatchDetails(matchSummary) {
     outcome = uzScore > oppScore ? 'win' : uzScore < oppScore ? 'lose' : 'draw';
   }
 
-  const defaultStadium = matchSummary.home.id === TFF_TEAM_ID ? 'Uzunköprü Ergene Stadı' : '';
+  const defaultStadium = matchSummary.home.id === TFF_TEAM_ID ? 'Ergene Stadı' : '';
   const stadium = stadiumRaw
     ? toTurkishTitleCase(stadiumRaw.split(' - ')[0])
-    : matchSummary.mackolikStadium || defaultStadium;
-  const htExtra = matchSummary.mackolikHalfTime ? ` • ${matchSummary.mackolikHalfTime}` : '';
+    : matchSummary.mackolikStadium || fallback?.stadium || defaultStadium;
+  const resolvedHalfTime = matchSummary.mackolikHalfTime || fallback?.halfTime || '';
+  const htExtra = resolvedHalfTime ? ` • ${resolvedHalfTime}` : '';
 
   const fullMatch = {
     ...matchSummary,
