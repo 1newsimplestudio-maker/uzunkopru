@@ -708,7 +708,24 @@
       "cardTitle": "Hz. Mevlana Camii'nde Sabah Namazı Buluşması",
       "snippet": "SABAH NAMAZINDA BİRARAYA GELDİLER… Hz. Mevlana Camii’nde düzenlenen sabah namazı buluşmasında vatandaşlar aynı safta bul",
       "checkedAt": "2026-12-07T17:38:22.243Z"
+    },
+    {
+      "key": "1b09f6ce66e160b5",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "VALİ KARAKAYA'DAN JANDARMA KOMUTANLIĞINA ZİYARET",
+      "snippet": "📍 Edirne İl Jandarma Komutanlığı Valimiz Ahmet Karakaya, Edirne İl Jandarma Komutanlığı’nı ziyaret etti. İl Jandarma Ko",
+      "checkedAt": "2026-12-07T18:36:28.955Z"
+    },
+    {
+      "key": "ce92eaea1f7c200a",
+      "pageName": "Edirne SYDV",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Bugün AK Parti Edirne İl Kadın Kolları Başkanı Yıldız Yeşilkurt ve beraberindeki heyeti vakfımızda a",
+      "checkedAt": "2026-12-07T18:36:33.714Z"
     }
   ],
-  "lastUpdated": "2026-12-07T17:38:22.244Z"
+  "lastUpdated": "2026-12-07T18:36:33.714Z"
 }
