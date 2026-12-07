@@ -498,7 +498,32 @@
       "cardTitle": "Edirne'de Katı Atık Bedeli Krizi",
       "snippet": "Katı Atık Bedelinde Kriz Çözülemedi Edirne Belediye Başkanı Av. Filiz Gencan tarafından hukuka aykırılık gerekçesiyle ye",
       "checkedAt": "2026-12-07T12:38:52.337Z"
+    },
+    {
+      "key": "b780827f78414e0f",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Pazaryerinde Esnafa Sıcak Çorba İkramı",
+      "snippet": "Uzunköprü Belediyesi olarak sabahın ilk saatlerinde Pazartesi Pazarımızdaki esnafımıza sıcak çorba dağıtımımızı yaptık. ",
+      "checkedAt": "2026-12-07T13:06:18.767Z"
+    },
+    {
+      "key": "045d4ed580ee2f7c",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Diyanet İşleri Başkanımız Sayın Prof. Dr. Safi Arpaguş, Valimiz Ahmet Karakaya’yı ziyaret etti. ▪️\"M",
+      "checkedAt": "2026-12-07T13:06:22.225Z"
+    },
+    {
+      "key": "e20d7f141319ded7",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne’de sanayi sitesinde meydana gelen olayda, sobaya benzin döken 15 yaşındaki işçi bir anda alev",
+      "checkedAt": "2026-12-07T13:06:24.957Z"
     }
   ],
-  "lastUpdated": "2026-12-07T12:38:52.338Z"
+  "lastUpdated": "2026-12-07T13:06:24.958Z"
 }
