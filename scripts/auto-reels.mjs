@@ -10,17 +10,255 @@ const GRAPH_VERSION = 'v22.0';
 const WIDTH = 1080;
 const HEIGHT = 1920;
 const FPS = 30;
-const DURATION_SEC = 15;
-const TOTAL_FRAMES = FPS * DURATION_SEC; // 450 kare (tam 15.00 sn)
+const DEFAULT_DURATION_SEC = 15;
+const VO_LEAD_IN_SEC = 0.25;
 
 const appUrl = (process.env.APP_URL || 'https://uzunkoprudeyasam.vercel.app').replace(/\/$/, '');
 const pageId = process.env.FB_PAGE_ID;
 const fbToken = process.env.FB_PAGE_ACCESS_TOKEN;
-const reelType = process.env.REEL_TYPE || 'intro'; // 'intro' | 'daily_digest'
+const reelType = process.env.REEL_TYPE || 'intro'; // 'intro' | 'daily_digest' | 'villages_poll' | 'five_facts'
 const dryRun = process.env.DRY_RUN === 'true';
+const voiceoverEnabled = process.env.VOICEOVER !== 'false'; // Varsayılan: Türkçe stüdyo seslendirme AÇIK
+const voiceGender = (process.env.VOICE_GENDER || 'male').toLowerCase(); // 'male' (Orus) | 'female' (Aoede)
+const scheduleAtRaw = (process.env.SCHEDULE_AT || '').trim();
 const outDir = path.resolve(process.env.OUT_DIR || 'out-reels');
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+function parseScheduleUnix(raw) {
+  if (!raw || raw === 'false' || raw === 'now') return null;
+  let unix = /^\d{9,11}$/.test(raw) ? Number(raw) : Math.floor(new Date(raw).getTime() / 1000);
+  if (!Number.isFinite(unix) || unix <= 0) {
+    throw new Error(`Geçersiz SCHEDULE_AT değeri: "${raw}" (ISO tarih veya Unix saniye girin)`);
+  }
+  const nowUnix = Math.floor(Date.now() / 1000);
+  if (unix < nowUnix + 600) {
+    throw new Error(`Planlı yayın zamanı en az 10 dakika ileride olmalıdır (girilen: ${unix}, şu an: ${nowUnix})`);
+  }
+  return unix;
+}
+
+function buildVoiceoverParagraphs(type, meta) {
+  if (type === 'five_facts') {
+    return [
+      'Uzunköprü hakkında herkesin bilmesi gereken beş büyük gerçek!',
+      "Bir: Bin üç yüz doksan iki metre uzunluğu ve yüz yetmiş dört kemeriyle, dünyanın üzerinde hâlâ ulaşım sağlanan en uzun taş köprüsü Uzunköprü'dedir.",
+      "İki: Bin dört yüz kırk üç yılında Sultan İkinci Murad tarafından kurulan Uzunköprü, Osmanlı Devleti'nin Rumeli'de sıfırdan inşa ettiği ilk Türk şehridir.",
+      "Üç: Köprü kemerlerindeki aslan ve fil kabartmalarıyla ünlü bu eşsiz miras, iki bin on beş yılından beri UNESCO Dünya Kültür Mirası Geçici Listesi'ndedir.",
+      "Dört: Ergene Havzası'nın bereketli ovası, elli üç köyü ve Kırcasalih beldesiyle Türkiye'nin en büyük çeltik ve ayçiçeği üretim merkezlerinden biridir.",
+      "Beş: Doğu Trakya'nın tam kalbindeki kavşak konumu ve tarihi demiryolu sınır kapısıyla Avrupa'ya açılan ilçemizden haberdar olmak için, Uzunköprü'de Yaşam'ı hemen takip edin!",
+    ];
+  }
+  if (type === 'villages_poll') {
+    return [
+      "Uzunköprü'ye soruyoruz: Sizce ilçemizin en güzel köyü hangisi?",
+      "Kurtbey'den Hamidiye'ye, Karapınar'dan Çalıköy'e; doğası ve sıcak insanlarıyla her köyümüz ayrı güzel.",
+      'Ergene Ovası’ndan Meriç sınırına elli üç köyümüz, Kırcasalih beldemiz ve tüm mahallelerimizin yeri gönlümüzde ayrı.',
+      'Köy kahvesinin samimi muhabbeti mi, bereketli toprağı mı? Sizin köyünüzü özel kılan en güzel özellik ne?',
+      'Hemen köyünüzü yorumlara yazın, hemşehrilerinizi etiketleyin ve sayfamızı takip etmeyi unutmayın!',
+    ];
+  }
+  if (type === 'daily_digest') {
+    return [
+      "Uzunköprü'de bugün neler var? İşte şehrimizin günlük rehberi!",
+      'Her sabah saat sekizde günlük hava durumu ve saat dokuzda güncel nöbetçi eczane bilgileri sayfamızda.',
+      'Uzunköprü ve Edirne genelinden doğrulanmış, gerçek fotoğraflı anlık yerel haberler ve resmi duyurular.',
+      'Uzunköprüspor maç takvimi, canlı sonuçlar, puan durumu ve haftalık yaşam rehberi.',
+      "Şehrimizde olup bitenlerden habersiz kalmamak için, Uzunköprü'de Yaşam sayfasını beğenip takip etmeyi unutmayın!",
+    ];
+  }
+  return [
+    "Tarihi taş köprümüzün şehri Uzunköprü'nün dijital buluşma noktasına hoş geldiniz!",
+    'Her sabah düzenli hava durumu ve güncel nöbetçi eczane rehberi tam vaktinde ekranınızda.',
+    'Belediye, kaymakamlık ve şehrimizden doğru, tarafsız, gerçek fotoğraflı yerel haberler.',
+    'Sarı yeşil sevdamız Uzunköprüspor heyecanı ve her hafta özel kültür yaşam içerikleri.',
+    "Ailemize katılmak için Uzunköprü'de Yaşam sayfasını hemen beğenin ve takip edin!",
+  ];
+}
+
+async function synthesizeTurkishVoiceover(paragraphs, gender = 'male') {
+  const keys = [...new Set([process.env.GEMINI_API_KEY, process.env.GEMINI_FB_API_KEY].map((k) => (k || '').trim()).filter(Boolean))];
+  if (!voiceoverEnabled || keys.length === 0) {
+    console.log('ℹ️ Seslendirme kapalı veya GEMINI_API_KEY tanımlı değil; sadece akustik fon müziği kullanılacak.');
+    return null;
+  }
+
+  const voiceName = gender === 'female' ? 'Aoede' : 'Orus';
+  const styleTone =
+    gender === 'female'
+      ? 'sıcak, samimi, akıcı ve enerjik bir Türkçe televizyon sunucusu tonuyla'
+      : 'tok, sıcak, güven veren, akıcı ve doğal bir Türkçe belgesel ve haber spikeri tonuyla';
+
+  const promptText =
+    `Aşağıdaki metni ${styleTone} seslendir. Her paragraf arasında yarım saniyelik belirgin ve doğal bir nefes es'i bırak:\n\n` +
+    paragraphs.join('\n\n');
+
+  const payload = JSON.stringify({
+    contents: [{ parts: [{ text: promptText }] }],
+    generationConfig: {
+      responseModalities: ['AUDIO'],
+      speechConfig: {
+        voiceConfig: {
+          prebuiltVoiceConfig: { voiceName },
+        },
+      },
+    },
+  });
+
+  for (const apiKey of keys) {
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        console.log(`🎙️ Gemini 2.5 Flash TTS Türkçe seslendirme üretiliyor (Spiker: ${voiceName}, deneme ${attempt})...`);
+        const res = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${encodeURIComponent(apiKey)}`,
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json; charset=utf-8' },
+            body: payload,
+            signal: AbortSignal.timeout(60000),
+          }
+        );
+        const data = await res.json();
+        const inline = data?.candidates?.[0]?.content?.parts?.find((p) => p?.inlineData?.data)?.inlineData;
+        if (!res.ok || !inline?.data) {
+          throw new Error(data?.error?.message || `HTTP ${res.status}`);
+        }
+        const pcmBuf = Buffer.from(inline.data, 'base64');
+        const rateMatch = String(inline.mimeType || '').match(/rate=(\d+)/i);
+        const sampleRate = rateMatch ? Number(rateMatch[1]) : 24000;
+        const durationSec = pcmBuf.length / (sampleRate * 2);
+        console.log(`✅ Türkçe seslendirme hazır: ${durationSec.toFixed(2)} sn (${pcmBuf.length} bytes, ${sampleRate} Hz, ses: ${voiceName})`);
+        return { pcmBuf, sampleRate, durationSec, voiceName };
+      } catch (err) {
+        console.warn(`⚠️ TTS denemesi başarısız (${err.message})`);
+        await sleep(1800 * attempt);
+      }
+    }
+  }
+  console.warn('⚠️ Seslendirme üretilemedi, müzikli moda geri dönülüyor.');
+  return null;
+}
+
+function detectSceneWindowsFromPcm(pcmBuf, sampleRate, paragraphs) {
+  const sceneCount = paragraphs.length;
+  const totalSamples = Math.floor(pcmBuf.length / 2);
+  const voDur = totalSamples / sampleRate;
+  const winSamples = Math.floor(sampleRate * 0.02); // 20 ms
+  const rms = [];
+
+  for (let i = 0; i + winSamples <= totalSamples; i += winSamples) {
+    let sum = 0;
+    for (let j = 0; j < winSamples; j++) {
+      const v = pcmBuf.readInt16LE((i + j) * 2) / 32768;
+      sum += v * v;
+    }
+    rms.push(Math.sqrt(sum / winSamples));
+  }
+
+  const activeRms = rms.filter((x) => x > 0.015).sort((a, b) => a - b);
+  const medActive = activeRms.length ? activeRms[Math.floor(activeRms.length * 0.5)] : 0.08;
+  const silThresh = Math.max(0.0065, Math.min(0.013, medActive * 0.11));
+
+  let firstSpeech = 0;
+  let lastSpeech = voDur;
+  for (let k = 0; k < rms.length; k++) {
+    if (rms[k] > silThresh * 1.5) {
+      firstSpeech = k * 0.02;
+      break;
+    }
+  }
+  for (let k = rms.length - 1; k >= 0; k--) {
+    if (rms[k] > silThresh * 1.5) {
+      lastSpeech = (k + 1) * 0.02;
+      break;
+    }
+  }
+
+  // Tüm >= 0.18 sn sessizlik aralıklarını çıkar
+  const pauses = [];
+  let inSil = false;
+  let s0 = 0;
+  for (let k = 0; k < rms.length; k++) {
+    if (rms[k] < silThresh) {
+      if (!inSil) {
+        inSil = true;
+        s0 = k;
+      }
+    } else if (inSil) {
+      const len = (k - s0) * 0.02;
+      if (len >= 0.18) {
+        pauses.push({
+          start: s0 * 0.02,
+          end: k * 0.02,
+          mid: ((s0 + k) / 2) * 0.02,
+          len,
+        });
+      }
+      inSil = false;
+    }
+  }
+
+  // "Bir:", "İki:" gibi kısa geçiş kelimelerinin iki yanındaki es'leri tek paragraf-başı kümesinde birleştir
+  const clusters = [];
+  for (const p of pauses) {
+    if (p.start < firstSpeech + 1.2 || p.end > lastSpeech - 1.2) continue;
+    const prev = clusters[clusters.length - 1];
+    if (prev && p.start - prev.end < 0.65) {
+      prev.end = p.end;
+      prev.totalSilence += p.len;
+      prev.pauses.push(p);
+    } else {
+      clusters.push({
+        start: p.start,
+        end: p.end,
+        cutTime: p.mid, // İlk es'in tam ortası -> yeni slayt tam "Bir:", "İki:" denmeden önce açılır!
+        totalSilence: p.len,
+        pauses: [p],
+      });
+    }
+  }
+
+  const charLengths = paragraphs.map((p) => p.length);
+  const totalChars = charLengths.reduce((a, b) => a + b, 0);
+  const speechSpan = Math.max(4, lastSpeech - firstSpeech);
+
+  const cuts = [0];
+  let cumChars = 0;
+  for (let b = 1; b < sceneCount; b++) {
+    cumChars += charLengths[b - 1];
+    const expected = firstSpeech + speechSpan * (cumChars / totalChars);
+    const prevCutRaw = cuts[b - 1] === 0 ? firstSpeech : cuts[b - 1] - VO_LEAD_IN_SEC;
+    const minT = Math.max(prevCutRaw + 2.0, expected - 4.4);
+    const maxT = Math.min(lastSpeech - 1.8, expected + 4.4);
+
+    let bestCluster = null;
+    let bestScore = -Infinity;
+    for (const c of clusters) {
+      if (c.cutTime < minT || c.cutTime > maxT) continue;
+      const score = c.totalSilence - 0.14 * Math.abs(c.cutTime - expected);
+      if (score > bestScore) {
+        bestScore = score;
+        bestCluster = c;
+      }
+    }
+
+    const chosenRaw = bestCluster ? bestCluster.cutTime : Math.max(prevCutRaw + 2.2, expected);
+    cuts.push(Number((chosenRaw + VO_LEAD_IN_SEC).toFixed(2)));
+  }
+
+  const totalDurationSec = Math.ceil((VO_LEAD_IN_SEC + lastSpeech + 1.05) * 2) / 2;
+  cuts.push(totalDurationSec);
+
+  const sceneWindows = [];
+  for (let i = 0; i < sceneCount; i++) {
+    sceneWindows.push({ start: cuts[i], end: cuts[i + 1] });
+  }
+  console.log(
+    '🎬 Ses-Görüntü tam senkron sahne aralıkları:',
+    sceneWindows.map((w, idx) => `Sahne ${idx + 1}: ${w.start.toFixed(2)}s-${w.end.toFixed(2)}s`).join(' | ')
+  );
+  return { totalDurationSec, sceneWindows };
+}
 
 function findChromeBinary() {
   const candidates = [
@@ -35,41 +273,50 @@ function findChromeBinary() {
   return candidates.find((p) => fs.existsSync(p)) || null;
 }
 
-// 120 BPM (her 3.0 sn sahne geçişi tam 6 vuruşluk ölçü başına oturur) telifsiz, sıcak akustik marimba + pad fon müziği
-function generateWarmAcousticWav(filePath, durationSec = DURATION_SEC, style = 'intro') {
+// Telifsiz sıcak akustik fon müziği + varsa Türkçe stüdyo seslendirme (otomatik ducking miksajlı)
+function generateWarmAcousticWav(filePath, durationSec = DEFAULT_DURATION_SEC, style = 'intro', sceneWindows = null, voiceover = null) {
   const sampleRate = 44100;
   const totalSamples = Math.floor(sampleRate * durationSec);
   const left = new Float32Array(totalSamples);
   const right = new Float32Array(totalSamples);
 
-  // 'villages_poll' için Trakya kırsalına yakışan neşeli, aydınlık Sol Majör (G Major / D Major) akustik yürüyüş
-  const scenes =
-    style === 'villages_poll'
+  const chords =
+    style === 'five_facts'
       ? [
-          { start: 0, end: 3, bass: 196.0, pad: [392.0, 493.88, 587.33, 739.99], arp: [392.0, 493.88, 587.33, 783.99, 659.25, 587.33] },
-          { start: 3, end: 6, bass: 146.83, pad: [293.66, 369.99, 440.0, 659.25], arp: [293.66, 440.0, 587.33, 659.25, 587.33, 440.0] },
-          { start: 6, end: 9, bass: 164.81, pad: [329.63, 392.0, 493.88, 587.33], arp: [329.63, 392.0, 493.88, 659.25, 587.33, 493.88] },
-          { start: 9, end: 12, bass: 130.81, pad: [261.63, 392.0, 493.88, 587.33], arp: [261.63, 392.0, 523.25, 659.25, 587.33, 493.88] },
-          { start: 12, end: 15, bass: 196.0, pad: [392.0, 493.88, 587.33, 880.0], arp: [392.0, 587.33, 783.99, 880.0, 783.99, 987.77] },
+          // Belgesel ağırlığına yakışan sıcak, asil Re Minör -> Si Bemol -> Fa -> Do -> Sol Minör -> Re Majör yürüyüşü
+          { bass: 146.83, pad: [293.66, 349.23, 440.0, 523.25], arp: [293.66, 440.0, 523.25, 587.33, 523.25, 440.0] },
+          { bass: 116.54, pad: [233.08, 349.23, 440.0, 587.33], arp: [233.08, 349.23, 440.0, 587.33, 523.25, 440.0] },
+          { bass: 174.61, pad: [349.23, 440.0, 523.25, 659.25], arp: [349.23, 440.0, 523.25, 659.25, 587.33, 523.25] },
+          { bass: 130.81, pad: [261.63, 329.63, 392.0, 587.33], arp: [261.63, 392.0, 493.88, 587.33, 523.25, 392.0] },
+          { bass: 196.0, pad: [293.66, 392.0, 466.16, 587.33], arp: [392.0, 466.16, 587.33, 698.46, 587.33, 466.16] },
+          { bass: 146.83, pad: [293.66, 369.99, 440.0, 587.33], arp: [293.66, 440.0, 554.37, 659.25, 587.33, 739.99] },
         ]
-      : [
-          { start: 0, end: 3, bass: 174.61, pad: [349.23, 440.0, 523.25, 659.25], arp: [349.23, 440.0, 523.25, 659.25, 523.25, 440.0] },
-          { start: 3, end: 6, bass: 130.81, pad: [261.63, 329.63, 392.0, 587.33], arp: [261.63, 392.0, 440.0, 587.33, 523.25, 392.0] },
-          { start: 6, end: 9, bass: 146.83, pad: [293.66, 349.23, 440.0, 523.25], arp: [293.66, 440.0, 523.25, 659.25, 523.25, 440.0] },
-          { start: 9, end: 12, bass: 116.54, pad: [233.08, 349.23, 440.0, 587.33], arp: [349.23, 440.0, 587.33, 698.46, 587.33, 523.25] },
-          { start: 12, end: 15, bass: 174.61, pad: [349.23, 440.0, 523.25, 783.99], arp: [349.23, 523.25, 659.25, 783.99, 659.25, 880.0] },
-        ];
+      : style === 'villages_poll'
+        ? [
+            { bass: 196.0, pad: [392.0, 493.88, 587.33, 739.99], arp: [392.0, 493.88, 587.33, 783.99, 659.25, 587.33] },
+            { bass: 146.83, pad: [293.66, 369.99, 440.0, 659.25], arp: [293.66, 440.0, 587.33, 659.25, 587.33, 440.0] },
+            { bass: 164.81, pad: [329.63, 392.0, 493.88, 587.33], arp: [329.63, 392.0, 493.88, 659.25, 587.33, 493.88] },
+            { bass: 130.81, pad: [261.63, 392.0, 493.88, 587.33], arp: [261.63, 392.0, 523.25, 659.25, 587.33, 493.88] },
+            { bass: 196.0, pad: [392.0, 493.88, 587.33, 880.0], arp: [392.0, 587.33, 783.99, 880.0, 783.99, 987.77] },
+          ]
+        : [
+            { bass: 174.61, pad: [349.23, 440.0, 523.25, 659.25], arp: [349.23, 440.0, 523.25, 659.25, 523.25, 440.0] },
+            { bass: 130.81, pad: [261.63, 329.63, 392.0, 587.33], arp: [261.63, 392.0, 440.0, 587.33, 523.25, 392.0] },
+            { bass: 146.83, pad: [293.66, 349.23, 440.0, 523.25], arp: [293.66, 440.0, 523.25, 659.25, 523.25, 440.0] },
+            { bass: 116.54, pad: [233.08, 349.23, 440.0, 587.33], arp: [349.23, 440.0, 587.33, 698.46, 587.33, 523.25] },
+            { bass: 174.61, pad: [349.23, 440.0, 523.25, 783.99], arp: [349.23, 523.25, 659.25, 783.99, 659.25, 880.0] },
+          ];
 
-  // 1) Sıcak stereo pad + sahne başı yumuşak bas
+  const barLen = durationSec > 20 ? 4.0 : 3.0;
+
+  // 1) Sıcak stereo pad + ölçü başı yumuşak bas
   for (let i = 0; i < totalSamples; i++) {
     const t = i / sampleRate;
-    const scIdx = Math.min(scenes.length - 1, Math.floor(t / 3));
-    const sc = scenes[scIdx];
-    const localT = t - sc.start;
+    const sc = chords[Math.floor(t / barLen) % chords.length];
+    const localT = t % barLen;
 
-    // Sahne içi yumuşak pad zarfı
     const padAttack = Math.min(1, localT / 0.35);
-    const padRelease = localT > 2.65 ? Math.max(0.35, 1 - (localT - 2.65) / 0.55) : 1;
+    const padRelease = localT > barLen - 0.35 ? Math.max(0.38, 1 - (localT - (barLen - 0.35)) / 0.55) : 1;
     const padEnv = padAttack * padRelease * 0.048;
 
     let padL = 0;
@@ -83,7 +330,6 @@ function generateWarmAcousticWav(filePath, durationSec = DURATION_SEC, style = '
     left[i] += padL * padEnv;
     right[i] += padR * padEnv;
 
-    // Her 1.0 sn'de (2 vuruşta bir) sıcak akustik bas darbesi
     const beatPos = localT % 1.0;
     const bassEnv = Math.min(1, beatPos / 0.015) * Math.exp(-beatPos * 3.2) * 0.16;
     const bassSig = Math.sin(2 * Math.PI * sc.bass * t) + 0.32 * Math.sin(2 * Math.PI * sc.bass * 2 * t);
@@ -91,15 +337,14 @@ function generateWarmAcousticWav(filePath, durationSec = DURATION_SEC, style = '
     right[i] += bassSig * bassEnv;
   }
 
-  // 2) Akustik marimba/gitar arpej notaları (her 0.25 sn = 8'lik nota, 120 BPM)
+  // 2) Akustik marimba/gitar arpej notaları
   const stepSec = 0.25;
   const totalSteps = Math.floor((durationSec - 0.35) / stepSec);
   for (let step = 0; step < totalSteps; step++) {
     const noteStart = step * stepSec;
-    const scIdx = Math.min(scenes.length - 1, Math.floor(noteStart / 3));
-    const sc = scenes[scIdx];
+    const sc = chords[Math.floor(noteStart / barLen) % chords.length];
     const freq = sc.arp[step % sc.arp.length];
-    const pan = 0.5 + 0.26 * Math.sin(step * 1.15); // nazik stereo genişlik
+    const pan = 0.5 + 0.26 * Math.sin(step * 1.15);
     const accent = step % 4 === 0 ? 1.0 : step % 2 === 0 ? 0.76 : 0.62;
     const noteDur = 0.85;
     const startIdx = Math.floor(noteStart * sampleRate);
@@ -117,15 +362,17 @@ function generateWarmAcousticWav(filePath, durationSec = DURATION_SEC, style = '
     }
   }
 
-  // 3) Sahne geçişlerinde (0s, 3s, 6s, 9s, 12s) zarif kristal geçiş tınısı
+  // 3) Sahne geçişlerinde zarif kristal geçiş tınısı
   const chimeFreqs = [1046.5, 1318.5, 1567.98];
-  for (const cutSec of [0.02, 3.0, 6.0, 9.0, 12.0]) {
+  const cutTimes = sceneWindows ? sceneWindows.map((w) => (w.start < 0.02 ? 0.02 : w.start)) : [0.02, 3.0, 6.0, 9.0, 12.0];
+  const chimeLevel = voiceover ? 0.022 : 0.045;
+  for (const cutSec of cutTimes) {
     chimeFreqs.forEach((cf, idx) => {
       const s0 = Math.floor((cutSec + idx * 0.045) * sampleRate);
       const s1 = Math.min(totalSamples, s0 + Math.floor(0.9 * sampleRate));
       for (let i = s0; i < s1; i++) {
         const ct = (i - s0) / sampleRate;
-        const env = Math.min(1, ct / 0.008) * Math.exp(-ct * 5.2) * 0.045;
+        const env = Math.min(1, ct / 0.008) * Math.exp(-ct * 5.2) * chimeLevel;
         const sig = Math.sin(2 * Math.PI * cf * ct);
         left[i] += sig * env * (idx % 2 === 0 ? 1.0 : 0.7);
         right[i] += sig * env * (idx % 2 === 1 ? 1.0 : 0.7);
@@ -133,22 +380,77 @@ function generateWarmAcousticWav(filePath, durationSec = DURATION_SEC, style = '
     });
   }
 
-  // 4) Yumuşak stereo yankı (0.375 sn dotted-8th delay) + giriş/çıkış fade ve soft-limiter
+  // 4) Yumuşak stereo yankı
   const delaySamples = Math.floor(0.375 * sampleRate);
   for (let i = delaySamples; i < totalSamples; i++) {
     left[i] += right[i - delaySamples] * 0.18;
     right[i] += left[i - delaySamples] * 0.18;
   }
 
-  const dataSize = totalSamples * 4; // 2 kanal * 2 byte
+  // 5) Türkçe Stüdyo Seslendirme Resampling (24kHz -> 44.1kHz Catmull-Rom) + Otomatik Fon Müziği Kısma (Ducking)
+  let vo44 = null;
+  let duckEnv = null;
+  if (voiceover?.pcmBuf && voiceover.pcmBuf.length > 100) {
+    const srcRate = voiceover.sampleRate || 24000;
+    const srcLen = Math.floor(voiceover.pcmBuf.length / 2);
+    const src = new Float32Array(srcLen);
+    const absVals = [];
+    for (let i = 0; i < srcLen; i++) {
+      const v = voiceover.pcmBuf.readInt16LE(i * 2) / 32768;
+      src[i] = v;
+      const av = Math.abs(v);
+      if (av > 0.02) absVals.push(av);
+    }
+    absVals.sort((a, b) => a - b);
+    const p98 = absVals.length ? absVals[Math.floor(absVals.length * 0.98)] : 0.5;
+    const normGain = Math.min(2.4, Math.max(0.85, 0.78 / Math.max(0.08, p98)));
+
+    vo44 = new Float32Array(totalSamples);
+    const leadSamples = Math.floor(VO_LEAD_IN_SEC * sampleRate);
+    const ratio = srcRate / sampleRate;
+    const normTanh = Math.tanh(1.18);
+
+    for (let i = leadSamples; i < totalSamples; i++) {
+      const pos = (i - leadSamples) * ratio;
+      const idx = Math.floor(pos);
+      if (idx >= srcLen - 1) break;
+      const frac = pos - idx;
+      const y0 = src[Math.max(0, idx - 1)];
+      const y1 = src[idx];
+      const y2 = src[Math.min(srcLen - 1, idx + 1)];
+      const y3 = src[Math.min(srcLen - 1, idx + 2)];
+      // Catmull-Rom kübik interpolasyon
+      const c0 = y1;
+      const c1 = 0.5 * (y2 - y0);
+      const c2 = y0 - 2.5 * y1 + 2 * y2 - 0.5 * y3;
+      const c3 = 0.5 * (y3 - y0) + 1.5 * (y1 - y2);
+      const raw = ((c3 * frac + c2) * frac + c1) * frac + c0;
+      vo44[i] = (Math.tanh(raw * normGain * 1.18) / normTanh) * 0.86;
+    }
+
+    // 45 ms ileri-bakışlı (lookahead) yumuşak konuşma zarfı -> spiker konuşurken müzik %20'ye iner, nefes aralarında %46'ya yükselir
+    duckEnv = new Float32Array(totalSamples);
+    const lookahead = Math.floor(0.045 * sampleRate);
+    const attCoeff = 1 - Math.exp(-1 / (0.025 * sampleRate));
+    const relCoeff = 1 - Math.exp(-1 / (0.42 * sampleRate));
+    let env = 0;
+    for (let i = 0; i < totalSamples; i++) {
+      const lookIdx = Math.min(totalSamples - 1, i + lookahead);
+      const target = Math.min(1, Math.abs(vo44[lookIdx]) * 4.4);
+      env += (target - env) * (target > env ? attCoeff : relCoeff);
+      duckEnv[i] = 0.46 - 0.26 * env;
+    }
+  }
+
+  const dataSize = totalSamples * 4;
   const wav = Buffer.alloc(44 + dataSize);
   wav.write('RIFF', 0);
   wav.writeUInt32LE(36 + dataSize, 4);
   wav.write('WAVE', 8);
   wav.write('fmt ', 12);
   wav.writeUInt32LE(16, 16);
-  wav.writeUInt16LE(1, 20); // PCM
-  wav.writeUInt16LE(2, 22); // Stereo
+  wav.writeUInt16LE(1, 20);
+  wav.writeUInt16LE(2, 22);
   wav.writeUInt32LE(sampleRate, 24);
   wav.writeUInt32LE(sampleRate * 4, 28);
   wav.writeUInt16LE(4, 32);
@@ -160,10 +462,11 @@ function generateWarmAcousticWav(filePath, durationSec = DURATION_SEC, style = '
   for (let i = 0; i < totalSamples; i++) {
     const t = i / sampleRate;
     const fadeIn = Math.min(1, t / 0.25);
-    const fadeOut = t > durationSec - 1.1 ? Math.max(0, (durationSec - t) / 1.1) : 1;
-    const gain = fadeIn * fadeOut;
-    const l = Math.tanh(left[i] * gain * 1.15) * 0.9;
-    const r = Math.tanh(right[i] * gain * 1.15) * 0.9;
+    const fadeOut = t > durationSec - 1.05 ? Math.max(0, (durationSec - t) / 1.05) : 1;
+    const musicGain = fadeIn * fadeOut * (duckEnv ? duckEnv[i] : 1.15);
+    const voiceSample = vo44 ? vo44[i] : 0;
+    const l = Math.tanh(left[i] * musicGain + voiceSample) * 0.93;
+    const r = Math.tanh(right[i] * musicGain + voiceSample) * 0.93;
     wav.writeInt16LE(Math.max(-32767, Math.min(32767, Math.round(l * 32767))), offset);
     wav.writeInt16LE(Math.max(-32767, Math.min(32767, Math.round(r * 32767))), offset + 2);
     offset += 4;
@@ -205,7 +508,7 @@ async function fetchJsonSafe(url) {
   }
 }
 
-function buildReelRendererHtml(assets, meta) {
+function buildReelRendererHtml(assets, meta, totalFrames) {
   return `<!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -333,18 +636,26 @@ function drawCircularLogo(cx, cy, radius, ringWidth = 5) {
 
 function drawTopBroadcastBar(t, sceneIdx) {
   ctx.save();
-  // Üst 5 parçalı hikaye/reels ilerleme çubuğu (y=116)
+  const wins = META.sceneWindows || [
+    { start: 0, end: 3 },
+    { start: 3, end: 6 },
+    { start: 6, end: 9 },
+    { start: 9, end: 12 },
+    { start: 12, end: 15 },
+  ];
+  const segCount = wins.length;
   const barY = 116;
   const totalW = W - 136;
-  const gap = 12;
-  const segW = (totalW - gap * 4) / 5;
-  for (let i = 0; i < 5; i++) {
+  const gap = 10;
+  const segW = (totalW - gap * (segCount - 1)) / segCount;
+  for (let i = 0; i < segCount; i++) {
     const sx = 68 + i * (segW + gap);
     roundRectPath(sx, barY, segW, 7, 4);
     ctx.fillStyle = 'rgba(255, 255, 255, 0.24)';
     ctx.fill();
 
-    const fillRatio = clamp((t - i * 3) / 3, 0, 1);
+    const wDur = Math.max(0.1, wins[i].end - wins[i].start);
+    const fillRatio = clamp((t - wins[i].start) / wDur, 0, 1);
     if (fillRatio > 0) {
       roundRectPath(sx, barY, segW * fillRatio, 7, 4);
       ctx.fillStyle = '#F6C85F';
@@ -352,14 +663,15 @@ function drawTopBroadcastBar(t, sceneIdx) {
     }
   }
 
-  // Kurumsal üst kimlik satırı (Sahne 1 ve 5'te büyük logo ortada olduğu için sade rozet, ara sahnelerde tam başlık)
-  if (sceneIdx >= 1 && sceneIdx <= 3) {
+  // Kurumsal üst kimlik satırı (ara sahnelerde tam başlık + sesli yayın rozeti)
+  if (sceneIdx >= 1 && sceneIdx <= segCount - 2) {
     const hy = 178;
-    roundRectPath(68, hy - 36, 470, 74, 37);
-    ctx.fillStyle = 'rgba(11, 25, 44, 0.72)';
+    const badgeW = META.hasVoiceover ? 510 : 470;
+    roundRectPath(68, hy - 36, badgeW, 74, 37);
+    ctx.fillStyle = 'rgba(11, 25, 44, 0.76)';
     ctx.fill();
     ctx.lineWidth = 1.5;
-    ctx.strokeStyle = 'rgba(246, 200, 95, 0.45)';
+    ctx.strokeStyle = 'rgba(246, 200, 95, 0.48)';
     ctx.stroke();
 
     drawCircularLogo(110, hy + 1, 27, 2.5);
@@ -371,7 +683,7 @@ function drawTopBroadcastBar(t, sceneIdx) {
 
     ctx.font = '600 17px "Plus Jakarta Sans", sans-serif';
     ctx.fillStyle = '#F6C85F';
-    ctx.fillText('● Yerel Topluluk & Haber', 153, hy + 20);
+    ctx.fillText(META.hasVoiceover ? '🔊 Sesli Özel İçerik • Uzunköprü' : '● Yerel Topluluk & Haber', 153, hy + 20);
   }
   ctx.restore();
 }
@@ -513,9 +825,9 @@ function drawHeadlinePair(line1, line2, y1, size, goldSecondLine, progress) {
 
 // --- 5 SAHNE ÇİZİMLERİ (TAM 15.0 SANİYE) ---
 
-function renderScene0(lt) {
+function renderScene0(lt, dur = 3.0) {
   // 0.0 - 3.0s: Gerçek Tarihi Uzunköprü Taş Köprüsü Gün Batımı + Güçlü Giriş
-  const u = lt / 3.0;
+  const u = clamp(lt / dur, 0, 1);
   drawCoverPhoto(IMGS.bridgeSunset, 1.03 + u * 0.08, -0.08 + u * 0.16, 0.02);
   drawCinematicScrim(0.65, 0.22, 0.88);
 
@@ -560,9 +872,9 @@ function renderScene0(lt) {
   }
 }
 
-function renderScene1(lt) {
+function renderScene1(lt, dur = 3.0) {
   // 3.0 - 6.0s: Gerçek Uzunköprü Çarşı Caddesi + Canlı 08:00 Hava Durumu & 09:00 Nöbetçi Eczane Kartları
-  const u = lt / 3.0;
+  const u = clamp(lt / dur, 0, 1);
   drawCoverPhoto(IMGS.carsiCadde, 1.04 + u * 0.08, 0.06 - u * 0.12, 0.0);
   drawCinematicScrim(0.76, 0.34, 0.9);
 
@@ -613,9 +925,9 @@ function renderScene1(lt) {
   );
 }
 
-function renderScene2(lt) {
+function renderScene2(lt, dur = 3.0) {
   // 6.0 - 9.0s: Gerçek T.C. Uzunköprü Hükümet Konağı + Doğrulanmış Yerel Haber & Özel İçerikler
-  const u = lt / 3.0;
+  const u = clamp(lt / dur, 0, 1);
   drawCoverPhoto(IMGS.hukumetKonagi, 1.03 + u * 0.08, -0.06 + u * 0.12, -0.02);
   drawCinematicScrim(0.78, 0.36, 0.92);
 
@@ -676,9 +988,9 @@ function renderScene2(lt) {
   );
 }
 
-function renderScene3(lt) {
+function renderScene3(lt, dur = 3.0) {
   // 9.0 - 12.0s: Gerçek Gündüz Taş Köprü Kemerleri + Uzunköprüspor & Haftalık Yaşam/Burç
-  const u = lt / 3.0;
+  const u = clamp(lt / dur, 0, 1);
   drawCoverPhoto(IMGS.kopruGunduz, 1.04 + u * 0.08, 0.05 - u * 0.1, 0.0);
   drawCinematicScrim(0.76, 0.32, 0.9);
 
@@ -729,9 +1041,9 @@ function renderScene3(lt) {
   );
 }
 
-function renderScene4(lt) {
+function renderScene4(lt, dur = 3.0) {
   // 12.0 - 15.0s: Gerçek Tarihi Telli Çeşme & Taş Köprü Kapanış — Beğenin & Takip Edin Daveti
-  const u = lt / 3.0;
+  const u = clamp(lt / dur, 0, 1);
   drawCoverPhoto(IMGS.telliCesme, 1.03 + u * 0.07, 0.0, -0.04 + u * 0.08);
   drawCinematicScrim(0.8, 0.62, 0.92);
 
@@ -855,9 +1167,9 @@ function drawVillageChipGrid(names, startY, lt) {
   }
 }
 
-function renderVillageScene0(lt) {
+function renderVillageScene0(lt, dur = 3.0) {
   // 0.0 - 3.0s: Gerçek Karapınar Köyü (Uzunköprü) DSLR Panoraması + Büyük Soru Başlığı
-  const u = lt / 3.0;
+  const u = clamp(lt / dur, 0, 1);
   drawCoverPhoto(IMGS.koyKarapinar, 1.04 + u * 0.09, -0.1 + u * 0.2, -0.02);
   drawCinematicScrim(0.68, 0.26, 0.88);
 
@@ -913,9 +1225,9 @@ function renderVillageScene0(lt) {
   );
 }
 
-function renderVillageScene1(lt) {
+function renderVillageScene1(lt, dur = 3.0) {
   // 3.0 - 6.0s: Gerçek Çalıköy (Uzunköprü) DSLR Fotoğrafı + 12 Resmi Köyümüz (1. Grup)
-  const u = lt / 3.0;
+  const u = clamp(lt / dur, 0, 1);
   drawCoverPhoto(IMGS.koyCalikoy, 1.04 + u * 0.08, 0.08 - u * 0.16, 0.0);
   drawCinematicScrim(0.76, 0.34, 0.9);
 
@@ -964,9 +1276,9 @@ function renderVillageScene1(lt) {
   );
 }
 
-function renderVillageScene2(lt) {
+function renderVillageScene2(lt, dur = 3.0) {
   // 6.0 - 9.0s: Gerçek Uzunköprü Çeltik Ovası DSLR Fotoğrafı + 12 Resmi Köyümüz (2. Grup) + Kırcasalih & Mahalleler
-  const u = lt / 3.0;
+  const u = clamp(lt / dur, 0, 1);
   drawCoverPhoto(IMGS.koyOvasi, 1.04 + u * 0.08, -0.07 + u * 0.14, 0.0);
   drawCinematicScrim(0.78, 0.36, 0.92);
 
@@ -1014,9 +1326,9 @@ function renderVillageScene2(lt) {
   );
 }
 
-function renderVillageScene3(lt) {
+function renderVillageScene3(lt, dur = 3.0) {
   // 9.0 - 12.0s: Gerçek Gündüz Taş Köprü & Yeşil Ergene Kıyısı + Haritamız + Duygusal Yorum Soruları
-  const u = lt / 3.0;
+  const u = clamp(lt / dur, 0, 1);
   drawCoverPhoto(IMGS.kopruGunduz, 1.04 + u * 0.08, 0.05 - u * 0.1, 0.0);
   drawCinematicScrim(0.76, 0.34, 0.91);
 
@@ -1066,9 +1378,9 @@ function renderVillageScene3(lt) {
   );
 }
 
-function renderVillageScene4(lt) {
+function renderVillageScene4(lt, dur = 3.0) {
   // 12.0 - 15.0s: Gerçek Gün Batımı Tarihi Taş Köprü — Yoruma Yaz, Hemşehrini Etiketle & Takip Et!
-  const u = lt / 3.0;
+  const u = clamp(lt / dur, 0, 1);
   drawCoverPhoto(IMGS.bridgeSunset, 1.03 + u * 0.08, -0.05 + u * 0.1, 0.0);
   drawCinematicScrim(0.76, 0.54, 0.92);
 
@@ -1136,10 +1448,422 @@ function renderVillageScene4(lt) {
   ctx.restore();
 }
 
+// --- "UZUNKÖPRÜ HAKKINDA BİLMENİZ GEREKEN 5 BÜYÜK GERÇEK" (6 SAHNELİ SESLİ BELGESEL) ---
+
+function drawFactHeroBox(cx, cy, w, h, kicker, bigStat, midLine, subLine, progress) {
+  if (progress <= 0.01) return;
+  const p = easeOutBack(clamp(progress, 0, 1));
+  ctx.save();
+  ctx.globalAlpha = clamp(progress * 1.35, 0, 1);
+  ctx.translate(cx, cy + (1 - easeOutCubic(clamp(progress, 0, 1))) * 46);
+  ctx.scale(0.9 + 0.1 * p, 0.9 + 0.1 * p);
+
+  ctx.save();
+  ctx.shadowColor = 'rgba(4, 10, 22, 0.62)';
+  ctx.shadowBlur = 42;
+  ctx.shadowOffsetY = 16;
+  roundRectPath(-w / 2, -h / 2, w, h, 36);
+  const bg = ctx.createLinearGradient(0, -h / 2, 0, h / 2);
+  bg.addColorStop(0, 'rgba(14, 32, 56, 0.92)');
+  bg.addColorStop(1, 'rgba(8, 20, 36, 0.95)');
+  ctx.fillStyle = bg;
+  ctx.fill();
+  ctx.lineWidth = 2.6;
+  ctx.strokeStyle = 'rgba(246, 200, 95, 0.78)';
+  ctx.stroke();
+  ctx.restore();
+
+  // Üst altın ince vurgu çizgisi
+  roundRectPath(-140, -h / 2 + 22, 280, 5, 3);
+  ctx.fillStyle = 'rgba(246, 200, 95, 0.65)';
+  ctx.fill();
+
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+
+  ctx.font = '800 22px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#FCE29F';
+  ctx.fillText(kicker, 0, -h / 2 + 64);
+
+  ctx.save();
+  ctx.shadowColor = 'rgba(246, 200, 95, 0.28)';
+  ctx.shadowBlur = 24;
+  ctx.font = '800 80px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#F6C85F';
+  ctx.fillText(bigStat, 0, -16);
+  ctx.restore();
+
+  ctx.font = '800 37px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#FFFFFF';
+  ctx.fillText(midLine, 0, 72);
+
+  ctx.font = '600 24px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#CFE0F5';
+  ctx.fillText(subLine, 0, 126);
+
+  ctx.restore();
+}
+
+function drawArchivalPhotoFrame(img, cx, cy, w, h, badgeText, progress) {
+  if (!img || progress <= 0.01) return;
+  const p = easeOutBack(clamp(progress, 0, 1));
+  ctx.save();
+  ctx.globalAlpha = clamp(progress * 1.35, 0, 1);
+  ctx.translate(cx, cy + (1 - easeOutCubic(clamp(progress, 0, 1))) * 44);
+  ctx.scale(0.9 + 0.1 * p, 0.9 + 0.1 * p);
+
+  ctx.save();
+  ctx.shadowColor = 'rgba(4, 12, 24, 0.65)';
+  ctx.shadowBlur = 40;
+  ctx.shadowOffsetY = 18;
+  roundRectPath(-w / 2 - 10, -h / 2 - 10, w + 20, h + 20, 28);
+  ctx.fillStyle = '#FAF3E3';
+  ctx.fill();
+  ctx.lineWidth = 2.5;
+  ctx.strokeStyle = '#F6C85F';
+  ctx.stroke();
+  ctx.restore();
+
+  ctx.save();
+  roundRectPath(-w / 2, -h / 2, w, h, 20);
+  ctx.clip();
+  // Tam çerçeveye kırpmadan/taşmadan (cover ama yatay orana birebir uyumlu) çiz
+  const scale = Math.max(w / img.naturalWidth, h / img.naturalHeight);
+  const dw = img.naturalWidth * scale;
+  const dh = img.naturalHeight * scale;
+  ctx.drawImage(img, -dw / 2, -dh / 2, dw, dh);
+  ctx.restore();
+
+  if (badgeText) {
+    ctx.font = '800 22px "Plus Jakarta Sans", sans-serif';
+    const bw = ctx.measureText(badgeText).width + 48;
+    const bh = 48;
+    roundRectPath(-bw / 2, h / 2 - 16, bw, bh, 24);
+    ctx.fillStyle = '#0D223A';
+    ctx.fill();
+    ctx.lineWidth = 2.2;
+    ctx.strokeStyle = '#F6C85F';
+    ctx.stroke();
+
+    ctx.fillStyle = '#FCE39D';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(badgeText, 0, h / 2 + 8);
+  }
+  ctx.restore();
+}
+
+function renderFactScene0(lt, dur = 4.5) {
+  // Sahne 0: Tarihi Taş Köprü Gün Batımı + "Uzunköprü Hakkında Bilmeniz Gereken 5 Büyük Gerçek" Girişi
+  const u = clamp(lt / dur, 0, 1);
+  drawCoverPhoto(IMGS.bridgeSunset, 1.03 + u * 0.09, -0.09 + u * 0.18, 0.01);
+  drawCinematicScrim(0.68, 0.28, 0.9);
+
+  const logoP = easeOutBack(clamp(lt / 0.65, 0, 1));
+  ctx.save();
+  ctx.translate(W / 2, 385);
+  ctx.scale(0.76 + 0.24 * logoP, 0.76 + 0.24 * logoP);
+  drawCircularLogo(0, 0, 116, 6);
+  ctx.restore();
+
+  drawPillTag(W / 2, 585, '🎙️ SESLİ ÖZEL DOSYA • TARİH & KÜLTÜR', smoothstep(0.08, 0.5, lt));
+
+  const hp = smoothstep(0.16, 0.72, lt);
+  ctx.save();
+  ctx.globalAlpha = hp;
+  ctx.translate(0, (1 - easeOutCubic(hp)) * 32);
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.shadowColor = 'rgba(0, 0, 0, 0.65)';
+  ctx.shadowBlur = 26;
+  ctx.shadowOffsetY = 6;
+
+  ctx.font = '800 64px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#FFFFFF';
+  ctx.fillText('Uzunköprü Hakkında', W / 2, 700);
+  ctx.fillText('Bilmeniz Gereken', W / 2, 782);
+
+  ctx.font = '800 78px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#F6C85F';
+  ctx.fillText('5 Büyük Gerçek!', W / 2, 878);
+  ctx.restore();
+
+  const subP = smoothstep(0.45, 1.0, lt);
+  ctx.save();
+  ctx.globalAlpha = subP;
+  ctx.font = '600 34px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#EEF5FF';
+  ctx.textAlign = 'center';
+  ctx.shadowColor = 'rgba(0,0,0,0.6)';
+  ctx.shadowBlur = 16;
+  ctx.fillText('Asırlık taş köprümüzden bereketli ovamıza,', W / 2, 1015);
+  ctx.fillText('kaç tanesini biliyordunuz? Sonuna kadar izleyin!', W / 2, 1066);
+  ctx.restore();
+
+  drawGlassRow(
+    W / 2,
+    1365,
+    880,
+    110,
+    '🌉',
+    "1443'ten Günümüze Tarihi Şehrimiz",
+    'Gerçek Arşiv Fotoğrafları ve Doğrulanmış Tarihi Bilgiler',
+    smoothstep(0.6, 1.15, lt)
+  );
+}
+
+function renderFactScene1(lt, dur = 9.0) {
+  // Sahne 1 (Gerçek #1): 1.392 Metre & 174 Kemer — Dünyanın En Uzun Taş Köprüsü
+  const u = clamp(lt / dur, 0, 1);
+  drawCoverPhoto(IMGS.kopruGunduz, 1.03 + u * 0.09, 0.06 - u * 0.12, 0.0);
+  drawCinematicScrim(0.78, 0.36, 0.91);
+
+  drawPillTag(W / 2, 290, '🏛️ GERÇEK #1 • DÜNYA MİMARLIK REKORU', smoothstep(0.04, 0.42, lt));
+  drawHeadlinePair('Dünyanın En Uzun', 'Taş Köprüsü!', 382, 62, true, smoothstep(0.08, 0.55, lt));
+
+  drawFactHeroBox(
+    W / 2,
+    745,
+    860,
+    340,
+    'ERGENE NEHRİ ÜZERİNDE ASIRLIK MÜHENDİSLİK HARİKASI',
+    '1.392 METRE',
+    '174 Taş Kemer  •  1427 – 1443',
+    "Başmimar Muslihiddin Usta'nın Ölümsüz Eseri",
+    clamp((lt - 0.16) / 0.62, 0, 1)
+  );
+
+  drawGlassRow(
+    W / 2,
+    1095,
+    880,
+    108,
+    '🌍',
+    'Dünyada Birinci Sırada',
+    'Üzerinde hâlâ ulaşım sağlanan dünyanın en uzun taş köprüsü',
+    smoothstep(0.42, 0.95, lt)
+  );
+  drawGlassRow(
+    W / 2,
+    1230,
+    880,
+    108,
+    '🧱',
+    'Tam 16 Yılda İnşa Edildi',
+    'Ergene Nehri taşkınlarına dayanacak özel kemer mimarisi',
+    smoothstep(0.62, 1.15, lt)
+  );
+}
+
+function renderFactScene2(lt, dur = 9.0) {
+  // Sahne 2 (Gerçek #2): 1443 — Osmanlı'nın Rumeli'de Kurduğu İlk Türk Şehri + Gerçek 1908 Arşiv Fotoğrafı
+  const u = clamp(lt / dur, 0, 1);
+  drawCoverPhoto(IMGS.hukumetKonagi, 1.03 + u * 0.08, -0.06 + u * 0.12, -0.02);
+  drawCinematicScrim(0.8, 0.42, 0.92);
+
+  drawPillTag(W / 2, 290, '📜 GERÇEK #2 • TARİHİ KURULUŞ (1443)', smoothstep(0.04, 0.42, lt));
+  drawHeadlinePair("Rumeli'de Kurulan", 'İlk Türk Şehri!', 382, 60, true, smoothstep(0.08, 0.55, lt));
+
+  drawArchivalPhotoFrame(
+    IMGS.kopru1908,
+    W / 2,
+    732,
+    860,
+    346,
+    '📸 1908 Gerçek Arşiv Fotoğrafı • Cisr-i Ergene',
+    clamp((lt - 0.16) / 0.65, 0, 1)
+  );
+
+  drawGlassRow(
+    W / 2,
+    1095,
+    880,
+    108,
+    '👑',
+    '1443 • Sultan II. Murad Han Kurdu',
+    'Köprü başına cami, imaret ve hamam külliyesi inşa edildi',
+    smoothstep(0.45, 0.98, lt)
+  );
+  drawGlassRow(
+    W / 2,
+    1230,
+    880,
+    108,
+    '🕌',
+    'Tarihi Adı: Cisr-i Ergene',
+    "Osmanlı'nın Avrupa yakasında sıfırdan kurduğu ilk Türk şehri",
+    smoothstep(0.65, 1.18, lt)
+  );
+}
+
+function renderFactScene3(lt, dur = 8.5) {
+  // Sahne 3 (Gerçek #3): 2015 UNESCO Dünya Kültür Mirası Geçici Listesi & Aslan-Fil Taş Kabartmaları
+  const u = clamp(lt / dur, 0, 1);
+  drawCoverPhoto(IMGS.telliCesme, 1.03 + u * 0.08, 0.0, -0.04 + u * 0.08);
+  drawCinematicScrim(0.8, 0.42, 0.92);
+
+  drawPillTag(W / 2, 290, '🏛️ GERÇEK #3 • DÜNYA KÜLTÜR MİRASI', smoothstep(0.04, 0.42, lt));
+  drawHeadlinePair('2015 Yılından Beri', 'UNESCO Listesinde!', 382, 60, true, smoothstep(0.08, 0.55, lt));
+
+  drawFactHeroBox(
+    W / 2,
+    745,
+    860,
+    340,
+    'BİRLEŞMİŞ MİLLETLER DÜNYA MİRASI ADAYI',
+    'UNESCO 2015',
+    'Dünya Kültür Mirası Geçici Listesi',
+    '13 Nisan 2015  •  Resmi Miras Kayıt No: 6042',
+    clamp((lt - 0.16) / 0.62, 0, 1)
+  );
+
+  drawGlassRow(
+    W / 2,
+    1095,
+    880,
+    108,
+    '🦁',
+    'Aslan, Fil ve Kuş Taş Kabartmaları',
+    'Kemer taşlarına işlenmiş 600 yıllık güç ve bereket simgeleri',
+    smoothstep(0.42, 0.95, lt)
+  );
+  drawGlassRow(
+    W / 2,
+    1230,
+    880,
+    108,
+    '⛲',
+    'Tarihi Telli Çeşme & Hürriyet Anıtı',
+    "Asırlık meydan çeşmemiz ve 1908 tarihli Özgürlük Anıtı mirasımız",
+    smoothstep(0.62, 1.15, lt)
+  );
+}
+
+function renderFactScene4(lt, dur = 8.5) {
+  // Sahne 4 (Gerçek #4): Türkiye'nin Çeltik ve Ayçiçeği Üretim Üssü (53 Köy + Kırcasalih)
+  const u = clamp(lt / dur, 0, 1);
+  drawCoverPhoto(IMGS.koyOvasi, 1.03 + u * 0.09, -0.08 + u * 0.16, 0.0);
+  drawCinematicScrim(0.78, 0.36, 0.92);
+
+  drawPillTag(W / 2, 290, '🌾 GERÇEK #4 • BEREKETLİ TOPRAKLAR', smoothstep(0.04, 0.42, lt));
+  drawHeadlinePair("Türkiye'nin Çeltik ve", 'Ayçiçeği Üssü!', 382, 58, true, smoothstep(0.08, 0.55, lt));
+
+  drawFactHeroBox(
+    W / 2,
+    745,
+    860,
+    340,
+    "ERGENE HAVZASI'NIN ALTIN BEREKETİ",
+    '53 KÖY • 1 BELDE',
+    'Çeltik & Ayçiçeği Başkenti',
+    'Kırcasalih Beldemiz ve 53 Köyümüzle Dev Tarımsal Üretim',
+    clamp((lt - 0.16) / 0.62, 0, 1)
+  );
+
+  drawGlassRow(
+    W / 2,
+    1095,
+    880,
+    108,
+    '🌾',
+    'Türkiye Pirinç Üretiminin Kalbi',
+    'Ergene ve Meriç sularıyla beslenen birinci sınıf çeltik ovası',
+    smoothstep(0.42, 0.95, lt)
+  );
+  drawGlassRow(
+    W / 2,
+    1230,
+    880,
+    108,
+    '🌻',
+    'Ayçiçeği, Buğday & Organize Sanayi',
+    "Tarım ve tarıma dayalı sanayide Doğu Trakya'nın lokomotifi",
+    smoothstep(0.62, 1.15, lt)
+  );
+}
+
+function renderFactScene5(lt, dur = 9.0) {
+  // Sahne 5 (Gerçek #5 + Takip Çağrısı): Doğu Trakya'nın Kalbi & 1873 Avrupa Demiryolu Sınır Kapısı + Sayfayı Takip Et
+  const u = clamp(lt / dur, 0, 1);
+  drawCoverPhoto(IMGS.carsiCadde, 1.03 + u * 0.08, 0.05 - u * 0.1, 0.0);
+  drawCinematicScrim(0.8, 0.48, 0.93);
+
+  drawPillTag(W / 2, 245, "🗺️ GERÇEK #5 • DOĞU TRAKYA'NIN TAM KALBİ", smoothstep(0.04, 0.42, lt));
+  drawHeadlinePair("Avrupa'ya Açılan", 'Tarihi Kavşak!', 335, 58, true, smoothstep(0.08, 0.55, lt));
+
+  const mapP = easeOutBack(clamp((lt - 0.15) / 0.62, 0, 1));
+  drawFramedCard(
+    IMGS.mapCard,
+    W / 2,
+    675 + (1 - mapP) * 70,
+    350,
+    -2.0,
+    clamp((lt - 0.12) * 3, 0, 1),
+    '🚂 1873 Tarihi Demiryolu & Sınır Kapısı'
+  );
+
+  drawGlassRow(
+    W / 2,
+    995,
+    880,
+    108,
+    '📍',
+    "Doğu Trakya'nın Stratejik Kavşağı",
+    "1873 Şark Demiryolları garıyla Türkiye'nin Avrupa'ya açılan kapısı",
+    smoothstep(0.38, 0.9, lt)
+  );
+
+  // Canlı nabız (pulse) efektli altın "Sayfayı Beğen & Takip Et" butonu
+  const btnEntry = easeOutBack(clamp((lt - 0.55) / 0.55, 0, 1));
+  const pulse = lt > 1.2 ? 1 + 0.032 * Math.sin((lt - 1.2) * 6.5) : 1;
+  ctx.save();
+  ctx.globalAlpha = clamp((lt - 0.5) * 2.8, 0, 1);
+  ctx.translate(W / 2, 1175 + (1 - btnEntry) * 55);
+  ctx.scale(pulse, pulse);
+
+  ctx.save();
+  ctx.shadowColor = 'rgba(246, 200, 95, 0.5)';
+  ctx.shadowBlur = 36;
+  ctx.shadowOffsetY = 10;
+  roundRectPath(-425, -66, 850, 132, 66);
+  const bg = ctx.createLinearGradient(-425, -66, 425, 66);
+  bg.addColorStop(0, '#FCE39D');
+  bg.addColorStop(0.5, '#F4BE46');
+  bg.addColorStop(1, '#E2A225');
+  ctx.fillStyle = bg;
+  ctx.fill();
+  ctx.lineWidth = 3;
+  ctx.strokeStyle = '#FFF5D6';
+  ctx.stroke();
+  ctx.restore();
+
+  ctx.font = '800 40px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#0A1A2F';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('👍  Sayfayı Beğen & Takip Et', 0, 2);
+  ctx.restore();
+
+  const ftP = smoothstep(0.75, 1.25, lt);
+  ctx.save();
+  ctx.globalAlpha = ftP;
+  ctx.font = '700 26px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#F6C85F';
+  ctx.textAlign = 'center';
+  ctx.fillText('Siz kaç tanesini biliyordunuz? Yorumlara yazın! 👇', W / 2, 1335);
+
+  ctx.font = '600 22px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = 'rgba(255,255,255,0.85)';
+  ctx.fillText("Uzunköprü'de Yaşam  •  facebook.com/uzunkoprudeyasam", W / 2, 1382);
+  ctx.restore();
+}
+
 const SCENES =
-  META.reelType === 'villages_poll'
-    ? [renderVillageScene0, renderVillageScene1, renderVillageScene2, renderVillageScene3, renderVillageScene4]
-    : [renderScene0, renderScene1, renderScene2, renderScene3, renderScene4];
+  META.reelType === 'five_facts'
+    ? [renderFactScene0, renderFactScene1, renderFactScene2, renderFactScene3, renderFactScene4, renderFactScene5]
+    : META.reelType === 'villages_poll'
+      ? [renderVillageScene0, renderVillageScene1, renderVillageScene2, renderVillageScene3, renderVillageScene4]
+      : [renderScene0, renderScene1, renderScene2, renderScene3, renderScene4];
 
 // Sahne geçişlerinde yumuşak 0.35 sn sinematik cross-fade için ara tampon
 const offCv = document.createElement('canvas');
@@ -1148,23 +1872,35 @@ offCv.height = H;
 const offCtx = offCv.getContext('2d');
 
 window.renderFrame = (t) => {
-  const clampedT = clamp(t, 0, 14.999);
-  const idx = Math.min(4, Math.floor(clampedT / 3.0));
-  const localT = clampedT - idx * 3.0;
+  const maxDur = META.durationSec || 15;
+  const wins = META.sceneWindows || SCENES.map((_, i) => ({ start: i * 3, end: (i + 1) * 3 }));
+  const clampedT = clamp(t, 0, maxDur - 0.001);
+
+  let idx = wins.length - 1;
+  for (let i = 0; i < wins.length; i++) {
+    if (clampedT >= wins[i].start && clampedT < wins[i].end) {
+      idx = i;
+      break;
+    }
+  }
+  const win = wins[idx];
+  const localT = clampedT - win.start;
+  const sceneDur = Math.max(0.5, win.end - win.start);
 
   ctx.clearRect(0, 0, W, H);
-  SCENES[idx](localT);
+  SCENES[idx](localT, sceneDur);
 
-  // Sahne başında (ilk 0.32 sn) bir önceki sahneden pürüzsüz geçiş
-  const fadeDur = 0.32;
+  // Sahne başında (ilk 0.34 sn) bir önceki sahneden pürüzsüz geçiş
+  const fadeDur = 0.34;
   if (idx > 0 && localT < fadeDur) {
     const prevAlpha = 1 - smoothstep(0, fadeDur, localT);
-    // Mevcut sahneyi geçici tuvale kopyala, önce önceki sahneyi çiz, üstüne yeni sahneyi bindir
+    const prevWin = wins[idx - 1];
+    const prevDur = Math.max(0.5, prevWin.end - prevWin.start);
     offCtx.clearRect(0, 0, W, H);
     offCtx.drawImage(cv, 0, 0);
 
     ctx.clearRect(0, 0, W, H);
-    SCENES[idx - 1](3.0);
+    SCENES[idx - 1](prevDur, prevDur);
     ctx.save();
     ctx.globalAlpha = 1 - prevAlpha;
     ctx.drawImage(offCv, 0, 0);
@@ -1178,7 +1914,7 @@ window.renderFrame = (t) => {
   try {
     await window.initAssets();
     await fetch('/ready', { method: 'POST' });
-    for (let f = 0; f < ${TOTAL_FRAMES}; f++) {
+    for (let f = 0; f < ${totalFrames}; f++) {
       window.renderFrame(f / ${FPS});
       const blob = await new Promise((resolve) => cv.toBlob(resolve, 'image/jpeg', 0.93));
       const buf = await blob.arrayBuffer();
@@ -1203,7 +1939,7 @@ window.renderFrame = (t) => {
 </html>`;
 }
 
-async function renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir }) {
+async function renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir, totalFrames, snapshotFrames }) {
   const chromeBin = findChromeBinary();
   if (!chromeBin) throw new Error('Google Chrome bulunamadı!');
 
@@ -1242,7 +1978,7 @@ async function renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir }) {
     '-c:a',
     'aac',
     '-b:a',
-    '160k',
+    '192k',
     '-ar',
     '44100',
     '-shortest',
@@ -1262,14 +1998,6 @@ async function renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir }) {
     });
     ff.on('error', reject);
   });
-
-  const snapshotFrames = new Map([
-    [45, 'scene_1_giris.jpg'],
-    [135, 'scene_2_rehber.jpg'],
-    [225, 'scene_3_haber.jpg'],
-    [315, 'scene_4_spor_yasam.jpg'],
-    [410, 'scene_5_davet.jpg'],
-  ]);
 
   let resolveRender;
   let rejectRender;
@@ -1301,8 +2029,8 @@ async function renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir }) {
         if (snapshotFrames.has(f)) {
           fs.writeFileSync(path.join(previewDir, snapshotFrames.get(f)), jpgBuf);
         }
-        if ((f + 1) % 150 === 0) {
-          console.log(`🎬 Kare üretildi: ${f + 1}/${TOTAL_FRAMES} (${((Date.now() - t0) / 1000).toFixed(1)} sn)`);
+        if ((f + 1) % 150 === 0 || f + 1 === totalFrames) {
+          console.log(`🎬 Kare üretildi: ${f + 1}/${totalFrames} (${((Date.now() - t0) / 1000).toFixed(1)} sn)`);
         }
         const ok = ff.stdin.write(jpgBuf);
         if (ok) {
@@ -1362,9 +2090,10 @@ async function renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir }) {
     chromeErr += d.toString();
   });
 
+  const renderTimeoutMs = Math.max(180000, totalFrames * 180);
   const timeoutId = setTimeout(() => {
-    rejectRender(new Error(`Reels render zaman aşımı (90 sn). Chrome stderr: ${chromeErr.slice(-400)}`));
-  }, 90000);
+    rejectRender(new Error(`Reels render zaman aşımı (${Math.round(renderTimeoutMs / 1000)} sn). Chrome stderr: ${chromeErr.slice(-400)}`));
+  }, renderTimeoutMs);
 
   try {
     await renderPromise;
@@ -1372,7 +2101,7 @@ async function renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir }) {
     ff.stdin.end();
     await ffDone;
     const stat = fs.statSync(mp4Path);
-    console.log(`✅ 15 sn Full HD Reels MP4 hazır: ${mp4Path} (${(stat.size / (1024 * 1024)).toFixed(2)} MB)`);
+    console.log(`✅ ${(totalFrames / FPS).toFixed(1)} sn Full HD Reels MP4 hazır: ${mp4Path} (${(stat.size / (1024 * 1024)).toFixed(2)} MB)`);
   } finally {
     clearTimeout(timeoutId);
     try { server.close(); } catch {}
@@ -1381,9 +2110,11 @@ async function renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir }) {
   }
 }
 
-async function publishFacebookReel(mp4Path, description) {
+async function publishFacebookReel(mp4Path, description, scheduleUnix = null) {
   const mp4Buf = fs.readFileSync(mp4Path);
-  console.log(`🚀 Facebook Reels yükleme oturumu başlatılıyor (${mp4Buf.length} bytes)...`);
+  console.log(
+    `🚀 Facebook Reels yükleme oturumu başlatılıyor (${mp4Buf.length} bytes, mod: ${scheduleUnix ? 'SCHEDULED @ ' + scheduleUnix : 'PUBLISHED'})...`
+  );
 
   // 1. Aşama: Start
   const startRes = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/video_reels`, {
@@ -1419,14 +2150,18 @@ async function publishFacebookReel(mp4Path, description) {
     throw new Error(`Reels binary upload hatası: ${upData?.error?.message || JSON.stringify(upData)}`);
   }
 
-  // 3. Aşama: Finish & Publish
+  // 3. Aşama: Finish & Publish / Schedule
   const finishParams = new URLSearchParams({
     access_token: fbToken,
     video_id: videoId,
     upload_phase: 'finish',
-    video_state: 'PUBLISHED',
+    video_state: scheduleUnix ? 'SCHEDULED' : 'PUBLISHED',
     description,
   });
+  if (scheduleUnix) {
+    finishParams.set('scheduled_publish_time', String(scheduleUnix));
+  }
+
   const finRes = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/video_reels`, {
     method: 'POST',
     body: finishParams,
@@ -1435,28 +2170,61 @@ async function publishFacebookReel(mp4Path, description) {
   if (!finRes.ok || finData.error) {
     throw new Error(`Reels finish hatası: ${finData?.error?.message || JSON.stringify(finData)}`);
   }
-  console.log('✅ Reels yayın komutu tamamlandı:', JSON.stringify(finData));
+  console.log('✅ Reels finish komutu tamamlandı:', JSON.stringify(finData));
 
-  // İşlenme durumunu ve kalıcı Reels linkini kontrol et
+  // İşlenme ve planlanma durumunu doğrula
   for (let i = 0; i < 8; i++) {
     await sleep(3500);
     try {
       const stRes = await fetch(
-        `https://graph.facebook.com/${GRAPH_VERSION}/${videoId}?fields=id,permalink_url,status&access_token=${encodeURIComponent(fbToken)}`
+        `https://graph.facebook.com/${GRAPH_VERSION}/${videoId}?fields=id,permalink_url,status,published,scheduled_publish_time&access_token=${encodeURIComponent(fbToken)}`
       );
       const stData = await stRes.json();
       const vStatus = stData?.status?.video_status || 'processing';
-      console.log(`Reels işlenme durumu (${i + 1}/8): ${vStatus}${stData?.permalink_url ? ' | ' + stData.permalink_url : ''}`);
-      if (vStatus === 'ready') {
-        return { videoId, postId: finData.post_id || videoId, permalink: stData.permalink_url || `https://www.facebook.com/reel/${videoId}` };
+      console.log(
+        `Reels işlenme durumu (${i + 1}/8): ${vStatus} | published=${stData?.published} | scheduled=${stData?.scheduled_publish_time || '-'}${stData?.permalink_url ? ' | ' + stData.permalink_url : ''}`
+      );
+      if (vStatus === 'ready' || (scheduleUnix && stData?.scheduled_publish_time)) {
+        return {
+          videoId,
+          postId: finData.post_id || videoId,
+          permalink: stData.permalink_url || `https://www.facebook.com/reel/${videoId}`,
+          scheduledPublishTime: stData?.scheduled_publish_time || scheduleUnix,
+          published: stData?.published,
+        };
       }
     } catch {}
   }
 
-  return { videoId, postId: finData.post_id || videoId, permalink: `https://www.facebook.com/reel/${videoId}` };
+  return {
+    videoId,
+    postId: finData.post_id || videoId,
+    permalink: `https://www.facebook.com/reel/${videoId}`,
+    scheduledPublishTime: scheduleUnix,
+  };
 }
 
 function buildReelCaption(meta) {
+  if (reelType === 'five_facts') {
+    return [
+      '🏛️ UZUNKÖPRÜ HAKKINDA BİLMENİZ GEREKEN 5 BÜYÜK GERÇEK! 🌉🎙️',
+      '',
+      'Tarihi, bereketi ve stratejik konumuyla gurur duyduğumuz şehrimiz Uzunköprü’yü özel kılan 5 büyük gerçek:',
+      '',
+      '1️⃣ 1.392 metre uzunluğu ve 174 taş kemeriyle dünyanın üzerinde hâlâ ulaşım sağlanan en uzun taş köprüsü buradadır.',
+      '2️⃣ 1443 yılında Sultan II. Murad tarafından kurulan Uzunköprü (Cisr-i Ergene), Osmanlı’nın Rumeli’de sıfırdan kurduğu ilk Türk şehridir.',
+      '3️⃣ Kemerlerindeki aslan ve fil taş kabartmalarıyla ünlü tarihi köprümüz, 2015’ten beri UNESCO Dünya Kültür Mirası Geçici Listesi’ndedir.',
+      '4️⃣ 53 köyü, Kırcasalih beldesi ve bereketli Ergene Ovası ile Türkiye’nin en büyük çeltik ve ayçiçeği üretim merkezlerinden biridir.',
+      '5️⃣ Doğu Trakya’nın tam kalbindeki kavşak konumu ve 1873 tarihli demiryolu sınır kapısıyla Türkiye’nin Avrupa’ya açılan tarihi kapısıdır.',
+      '',
+      '👇 Siz bu 5 büyük gerçekten kaç tanesini biliyordunuz? Şehrimizin en çok hangi özelliği sizi gururlandırıyor? Yorumlarda buluşalım!',
+      '',
+      'Şehrimizden özel içerikler ve anlık haberler için sayfamızı beğenip takip etmeyi unutmayın! 👍💛',
+      '',
+      '#UzunköprüdeYaşam #Uzunköprü #TarihiUzunköprü #Edirne #Trakya #UNESCO #CisriErgene #DoğuTrakya #Tarih #Reels',
+    ].join('\n');
+  }
+
   if (reelType === 'villages_poll') {
     return [
       '💬 UZUNKÖPRÜ’YE SORUYORUZ: İlçemizin En Güzel Köyü Sizce Hangisi? 🌾🏡',
@@ -1507,6 +2275,12 @@ async function main() {
     throw new Error('FB_PAGE_ID veya FB_PAGE_ACCESS_TOKEN tanımlı değil!');
   }
 
+  const scheduleUnix = parseScheduleUnix(scheduleAtRaw);
+  if (scheduleUnix) {
+    const trDate = new Date((scheduleUnix + 3 * 3600) * 1000).toISOString().replace('T', ' ').slice(0, 19);
+    console.log(`🗓️ Planlı Reels yayını aktif: ${trDate} TR (Unix: ${scheduleUnix})`);
+  }
+
   fs.mkdirSync(outDir, { recursive: true });
 
   const [weatherJson, pharmacyJson, weatherCard, pharmacyCard, sportCard] = await Promise.all([
@@ -1544,6 +2318,7 @@ async function main() {
     carsiCadde: readLocalAssetDataUri('public/assets/reels/carsi-cadde.jpg', 'image/jpeg'),
     hukumetKonagi: readLocalAssetDataUri('public/assets/reels/hukumet-konagi.jpg', 'image/jpeg'),
     kopruGunduz: readLocalAssetDataUri('public/assets/reels/kopru-gunduz.jpg', 'image/jpeg'),
+    kopru1908: readLocalAssetDataUri('public/assets/reels/kopru-1908.jpg', 'image/jpeg'),
     telliCesme: readLocalAssetDataUri('public/assets/reels/telli-cesme.jpg', 'image/jpeg'),
     koyKarapinar: readLocalAssetDataUri('public/assets/reels/koy-karapinar.jpg', 'image/jpeg'),
     koyCalikoy: readLocalAssetDataUri('public/assets/reels/koy-calikoy.jpg', 'image/jpeg'),
@@ -1556,7 +2331,7 @@ async function main() {
     horoscopeCard: readLocalAssetDataUri('public/assets/reels/sample-horoscope.png', 'image/png'),
   };
 
-  const meta = {
+  const baseMeta = {
     reelType,
     dateLabel,
     weatherLine,
@@ -1567,26 +2342,66 @@ async function main() {
         : 'Sadece doğrulanmış, fotoğraflı yerel habercilik',
   };
 
+  // Türkçe Stüdyo Seslendirme + Sahne Senkronizasyonu
+  const voParagraphs = buildVoiceoverParagraphs(reelType, baseMeta);
+  const sceneCount = voParagraphs.length;
+  const voiceover = await synthesizeTurkishVoiceover(voParagraphs, voiceGender);
+
+  let durationSec;
+  let sceneWindows;
+  if (voiceover) {
+    const synced = detectSceneWindowsFromPcm(voiceover.pcmBuf, voiceover.sampleRate, voParagraphs);
+    durationSec = synced.totalDurationSec;
+    sceneWindows = synced.sceneWindows;
+  } else {
+    const perScene = reelType === 'five_facts' ? 4.0 : 3.0;
+    durationSec = sceneCount * perScene;
+    sceneWindows = Array.from({ length: sceneCount }, (_, i) => ({
+      start: i * perScene,
+      end: (i + 1) * perScene,
+    }));
+  }
+
+  const totalFrames = Math.round(durationSec * FPS);
+  const snapshotFrames = new Map();
+  sceneWindows.forEach((w, i) => {
+    const snapSec = Math.min(w.end - 0.25, w.start + Math.min(2.0, (w.end - w.start) * 0.55));
+    const frameIdx = Math.max(0, Math.min(totalFrames - 1, Math.round(snapSec * FPS)));
+    snapshotFrames.set(frameIdx, `scene_${i + 1}.jpg`);
+  });
+
+  const meta = {
+    ...baseMeta,
+    durationSec,
+    sceneWindows,
+    hasVoiceover: Boolean(voiceover),
+    voiceName: voiceover?.voiceName || null,
+  };
+
   const wavPath = path.join(outDir, 'uzunkopru-reel-audio.wav');
   const mp4Path = path.join(outDir, 'uzunkoprude-yasam-reel.mp4');
   const previewDir = path.join(outDir, 'frames');
 
-  generateWarmAcousticWav(wavPath, DURATION_SEC, reelType);
-  const htmlContent = buildReelRendererHtml(assets, meta);
+  generateWarmAcousticWav(wavPath, durationSec, reelType, sceneWindows, voiceover);
+  const htmlContent = buildReelRendererHtml(assets, meta, totalFrames);
 
-  await renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir });
+  await renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir, totalFrames, snapshotFrames });
   try { fs.unlinkSync(wavPath); } catch {}
 
   const caption = buildReelCaption(meta);
   console.log('=== REELS AÇIKLAMA METNİ ===\n' + caption);
 
   if (dryRun) {
-    console.log('[DRY RUN] Reels MP4 ve 5 sahne önizleme karesi üretildi; Facebook yüklemesi atlandı.');
+    console.log(`[DRY RUN] ${durationSec.toFixed(1)} sn Reels MP4 ve ${sceneCount} sahne önizleme karesi üretildi; Facebook yüklemesi atlandı.`);
     return;
   }
 
-  const pub = await publishFacebookReel(mp4Path, caption);
-  console.log(`🎉 FACEBOOK REELS YAYINLANDI! Video ID: ${pub.videoId} | Link: ${pub.permalink}`);
+  const pub = await publishFacebookReel(mp4Path, caption, scheduleUnix);
+  if (scheduleUnix) {
+    console.log(`🗓️ FACEBOOK REELS TASLAK/PLANLI OLARAK YÜKLENDİ! Video ID: ${pub.videoId} | Yayın Zamanı (Unix): ${pub.scheduledPublishTime}`);
+  } else {
+    console.log(`🎉 FACEBOOK REELS YAYINLANDI! Video ID: ${pub.videoId} | Link: ${pub.permalink}`);
+  }
 }
 
 main().catch((err) => {

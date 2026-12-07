@@ -2,21 +2,40 @@ name: Uzunkopru Otomatik Facebook Reels Video
 
 on:
   schedule:
-    # Çarşamba ve Cumartesi akşamı 19:30 TR (16:30 UTC) keşfet erişimi için otomatik şehir özeti / davet Reels videosu
+    # Çarşamba ve Cumartesi akşamı 19:30 TR (16:30 UTC) keşfet erişimi için otomatik Türkçe seslendirmeli Reels videosu
     - cron: "30 16 * * 3,6"
   workflow_dispatch:
     inputs:
       reel_type:
-        description: "Reels türü (intro / daily_digest / villages_poll)"
+        description: "Reels türü (five_facts / intro / daily_digest / villages_poll)"
         required: false
-        default: "intro"
+        default: "five_facts"
         type: choice
         options:
+          - five_facts
           - intro
           - daily_digest
           - villages_poll
+      voiceover:
+        description: "Türkçe Stüdyo Seslendirme (true = spiker + fon müziği miksajı)"
+        required: false
+        default: true
+        type: boolean
+      voice_gender:
+        description: "Spiker sesi (male = tok belgesel erkek / female = sıcak sunucu kadın)"
+        required: false
+        default: "male"
+        type: choice
+        options:
+          - male
+          - female
+      schedule_at:
+        description: "Planlı yayın zamanı (boş = hemen yayınla; örn: 2026-12-08T11:00:00+03:00 veya Unix saniye)"
+        required: false
+        default: ""
+        type: string
       dry_run:
-        description: "Güvenli önizleme (true = Facebook'a yüklemeden 15 sn MP4 ve sahne karelerini üret)"
+        description: "Güvenli önizleme (true = Facebook'a yüklemeden MP4 ve sahne karelerini üret)"
         required: false
         default: false
         type: boolean
@@ -40,13 +59,18 @@ jobs:
           fi
           ffmpeg -version | head -n 1
 
-      - name: 15 Sn Full HD (1080x1920) Gerçek Fotoğraflı Reels Üret ve Paylaş
+      - name: Full HD (1080x1920) Türkçe Seslendirmeli Reels Üret ve Paylaş
         env:
           APP_URL: ${{ secrets.VERCEL_APP_URL }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_FB_API_KEY: ${{ secrets.GEMINI_FB_API_KEY }}
           REEL_TYPE: ${{ github.event.inputs.reel_type || 'daily_digest' }}
-          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          VOICEOVER: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.voiceover) || 'true' }}
+          VOICE_GENDER: ${{ inputs.voice_gender || 'male' }}
+          SCHEDULE_AT: ${{ inputs.schedule_at || '' }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || 'false' }}
           OUT_DIR: out-reels
         run: node scripts/auto-reels.mjs
 
