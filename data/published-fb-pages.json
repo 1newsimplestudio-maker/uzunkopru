@@ -656,7 +656,59 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Genel Başkanımız Kemal Kılıçdaroğlu, engelli yurttaşlarımızın yaşam koşullarını iyileştirmeye yöneli",
       "checkedAt": "2026-12-07T16:35:51.174Z"
+    },
+    {
+      "key": "844c850bfa7a00a3",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "İşimiz Gücümüz Uzunköprü. 🚧 📌 Şehrimiz genelinde yol düzenleme çalışmaları yapıldı. 📌 Şehrimiz ge",
+      "checkedAt": "2026-12-07T17:35:38.027Z"
+    },
+    {
+      "key": "d0b15b1b23b940bb",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "VALİ KARAKAYA'DAN TARİHİ NOKTALARA İNCELEME",
+      "snippet": "VALİ KARAKAYA, TARİHİ VE TURİSTİK ALANLARDA İNCELEMEDE BULUNDU… Edirne’deki görevine başlayan Vali Ahmet Karakaya, kenti",
+      "checkedAt": "2026-12-07T17:36:14.137Z"
+    },
+    {
+      "key": "3a50408235842aa0",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Uluslararası Öğrenciler Kahvaltıda Bir Araya Geldi",
+      "snippet": "KÜLTÜRLER ARASI DOSTLUK VE DAYANIŞMA İÇİN BİR ARAYA GELDİLER… Trakya Uluslararası Öğrenci Derneği, gönüllü ülke başkanla",
+      "checkedAt": "2026-12-07T17:36:56.952Z"
+    },
+    {
+      "key": "47ee976e83f3293b",
+      "pageName": "Edirne Postası",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "BECAN,”25 YILDA HANGİ VATANDAŞIN SORUNU ÇÖZÜLDÜ”.. CHP Edirne İl Başkanı Özlem Becan, Türkiye’nin ek",
+      "checkedAt": "2026-12-07T17:37:08.066Z"
+    },
+    {
+      "key": "e62c7ee50248e33f",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TGD'den ETSO Başkanı Irmak'a Ziyaret",
+      "snippet": "TGD’DEN IRMAK’A ZİYARET… Trakya Gazeteciler Derneği (TGD) yönetimi, yeniden Edirne Ticaret ve Sanayi Odası (ETSO) Başkan",
+      "checkedAt": "2026-12-07T17:37:41.157Z"
+    },
+    {
+      "key": "3ba99c82647b7d9c",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Hz. Mevlana Camii'nde Sabah Namazı Buluşması",
+      "snippet": "SABAH NAMAZINDA BİRARAYA GELDİLER… Hz. Mevlana Camii’nde düzenlenen sabah namazı buluşmasında vatandaşlar aynı safta bul",
+      "checkedAt": "2026-12-07T17:38:22.243Z"
     }
   ],
-  "lastUpdated": "2026-12-07T16:35:51.175Z"
+  "lastUpdated": "2026-12-07T17:38:22.244Z"
 }
