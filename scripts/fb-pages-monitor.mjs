@@ -540,6 +540,63 @@ async function resolveFullHdPhotoUrls(post, chromeBin) {
     // Mevcut URL listesiyle devam et
   }
 
+  // 3. Yedek: Facebook zaman tünelinde alt sırada kalan albüm fotoğrafları için doğrudan fbid sayfasından ve varsa harici haber linkinden HD görsel çek
+  if (chromeBin && initialList.some((u) => /p261x260|s261x260|p168x128|s350x|p350x/.test(u))) {
+    const upgradedByFbid = [];
+    for (const thumbUrl of initialList.slice(0, 4)) {
+      const fbidMatch = thumbUrl.match(/\/\d+_(\d{10,22})_\d+_n\./);
+      if (!fbidMatch) continue;
+      try {
+        const { stdout: pDom } = await execFileAsync(
+          chromeBin,
+          [
+            '--headless=new',
+            '--disable-gpu',
+            '--no-sandbox',
+            '--disable-dev-shm-usage',
+            '--blink-settings=imagesEnabled=false',
+            '--virtual-time-budget=2800',
+            '--dump-dom',
+            `https://www.facebook.com/photo/?fbid=${fbidMatch[1]}`,
+          ],
+          { encoding: 'utf8', maxBuffer: 15 * 1024 * 1024, timeout: 10000 }
+        );
+        const m =
+          pDom.match(/"viewer_image"\s*:\s*\{[^}]*"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/) ||
+          pDom.match(/"image"\s*:\s*\{[^}]*"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/);
+        if (m) {
+          const cleanUri = JSON.parse(`"${m[1]}"`);
+          if (cleanUri && !/s40x40|p50x50|p261x260/.test(cleanUri)) upgradedByFbid.push(cleanUri);
+        }
+      } catch {}
+    }
+    if (upgradedByFbid.length > 0) return [...new Set(upgradedByFbid)].slice(0, maxAlbumPhotos);
+  }
+
+  // Harici haber linki varsa oradaki og:image yüksek çözünürlüklü fotoğrafı da aday listesine ekle
+  const extUrls = [...String(post.message || '').matchAll(/https?:\/\/[^\s"'<>]+/gi)]
+    .map((m) => m[0].replace(/[.,;:!?)]+$/, ''))
+    .filter((u) => !/(?:facebook\.com|fb\.watch|fb\.me|instagram\.com)/i.test(u));
+  if (extUrls.length > 0) {
+    try {
+      const er = await fetch(extUrls[0], {
+        headers: { 'User-Agent': 'Mozilla/5.0 Chrome/126.0.0.0' },
+        signal: AbortSignal.timeout(9000),
+      });
+      if (er.ok) {
+        const ehtml = await er.text();
+        const og =
+          ehtml.match(/<meta[^>]+(?:property|name)=["']og:image["'][^>]+content=["']([^"']+)["']/i)?.[1] ||
+          ehtml.match(/<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']og:image["']/i)?.[1] ||
+          '';
+        if (og) {
+          const resolvedOg = new URL(decodeHtmlEntities(og), extUrls[0]).toString();
+          return [resolvedOg, ...initialList].slice(0, maxAlbumPhotos);
+        }
+      }
+    } catch {}
+  }
+
   // Edirne Valiliği paylaşımlarında Facebook albümü eski sıraya düşmüşse resmi edirne.gov.tr basın galerisinden tam boy fotoğrafları çek
   if (post.pageUrl.includes('evalilik22')) {
     try {
@@ -674,9 +731,9 @@ async function evaluateWithGemini(post, imagePart, recentSummaries) {
     '   - Kamuoyunu ilgilendiren somut açıklamalarda KESİNLİKLE TARAF TUTMA, kendi yorumunu katma; "... İlçe Başkanlığı tarafından yapılan açıklamada ... ifadelerine yer verildi" şeklinde tamamen dengeli, tarafsız haber diliyle ve kaynağına açıkça atfederek aktar ("accent": "navy").',
     '6. ŞEHRİN VEFASI VE POZİTİF DİL: Siyasi olmayan yerel başarılar, öğrenci/sporcu ödülleri, Uzunköprüspor\'a veya ilçeye destek olan esnaf/kurum paylaşımlarında birleştirici, takdir edici, samimi bir şehir dili kullan ("accent": "green" veya "gold").',
     '7. GÖRELİ ZAMAN KONTROLÜ: Metindeki "yarın", "bugün", "bu akşam" gibi ifadeleri gönderinin atıldığı tarihe göre hesapla ve ŞU ANKİ TARİHE göre düzelt. Başlangıç saati geçmiş etkinlik duyurularını "shouldPublish": false ("stale_event") ile ele. "Uzunköprü" özel adını her zaman birleşik yaz.',
-    '8. GÖRSEL SEÇİMİ ("visualMode"): ',
+    '8. GÖRSEL SEÇİMİ ("visualMode" — ÖNCELİK HER ZAMAN ORİJİNAL GÖRSELDE!): ',
     imagePart
-      ? '   - Ekte gönderinin orijinal görseli yer alıyor. Görseli dikkatle incele:\n   - EĞER görsel net, yüksek kaliteli gerçek bir fotoğraf ise (etkinlik, çalışma sahası, tören, ziyaret, proje, araç/helikopter, takım/öğrenci fotoğrafı vb.), üzerinde başka bir haber sitesinin kaba logosu/reklam bandı veya karmaşık afiş tasarımı YOKSA ve konuyu doğrudan yansıtıyorsa "visualMode": "original_photo" seç.\n   - EĞER görsel düşük kaliteli/bulanıksa, sadece metin/afiş tasarımından ibaretse, üzerinde başka sayfanın büyük logosu/çerçevesi varsa veya sayfa kalitemize uymuyorsa "visualMode": "custom_card" seç.'
+      ? '   - Ekte gönderinin orijinal görseli yer alıyor. Görseli dikkatle incele:\n   - VARSAYILAN KURAL "original_photo" SEÇMEKTİR! EĞER görsel gerçek bir haber/etkinlik/ziyaret/çalışma/portre fotoğrafıysa VEYA üniversite, yüksekokul, belediye, valilik, kaymakamlık, oda, kulüp gibi kurumların resmi etkinlik/panel/seminer/konser duyuru afişiyse (konuşmacı fotoğraflı panel afişleri ve kurumsal duyuru görselleri DAHİL!) kesinlikle "visualMode": "original_photo" seç!\n   - YALNIZCA şu durumlarda "visualMode": "custom_card" seç: (1) Görselin üzerinde BAŞKA BİR HABER SİTESİNİN / RAKİP GAZETE SAYFASININ büyük logosu, reklam şeridi veya haber kartı çerçevesi varsa, (2) görsel tamamen bulanık/bozuksa veya sadece kuru bir yazı ekran görüntüsünden ibaretse.'
       : '   - Bu gönderide kullanılabilir fotoğraf bulunmadığı için kesinlikle "visualMode": "custom_card" seç.',
     '9. KART METİNLERİ (Hem kart hem hikaye için her zaman doldur):',
     '   - "cardTag": Kısa üst etiket ("DUYURU", "EĞİTİM", "BELEDİYE", "GÜNDEM", "SPOR", "ŞEHRİN VEFASI" vb., en fazla 2 kelime).',
@@ -1086,7 +1143,7 @@ async function main() {
           const validPhotos = downloaded.filter((img) => {
             const dims = getImageDimensions(img.buffer);
             console.log(`İncelenen orijinal fotoğraf boyutu: ${dims.width}x${dims.height} (${img.buffer.length} bytes)`);
-            return dims.width >= 500 && dims.height >= 360;
+            return Math.max(dims.width, dims.height) >= 480 && Math.min(dims.width, dims.height) >= 330;
           });
 
           if (validPhotos.length >= 2) {

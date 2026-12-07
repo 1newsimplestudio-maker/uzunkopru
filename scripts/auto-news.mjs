@@ -516,9 +516,9 @@ async function callGeminiEditor(item, articleText, imagePart, recentTitles) {
     '   - SON PAYLAŞILAN BAŞLIKLAR VE GÖNDERİLER listesindeki herhangi bir konuyla aynı olayı anlatıyorsa "shouldPublish": false, "skipReason": "duplicate" yap.',
     '   - Zamanı geçmiş etkinlik ön duyurularını ("stale_event") ele.',
     '4. GÖRELİ ZAMAN VE DOĞRULUK: Haberdeki "yarın", "bugün", "dün" ifadelerini ŞU ANKİ TARİHE göre düzelt. Haberde geçmeyen hiçbir bilgiyi UYDURMA. Siyasi haberlerde tarafsız haber dili kullan.',
-    '5. GÖRSEL SEÇİMİ ("visualMode"):',
+    '5. GÖRSEL SEÇİMİ ("visualMode" — ÖNCELİK HER ZAMAN GERÇEK HABER FOTOĞRAFINDA):',
     imagePart
-      ? '   - Ekte haberin orijinal fotoğrafı yer alıyor. Fotoğrafı dikkatle incele:\n   - EĞER görsel olayı doğrudan gösteren net, gerçek bir haber fotoğrafıysa (helikopter, araç, saha çalışması, tören, ziyaret, operasyon, bina, proje fotoğrafı vb.) ve üzerinde başka bir gazetenin büyük logosu/reklam şeridi veya karmaşık afiş yazıları YOKSA kesinlikle "visualMode": "original_photo" seç (okuyucu gerçek haber fotoğrafını görsün!).\n   - EĞER fotoğrafın üzerinde başka haber sitesinin logosu/filigranı varsa, bulanıksa, jenerik stok/afiş tasarımından ibaretse "visualMode": "custom_card" seç.'
+      ? '   - Ekte haberin orijinal fotoğrafı yer alıyor. Fotoğrafı dikkatle incele:\n   - EĞER görsel olayı doğrudan gösteren net, gerçek bir haber fotoğrafıysa (helikopter, araç, saha çalışması, tören, ziyaret, operasyon, bina, proje fotoğrafı vb.) VEYA resmi bir üniversite/belediye/kurum etkinlik-panel afişiyse ve üzerinde başka bir gazetenin büyük logosu/reklam şeridi YOKSA kesinlikle "visualMode": "original_photo" seç (okuyucu haberin gerçek görselini görsün!).\n   - YALNIZCA fotoğrafın üzerinde başka bir haber sitesinin büyük logosu/filigranı varsa veya görsel çok bulanık/alakasız bir jenerik stok logosuysa "visualMode": "custom_card" seç.'
       : '   - Kullanılabilir haber fotoğrafı bulunmadığı için "visualMode": "custom_card" seç.',
     '6. METİN VE KART ALANLARI:',
     '   - "cardTitle": 3-8 kelimelik vurucu, somut başlık (satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, "anlatıldı/paylaşıldı" gibi zayıf başlıklar yerine somut olayı yaz).',
