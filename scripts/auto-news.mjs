@@ -1,12 +1,26 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { dedupeNewsItems, isSameNewsEvent, isClickbaitTitle, isSocialNoiseSource } from '../api/_lib/newsDedupe.js';
 import { fetchRecentPagePosts, runDailyWatchdog } from './daily-tasks.mjs';
 
 const execFileAsync = promisify(execFile);
+
+function findChromeBinary() {
+  const candidates = [
+    process.env.CHROME_PATH,
+    '/usr/bin/google-chrome',
+    '/usr/bin/google-chrome-stable',
+    '/usr/bin/chromium-browser',
+    '/usr/bin/chromium',
+    'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+    'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
+  ].filter(Boolean);
+  return candidates.find((p) => fs.existsSync(p)) || null;
+}
 
 const GRAPH_VERSION = 'v22.0';
 const STATE_FILE = 'data/published-news.json';
@@ -173,27 +187,83 @@ function getImageDimensions(buf, mimeType) {
   return { width: 0, height: 0 };
 }
 
+async function convertWebpToJpeg(buf) {
+  const stamp = `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
+  const tmpIn = path.join(os.tmpdir(), `uzk_in_${stamp}.webp`);
+  const tmpOut = path.join(os.tmpdir(), `uzk_out_${stamp}.jpg`);
+  const tmpHtml = path.join(os.tmpdir(), `uzk_cv_${stamp}.html`);
+  try {
+    fs.writeFileSync(tmpIn, buf);
+
+    const cliAttempts = [
+      ['php', ['-r', '$i=@imagecreatefromwebp($argv[1]);if(!$i)exit(1);imagejpeg($i,$argv[2],93);', tmpIn, tmpOut]],
+      ['python3', ['-c', "from PIL import Image;import sys;Image.open(sys.argv[1]).convert('RGB').save(sys.argv[2],'JPEG',quality=93)", tmpIn, tmpOut]],
+      ['ffmpeg', ['-y', '-i', tmpIn, '-q:v', '2', tmpOut]],
+      ['dwebp', [tmpIn, '-o', tmpOut]],
+    ];
+    for (const [cmd, args] of cliAttempts) {
+      try {
+        await execFileAsync(cmd, args, { timeout: 6000 });
+        if (fs.existsSync(tmpOut) && fs.statSync(tmpOut).size > 5000) {
+          return fs.readFileSync(tmpOut);
+        }
+      } catch {}
+    }
+
+    const chromeBin = findChromeBinary();
+    if (chromeBin) {
+      const b64 = buf.toString('base64');
+      const html = `<!doctype html><html><body><img id="im" src="data:image/webp;base64,${b64}"><script>
+        (async () => {
+          const im = document.getElementById('im');
+          if (!im.complete) await new Promise((r) => { im.onload = r; im.onerror = r; });
+          if (im.naturalWidth > 0) {
+            const c = document.createElement('canvas');
+            c.width = im.naturalWidth;
+            c.height = im.naturalHeight;
+            c.getContext('2d').drawImage(im, 0, 0);
+            document.body.textContent = 'UZK_JPG:' + c.toDataURL('image/jpeg', 0.93) + ':END_JPG';
+          }
+        })();
+      </script></body></html>`;
+      fs.writeFileSync(tmpHtml, html, 'utf8');
+      const { stdout: dom } = await execFileAsync(
+        chromeBin,
+        [
+          '--headless=new',
+          '--disable-gpu',
+          '--no-sandbox',
+          '--disable-dev-shm-usage',
+          '--virtual-time-budget=1800',
+          '--dump-dom',
+          pathToFileURL(tmpHtml).href,
+        ],
+        { timeout: 10000, maxBuffer: 16 * 1024 * 1024 }
+      );
+      const m = dom.match(/UZK_JPG:data:image\/jpeg;base64,([A-Za-z0-9+/=]+):END_JPG/);
+      if (m) return Buffer.from(m[1], 'base64');
+    }
+    return null;
+  } catch {
+    return null;
+  } finally {
+    try { fs.unlinkSync(tmpIn); } catch {}
+    try { fs.unlinkSync(tmpOut); } catch {}
+    try { fs.unlinkSync(tmpHtml); } catch {}
+  }
+}
+
 async function normalizePhotoBuffer(buf, mimeType) {
-  // Facebook Graph API /photos yalnızca JPEG/PNG kabul eder; WebP gelirse ffmpeg ile yüksek kaliteli JPEG'e dönüştür
+  // Facebook Graph API /photos yalnızca JPEG/PNG kabul eder; WebP gelirse yüksek kaliteli JPEG'e dönüştür
   if (mimeType === 'image/jpeg' || mimeType === 'image/png') {
     const dims = getImageDimensions(buf, mimeType);
     return { buffer: buf, mimeType, ...dims };
   }
-  if (mimeType === 'image/webp' || mimeType.includes('webp')) {
-    const tmpIn = path.join(os.tmpdir(), `uzk_in_${Date.now()}.webp`);
-    const tmpOut = path.join(os.tmpdir(), `uzk_out_${Date.now()}.jpg`);
-    try {
-      fs.writeFileSync(tmpIn, buf);
-      await execFileAsync('ffmpeg', ['-y', '-i', tmpIn, '-q:v', '2', tmpOut], { timeout: 8000 });
-      const jpgBuf = fs.readFileSync(tmpOut);
-      const dims = getImageDimensions(jpgBuf, 'image/jpeg');
-      return { buffer: jpgBuf, mimeType: 'image/jpeg', ...dims };
-    } catch {
-      return null;
-    } finally {
-      try { fs.unlinkSync(tmpIn); } catch {}
-      try { fs.unlinkSync(tmpOut); } catch {}
-    }
+  if (mimeType === 'image/webp' || mimeType.includes('webp') || (buf.length > 16 && buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP')) {
+    const jpgBuf = await convertWebpToJpeg(buf);
+    if (!jpgBuf) return null;
+    const dims = getImageDimensions(jpgBuf, 'image/jpeg');
+    return { buffer: jpgBuf, mimeType: 'image/jpeg', ...dims };
   }
   return null;
 }
@@ -309,7 +379,10 @@ async function fetchArticleDetails(item) {
     // Sayfa çekilemezse mevcut RSS metni ile devam et
   }
 
-  const imagePart = await fetchPhotoPart(photoUrl, item.link);
+  const candidatePhotoUrls = [...new Set([item.rssImg, photoUrl].filter(Boolean))];
+  const fetchedPhotos = (await Promise.all(candidatePhotoUrls.map((u) => fetchPhotoPart(u, item.link)))).filter(Boolean);
+  fetchedPhotos.sort((a, b) => b.width * b.height - a.width * a.height || b.buffer.length - a.buffer.length);
+  const imagePart = fetchedPhotos[0] || null;
   return { text: fullText, imagePart };
 }
 
