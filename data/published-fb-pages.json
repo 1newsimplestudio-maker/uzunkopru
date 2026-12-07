@@ -725,7 +725,15 @@
       "skipReason": "incomplete_5n1k_low_quality",
       "snippet": "Bugün AK Parti Edirne İl Kadın Kolları Başkanı Yıldız Yeşilkurt ve beraberindeki heyeti vakfımızda a",
       "checkedAt": "2026-12-07T18:36:33.714Z"
+    },
+    {
+      "key": "fc3e3ef5af6af4e6",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte “Dünya Engelliler Günü” nedeniyl",
+      "checkedAt": "2026-12-07T19:35:58.421Z"
     }
   ],
-  "lastUpdated": "2026-12-07T18:36:33.714Z"
+  "lastUpdated": "2026-12-07T19:35:58.421Z"
 }
