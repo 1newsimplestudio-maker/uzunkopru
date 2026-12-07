@@ -605,7 +605,33 @@
       "skipReason": "duplicate",
       "snippet": "Diyanet İşleri Başkanı Arpaguş'tan Vali Karakaya'ya Ziyaret https://www.edirneninsesi.com.tr/diyanet",
       "checkedAt": "2026-12-07T14:06:33.645Z"
+    },
+    {
+      "key": "06668bd87712041a",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "SAĞLIKLI ÇOCUK, SAĞLIKLI GELECEK",
+      "snippet": "Sağlıklı Çocuk, Sağlıklı Gelecek Eğitim Programı Başlıyor! 🌟 Uzunköprü Kaymakamlığı, Sağlık Bakanlığı ve Millî Eğitim B",
+      "checkedAt": "2026-12-07T14:36:25.177Z"
+    },
+    {
+      "key": "d8fb3cfd3142d6ba",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "İslam Köse Engelli Personelle Buluştu https://www.edirneninsesi.com.tr/islam-kose-engelli-personelle",
+      "checkedAt": "2026-12-07T14:36:31.833Z"
+    },
+    {
+      "key": "ad635ae41a85bdbe",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "İçişleri Bakanlığı'ndan Valilere Yeni Talimat",
+      "snippet": "İÇİŞLERİ’NDEN VALİLERE YENİ TALİMAT Bazı valilerin göreve başlama törenlerinde kullanılan lüks makam araçları ve gösteri",
+      "checkedAt": "2026-12-07T14:37:36.592Z"
     }
   ],
-  "lastUpdated": "2026-12-07T14:06:33.645Z"
+  "lastUpdated": "2026-12-07T14:37:36.592Z"
 }
