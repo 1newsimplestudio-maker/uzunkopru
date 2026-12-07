@@ -7,11 +7,11 @@
   },
   "crons": [
     {
-      "path": "/api/cron?task=weather",
+      "path": "/api/publish?task=weather",
       "schedule": "0 5 * * *"
     },
     {
-      "path": "/api/cron?task=pharmacy",
+      "path": "/api/publish?task=pharmacy",
       "schedule": "0 6 * * *"
     }
   ]
