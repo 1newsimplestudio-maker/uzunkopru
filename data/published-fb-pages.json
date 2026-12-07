@@ -741,7 +741,24 @@
       "skipReason": "duplicate",
       "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte \"Dünya Engelliler Günü\" nedeniyl",
       "checkedAt": "2026-12-07T21:05:58.794Z"
+    },
+    {
+      "key": "8662452da69dd410",
+      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "GEÇMİŞ OLSUN BARTIN… Bartın’ın Amasra ilçesinde bir maden ocağında meydana gelen patlama ve göçük ha",
+      "checkedAt": "2026-12-07T21:35:52.562Z"
+    },
+    {
+      "key": "0311e0a0244be0f0",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TEMA Vakfı'ndan Meriç Koleji'nde Anlamlı Eğitim",
+      "snippet": "TEMA; Toprak, Erozyon ve İklim Değişikliği Eğitimi Gerçekleştirdi… TEMA Vakfı Eğitim Programları Kapsamında Meriç Koleji",
+      "checkedAt": "2026-12-07T21:36:25.540Z"
     }
   ],
-  "lastUpdated": "2026-12-07T21:05:58.795Z"
+  "lastUpdated": "2026-12-07T21:36:25.541Z"
 }
