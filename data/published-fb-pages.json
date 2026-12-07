@@ -78,7 +78,205 @@
       "cardTitle": "Trakya Üniversitesi'nde Osteoporoz Polikliniği 25 Yaşında",
       "snippet": "TRAKYA ÜNİVERSİTESİ OSTEOPOROZ POLİKLİNİĞİ 25. YILINI BİLİMSEL TOPLANTIYLA KUTLADI Trakya Üniversitesi Tıp Fakültesi Fiz",
       "checkedAt": "2026-12-07T10:10:29.504Z"
+    },
+    {
+      "key": "1f368da0cbf6fbd4",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "SELİM BEKAR YAZDI:EMEKLİYLE DALGA MI GEÇİYORSUNUZ? Haberin detayı: https://uzunkopruhurgazete.com/se",
+      "checkedAt": "2026-12-07T10:25:15.882Z"
+    },
+    {
+      "key": "d458f5a84cf03b7b",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "AŞÇIOĞLU MAHALLESİ'NDE DEVAMSIZLIĞA TAVİZ YOK",
+      "snippet": "AŞÇIOĞLU MAHALLESİ MUHTARI KANBUR’DAN NET MESAJ: \"OKULA ÇOCUĞUNU GÖNDERMEYENE YARDIM YOK\" Aşçıoğlu Mahallesi Muhtarı Ali",
+      "checkedAt": "2026-12-07T10:25:51.811Z"
+    },
+    {
+      "key": "224a0060b7ad72c2",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDEN KOSOVALI AKADEMİSYENLERE MENTÖRLÜK EĞİTİMİ",
+      "snippet": "TRAKYA ÜNİVERSİTESİNDE “BALKANLARDA EĞİTİMDE KARDEŞLİK KÖPRÜLERİ” PROJESİ KAPSAMINDA KOSOVALI AKADEMİSYENLERE MENTÖRLÜK ",
+      "checkedAt": "2026-12-07T10:26:23.356Z"
+    },
+    {
+      "key": "2e4e9098394a582f",
+      "pageName": "Keşan Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "ERİKLİ SAHİLİMİZ DOĞALGAZA KAVUŞUYOR! Erikli Sahilimizde GAZDAŞ tarafından başlatılan doğalgaz altya",
+      "checkedAt": "2026-12-07T10:26:28.399Z"
+    },
+    {
+      "key": "4a7236ed231f4919",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/erikli-sahili-dogalgaza-kavusuyor/51956/",
+      "checkedAt": "2026-12-07T10:26:32.280Z"
+    },
+    {
+      "key": "a15a943c375be52f",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Kırklareli'nde, yasa dışı yollarla yurt dışına çıkmaya hazırlandığı belirlenen Fetullahçı Terör Örgü",
+      "checkedAt": "2026-12-07T10:26:35.203Z"
+    },
+    {
+      "key": "6c265e59ed0eb32b",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "BİR KİŞİNİN ÖLDÜĞÜ BIÇAKLI KAVGAYLA İLGİLİ 1 ZANLI TUTUKLANDI Tekirdağ'da bir kişinin öldüğü bıçaklı",
+      "checkedAt": "2026-12-07T10:26:40.368Z"
+    },
+    {
+      "key": "af199a115228bd09",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "opinion_column_not_news",
+      "snippet": "KASABALI YAZDI:DEDİĞİME MUTLAKA GELECEKSİNİZ DEMİŞTİ SERSERİ DİYECEKSİNİZ Haberin detayı: https://uz",
+      "checkedAt": "2026-12-07T10:26:54.751Z"
+    },
+    {
+      "key": "fe4a01f18e29dbb7",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Uzunköprülü Emre Kaplaner'in Yapay Zeka Girişimi Dünya Zirvesinde",
+      "snippet": "İLÇEMİZİN GURURU EMRE KAPLANER'İN GİRİŞİMİ DÜNYA SES TEKNOLOJİLERİNDE ZİRVEYE OTURDU İlçemizin yetiştirdiği en önemli is",
+      "checkedAt": "2026-12-07T10:27:25.368Z"
+    },
+    {
+      "key": "bfabb5cec9b6eeb1",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Murâdiye Mevlevîhânesi'nde Tasavvuf Semineri",
+      "snippet": "Dinle Neyden | Seminer Programı T.C. Kültür ve Turizm Bakanlığı, Edirne Valiliği ve Trakya Üniversitesi iş birliğinde Mu",
+      "checkedAt": "2026-12-07T10:27:48.942Z"
+    },
+    {
+      "key": "aedb2b75d73788fb",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Gencan: “Engelli Vatandaşlarımızın Ulaşımını Kolaylaştıracağız” Edirne Belediye Başkanı Filiz Gencan",
+      "checkedAt": "2026-12-07T10:28:00.823Z"
+    },
+    {
+      "key": "f121482f5b465a74",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "FETÖ Hükümlüsünün Kaçmasına Fırsat Verilmedi https://www.edirneninsesi.com.tr/feto-hukumlusunun-kacm",
+      "checkedAt": "2026-12-07T10:28:18.837Z"
+    },
+    {
+      "key": "61f0a86319901693",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "UYUŞTURUCU OPERASYONUNDA YAKALANAN 10 ZANLI TUTUKLANDI Tekirdağ merkezli 3 ilde düzenlenen uyuşturuc",
+      "checkedAt": "2026-12-07T10:28:23.240Z"
+    },
+    {
+      "key": "6fbca31b87313a7e",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "TUNCER IŞIK YAZDI:YASAKLAR GÖNÜLLERE İŞLEMEZ Haberin detayı: https://uzunkopruhurgazete.com/tuncer-i",
+      "checkedAt": "2026-12-07T10:28:37.241Z"
+    },
+    {
+      "key": "519621e01f417612",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Kadın Muhasebecilerin Başarı Hikayeleri Konuşulacak",
+      "snippet": "UZUNKÖPRÜ’DE KADIN MUHASEBECİLERİN BAŞARI HİKAYELERİ KONUŞULACAK Uzunköprü Uygulamalı Bilimler Yüksekokulu tarafından dü",
+      "checkedAt": "2026-12-07T10:29:10.797Z"
+    },
+    {
+      "key": "b5a022b6584e1791",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Gencan:\"Kendi Öz Kaynaklarımızla Kazandırdık\" Edirne Belediyesi, son bir yıl içerisinde öz kaynaklar",
+      "checkedAt": "2026-12-07T10:29:13.722Z"
+    },
+    {
+      "key": "f157b513d5148b31",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "2 Bin Zeytin Üreticisine Yeni Pazar Fırsatı https://www.edirneninsesi.com.tr/2-bin-zeytin-ureticisin",
+      "checkedAt": "2026-12-07T10:29:20.096Z"
+    },
+    {
+      "key": "7fa2f562b99c717f",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "AKP DÖNEMİNDE CEZAEVİ NÜFUSU 7,4 KATINA ÇIKTI Haberin detayı: https://uzunkopruhurgazete.com/akp-don",
+      "checkedAt": "2026-12-07T10:29:34.097Z"
+    },
+    {
+      "key": "4537aa70964abb6d",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "KÖYLERİN 2027 SU VE ATIK TARİFESİ BELLİ OLDU Edirne İl Genel Meclisi'nin Aralık ayı toplantılarında,",
+      "checkedAt": "2026-12-07T10:29:39.347Z"
+    },
+    {
+      "key": "6ec404e4994989bd",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "https://www.edirnegazetesi.com.tr/kafe-restoran-ve-otellerde-yeni-donem-basliyor/51955/",
+      "checkedAt": "2026-12-07T10:29:42.933Z"
+    },
+    {
+      "key": "d7b46d79900c2e39",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne'deki Silahlı Saldırıda Zanlılar Cezaevine Gönderildi https://www.edirneninsesi.com.tr/edirne-",
+      "checkedAt": "2026-12-07T10:29:49.527Z"
+    },
+    {
+      "key": "946100bf3110589e",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "AYDIN:“ATANMIŞLAR BİZE HAKKI, ADALETİ ÖĞRETEMEZ” Haberin detayı: https://uzunkopruhurgazete.com/aydi",
+      "checkedAt": "2026-12-07T10:30:03.529Z"
+    },
+    {
+      "key": "ce2931a0d5414427",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/vize-devine-rekabet-sorusturmasi/51954/",
+      "checkedAt": "2026-12-07T10:30:07.124Z"
+    },
+    {
+      "key": "de683adcf45049b0",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Uluslararası Öğrenciler Kahvaltıda Buluştu",
+      "snippet": "Kültürler Arası Dostluk İçin Buluştular https://www.edirneninsesi.com.tr/kulturler-arasi-dostluk-icin-bulustular/45723/",
+      "checkedAt": "2026-12-07T10:30:32.077Z"
     }
   ],
-  "lastUpdated": "2026-12-07T10:10:29.504Z"
+  "lastUpdated": "2026-12-07T10:30:32.077Z"
 }
