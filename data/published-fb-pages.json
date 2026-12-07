@@ -429,7 +429,76 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Tekirdağ'ın Şarköy ilçesinde üretilen zeytinyağının coğrafi işaretle tescillenmesinin ürünün tanıtım",
       "checkedAt": "2026-12-07T12:09:34.528Z"
+    },
+    {
+      "key": "1df5126565e3777c",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Diyanet İşleri Başkanımız Sayın Prof. Dr. Safi Arpaguş, Valimiz Ahmet Karakaya’yı ziyaret etti. ▪️ Ç",
+      "checkedAt": "2026-12-07T12:35:48.238Z"
+    },
+    {
+      "key": "917bc998cdf5ea25",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Personele Yıl Sonu Eğitimi Verildi",
+      "snippet": "İl Müdürlüğümüze bağlı hizmet birimlerinin İdari ve Mali Hizmetler birimlerinde görev yapan personele yönelik olarak İl ",
+      "checkedAt": "2026-12-07T12:36:28.049Z"
+    },
+    {
+      "key": "7a6974d8fb4c6b54",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Edirne Sanayi Sitesi'nde Sobaya Benzin Döken İşçi Alevler İçinde Kaldı",
+      "snippet": "Edirne'de 15 Yaşındaki İşçi Alevlerin Arasında Kaldı https://www.edirneninsesi.com.tr/edirne-de-15-yasindaki-isci-alevle",
+      "checkedAt": "2026-12-07T12:37:00.149Z"
+    },
+    {
+      "key": "75305a525f6e56b5",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/diyanet-isleri-baskani-arpagus-tan-karakaya-ya-ziyaret/51965/",
+      "checkedAt": "2026-12-07T12:37:04.361Z"
+    },
+    {
+      "key": "eaf0bd06ccdd3cb0",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "YENİ Partili Üyelerle Gerginlik Yaşayan CHP'li Özcan İstifa Etti https://www.edirneninsesi.com.tr/ye",
+      "checkedAt": "2026-12-07T12:37:17.145Z"
+    },
+    {
+      "key": "101f6b14ab261eee",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "İHSAN MERT MUTLU GÖREVİNE BAŞLADI",
+      "snippet": "https://www.edirnegazetesi.com.tr/ihsan-mert-mutlu-gorevine-basladi/51964/",
+      "checkedAt": "2026-12-07T12:37:56.756Z"
+    },
+    {
+      "key": "e952b9b0052478ee",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Kaymakam Odabaşı'ndan Yaşlı ve Gazi Ziyareti",
+      "snippet": "Kaymakam Odabaşı'ndan Gönüllere Dokunan Ziyaret https://www.edirneninsesi.com.tr/kaymakam-odabasi-ndan-gonullere-dokunan",
+      "checkedAt": "2026-12-07T12:38:28.788Z"
+    },
+    {
+      "key": "f972e79992675188",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Edirne'de Katı Atık Bedeli Krizi",
+      "snippet": "Katı Atık Bedelinde Kriz Çözülemedi Edirne Belediye Başkanı Av. Filiz Gencan tarafından hukuka aykırılık gerekçesiyle ye",
+      "checkedAt": "2026-12-07T12:38:52.337Z"
     }
   ],
-  "lastUpdated": "2026-12-07T12:09:34.528Z"
+  "lastUpdated": "2026-12-07T12:38:52.338Z"
 }
