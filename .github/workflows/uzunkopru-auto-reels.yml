@@ -7,13 +7,14 @@ on:
   workflow_dispatch:
     inputs:
       reel_type:
-        description: "Reels türü (intro = Sayfa Tanıtım & Takip Daveti / daily_digest = Uzunköprü'de Bugün Özeti)"
+        description: "Reels türü (intro / daily_digest / villages_poll)"
         required: false
         default: "intro"
         type: choice
         options:
           - intro
           - daily_digest
+          - villages_poll
       dry_run:
         description: "Güvenli önizleme (true = Facebook'a yüklemeden 15 sn MP4 ve sahne karelerini üret)"
         required: false

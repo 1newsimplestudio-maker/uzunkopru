@@ -36,21 +36,29 @@ function findChromeBinary() {
 }
 
 // 120 BPM (her 3.0 sn sahne geçişi tam 6 vuruşluk ölçü başına oturur) telifsiz, sıcak akustik marimba + pad fon müziği
-function generateWarmAcousticWav(filePath, durationSec = DURATION_SEC) {
+function generateWarmAcousticWav(filePath, durationSec = DURATION_SEC, style = 'intro') {
   const sampleRate = 44100;
   const totalSamples = Math.floor(sampleRate * durationSec);
   const left = new Float32Array(totalSamples);
   const right = new Float32Array(totalSamples);
 
-  // Sıcak pozitif akor yürüyüşü (her biri 3.0 sn = 1 sahne):
-  // 0-3s: Fmaj7 | 3-6s: Cadd9 | 6-9s: Dm7 | 9-12s: Bbmaj7 -> C6 | 12-15s: Fmaj9 (çözülüm)
-  const scenes = [
-    { start: 0, end: 3, bass: 174.61, pad: [349.23, 440.0, 523.25, 659.25], arp: [349.23, 440.0, 523.25, 659.25, 523.25, 440.0] },
-    { start: 3, end: 6, bass: 130.81, pad: [261.63, 329.63, 392.0, 587.33], arp: [261.63, 392.0, 440.0, 587.33, 523.25, 392.0] },
-    { start: 6, end: 9, bass: 146.83, pad: [293.66, 349.23, 440.0, 523.25], arp: [293.66, 440.0, 523.25, 659.25, 523.25, 440.0] },
-    { start: 9, end: 12, bass: 116.54, pad: [233.08, 349.23, 440.0, 587.33], arp: [349.23, 440.0, 587.33, 698.46, 587.33, 523.25] },
-    { start: 12, end: 15, bass: 174.61, pad: [349.23, 440.0, 523.25, 783.99], arp: [349.23, 523.25, 659.25, 783.99, 659.25, 880.0] },
-  ];
+  // 'villages_poll' için Trakya kırsalına yakışan neşeli, aydınlık Sol Majör (G Major / D Major) akustik yürüyüş
+  const scenes =
+    style === 'villages_poll'
+      ? [
+          { start: 0, end: 3, bass: 196.0, pad: [392.0, 493.88, 587.33, 739.99], arp: [392.0, 493.88, 587.33, 783.99, 659.25, 587.33] },
+          { start: 3, end: 6, bass: 146.83, pad: [293.66, 369.99, 440.0, 659.25], arp: [293.66, 440.0, 587.33, 659.25, 587.33, 440.0] },
+          { start: 6, end: 9, bass: 164.81, pad: [329.63, 392.0, 493.88, 587.33], arp: [329.63, 392.0, 493.88, 659.25, 587.33, 493.88] },
+          { start: 9, end: 12, bass: 130.81, pad: [261.63, 392.0, 493.88, 587.33], arp: [261.63, 392.0, 523.25, 659.25, 587.33, 493.88] },
+          { start: 12, end: 15, bass: 196.0, pad: [392.0, 493.88, 587.33, 880.0], arp: [392.0, 587.33, 783.99, 880.0, 783.99, 987.77] },
+        ]
+      : [
+          { start: 0, end: 3, bass: 174.61, pad: [349.23, 440.0, 523.25, 659.25], arp: [349.23, 440.0, 523.25, 659.25, 523.25, 440.0] },
+          { start: 3, end: 6, bass: 130.81, pad: [261.63, 329.63, 392.0, 587.33], arp: [261.63, 392.0, 440.0, 587.33, 523.25, 392.0] },
+          { start: 6, end: 9, bass: 146.83, pad: [293.66, 349.23, 440.0, 523.25], arp: [293.66, 440.0, 523.25, 659.25, 523.25, 440.0] },
+          { start: 9, end: 12, bass: 116.54, pad: [233.08, 349.23, 440.0, 587.33], arp: [349.23, 440.0, 587.33, 698.46, 587.33, 523.25] },
+          { start: 12, end: 15, bass: 174.61, pad: [349.23, 440.0, 523.25, 783.99], arp: [349.23, 523.25, 659.25, 783.99, 659.25, 880.0] },
+        ];
 
   // 1) Sıcak stereo pad + sahne başı yumuşak bas
   for (let i = 0; i < totalSamples; i++) {
@@ -793,7 +801,345 @@ function renderScene4(lt) {
   ctx.restore();
 }
 
-const SCENES = [renderScene0, renderScene1, renderScene2, renderScene3, renderScene4];
+function drawVillageChipGrid(names, startY, lt) {
+  const colW = 422;
+  const chipH = 82;
+  const gapX = 28;
+  const gapY = 20;
+  const leftX = (W - (colW * 2 + gapX)) / 2;
+
+  for (let i = 0; i < names.length; i++) {
+    const col = i % 2;
+    const row = Math.floor(i / 2);
+    const delay = 0.14 + row * 0.09 + col * 0.045;
+    const prog = clamp((lt - delay) / 0.48, 0, 1);
+    if (prog <= 0.01) continue;
+
+    const sc = 0.86 + 0.14 * easeOutBack(prog);
+    const cx = leftX + col * (colW + gapX) + colW / 2;
+    const cy = startY + row * (chipH + gapY) + chipH / 2;
+
+    ctx.save();
+    ctx.globalAlpha = clamp(prog * 1.35, 0, 1);
+    ctx.translate(cx, cy + (1 - easeOutCubic(prog)) * 22);
+    ctx.scale(sc, sc);
+
+    ctx.save();
+    ctx.shadowColor = 'rgba(0, 0, 0, 0.36)';
+    ctx.shadowBlur = 18;
+    ctx.shadowOffsetY = 6;
+    roundRectPath(-colW / 2, -chipH / 2, colW, chipH, 24);
+    ctx.fillStyle = 'rgba(11, 27, 46, 0.86)';
+    ctx.fill();
+    ctx.lineWidth = 1.8;
+    ctx.strokeStyle = 'rgba(246, 200, 95, 0.52)';
+    ctx.stroke();
+    ctx.restore();
+
+    ctx.beginPath();
+    ctx.arc(-colW / 2 + 44, 0, 21, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(246, 200, 95, 0.22)';
+    ctx.fill();
+
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = '700 22px "Plus Jakarta Sans", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('📍', -colW / 2 + 44, 1);
+
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = '800 29px "Plus Jakarta Sans", sans-serif';
+    ctx.textAlign = 'left';
+    ctx.fillText(names[i], -colW / 2 + 80, 1);
+    ctx.restore();
+  }
+}
+
+function renderVillageScene0(lt) {
+  // 0.0 - 3.0s: Gerçek Karapınar Köyü (Uzunköprü) DSLR Panoraması + Büyük Soru Başlığı
+  const u = lt / 3.0;
+  drawCoverPhoto(IMGS.koyKarapinar, 1.04 + u * 0.09, -0.1 + u * 0.2, -0.02);
+  drawCinematicScrim(0.68, 0.26, 0.88);
+
+  const logoP = easeOutBack(lt / 0.62);
+  ctx.save();
+  ctx.translate(W / 2, 395);
+  ctx.scale(0.76 + 0.24 * logoP, 0.76 + 0.24 * logoP);
+  drawCircularLogo(0, 0, 112, 6);
+  ctx.restore();
+
+  drawPillTag(W / 2, 595, "💬 UZUNKÖPRÜ'YE SORUYORUZ!", smoothstep(0.08, 0.5, lt));
+
+  const hp = smoothstep(0.16, 0.72, lt);
+  ctx.save();
+  ctx.globalAlpha = hp;
+  ctx.translate(0, (1 - easeOutCubic(hp)) * 30);
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.shadowColor = 'rgba(0, 0, 0, 0.6)';
+  ctx.shadowBlur = 24;
+  ctx.shadowOffsetY = 6;
+
+  ctx.font = '800 74px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#FFFFFF';
+  ctx.fillText('İlçemizin', W / 2, 720);
+  ctx.fillStyle = '#F6C85F';
+  ctx.fillText('En Güzel Köyü', W / 2, 812);
+  ctx.fillStyle = '#FFFFFF';
+  ctx.fillText('Sizce Hangisi?', W / 2, 904);
+  ctx.restore();
+
+  const subP = smoothstep(0.45, 0.98, lt);
+  ctx.save();
+  ctx.globalAlpha = subP;
+  ctx.font = '600 34px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#EEF5FF';
+  ctx.textAlign = 'center';
+  ctx.shadowColor = 'rgba(0,0,0,0.55)';
+  ctx.shadowBlur = 16;
+  ctx.fillText('Tatlı rekabet başlasın! Köyünü ve mahalleni', W / 2, 1045);
+  ctx.fillText('yorumlarda en üste taşımaya hazır mısın?', W / 2, 1095);
+  ctx.restore();
+
+  drawGlassRow(
+    W / 2,
+    1395,
+    880,
+    108,
+    '🌾',
+    '53 Köyümüz • Kırcasalih Beldemiz',
+    'Çöpköy, Yeniköy ve Tüm Merkez Mahallelerimizle',
+    smoothstep(0.6, 1.15, lt)
+  );
+}
+
+function renderVillageScene1(lt) {
+  // 3.0 - 6.0s: Gerçek Çalıköy (Uzunköprü) DSLR Fotoğrafı + 12 Resmi Köyümüz (1. Grup)
+  const u = lt / 3.0;
+  drawCoverPhoto(IMGS.koyCalikoy, 1.04 + u * 0.08, 0.08 - u * 0.16, 0.0);
+  drawCinematicScrim(0.76, 0.34, 0.9);
+
+  drawPillTag(W / 2, 285, '🏡 BEREKETLİ TOPRAKLAR • GÜZEL İNSANLAR', smoothstep(0.04, 0.42, lt));
+  drawHeadlinePair('Doğası ve Sıcaklığıyla', 'Güzel Köylerimiz', 380, 56, true, smoothstep(0.08, 0.55, lt));
+
+  drawVillageChipGrid(
+    [
+      'Kurtbey',
+      'Hamidiye',
+      'Eskiköy',
+      'Altınyazı',
+      'Kavacık',
+      'Çakmakköy',
+      'Dereköy',
+      'Değirmenci',
+      'Karapınar',
+      'Çalıköy',
+      'Salarlı',
+      'Maksutlu',
+    ],
+    545,
+    lt
+  );
+
+  const noteP = smoothstep(0.75, 1.25, lt);
+  ctx.save();
+  ctx.globalAlpha = noteP;
+  ctx.font = '700 28px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#FCE39D';
+  ctx.textAlign = 'center';
+  ctx.shadowColor = 'rgba(0,0,0,0.6)';
+  ctx.shadowBlur = 14;
+  ctx.fillText('Sizin köyünüz listede geçti mi? Bekleyin, devamı var! 👇', W / 2, 1225);
+  ctx.restore();
+
+  drawGlassRow(
+    W / 2,
+    1365,
+    880,
+    104,
+    '📸',
+    'Gerçek Uzunköprü Kırsalı',
+    'Ayçiçeği ve buğday tarlalarıyla Trakya’nın incisi',
+    smoothstep(0.65, 1.15, lt)
+  );
+}
+
+function renderVillageScene2(lt) {
+  // 6.0 - 9.0s: Gerçek Uzunköprü Çeltik Ovası DSLR Fotoğrafı + 12 Resmi Köyümüz (2. Grup) + Kırcasalih & Mahalleler
+  const u = lt / 3.0;
+  drawCoverPhoto(IMGS.koyOvasi, 1.04 + u * 0.08, -0.07 + u * 0.14, 0.0);
+  drawCinematicScrim(0.78, 0.36, 0.92);
+
+  drawPillTag(W / 2, 285, '🌻 ERGENE OVASI’NDAN MERİÇ SINIRINA', smoothstep(0.04, 0.42, lt));
+  drawHeadlinePair('Her Birinin Yeri', 'Gönlümüzde Ayrı!', 380, 58, true, smoothstep(0.08, 0.55, lt));
+
+  drawVillageChipGrid(
+    [
+      'Sipahi',
+      'Gazimehmet',
+      'Bayramlı',
+      'Harmanlı',
+      'Balaban',
+      'Başağıl',
+      'Yağmurca',
+      'Hasanpınar',
+      'Kırkkavak',
+      'Süleymaniye',
+      'Türkobası',
+      'Ömerbey',
+    ],
+    545,
+    lt
+  );
+
+  drawGlassRow(
+    W / 2,
+    1255,
+    880,
+    106,
+    '🌟',
+    'Kırcasalih Beldemiz & 53 Köyümüz',
+    'Alıç, Aslıhan, Bıldır, Danişment, Elmalı, Gemici, Kadıköy, Malkoç...',
+    smoothstep(0.62, 1.12, lt)
+  );
+  drawGlassRow(
+    W / 2,
+    1388,
+    880,
+    106,
+    '🏘️',
+    'Ve Merkez Mahallelerimiz',
+    'Çöpköy, Yeniköy, Aşçıoğlu, Muradiye, Cumhuriyet ve tüm mahallelerimiz!',
+    smoothstep(0.76, 1.24, lt)
+  );
+}
+
+function renderVillageScene3(lt) {
+  // 9.0 - 12.0s: Gerçek Gündüz Taş Köprü & Yeşil Ergene Kıyısı + Haritamız + Duygusal Yorum Soruları
+  const u = lt / 3.0;
+  drawCoverPhoto(IMGS.kopruGunduz, 1.04 + u * 0.08, 0.05 - u * 0.1, 0.0);
+  drawCinematicScrim(0.76, 0.34, 0.91);
+
+  drawPillTag(W / 2, 285, '❤️ MEMLEKET HASRETİ & KÖY HAVASI', smoothstep(0.04, 0.42, lt));
+  drawHeadlinePair('Sizin Köyünüzü', 'Özel Kılan Ne?', 380, 60, true, smoothstep(0.08, 0.55, lt));
+
+  const mapP = easeOutBack(clamp((lt - 0.16) / 0.62, 0, 1));
+  drawFramedCard(
+    IMGS.mapCard,
+    W / 2,
+    745 + (1 - mapP) * 75,
+    365,
+    -2.2,
+    clamp((lt - 0.14) * 3, 0, 1),
+    "💚 Trakya'nın Kalbi Uzunköprü"
+  );
+
+  drawGlassRow(
+    W / 2,
+    1095,
+    880,
+    104,
+    '☕',
+    'Köy Kahvesinin Samimi Muhabbeti mi?',
+    'Misafirperver insanları ve sıcacık komşuluğu',
+    smoothstep(0.38, 0.88, lt)
+  );
+  drawGlassRow(
+    W / 2,
+    1224,
+    880,
+    104,
+    '🌳',
+    'Doğası, Havası ve Bereketli Toprağı mı?',
+    'Bağları, bahçeleri ve huzur veren manzarası',
+    smoothstep(0.54, 1.04, lt)
+  );
+  drawGlassRow(
+    W / 2,
+    1353,
+    880,
+    104,
+    '🏡',
+    'Çocukluk Anıları ve Sıla Hasreti mi?',
+    'Bayramları, düğünleri ve unutulmaz hatıraları',
+    smoothstep(0.7, 1.2, lt)
+  );
+}
+
+function renderVillageScene4(lt) {
+  // 12.0 - 15.0s: Gerçek Gün Batımı Tarihi Taş Köprü — Yoruma Yaz, Hemşehrini Etiketle & Takip Et!
+  const u = lt / 3.0;
+  drawCoverPhoto(IMGS.bridgeSunset, 1.03 + u * 0.08, -0.05 + u * 0.1, 0.0);
+  drawCinematicScrim(0.76, 0.54, 0.92);
+
+  const logoP = easeOutBack(clamp(lt / 0.58, 0, 1));
+  ctx.save();
+  ctx.translate(W / 2, 400);
+  ctx.scale(0.82 + 0.18 * logoP, 0.82 + 0.18 * logoP);
+  drawCircularLogo(0, 0, 118, 6);
+  ctx.restore();
+
+  drawPillTag(W / 2, 610, '🏆 YORUMLARDA BULUŞALIM!', smoothstep(0.08, 0.48, lt));
+  drawHeadlinePair('Köyünü Yoruma Yaz,', 'Hemşehrini Etiketle!', 730, 64, true, smoothstep(0.14, 0.66, lt));
+
+  const subP = smoothstep(0.34, 0.85, lt);
+  ctx.save();
+  ctx.globalAlpha = subP;
+  ctx.font = '600 34px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#EEF5FF';
+  ctx.textAlign = 'center';
+  ctx.fillText('Bakalım yorumlarda en çok hangi köyümüz', W / 2, 945);
+  ctx.fillText('ve mahallemiz destek alacak? 👇', W / 2, 995);
+  ctx.restore();
+
+  const btnEntry = easeOutBack(clamp((lt - 0.42) / 0.55, 0, 1));
+  const pulse = lt > 1.0 ? 1 + 0.032 * Math.sin((lt - 1.0) * 7.5) : 1;
+  ctx.save();
+  ctx.globalAlpha = clamp((lt - 0.38) * 3, 0, 1);
+  ctx.translate(W / 2, 1170 + (1 - btnEntry) * 55);
+  ctx.scale(pulse, pulse);
+
+  ctx.save();
+  ctx.shadowColor = 'rgba(246, 200, 95, 0.48)';
+  ctx.shadowBlur = 36;
+  ctx.shadowOffsetY = 10;
+  roundRectPath(-425, -68, 850, 136, 68);
+  const bg = ctx.createLinearGradient(-425, -68, 425, 68);
+  bg.addColorStop(0, '#FCE39D');
+  bg.addColorStop(0.5, '#F4BE46');
+  bg.addColorStop(1, '#E2A225');
+  ctx.fillStyle = bg;
+  ctx.fill();
+  ctx.lineWidth = 3;
+  ctx.strokeStyle = '#FFF5D6';
+  ctx.stroke();
+  ctx.restore();
+
+  ctx.font = '800 38px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#0A1A2F';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('💬  Köyünü Yaz & Sayfayı Takip Et', 0, 2);
+  ctx.restore();
+
+  const ftP = smoothstep(0.65, 1.15, lt);
+  ctx.save();
+  ctx.globalAlpha = ftP;
+  ctx.font = '700 25px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = '#F6C85F';
+  ctx.textAlign = 'center';
+  ctx.fillText("Uzunköprü'de Yaşam • Şehrimizin ve Köylerimizin Sesi", W / 2, 1352);
+
+  ctx.font = '600 22px "Plus Jakarta Sans", sans-serif';
+  ctx.fillStyle = 'rgba(255,255,255,0.84)';
+  ctx.fillText('facebook.com/uzunkoprudeyasam', W / 2, 1398);
+  ctx.restore();
+}
+
+const SCENES =
+  META.reelType === 'villages_poll'
+    ? [renderVillageScene0, renderVillageScene1, renderVillageScene2, renderVillageScene3, renderVillageScene4]
+    : [renderScene0, renderScene1, renderScene2, renderScene3, renderScene4];
 
 // Sahne geçişlerinde yumuşak 0.35 sn sinematik cross-fade için ara tampon
 const offCv = document.createElement('canvas');
@@ -1111,6 +1457,20 @@ async function publishFacebookReel(mp4Path, description) {
 }
 
 function buildReelCaption(meta) {
+  if (reelType === 'villages_poll') {
+    return [
+      '💬 UZUNKÖPRÜ’YE SORUYORUZ: İlçemizin En Güzel Köyü Sizce Hangisi? 🌾🏡',
+      '',
+      'Ergene Ovası’ndan Meriç sınırına kadar; doğası, bereketli toprakları, köy kahvesinin sıcacık muhabbeti ve güzel insanlarıyla 53 köyümüzün, Kırcasalih beldemizin ve tüm mahallelerimizin yeri gönlümüzde ayrı! 💛',
+      '',
+      '👇 Söz sizde Uzunköprü! Sizin köyünüz veya mahalleniz hangisi? Köyünüzü özel kılan en güzel özelliği yorumlara yazın, hemşehrilerinizi etiketleyin; bakalım yorumlarda hangi köyümüz birinci çıkacak! 🏆',
+      '',
+      'Şehrimizden ve köylerimizden tüm haberler için sayfamızı takip etmeyi unutmayın! 👍',
+      '',
+      '#UzunköprüdeYaşam #Uzunköprü #UzunköprüKöyleri #Edirne #Trakya #Kırcasalih #Kurtbey #Çöpköy #Yeniköy #Hamidiye #Reels',
+    ].join('\n');
+  }
+
   if (reelType === 'daily_digest') {
     return [
       `🌉 Uzunköprü’de Bugün Neler Var? (${meta.dateLabel})`,
@@ -1185,6 +1545,9 @@ async function main() {
     hukumetKonagi: readLocalAssetDataUri('public/assets/reels/hukumet-konagi.jpg', 'image/jpeg'),
     kopruGunduz: readLocalAssetDataUri('public/assets/reels/kopru-gunduz.jpg', 'image/jpeg'),
     telliCesme: readLocalAssetDataUri('public/assets/reels/telli-cesme.jpg', 'image/jpeg'),
+    koyKarapinar: readLocalAssetDataUri('public/assets/reels/koy-karapinar.jpg', 'image/jpeg'),
+    koyCalikoy: readLocalAssetDataUri('public/assets/reels/koy-calikoy.jpg', 'image/jpeg'),
+    koyOvasi: readLocalAssetDataUri('public/assets/reels/koy-ovasi.jpg', 'image/jpeg'),
     weatherCard,
     pharmacyCard,
     sportCard,
@@ -1208,7 +1571,7 @@ async function main() {
   const mp4Path = path.join(outDir, 'uzunkoprude-yasam-reel.mp4');
   const previewDir = path.join(outDir, 'frames');
 
-  generateWarmAcousticWav(wavPath, DURATION_SEC);
+  generateWarmAcousticWav(wavPath, DURATION_SEC, reelType);
   const htmlContent = buildReelRendererHtml(assets, meta);
 
   await renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir });
