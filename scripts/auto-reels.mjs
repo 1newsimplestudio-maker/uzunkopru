@@ -455,9 +455,10 @@ function drawGlassRow(cx, cy, w, h, icon, title, subtitle, progress) {
   const icX = cx - w / 2 + 58;
   ctx.beginPath();
   ctx.arc(icX, cy, 31, 0, Math.PI * 2);
-  ctx.fillStyle = 'rgba(246, 200, 95, 0.18)';
+  ctx.fillStyle = 'rgba(246, 200, 95, 0.22)';
   ctx.fill();
 
+  ctx.fillStyle = '#FFFFFF';
   ctx.font = '700 31px "Plus Jakarta Sans", sans-serif';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
