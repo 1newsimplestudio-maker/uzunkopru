@@ -317,7 +317,24 @@
       "skipReason": "other_province_main_subject",
       "snippet": "https://www.edirnegazetesi.com.tr/zeytinyagina-cografi-isaretle-pazar-avantaji/51957/",
       "checkedAt": "2026-12-07T10:36:29.838Z"
+    },
+    {
+      "key": "683e3973a3ab6913",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Kırklareli'nde, yasa dışı yollarla yurt dışına çıkmaya hazırlandığı belirlenen Fetullahçı Terör Örgü",
+      "checkedAt": "2026-12-07T11:06:53.896Z"
+    },
+    {
+      "key": "c7ec8755ce72da6a",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "AVARIZ HEYETİNDEN KÖSE'YE ZİYARET",
+      "snippet": "https://www.edirnegazetesi.com.tr/avariz-heyetinden-islam-kose-ye-ziyaret/51959/",
+      "checkedAt": "2026-12-07T11:07:14.824Z"
     }
   ],
-  "lastUpdated": "2026-12-07T10:36:29.838Z"
+  "lastUpdated": "2026-12-07T11:07:14.825Z"
 }
