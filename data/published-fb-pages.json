@@ -276,7 +276,48 @@
       "cardTitle": "Uluslararası Öğrenciler Kahvaltıda Buluştu",
       "snippet": "Kültürler Arası Dostluk İçin Buluştular https://www.edirneninsesi.com.tr/kulturler-arasi-dostluk-icin-bulustular/45723/",
       "checkedAt": "2026-12-07T10:30:32.077Z"
+    },
+    {
+      "key": "b5849372fca75907",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "Değerli takipçilerimiz gazetemizin youtube kanalına abone olarak bize ücretsiz şekilde destek olabil",
+      "checkedAt": "2026-12-07T10:35:47.391Z"
+    },
+    {
+      "key": "5af6e8d8dfdb6b63",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Prof. Dr. Füsun Varol Onuruna Perinatoloji Sempozyumu Düzenlendi",
+      "snippet": "TRAKYA ÜNİVERSİTESİNDE PROF. DR. FÜSUN VAROL ONURUNA PERİNATOLOJİ SEMPOZYUMU DÜZENLENDİ Trakya Üniversitesi Tıp Fakültes",
+      "checkedAt": "2026-12-07T10:36:17.932Z"
+    },
+    {
+      "key": "da240478c9b3c998",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "out_of_scope_lifestyle",
+      "snippet": "Soğuk Hava Cilt Bariyerini Zayıflatıyor https://www.edirneninsesi.com.tr/soguk-hava-cilt-bariyerini-",
+      "checkedAt": "2026-12-07T10:36:22.041Z"
+    },
+    {
+      "key": "8bb90d26066663ab",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/ucretli-ogretmenlere-kadro-cagrisi/51958/",
+      "checkedAt": "2026-12-07T10:36:26.494Z"
+    },
+    {
+      "key": "2741603f787d2654",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/zeytinyagina-cografi-isaretle-pazar-avantaji/51957/",
+      "checkedAt": "2026-12-07T10:36:29.838Z"
     }
   ],
-  "lastUpdated": "2026-12-07T10:30:32.077Z"
+  "lastUpdated": "2026-12-07T10:36:29.838Z"
 }
