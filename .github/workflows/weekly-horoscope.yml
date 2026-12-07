@@ -1,0 +1,50 @@
+name: Uzunkopru Haftalik Burc Yorumlari (Pazar 20:00)
+
+on:
+  schedule:
+    # Birincil tetikleyici cron-job.org (Pazar tam 20:00:00 TR workflow_dispatch). GitHub cron'u 20:25 TR yedek sigortasıdır.
+    - cron: "25 17 * * 0"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Paylaşım türü (both / post / story)"
+        required: false
+        default: "both"
+        type: choice
+        options:
+          - both
+          - post
+          - story
+      force:
+        description: "Bu hafta paylaşılmış olsa bile tekrar paylaş"
+        required: false
+        default: false
+        type: boolean
+      dry_run:
+        description: "Güvenli test (true = Facebook'a atmadan 4 kartı ve metni üretip dene)"
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: uzunkopru-weekly-horoscope
+  cancel-in-progress: false
+
+jobs:
+  publish-horoscope:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Gemini ile 4 Kartlık Haftalık Burç Albümü Üret ve Paylaş
+        env:
+          APP_URL: ${{ secrets.VERCEL_APP_URL }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_FB_API_KEY: ${{ secrets.GEMINI_FB_API_KEY }}
+          MODE: ${{ github.event.inputs.mode || 'both' }}
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: node scripts/weekly-horoscope.mjs

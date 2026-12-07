@@ -282,6 +282,7 @@
         <button class="tab-btn" onclick="switchTab('upcoming', this)">📅 Sıradaki Maç (Pzt)</button>
         <button class="tab-btn" onclick="switchTab('match', this)">⚽ Maç Sonucu</button>
         <button class="tab-btn" onclick="switchTab('standings', this)">🏆 Puan Durumu (Çar)</button>
+        <button class="tab-btn" onclick="switchTab('horoscope', this)">✨ Haftalık Burç (Paz 20:00)</button>
       </div>
     </div>
   </header>
@@ -622,6 +623,54 @@ Operasyonu</textarea>
         <textarea id="sCaption" readonly>Yükleniyor...</textarea>
       </section>
     </div>
+
+    <!-- TAB 4: HAFTALIK BURÇ YORUMLARI -->
+    <div class="tab-panel" id="tab-horoscope">
+      <div class="weather-strip">
+        <div class="mini-stat"><span>Format</span><strong>4'lü Aydınlık Albüm (1080×1080)</strong></div>
+        <div class="mini-stat"><span>İçerik Üretimi</span><strong>Gemini AI (12 Burç Özgün)</strong></div>
+        <div class="mini-stat"><span>Tasarım</span><strong>Ferah • Sade • Okunaklı</strong></div>
+        <div class="mini-stat"><span>Otomatik Paylaşım</span><strong>Her Pazar 20:00</strong></div>
+      </div>
+
+      <div class="cards-grid">
+        <section class="panel">
+          <div class="section-title"><span>Kart 1 / 4 • Koç • Boğa • İkizler</span></div>
+          <div class="preview-frame"><img id="hCard1" alt="Haftalık Burç Kart 1" /></div>
+          <div class="btn-row">
+            <a class="btn btn-gold" href="/api/news-card?kind=horoscope&page=1&download=1">Kart 1 İndir (PNG)</a>
+            <a class="btn btn-ghost" href="/api/news-card?kind=horoscope&page=1" target="_blank">Tam Boyut</a>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="section-title"><span>Kart 2 / 4 • Yengeç • Aslan • Başak</span></div>
+          <div class="preview-frame"><img id="hCard2" alt="Haftalık Burç Kart 2" /></div>
+          <div class="btn-row">
+            <a class="btn btn-gold" href="/api/news-card?kind=horoscope&page=2&download=1">Kart 2 İndir (PNG)</a>
+            <a class="btn btn-ghost" href="/api/news-card?kind=horoscope&page=2" target="_blank">Tam Boyut</a>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="section-title"><span>Kart 3 / 4 • Terazi • Akrep • Yay</span></div>
+          <div class="preview-frame"><img id="hCard3" alt="Haftalık Burç Kart 3" /></div>
+          <div class="btn-row">
+            <a class="btn btn-gold" href="/api/news-card?kind=horoscope&page=3&download=1">Kart 3 İndir (PNG)</a>
+            <a class="btn btn-ghost" href="/api/news-card?kind=horoscope&page=3" target="_blank">Tam Boyut</a>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="section-title"><span>Kart 4 / 4 • Oğlak • Kova • Balık</span></div>
+          <div class="preview-frame"><img id="hCard4" alt="Haftalık Burç Kart 4" /></div>
+          <div class="btn-row">
+            <a class="btn btn-gold" href="/api/news-card?kind=horoscope&page=4&download=1">Kart 4 İndir (PNG)</a>
+            <a class="btn btn-ghost" href="/api/news-card?kind=horoscope&page=4" target="_blank">Tam Boyut</a>
+          </div>
+        </section>
+      </div>
+    </div>
   </main>
 
   <footer>
@@ -631,6 +680,7 @@ Operasyonu</textarea>
   <script>
     let sportLoaded = false;
     let pharmacyLoaded = false;
+    let horoscopeLoaded = false;
 
     function switchTab(id, btn) {
       document.querySelectorAll('.tab-panel').forEach((el) => el.classList.remove('active'));
@@ -644,6 +694,12 @@ Operasyonu</textarea>
       if ((id === 'upcoming' || id === 'match' || id === 'standings') && !sportLoaded) {
         sportLoaded = true;
         loadSport();
+      }
+      if (id === 'horoscope' && !horoscopeLoaded) {
+        horoscopeLoaded = true;
+        for (let i = 1; i <= 4; i++) {
+          document.getElementById('hCard' + i).src = `/api/news-card?kind=horoscope&page=${i}`;
+        }
       }
     }
 
