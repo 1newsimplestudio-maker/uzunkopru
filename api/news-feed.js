@@ -2,6 +2,7 @@
 import { dedupeNewsItems, isClickbaitTitle, isSocialNoiseSource } from './_lib/newsDedupe.js';
 
 const RSS_FEEDS = [
+  { name: 'Uzunköprü Hür Gazete', url: 'https://uzunkopruhurgazete.com/feed/', isGoogle: false },
   { name: 'Hudut Gazetesi', url: 'https://www.hudutgazetesi.com/rss', isGoogle: false },
   { name: 'Edirne Haber', url: 'https://www.edirnehaber.org/rss', isGoogle: false },
   { name: 'Edirne Ahval', url: 'https://www.edirneahval.com/rss', isGoogle: false },

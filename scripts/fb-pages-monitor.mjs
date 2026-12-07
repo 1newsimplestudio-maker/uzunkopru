@@ -78,6 +78,93 @@ const MONITORED_PAGES = [
 const ROUTINE_NOISE_RE =
   /vefat\s+ve\s+başsağlığı|vefat\s+ilanı|vefat\s+etti|cenazesi\s+.*toprağa\s+veril|hayırlı\s+cumalar|cumamız\s+mübarek|nöbetçi\s+eczaneler?\b|günlük\s+burç/i;
 
+// Sayfamızda dış link paylaşılmadığı için "Detaylar haberimizde / linkte / sitemizde / yorumlarda" tarzı kırık yönlendirme cümlelerini kesin olarak temizleyen emniyet kilidi
+const BROKEN_POINTER_SENTENCE_RE =
+  /[^.!?\n]*\b(?:detaylar|ayrıntılar|gelişmeler|haberin\s+(?:detayı|detayları|devamı|tamamı)|yazının\s+devamı|tüm\s+detaylar)[^.!?\n]*\b(?:haberimizde|sitemizde|internet\s+sitemizde|web\s+sitemizde|linkte|bağlantıda|yorumda|yorumlarda|yorumlardaki|profilde|hikayede|tıklayın|tıklayınız)\b[^.!?\n]*[.!?]?/gi;
+
+function sanitizeBrokenNewsPointers(text = '') {
+  return String(text)
+    .replace(BROKEN_POINTER_SENTENCE_RE, '')
+    .replace(/https?:\/\/\S+/gi, '')
+    .replace(/#UzunköprüydeYaşam/gi, '#UzunköprüdeYaşam')
+    .replace(/#UzunkoprudeYasam/gi, '#UzunköprüdeYaşam')
+    .replace(/[ \t]{2,}/g, ' ')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+}
+
+function decodeHtmlEntities(str = '') {
+  return String(str)
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/&amp;/g, '&')
+    .replace(/&nbsp;|&#160;/g, ' ')
+    .replace(/&#8217;|&#8216;|&#039;|&apos;/g, "'")
+    .replace(/&#8220;|&#8221;|&quot;/g, '"')
+    .replace(/&#8211;|&#8212;/g, '–')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+async function fetchExternalArticleFromMessage(message = '') {
+  const urls = [...String(message).matchAll(/https?:\/\/[^\s"'<>]+/gi)]
+    .map((m) => m[0].replace(/[.,;:!?)]+$/, ''))
+    .filter((u) => !/(?:facebook\.com|fb\.watch|fb\.me|instagram\.com|youtube\.com|youtu\.be)/i.test(u));
+
+  if (urls.length === 0) return '';
+  const targetUrl = urls[0];
+  try {
+    const res = await fetch(targetUrl, {
+      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0' },
+      signal: AbortSignal.timeout(8500),
+    });
+    if (!res.ok) return '';
+    const rawHtml = await res.text();
+
+    let jsonLdBody = '';
+    const ldRe = /<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
+    let ldm;
+    while ((ldm = ldRe.exec(rawHtml)) !== null) {
+      try {
+        const parsed = JSON.parse(ldm[1].trim());
+        const nodes = Array.isArray(parsed) ? parsed : Array.isArray(parsed?.['@graph']) ? parsed['@graph'] : [parsed];
+        for (const node of nodes) {
+          if (typeof node?.articleBody === 'string') {
+            const c = decodeHtmlEntities(node.articleBody);
+            if (c.length > jsonLdBody.length) jsonLdBody = c;
+          }
+        }
+      } catch {}
+    }
+
+    const cleanHtml = rawHtml
+      .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+      .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+      .replace(/<(?:nav|header|footer|aside)[\s\S]*?<\/(?:nav|header|footer|aside)>/gi, ' ');
+
+    const blocks = [];
+    const bRe = /<(?:p|li)[^>]*>([\s\S]*?)<\/(?:p|li)>/gi;
+    let bm;
+    while ((bm = bRe.exec(cleanHtml)) !== null) {
+      const txt = decodeHtmlEntities(bm[1]);
+      if (
+        txt.length >= 25 &&
+        !/çerez|cookie|abone ol|tüm hakları|reklam|yasal uyarı|izinsiz kullanılamaz|yorum yaz/i.test(txt)
+      ) {
+        blocks.push(txt);
+      }
+      if (blocks.join(' ').length > 3500) break;
+    }
+
+    const best = [blocks.join('\n').trim(), jsonLdBody.trim()].sort((a, b) => b.length - a.length)[0] || '';
+    return best.slice(0, 3600);
+  } catch {
+    return '';
+  }
+}
+
 function formatIstanbulDateTime(ms = Date.now()) {
   const tr = new Date(ms + 3 * 3600 * 1000);
   const d = tr.getUTCDate();
@@ -540,8 +627,9 @@ async function evaluateWithGemini(post, imagePart, recentSummaries) {
     '',
     'EDİTORYAL KURALLAR:',
     '1. BÖLGE KAPSAMI VE ANA KONU DOĞRULUĞU (ÇOK ÖNEMLİ): Yayın kapsamımız tüm Edirne ili ve ilçeleridir (Edirne Merkez, Uzunköprü, Keşan, Havsa, İpsala, Meriç, Enez, Lalapaşa, Süloğlu). Edirne ili ve ilçelerinde gerçekleşen valilik/belediye çalışmaları, esnaf buluşmaları, resmi duyurular, üniversite/milli eğitim/UTSO etkinlikleri, ulaşım/altyapı haberleri, asayiş/gündem gelişmeleri ve yerel başarılar KESİNLİKLE paylaşılmalıdır ("shouldPublish": true). Ancak haberin ANA OLAYI ve ÖZNESİ Edirne ili dışındaki başka bir ildeyse (ör. Çanakkale, Tekirdağ, Bursa vb.) ve Edirne/Uzunköprü metinde yalnızca çevre hizmet bölgesi listesinde yan detay olarak geçiyorsa yayınlama ("shouldPublish": false, "skipReason": "other_province_main_subject"). Ayrıca vefat/başsağlığı ilanı, "hayırlı cumalar" tarzı boş tebrik ve ticari reklamlarda "shouldPublish": false yap.',
-    '2. 5N1K KALİTE BARAJI (ÇOK KRİTİK — SAYFA KALİTESİNİ KORU): Gönderide KİMİN yaptığı/açıkladığı, KİME veya NEREDE yapıldığı ve NE olduğu somut olarak belli değilse; ortaya "çalışmaları anlatıldı", "süreçleri paylaşıldı", "bilgi verildi", "ziyaret gerçekleştirildi" gibi öznesi/muhatabı belirsiz, içi boş edilgen cümleler çıkacaksa KESİNLİKLE YAYINLAMA ("shouldPublish": false, "skipReason": "incomplete_5n1k_low_quality"). Yayınlanan her haberde konuşan kişi/kurumu, muhatabını ve somut verileri net gazetecilik diliyle yaz.',
-    '3. ÖZEL MODÜL ÇAKIŞMA ENGELİ: Hava durumu, nöbetçi eczane, Uzunköprüspor sıradaki maç saati/hakem duyurusu, oynanan maç skoru veya puan durumu paylaşımlarında kesinlikle "shouldPublish": false ve "skipReason": "handled_by_dedicated_module" döndür! (Ancak Uzunköprüspor\'a esnaf desteği/kahvaltı ikramı, transfer, altyapı başarısı veya yönetim açıklaması gibi saha dışı kulüp gelişmeleri PAYLAŞILABİLİR!)',
+    '2. 5N1K VE TAM VERİ BARAJI (ÇOK KRİTİK — SAYFA KALİTESİNİ KORU): Gönderide KİMİN yaptığı/açıkladığı, KİME veya NEREDE yapıldığı ve NE olduğu somut olarak belli değilse; ortaya "çalışmaları anlatıldı", "süreçleri paylaşıldı", "bilgi verildi", "ziyaret gerçekleştirildi" gibi öznesi/muhatabı belirsiz, içi boş edilgen cümleler çıkacaksa KESİNLİKLE YAYINLAMA ("shouldPublish": false, "skipReason": "incomplete_5n1k_low_quality"). Eğer haber bir ücret tarifesi, zam/fiyat listesi, destek ödemesi, tarih/saat veya meclis kararı bildiriyorsa tüm önemli rakam ve kalemleri (ör. su m³ fiyatı, çöp ücreti, kira/hizmet bedelleri vb.) metinde AÇIKÇA ve EKSİKSİZ YAZ. Başlıkta "ücretler/detaylar belli oldu" denip kaynak metinde bu rakamlar yer almıyorsa KESİNLİKLE YAYINLAMA ("shouldPublish": false, "skipReason": "missing_promised_details_teaser").',
+    '3. "DETAYLAR HABERİMİZDE / LİNKTE" KESİN YASAĞI (ÇOK ÖNEMLİ): Sayfamızda Facebook gönderilerine harici web sitesi linki EKLENMEMEKTEDİR; okuyucu tüm haberi doğrudan bizim gönderi metnimizin içinde okur! Bu nedenle "facebookPost" veya kart metinlerinde ASLA VE KESİNLİKLE "Detaylar haberimizde", "Gelişmeler haberimizde", "Ayrıntılar haberimizde", "Haberin detayı/devamı sitemizde", "Detaylar yorumlarda / linkte", "Detaylar için tıklayın" gibi olmayan bir dış habere yönlendiren ifadeler KULLANMA! Gönderi kendi içinde %100 tam, bağımsız ve doyurucu olmak zorundadır.',
+    '4. ÖZEL MODÜL ÇAKIŞMA ENGELİ: Hava durumu, nöbetçi eczane, Uzunköprüspor sıradaki maç saati/hakem duyurusu, oynanan maç skoru veya puan durumu paylaşımlarında kesinlikle "shouldPublish": false ve "skipReason": "handled_by_dedicated_module" döndür! (Ancak Uzunköprüspor\'a esnaf desteği/kahvaltı ikramı, transfer, altyapı başarısı veya yönetim açıklaması gibi saha dışı kulüp gelişmeleri PAYLAŞILABİLİR!)',
     '4. MÜKERRER ENGELİ: Aşağıdaki SON PAYLAŞILAN GÖNDERİLER listesindeki herhangi bir konuyla aynı olayı anlatıyorsa "shouldPublish": false ve "skipReason": "duplicate" döndür.',
     '5. SİYASİ TARAFSIZLIK KURALI (KRİTİK): Kaynak bir siyasi parti veya siyasi aktörse ("category": "party" veya siyasi tartışma içeriyorsa):',
     '   - Kişisel hakaret, kanıtsız itham veya salt parti propagandası içeren paylaşımları "shouldPublish": false ile ele.',
@@ -565,7 +653,7 @@ async function evaluateWithGemini(post, imagePart, recentSummaries) {
     'ADAY FACEBOOK GÖNDERİSİ:',
     `Kaynak Sayfa: ${post.pageName} (Kategori: ${post.category})`,
     `Paylaşım Zamanı: ${pubStr}`,
-    `Gönderi Metni:\n${post.message.slice(0, 2500)}`,
+    `Gönderi Metni:\n${post.fullContent || post.message.slice(0, 3500)}`,
     '',
     'İSTENEN JSON FORMATI:',
     '{"shouldPublish":true,"skipReason":"","visualMode":"custom_card","visualReason":"","cardTag":"DUYURU","cardTitle":"Satır 1\\nSatır 2","cardSubtitle":"Tam cümle alt başlık.","accent":"navy","facebookPost":"Paylaşım metni..."}',
@@ -797,8 +885,26 @@ async function main() {
   let winnerImage = null;
 
   for (const post of candidates.slice(0, 6)) {
+    const extArticle = await fetchExternalArticleFromMessage(post.message);
+    const strippedMsg = post.message
+      .replace(/https?:\/\/\S+/gi, '')
+      .replace(/haberin\s+detay[ıi]\s*:?/gi, '')
+      .replace(/detaylar\s+(?:linkte|yorumda|haberimizde)\s*:?/gi, '')
+      .trim();
+
+    if (!extArticle && strippedMsg.length < 160 && /https?:\/\/|haberin\s+detay|detaylar\s+linkte|tıklay/i.test(post.message)) {
+      console.log(`⏭️ Harici linkli yarım başlık (tam haber metni çekilemedi) atlandı: [${post.pageName}] ${strippedMsg.slice(0, 80)}`);
+      continue;
+    }
+
+    post.fullContent = extArticle
+      ? `${strippedMsg}\n\n[Harici Haber Bağlantısındaki Tam Metin]:\n${extArticle}`.slice(0, 3800)
+      : post.message.slice(0, 3200);
+
     const previewImg = await fetchImageInlinePart(post.photoUrl);
-    console.log(`Gemini inceliyor: [${post.pageName}] ${post.message.replace(/\s+/g, ' ').slice(0, 85)}...`);
+    console.log(
+      `Gemini inceliyor: [${post.pageName}] ${strippedMsg.replace(/\s+/g, ' ').slice(0, 80)}... (Tam Metin: ${post.fullContent.length} kr)`
+    );
 
     let ai;
     try {
@@ -824,6 +930,14 @@ async function main() {
       continue;
     }
 
+    const cleanedPostText = sanitizeBrokenNewsPointers(ai.facebookPost || '');
+    const bodyWithoutTags = cleanedPostText.replace(/#\S+/g, '').trim();
+    if (bodyWithoutTags.length < 140) {
+      console.log(`⏭️ Yetersiz/yarım gönderi metni (<140 kr) kalite kilidine takıldı: [${post.pageName}]`);
+      continue;
+    }
+    ai.facebookPost = cleanedPostText;
+
     winner = post;
     edited = ai;
     winnerImage = previewImg;
@@ -846,10 +960,7 @@ async function main() {
     return;
   }
 
-  edited.facebookPost = String(edited.facebookPost || '')
-    .replace(/#UzunköprüydeYaşam/gi, '#UzunköprüdeYaşam')
-    .replace(/#UzunkoprudeYasam/gi, '#UzunköprüdeYaşam')
-    .trim();
+  edited.facebookPost = sanitizeBrokenNewsPointers(edited.facebookPost || '');
 
   const useOriginalPhoto = edited.visualMode === 'original_photo' && Boolean(winnerImage);
   console.log('=== YAKALANAN YENİ FACEBOOK HABERİ ===');

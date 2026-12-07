@@ -54,6 +54,7 @@ const dryRun = process.env.DRY_RUN === 'true';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const RSS_FEEDS = [
+  { name: 'Uzunköprü Hür Gazete', url: 'https://uzunkopruhurgazete.com/feed/', isGoogle: false },
   { name: 'Hudut Gazetesi', url: 'https://www.hudutgazetesi.com/rss', isGoogle: false },
   { name: 'Edirne Haber', url: 'https://www.edirnehaber.org/rss', isGoogle: false },
   { name: 'Edirne Ahval', url: 'https://www.edirneahval.com/rss', isGoogle: false },
@@ -91,10 +92,17 @@ function decodeEntities(str = '') {
     .trim();
 }
 
+const BROKEN_POINTER_SENTENCE_RE =
+  /[^.!?\n]*\b(?:detaylar|ayrıntılar|gelişmeler|haberin\s+(?:detayı|detayları|devamı|tamamı)|yazının\s+devamı|tüm\s+detaylar)[^.!?\n]*\b(?:haberimizde|sitemizde|internet\s+sitemizde|web\s+sitemizde|linkte|bağlantıda|yorumda|yorumlarda|yorumlardaki|profilde|hikayede|tıklayın|tıklayınız)\b[^.!?\n]*[.!?]?/gi;
+
 function sanitizePostHashtags(text = '') {
   return String(text)
+    .replace(BROKEN_POINTER_SENTENCE_RE, '')
+    .replace(/https?:\/\/\S+/gi, '')
     .replace(/#UzunköprüydeYaşam/gi, '#UzunköprüdeYaşam')
     .replace(/#UzunkoprudeYasam/gi, '#UzunköprüdeYaşam')
+    .replace(/[ \t]{2,}/g, ' ')
+    .replace(/\n{3,}/g, '\n\n')
     .trim();
 }
 
@@ -405,7 +413,8 @@ async function callGeminiEditor(item, articleText, imagePart, recentTitles) {
     '',
     'KESİN EDİTORYAL KALİTE KURALLARI:',
     '1. ANA KONU VE BÖLGE DOĞRULUĞU (ÇOK ÖNEMLİ): Haberin ANA OLAYI ve ÖZNESİ doğrudan Edirne ilinde veya ilçelerinde (Uzunköprü, Edirne Merkez, Keşan, İpsala, Havsa, Meriç, Enez, Lalapaşa, Süloğlu) geçmelidir! Eğer haberin asıl konusu BAŞKA BİR İLDEYSE (örneğin "Çanakkale\'de ambulans helikopter...", "Tekirdağ\'da...", "Bursa\'da...") ve Edirne/Uzunköprü metinde sadece hizmet verilen çevre ilçeler listesinde yan detay olarak geçiyorsa KESİNLİKLE YAYINLAMA -> "shouldPublish": false, "skipReason": "other_province_main_subject".',
-    '2. 5N1K KALİTE BARAJI (ÇOK KRİTİK — SAYFA KALİTESİNİ KORU): Haberde KİMİN yaptığı veya açıkladığı (kişi/kurum adı ve unvanı), KİME/NEREDE yapıldığı, NE olduğu ve somut olgular/rakamlar NET DEĞİLSE; metin "çalışmaları anlatıldı", "süreçleri paylaşıldı", "bilgi verildi", "değerlendirmelerde bulunuldu" gibi öznesi veya muhatabı belirsiz, içi boş, saçma edilgen cümlelerden ibaret kalacaksa KESİNLİKLE YAYINLAMA -> "shouldPublish": false, "skipReason": "incomplete_5n1k_low_quality". Yayınlamaya değer bulduğun her haberde konuşan yetkiliyi/kurumu, olayın somut rakamlarını ve neden önemli olduğunu net, doyurucu gazetecilik diliyle yaz!',
+    '2. 5N1K VE TAM VERİ BARAJI (ÇOK KRİTİK — SAYFA KALİTESİNİ KORU): Haberde KİMİN yaptığı veya açıkladığı (kişi/kurum adı ve unvanı), KİME/NEREDE yapıldığı, NE olduğu ve somut olgular/rakamlar NET DEĞİLSE; metin "çalışmaları anlatıldı", "süreçleri paylaşıldı", "bilgi verildi", "değerlendirmelerde bulunuldu" gibi öznesi veya muhatabı belirsiz, içi boş, saçma edilgen cümlelerden ibaret kalacaksa KESİNLİKLE YAYINLAMA -> "shouldPublish": false, "skipReason": "incomplete_5n1k_low_quality". Haberde ücret tarifesi, fiyat/zam listesi, ceza/destek tutarı, tarih/saat gibi somut rakamlar varsa tamamını gönderi metnine AÇIKÇA YAZ; başlıkta vaat edilen rakamlar/detaylar metinde yoksa yayınlama ("missing_promised_details").',
+    '2b. "DETAYLAR HABERİMİZDE / LİNKTE" KESİN YASAĞI: Sayfamızda Facebook gönderilerine dış web sitesi linki EKLENMEMEKTEDİR; okuyucu tüm haberi doğrudan gönderi metnimizin içinde okur! Metinde ASLA "Detaylar haberimizde", "Gelişmeler haberimizde", "Ayrıntılar haberimizde", "Haberin devamı sitemizde / linkte / yorumlarda", "Detaylar için tıklayın" gibi olmayan bir habere yönlendiren cümleler KULLANMA!',
     '3. ÖZEL MODÜL VE TEKRAR ENGELİ:',
     '   - Uzunköprüspor sıradaki maç saati, oynanan maç skoru veya puan durumu haberlerini ("handled_by_sport_cards") ve hava durumu/nöbetçi eczane/vefat-taziye/reklam içeriklerini ele ("shouldPublish": false).',
     '   - SON PAYLAŞILAN BAŞLIKLAR VE GÖNDERİLER listesindeki herhangi bir konuyla aynı olayı anlatıyorsa "shouldPublish": false, "skipReason": "duplicate" yap.',
