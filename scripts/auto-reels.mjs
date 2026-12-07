@@ -1,9 +1,9 @@
 // Otomatik 1080x1920 (9:16, 30fps, 15 sn) Facebook Reels Üretim ve Paylaşım Motoru
 // %100 gerçek Uzunköprü DSLR fotoğrafları + canlı sayfa kartları + telifsiz akustik yayın müziği kullanır.
 import fs from 'node:fs';
+import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
-import { pathToFileURL } from 'node:url';
 import { spawn } from 'node:child_process';
 
 const GRAPH_VERSION = 'v22.0';
@@ -825,83 +825,173 @@ window.renderFrame = (t) => {
   }
 
   drawTopBroadcastBar(clampedT, idx);
-  return cv.toDataURL('image/jpeg', 0.93);
 };
+
+(async () => {
+  try {
+    await window.initAssets();
+    await fetch('/ready', { method: 'POST' });
+    for (let f = 0; f < ${TOTAL_FRAMES}; f++) {
+      window.renderFrame(f / ${FPS});
+      const blob = await new Promise((resolve) => cv.toBlob(resolve, 'image/jpeg', 0.93));
+      const buf = await blob.arrayBuffer();
+      const r = await fetch('/frame?f=' + f, {
+        method: 'POST',
+        headers: { 'Content-Type': 'image/jpeg' },
+        body: buf,
+      });
+      if (!r.ok) throw new Error('Frame upload HTTP ' + r.status);
+    }
+    await fetch('/done', { method: 'POST' });
+  } catch (err) {
+    await fetch('/error', {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain' },
+      body: String(err && err.stack ? err.stack : err),
+    }).catch(() => {});
+  }
+})();
 </script>
 </body>
 </html>`;
 }
 
-class SimpleCdpClient {
-  constructor(wsUrl) {
-    this.wsUrl = wsUrl;
-    this.ws = null;
-    this.nextId = 1;
-    this.pending = new Map();
-  }
-
-  async connect() {
-    this.ws = new WebSocket(this.wsUrl);
-    await new Promise((resolve, reject) => {
-      const timer = setTimeout(() => reject(new Error('CDP WebSocket bağlantı zaman aşımı')), 10000);
-      this.ws.addEventListener('open', () => {
-        clearTimeout(timer);
-        resolve();
-      });
-      this.ws.addEventListener('error', (e) => {
-        clearTimeout(timer);
-        reject(new Error(`CDP WebSocket hatası: ${e?.message || 'bilinmiyor'}`));
-      });
-    });
-
-    this.ws.addEventListener('message', (ev) => {
-      try {
-        const msg = JSON.parse(typeof ev.data === 'string' ? ev.data : ev.data.toString());
-        if (msg.id && this.pending.has(msg.id)) {
-          const { resolve, reject } = this.pending.get(msg.id);
-          this.pending.delete(msg.id);
-          if (msg.error) reject(new Error(msg.error.message));
-          else resolve(msg.result);
-        }
-      } catch {}
-    });
-  }
-
-  send(method, params = {}) {
-    const id = this.nextId++;
-    return new Promise((resolve, reject) => {
-      this.pending.set(id, { resolve, reject });
-      this.ws.send(JSON.stringify({ id, method, params }));
-    });
-  }
-
-  async evalJs(expression) {
-    const res = await this.send('Runtime.evaluate', {
-      expression,
-      awaitPromise: true,
-      returnByValue: true,
-    });
-    if (res?.exceptionDetails) {
-      throw new Error(`Tarayıcı JS hatası: ${res.exceptionDetails.text || JSON.stringify(res.exceptionDetails)}`);
-    }
-    return res?.result?.value;
-  }
-
-  close() {
-    try {
-      this.ws?.close();
-    } catch {}
-  }
-}
-
-async function renderReelMp4({ htmlPath, wavPath, mp4Path, previewDir }) {
+async function renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir }) {
   const chromeBin = findChromeBinary();
   if (!chromeBin) throw new Error('Google Chrome bulunamadı!');
 
-  const debugPort = 9333 + Math.floor(Math.random() * 400);
+  fs.mkdirSync(previewDir, { recursive: true });
   const tmpProfile = path.join(os.tmpdir(), `uzk_reel_chrome_${Date.now()}`);
   fs.mkdirSync(tmpProfile, { recursive: true });
-  fs.mkdirSync(previewDir, { recursive: true });
+
+  const ffArgs = [
+    '-y',
+    '-f',
+    'image2pipe',
+    '-vcodec',
+    'mjpeg',
+    '-framerate',
+    String(FPS),
+    '-i',
+    '-',
+    '-i',
+    wavPath,
+    '-c:v',
+    'libx264',
+    '-preset',
+    'medium',
+    '-crf',
+    '18',
+    '-profile:v',
+    'high',
+    '-level',
+    '4.1',
+    '-pix_fmt',
+    'yuv420p',
+    '-r',
+    String(FPS),
+    '-movflags',
+    '+faststart',
+    '-c:a',
+    'aac',
+    '-b:a',
+    '160k',
+    '-ar',
+    '44100',
+    '-shortest',
+    mp4Path,
+  ];
+
+  const ff = spawn('ffmpeg', ffArgs, { stdio: ['pipe', 'ignore', 'pipe'] });
+  let ffStderr = '';
+  ff.stderr.on('data', (chunk) => {
+    ffStderr += chunk.toString();
+  });
+
+  const ffDone = new Promise((resolve, reject) => {
+    ff.on('close', (code) => {
+      if (code === 0) resolve();
+      else reject(new Error(`ffmpeg hata kodu ${code}: ${ffStderr.slice(-600)}`));
+    });
+    ff.on('error', reject);
+  });
+
+  const snapshotFrames = new Map([
+    [45, 'scene_1_giris.jpg'],
+    [135, 'scene_2_rehber.jpg'],
+    [225, 'scene_3_haber.jpg'],
+    [315, 'scene_4_spor_yasam.jpg'],
+    [410, 'scene_5_davet.jpg'],
+  ]);
+
+  let resolveRender;
+  let rejectRender;
+  const renderPromise = new Promise((res, rej) => {
+    resolveRender = res;
+    rejectRender = rej;
+  });
+
+  const t0 = Date.now();
+  const server = http.createServer((req, res) => {
+    const u = new URL(req.url || '/', 'http://127.0.0.1');
+    if (req.method === 'GET' && u.pathname === '/') {
+      res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' });
+      res.end(htmlContent);
+      return;
+    }
+    if (req.method === 'POST' && u.pathname === '/ready') {
+      console.log('✅ Tüm gerçek Uzunköprü fotoğrafları, fontlar ve canlı kartlar belleğe yüklendi.');
+      res.writeHead(200);
+      res.end('ok');
+      return;
+    }
+    if (req.method === 'POST' && u.pathname === '/frame') {
+      const f = Number(u.searchParams.get('f') || '0');
+      const chunks = [];
+      req.on('data', (c) => chunks.push(c));
+      req.on('end', () => {
+        const jpgBuf = Buffer.concat(chunks);
+        if (snapshotFrames.has(f)) {
+          fs.writeFileSync(path.join(previewDir, snapshotFrames.get(f)), jpgBuf);
+        }
+        if ((f + 1) % 150 === 0) {
+          console.log(`🎬 Kare üretildi: ${f + 1}/${TOTAL_FRAMES} (${((Date.now() - t0) / 1000).toFixed(1)} sn)`);
+        }
+        const ok = ff.stdin.write(jpgBuf);
+        if (ok) {
+          res.writeHead(200);
+          res.end('ok');
+        } else {
+          ff.stdin.once('drain', () => {
+            res.writeHead(200);
+            res.end('ok');
+          });
+        }
+      });
+      return;
+    }
+    if (req.method === 'POST' && u.pathname === '/done') {
+      res.writeHead(200);
+      res.end('ok');
+      resolveRender();
+      return;
+    }
+    if (req.method === 'POST' && u.pathname === '/error') {
+      const chunks = [];
+      req.on('data', (c) => chunks.push(c));
+      req.on('end', () => {
+        res.writeHead(200);
+        res.end('ok');
+        rejectRender(new Error(`Tarayıcı render hatası: ${Buffer.concat(chunks).toString('utf8')}`));
+      });
+      return;
+    }
+    res.writeHead(404);
+    res.end();
+  });
+
+  await new Promise((res) => server.listen(0, '127.0.0.1', res));
+  const port = server.address().port;
 
   const chromeProc = spawn(
     chromeBin,
@@ -910,132 +1000,37 @@ async function renderReelMp4({ htmlPath, wavPath, mp4Path, previewDir }) {
       '--no-sandbox',
       '--disable-gpu',
       '--disable-dev-shm-usage',
-      '--hide-scrollbars',
-      '--allow-file-access-from-files',
+      '--no-first-run',
+      '--disable-background-timer-throttling',
+      '--disable-renderer-backgrounding',
       `--user-data-dir=${tmpProfile}`,
-      `--remote-debugging-port=${debugPort}`,
       `--window-size=${WIDTH},${HEIGHT}`,
-      pathToFileURL(htmlPath).href,
+      `http://127.0.0.1:${port}/`,
     ],
-    { stdio: 'ignore' }
+    { stdio: ['ignore', 'ignore', 'pipe'] }
   );
 
-  let cdp = null;
+  let chromeErr = '';
+  chromeProc.stderr.on('data', (d) => {
+    chromeErr += d.toString();
+  });
+
+  const timeoutId = setTimeout(() => {
+    rejectRender(new Error(`Reels render zaman aşımı (90 sn). Chrome stderr: ${chromeErr.slice(-400)}`));
+  }, 90000);
+
   try {
-    let wsUrl = null;
-    for (let i = 0; i < 45; i++) {
-      await sleep(220);
-      try {
-        const r = await fetch(`http://127.0.0.1:${debugPort}/json/list`);
-        if (r.ok) {
-          const targets = await r.json();
-          const pageTarget = targets.find((t) => t.type === 'page' && t.webSocketDebuggerUrl);
-          if (pageTarget) {
-            wsUrl = pageTarget.webSocketDebuggerUrl;
-            break;
-          }
-        }
-      } catch {}
-    }
-    if (!wsUrl) throw new Error('Chrome CDP sayfasına bağlanılamadı!');
-
-    cdp = new SimpleCdpClient(wsUrl);
-    await cdp.connect();
-    await cdp.evalJs('window.initAssets()');
-    console.log('✅ Tüm gerçek Uzunköprü fotoğrafları, fontlar ve canlı kartlar belleğe yüklendi.');
-
-    const ffArgs = [
-      '-y',
-      '-f',
-      'image2pipe',
-      '-vcodec',
-      'mjpeg',
-      '-framerate',
-      String(FPS),
-      '-i',
-      '-',
-      '-i',
-      wavPath,
-      '-c:v',
-      'libx264',
-      '-preset',
-      'medium',
-      '-crf',
-      '18',
-      '-profile:v',
-      'high',
-      '-level',
-      '4.1',
-      '-pix_fmt',
-      'yuv420p',
-      '-r',
-      String(FPS),
-      '-movflags',
-      '+faststart',
-      '-c:a',
-      'aac',
-      '-b:a',
-      '160k',
-      '-ar',
-      '44100',
-      '-shortest',
-      mp4Path,
-    ];
-
-    const ff = spawn('ffmpeg', ffArgs, { stdio: ['pipe', 'ignore', 'pipe'] });
-    let ffStderr = '';
-    ff.stderr.on('data', (chunk) => {
-      ffStderr += chunk.toString();
-    });
-
-    const ffDone = new Promise((resolve, reject) => {
-      ff.on('close', (code) => {
-        if (code === 0) resolve();
-        else reject(new Error(`ffmpeg hata kodu ${code}: ${ffStderr.slice(-600)}`));
-      });
-      ff.on('error', reject);
-    });
-
-    const snapshotFrames = new Map([
-      [45, 'scene_1_giris.jpg'],
-      [135, 'scene_2_rehber.jpg'],
-      [225, 'scene_3_haber.jpg'],
-      [315, 'scene_4_spor_yasam.jpg'],
-      [410, 'scene_5_davet.jpg'],
-    ]);
-
-    const t0 = Date.now();
-    for (let f = 0; f < TOTAL_FRAMES; f++) {
-      const sec = f / FPS;
-      const dataUrl = await cdp.evalJs(`window.renderFrame(${sec.toFixed(5)})`);
-      const commaIdx = dataUrl.indexOf(',');
-      const jpgBuf = Buffer.from(dataUrl.slice(commaIdx + 1), 'base64');
-
-      if (snapshotFrames.has(f)) {
-        fs.writeFileSync(path.join(previewDir, snapshotFrames.get(f)), jpgBuf);
-      }
-
-      if (!ff.stdin.write(jpgBuf)) {
-        await new Promise((r) => ff.stdin.once('drain', r));
-      }
-
-      if ((f + 1) % 150 === 0) {
-        console.log(`🎬 Kare üretildi: ${f + 1}/${TOTAL_FRAMES} (${((Date.now() - t0) / 1000).toFixed(1)} sn)`);
-      }
-    }
-
+    await renderPromise;
+    clearTimeout(timeoutId);
     ff.stdin.end();
     await ffDone;
     const stat = fs.statSync(mp4Path);
     console.log(`✅ 15 sn Full HD Reels MP4 hazır: ${mp4Path} (${(stat.size / (1024 * 1024)).toFixed(2)} MB)`);
   } finally {
-    cdp?.close();
-    try {
-      chromeProc.kill('SIGKILL');
-    } catch {}
-    try {
-      fs.rmSync(tmpProfile, { recursive: true, force: true });
-    } catch {}
+    clearTimeout(timeoutId);
+    try { server.close(); } catch {}
+    try { chromeProc.kill('SIGKILL'); } catch {}
+    try { fs.rmSync(tmpProfile, { recursive: true, force: true }); } catch {}
   }
 }
 
@@ -1209,15 +1204,13 @@ async function main() {
   };
 
   const wavPath = path.join(outDir, 'uzunkopru-reel-audio.wav');
-  const htmlPath = path.join(outDir, 'reel-renderer.html');
   const mp4Path = path.join(outDir, 'uzunkoprude-yasam-reel.mp4');
   const previewDir = path.join(outDir, 'frames');
 
   generateWarmAcousticWav(wavPath, DURATION_SEC);
-  fs.writeFileSync(htmlPath, buildReelRendererHtml(assets, meta), 'utf8');
+  const htmlContent = buildReelRendererHtml(assets, meta);
 
-  await renderReelMp4({ htmlPath, wavPath, mp4Path, previewDir });
-  try { fs.unlinkSync(htmlPath); } catch {}
+  await renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir });
   try { fs.unlinkSync(wavPath); } catch {}
 
   const caption = buildReelCaption(meta);
