@@ -631,7 +631,15 @@
       "cardTitle": "İçişleri Bakanlığı'ndan Valilere Yeni Talimat",
       "snippet": "İÇİŞLERİ’NDEN VALİLERE YENİ TALİMAT Bazı valilerin göreve başlama törenlerinde kullanılan lüks makam araçları ve gösteri",
       "checkedAt": "2026-12-07T14:37:36.592Z"
+    },
+    {
+      "key": "a655db74c4e533b2",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne’de sobayı yakmak isterken benzinin alev alması sonucu alevler içinde kalan çırağın yeni görün",
+      "checkedAt": "2026-12-07T15:06:19.397Z"
     }
   ],
-  "lastUpdated": "2026-12-07T14:37:36.592Z"
+  "lastUpdated": "2026-12-07T15:06:19.397Z"
 }
