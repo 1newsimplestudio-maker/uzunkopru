@@ -2,8 +2,8 @@ name: Uzunkopruspor Mac Sonucu Otomasyonu
 
 on:
   schedule:
-    # Maç günleri (Cumartesi, Pazar, Çarşamba) 16:08'den itibaren ~28 dakikada bir TFF'yi kontrol eder
-    - cron: "8,36 13,14,15,16,17,19,21 * * 0,3,6"
+    # Birincil tetikleyici cron-job.org (sadece gerçek maç gününde 16:00-19:30 arası çalışır). GitHub cron'u hafif yedek sigortadır.
+    - cron: "50 13,14,15 * * 0,3,6"
   workflow_dispatch:
     inputs:
       mode:
@@ -50,13 +50,15 @@ jobs:
           APP_URL: ${{ secrets.VERCEL_APP_URL }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          CRONJOB_API_KEY: ${{ secrets.CRONJOB_API_KEY }}
           MODE: ${{ github.event.inputs.mode || 'both' }}
           MATCH_ID: ${{ github.event.inputs.match_id || '' }}
           FORCE: ${{ github.event.inputs.force || 'false' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: |
-          node << 'EOF'
-          const fs = require('node:fs');
+          node --input-type=module << 'EOF'
+          import fs from 'node:fs';
+          import { syncMatchResultCronJob } from './scripts/daily-tasks.mjs';
           const GRAPH_VERSION = 'v22.0';
           const STATE_FILE = 'data/last-published-match.json';
 
@@ -151,6 +153,9 @@ jobs:
 
             if (!force && state.publishedMatchIds.includes(match.matchId)) {
               console.log('Bu maç daha önce paylaşılmış, tekrar paylaşılmayacak.');
+              const futureNext =
+                data.nextMatch && String(data.nextMatch.matchId) !== String(match.matchId) ? data.nextMatch : null;
+              await syncMatchResultCronJob(futureNext, { dryRun, completedWeek: match.week });
               return;
             }
 
@@ -205,6 +210,9 @@ jobs:
                 });
                 if (alreadyOnFb) {
                   console.log(`Bu maç sonucu zaten Facebook sayfasında mevcut (${alreadyOnFb.id}), tekrar paylaşılmayacak.`);
+                  const futureNext =
+                    data.nextMatch && String(data.nextMatch.matchId) !== String(match.matchId) ? data.nextMatch : null;
+                  await syncMatchResultCronJob(futureNext, { dryRun, completedWeek: match.week });
                   return;
                 }
               } catch {}
@@ -251,6 +259,11 @@ jobs:
               fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2) + '\n', 'utf8');
               fs.appendFileSync(process.env.GITHUB_OUTPUT, 'state_changed=true\n');
             }
+
+            // Maç sonucu yayınlandığı anda bu haftaki kontrolü kapat (veya TFF bir sonraki maçı açtıysa doğrudan sonraki maça kilitle)
+            const futureNext =
+              data.nextMatch && String(data.nextMatch.matchId) !== String(match.matchId) ? data.nextMatch : null;
+            await syncMatchResultCronJob(futureNext, { dryRun, completedWeek: match.week });
           })().catch((err) => {
             console.error('❌ Hata:', err.message);
             process.exit(1);

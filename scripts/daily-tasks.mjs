@@ -4,6 +4,83 @@
 // 3) Tüm iş akışlarından çağrılabilen merkezi runDailyWatchdog() telafi mekanizması
 const GRAPH_VERSION = 'v22.0';
 const MIN_SCHEDULE_LEAD_SEC = 720; // Meta en az 10 dk (600 sn) ister; güvenli marj 12 dk (720 sn)
+const MATCH_CRON_JOB_ID = 9025730; // cron-job.org üzerindeki 7. Görev (Uzunköprüspor Maç Sonucu Takibi)
+
+function toAsciiTitle(str = '') {
+  return String(str)
+    .replace(/ç/g, 'c').replace(/Ç/g, 'C')
+    .replace(/ğ/g, 'g').replace(/Ğ/g, 'G')
+    .replace(/ı/g, 'i').replace(/İ/g, 'I')
+    .replace(/ö/g, 'o').replace(/Ö/g, 'O')
+    .replace(/ş/g, 's').replace(/Ş/g, 'S')
+    .replace(/ü/g, 'u').replace(/Ü/g, 'U');
+}
+
+export async function syncMatchResultCronJob(nextMatch, opts = {}) {
+  const cjKey = String(opts.cronjobApiKey || process.env.CRONJOB_API_KEY || '').trim();
+  const dryRun = opts.dryRun ?? process.env.DRY_RUN === 'true';
+  if (!cjKey || dryRun) return { updated: false, reason: 'no_key_or_dry_run' };
+
+  const nowSec = Math.floor(Date.now() / 1000);
+  const isValidUpcoming =
+    nextMatch &&
+    nextMatch.timestamp &&
+    nextMatch.timestamp > nowSec - 2 * 3600 &&
+    (nextMatch.timestamp - nowSec) / 86400 <= 11;
+
+  let jobPatch;
+  if (!isValidUpcoming) {
+    const reasonLabel = opts.completedWeek
+      ? `${opts.completedWeek}. Hafta Paylasildi - Yeni Fikstur Bekleniyor`
+      : 'Bu Hafta Mac Yok - Pasif';
+    jobPatch = {
+      enabled: false,
+      title: `7. Uzunkopruspor Mac Sonucu (${reasonLabel})`,
+    };
+  } else {
+    const trDt = new Date((Number(nextMatch.timestamp) + 3 * 3600) * 1000);
+    const mday = trDt.getUTCDate();
+    const month = trDt.getUTCMonth() + 1;
+    const wday = trDt.getUTCDay();
+    const kickoffHour = trDt.getUTCHours();
+
+    const startH = Math.min(20, Math.max(15, kickoffHour + 2));
+    const endH = Math.min(22, startH + 3);
+    const hours = [];
+    for (let h = startH; h <= endH; h++) hours.push(h);
+
+    const cleanDate = toAsciiTitle(nextMatch.dateShort || `${mday}.${month}`);
+    jobPatch = {
+      enabled: true,
+      title: `7. Uzunkopruspor Mac Sonucu (${cleanDate} ${startH}:00-${endH}:30)`,
+      schedule: {
+        timezone: 'Europe/Istanbul',
+        expiresAt: 0,
+        hours,
+        minutes: [0, 15, 30],
+        mdays: [mday],
+        months: [month],
+        wdays: [wday],
+      },
+    };
+  }
+
+  const res = await fetch(`https://api.cron-job.org/jobs/${MATCH_CRON_JOB_ID}`, {
+    method: 'PATCH',
+    headers: {
+      Authorization: `Bearer ${cjKey}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({ job: jobPatch }),
+  });
+  if (!res.ok) {
+    const txt = await res.text().catch(() => '');
+    console.warn(`[cron-job.org] Maç sonucu cron güncellenemedi: HTTP ${res.status} ${txt}`);
+    return { updated: false, status: res.status };
+  }
+  console.log(`🎯 [cron-job.org] Maç Sonucu görevi güncellendi -> ${jobPatch.title} (enabled=${jobPatch.enabled})`);
+  return { updated: true, enabled: jobPatch.enabled, title: jobPatch.title };
+}
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -336,6 +413,7 @@ export async function runScheduledTask(taskName, opts = {}) {
     const data = await fetchJson(`${appUrl}/api/sport`);
     const nextMatch = data.nextMatch;
     if (!nextMatch) {
+      await syncMatchResultCronJob(null, { dryRun });
       console.log('Planlı yaklaşan maç bulunamadı, paylaşım atlandı.');
       return { skipped: true, reason: 'no_match' };
     }
@@ -348,11 +426,15 @@ export async function runScheduledTask(taskName, opts = {}) {
       return { skipped: true, reason: 'already_started' };
     }
     if (!force && !dryRun && daysUntil > 10) {
+      await syncMatchResultCronJob(null, { dryRun });
       if (!quietIfDone) {
         console.log('Bu hafta Uzunköprüspor maçı yok (10 günden uzak), paylaşım atlandı.');
       }
       return { skipped: true, reason: 'too_far' };
     }
+
+    // cron-job.org üzerindeki 7. Maç Sonucu görevini sadece bu haftaki gerçek maç gününe ve bitiş saatine kilitle
+    await syncMatchResultCronJob(nextMatch, { dryRun });
 
     const weekTag = `(${nextMatch.week}. Hafta)`;
     const existing = allPosts.find(
