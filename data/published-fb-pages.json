@@ -580,7 +580,32 @@
       "skipReason": "duplicate",
       "snippet": "Edirne’de 3 Aralık Dünya Engelliler Günü dolayısıyla düzenlenen programda özel eğitim öğrencileri ve",
       "checkedAt": "2026-12-07T13:37:04.206Z"
+    },
+    {
+      "key": "a21a222da88e7fa6",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Genç Sağlık Sendikası'ndan Üyelerine Hukuki Destek",
+      "snippet": "https://www.edirnegazetesi.com.tr/genc-saglik-sendikasi-edirne-subesi-nden-uyelerine-hukuki-destek/51966/",
+      "checkedAt": "2026-12-07T14:06:22.118Z"
+    },
+    {
+      "key": "ec174e952a2425a2",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Kaçak ve sahte alkollü içki üretimi ile ticaretine yönelik 18 ilde eş zamanlı operasyon düzenlendi. ",
+      "checkedAt": "2026-12-07T14:06:27.968Z"
+    },
+    {
+      "key": "b508db3c0cf54dec",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Diyanet İşleri Başkanı Arpaguş'tan Vali Karakaya'ya Ziyaret https://www.edirneninsesi.com.tr/diyanet",
+      "checkedAt": "2026-12-07T14:06:33.645Z"
     }
   ],
-  "lastUpdated": "2026-12-07T13:37:04.206Z"
+  "lastUpdated": "2026-12-07T14:06:33.645Z"
 }
