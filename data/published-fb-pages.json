@@ -648,7 +648,15 @@
       "cardTitle": "Kent Konseyinden Belediyeye Ziyaret",
       "snippet": "Uzunköprü Kent Konseyi Başkanımız Seçkin İnceoğlu ve değerli Yönetim Kurulu Üyelerimiz ile bir araya geldik. Ziyaretleri",
       "checkedAt": "2026-12-07T16:06:30.604Z"
+    },
+    {
+      "key": "432b0e1200fcaa5c",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Genel Başkanımız Kemal Kılıçdaroğlu, engelli yurttaşlarımızın yaşam koşullarını iyileştirmeye yöneli",
+      "checkedAt": "2026-12-07T16:35:51.174Z"
     }
   ],
-  "lastUpdated": "2026-12-07T16:06:30.604Z"
+  "lastUpdated": "2026-12-07T16:35:51.175Z"
 }
