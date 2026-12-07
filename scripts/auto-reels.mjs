@@ -77,7 +77,7 @@ function buildVoiceoverParagraphs(type, meta) {
 }
 
 async function synthesizeTurkishVoiceover(paragraphs, gender = 'male') {
-  const keys = [...new Set([process.env.GEMINI_API_KEY, process.env.GEMINI_FB_API_KEY].map((k) => (k || '').trim()).filter(Boolean))];
+  const keys = [...new Set([process.env.GEMINI_FB_API_KEY, process.env.GEMINI_API_KEY].map((k) => (k || '').trim()).filter(Boolean))];
   if (!voiceoverEnabled || keys.length === 0) {
     console.log('ℹ️ Seslendirme kapalı veya GEMINI_API_KEY tanımlı değil; sadece akustik fon müziği kullanılacak.');
     return null;
@@ -115,7 +115,7 @@ async function synthesizeTurkishVoiceover(paragraphs, gender = 'male') {
             method: 'POST',
             headers: { 'Content-Type': 'application/json; charset=utf-8' },
             body: payload,
-            signal: AbortSignal.timeout(60000),
+            signal: AbortSignal.timeout(110000),
           }
         );
         const data = await res.json();
@@ -2166,42 +2166,79 @@ async function publishFacebookReel(mp4Path, description, scheduleUnix = null) {
     method: 'POST',
     body: finishParams,
   });
-  const finData = await finRes.json();
-  if (!finRes.ok || finData.error) {
+  let finData = await finRes.json();
+  let finalVideoId = videoId;
+
+  if ((!finRes.ok || finData.error) && scheduleUnix) {
+    console.warn(
+      `⚠️ video_reels SCHEDULED yanıtı (${finData?.error?.message || finRes.status}) -> graph-video /{page_id}/videos planlı yükleme yedeğine geçiliyor...`
+    );
+    const form = new FormData();
+    form.append('access_token', fbToken);
+    form.append('published', 'false');
+    form.append('scheduled_publish_time', String(scheduleUnix));
+    form.append('description', description);
+    form.append('source', new Blob([mp4Buf], { type: 'video/mp4' }), 'uzunkoprude-yasam-reel.mp4');
+
+    const gvRes = await fetch(`https://graph-video.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/videos`, {
+      method: 'POST',
+      body: form,
+    });
+    const gvData = await gvRes.json();
+    if (!gvRes.ok || gvData.error || !gvData.id) {
+      throw new Error(`Planlı video yedek yükleme hatası: ${gvData?.error?.message || JSON.stringify(gvData)}`);
+    }
+    finData = gvData;
+    finalVideoId = gvData.id;
+  } else if (!finRes.ok || finData.error) {
     throw new Error(`Reels finish hatası: ${finData?.error?.message || JSON.stringify(finData)}`);
   }
   console.log('✅ Reels finish komutu tamamlandı:', JSON.stringify(finData));
 
   // İşlenme ve planlanma durumunu doğrula
+  let confirmedResult = null;
   for (let i = 0; i < 8; i++) {
     await sleep(3500);
     try {
       const stRes = await fetch(
-        `https://graph.facebook.com/${GRAPH_VERSION}/${videoId}?fields=id,permalink_url,status,published,scheduled_publish_time&access_token=${encodeURIComponent(fbToken)}`
+        `https://graph.facebook.com/${GRAPH_VERSION}/${finalVideoId}?fields=id,permalink_url,status,published,scheduled_publish_time&access_token=${encodeURIComponent(fbToken)}`
       );
       const stData = await stRes.json();
       const vStatus = stData?.status?.video_status || 'processing';
       console.log(
         `Reels işlenme durumu (${i + 1}/8): ${vStatus} | published=${stData?.published} | scheduled=${stData?.scheduled_publish_time || '-'}${stData?.permalink_url ? ' | ' + stData.permalink_url : ''}`
       );
-      if (vStatus === 'ready' || (scheduleUnix && stData?.scheduled_publish_time)) {
-        return {
-          videoId,
-          postId: finData.post_id || videoId,
-          permalink: stData.permalink_url || `https://www.facebook.com/reel/${videoId}`,
+      if (vStatus === 'ready') {
+        confirmedResult = {
+          videoId: finalVideoId,
+          postId: finData.post_id || finalVideoId,
+          permalink: stData.permalink_url || `https://www.facebook.com/reel/${finalVideoId}`,
           scheduledPublishTime: stData?.scheduled_publish_time || scheduleUnix,
           published: stData?.published,
         };
+        break;
       }
     } catch {}
   }
 
-  return {
-    videoId,
-    postId: finData.post_id || videoId,
-    permalink: `https://www.facebook.com/reel/${videoId}`,
-    scheduledPublishTime: scheduleUnix,
-  };
+  if (scheduleUnix) {
+    try {
+      const spRes = await fetch(
+        `https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/scheduled_posts?fields=id,scheduled_publish_time,created_time&limit=5&access_token=${encodeURIComponent(fbToken)}`
+      );
+      const spData = await spRes.json();
+      console.log('📋 Sayfa Planlı Gönderiler Listesi (scheduled_posts):', JSON.stringify(spData?.data || spData));
+    } catch {}
+  }
+
+  return (
+    confirmedResult || {
+      videoId: finalVideoId,
+      postId: finData.post_id || finalVideoId,
+      permalink: `https://www.facebook.com/reel/${finalVideoId}`,
+      scheduledPublishTime: scheduleUnix,
+    }
+  );
 }
 
 function buildReelCaption(meta) {
