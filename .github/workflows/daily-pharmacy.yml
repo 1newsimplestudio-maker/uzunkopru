@@ -30,7 +30,7 @@ on:
         type: boolean
 
 concurrency:
-  group: uzunkopru-facebook-publisher
+  group: uzunkopru-daily-pharmacy
   cancel-in-progress: false
 
 jobs:

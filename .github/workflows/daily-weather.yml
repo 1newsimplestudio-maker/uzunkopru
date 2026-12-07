@@ -32,7 +32,7 @@ on:
         type: boolean
 
 concurrency:
-  group: uzunkopru-facebook-publisher
+  group: uzunkopru-daily-weather
   cancel-in-progress: false
 
 jobs:

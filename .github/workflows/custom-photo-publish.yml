@@ -18,7 +18,7 @@ on:
         type: boolean
 
 concurrency:
-  group: uzunkopru-facebook-publisher
+  group: uzunkopru-custom-photo
   cancel-in-progress: false
 
 jobs:

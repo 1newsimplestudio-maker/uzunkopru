@@ -34,7 +34,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: uzunkopru-facebook-publisher
+  group: uzunkopru-sport-match
   cancel-in-progress: false
 
 jobs:

@@ -30,7 +30,7 @@ on:
         type: boolean
 
 concurrency:
-  group: uzunkopru-facebook-publisher
+  group: uzunkopru-sport-standings
   cancel-in-progress: false
 
 jobs:
