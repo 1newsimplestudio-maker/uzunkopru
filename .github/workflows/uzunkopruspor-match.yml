@@ -8,7 +8,7 @@ on:
     inputs:
       mode:
         description: "Paylaşım türü (both / post / story)"
-        required: true
+        required: false
         default: "both"
         type: choice
         options:
@@ -21,12 +21,12 @@ on:
         default: ""
       force:
         description: "Daha önce paylaşılmış olsa bile tekrar paylaş"
-        required: true
+        required: false
         default: false
         type: boolean
       dry_run:
         description: "Güvenli test (true = Facebook'a atmadan dene)"
-        required: true
+        required: false
         default: false
         type: boolean
 

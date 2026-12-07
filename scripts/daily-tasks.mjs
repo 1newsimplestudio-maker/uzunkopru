@@ -467,42 +467,42 @@ export async function runDailyWatchdog(opts = {}) {
 
   const tr = getIstanbulNow();
 
-  // 1) Sabah 05:15'ten itibaren: 08:00 öncesi çalışırsa Facebook'a tam 08:00:00 için ön-planlar; 08:00 sonrası çalışırsa anında telafi eder
-  if ((tr.hour === 5 && tr.minute >= 15) || (tr.hour >= 6 && tr.hour <= 15)) {
+  // 1) Birincil tetikleyici cron-job.org (tam 08:00:00 TR). Olası kesintide 08:12 sonrası otomatik telafi eder.
+  if ((tr.hour === 8 && tr.minute >= 12) || (tr.hour >= 9 && tr.hour <= 15)) {
     try {
       await runScheduledTask('weather', { ...opts, quietIfDone: true });
     } catch (err) {
-      console.warn('[Watchdog] Hava durumu ön-planlama/telafi uyarısı:', err.message);
+      console.warn('[Watchdog] Hava durumu telafi uyarısı:', err.message);
     }
   }
 
-  // 2) Sabah 08:42'den itibaren (Edirne Eczacı Odası ~08:37 nöbet değişiminden sonra): 09:00 ön-planlama veya telafi
-  if ((tr.hour === 8 && tr.minute >= 42) || (tr.hour >= 9 && tr.hour <= 17)) {
+  // 2) Birincil tetikleyici cron-job.org (tam 09:00:00 TR). Olası kesintide 09:12 sonrası otomatik telafi eder.
+  if ((tr.hour === 9 && tr.minute >= 12) || (tr.hour >= 10 && tr.hour <= 17)) {
     try {
       await runScheduledTask('pharmacy', { ...opts, quietIfDone: true });
     } catch (err) {
-      console.warn('[Watchdog] Nöbetçi eczane ön-planlama/telafi uyarısı:', err.message);
+      console.warn('[Watchdog] Nöbetçi eczane telafi uyarısı:', err.message);
     }
   }
 
-  // 3) Pazartesi 05:30'dan itibaren: 12:00 öncesi çalışırsa tam 12:00:00 için ön-planlar; sonrasında telafi eder
+  // 3) Birincil tetikleyici cron-job.org (Pazartesi tam 12:00:00 TR). Olası kesintide 12:12 sonrası otomatik telafi eder.
   if (
-    (tr.dayOfWeek === 1 && ((tr.hour === 5 && tr.minute >= 30) || (tr.hour >= 6 && tr.hour <= 18))) ||
+    (tr.dayOfWeek === 1 && ((tr.hour === 12 && tr.minute >= 12) || (tr.hour >= 13 && tr.hour <= 18))) ||
     (tr.dayOfWeek >= 2 && tr.dayOfWeek <= 6 && tr.hour >= 10 && tr.hour <= 18)
   ) {
     try {
       await runScheduledTask('upcoming', { ...opts, quietIfDone: true });
     } catch (err) {
-      console.warn('[Watchdog] Sıradaki maç ön-planlama/telafi uyarısı:', err.message);
+      console.warn('[Watchdog] Sıradaki maç telafi uyarısı:', err.message);
     }
   }
 
-  // 4) Çarşamba 05:30'dan itibaren: 12:00 öncesi çalışırsa tam 12:00:00 için ön-planlar; sonrasında telafi eder
-  if (tr.dayOfWeek === 3 && ((tr.hour === 5 && tr.minute >= 30) || (tr.hour >= 6 && tr.hour <= 18))) {
+  // 4) Birincil tetikleyici cron-job.org (Çarşamba tam 12:00:00 TR). Olası kesintide 12:12 sonrası otomatik telafi eder.
+  if (tr.dayOfWeek === 3 && ((tr.hour === 12 && tr.minute >= 12) || (tr.hour >= 13 && tr.hour <= 18))) {
     try {
       await runScheduledTask('standings', { ...opts, quietIfDone: true });
     } catch (err) {
-      console.warn('[Watchdog] Puan durumu ön-planlama/telafi uyarısı:', err.message);
+      console.warn('[Watchdog] Puan durumu telafi uyarısı:', err.message);
     }
   }
 }

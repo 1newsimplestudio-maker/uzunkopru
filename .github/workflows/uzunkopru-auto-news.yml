@@ -9,7 +9,7 @@ on:
     inputs:
       mode:
         description: "Paylaşım türü (both / post / story)"
-        required: true
+        required: false
         default: "both"
         type: choice
         options:
@@ -18,7 +18,7 @@ on:
           - story
       dry_run:
         description: "Güvenli test (true = Facebook'a atmadan Gemini özetini ve kartı dene)"
-        required: true
+        required: false
         default: false
         type: boolean
 
@@ -26,7 +26,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: uzunkopru-facebook-publisher
+  group: uzunkopru-auto-news
   cancel-in-progress: false
 
 jobs:
