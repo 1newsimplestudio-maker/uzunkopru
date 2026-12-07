@@ -45,7 +45,6 @@ function isSafePublicHttpsUrl(rawUrl) {
 }
 
 async function fetchArticleBody(link, fallbackText) {
-  if (fallbackText && fallbackText.length > 320) return fallbackText;
   if (!link || !isSafePublicHttpsUrl(link)) return fallbackText || '';
 
   try {
@@ -58,6 +57,22 @@ async function fetchArticleBody(link, fallbackText) {
     clearTimeout(timer);
     if (!r.ok) return fallbackText || '';
     const rawHtml = await r.text();
+    let jsonLdBody = '';
+    const ldRe = /<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
+    let ldm;
+    while ((ldm = ldRe.exec(rawHtml)) !== null) {
+      try {
+        const parsed = JSON.parse(ldm[1].trim());
+        const nodes = Array.isArray(parsed) ? parsed : Array.isArray(parsed?.['@graph']) ? parsed['@graph'] : [parsed];
+        for (const node of nodes) {
+          if (typeof node?.articleBody === 'string') {
+            const cleanLd = decodeEntities(node.articleBody);
+            if (cleanLd.length > jsonLdBody.length) jsonLdBody = cleanLd;
+          }
+        }
+      } catch {}
+    }
+
     const html = rawHtml
       .replace(/<script[\s\S]*?<\/script>/gi, ' ')
       .replace(/<style[\s\S]*?<\/style>/gi, ' ')
@@ -70,9 +85,10 @@ async function fetchArticleBody(link, fallbackText) {
       if (text.length >= 45 && !/çerez|cookie|abone ol|tüm hakları|reklam/i.test(text)) {
         ps.push(text);
       }
-      if (ps.join(' ').length > 2200) break;
+      if (ps.join(' ').length > 3200) break;
     }
-    return ps.length > 0 ? ps.join('\n').slice(0, 2500) : fallbackText || '';
+    const best = [ps.join('\n').trim(), jsonLdBody.trim(), fallbackText || ''].sort((a, b) => b.length - a.length)[0];
+    return best ? best.slice(0, 3400) : fallbackText || '';
   } catch {
     return fallbackText || '';
   }
@@ -140,7 +156,7 @@ export default async function handler(req, res) {
       '3. "cardTitle": Görsel haber kartı için vurucu, sade ve okunaklı başlık (toplam 3-8 kelime, satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, normal başlık düzeninde ve %100 doğru Türkçe imla ile yaz).',
       '4. "cardSubtitle": Karttaki renkli alt başlık (mutlaka anlamlı, eksiksiz, yüklemi tam tek bir Türkçe cümle; 5-12 kelime, asla yarım veya virgülle biten ifade yazma).',
       '5. "accent": Haber türüne göre sadece biri: "red" (asayiş, kaza, operasyon, son dakika), "navy" (belediye, kaymakamlık, atama, resmi duyuru), "green" (spor, başarı, yatırım, müjde), "gold" (kültür, tarih, tarım, etkinlik).',
-      '6. "facebookPost": Facebook gönderisi için 2 kısa paragraflık özgün Türkçe haber özeti + en alta uygun 4-5 yerel etiket (#Uzunköprü #UzunköprüdeYaşam #Edirne vb.).',
+      '6. "facebookPost": Facebook gönderisi için 5N1K bilgileri eksiksiz (kim, nerede, kime/ne açıkladı, somut veriler neler; "anlatıldı/bilgi verildi" gibi belirsiz ifadelerden kaçınarak) 2 kısa paragraflık özgün Türkçe haber özeti + en alta uygun 4-5 yerel etiket (#UzunköprüdeYaşam #Uzunköprü #Edirne vb.).',
       '',
       `Kaynak: ${source}`,
       `Haber Yayın Tarihi: ${pubStr}`,
@@ -183,7 +199,10 @@ export default async function handler(req, res) {
             cardTitle: String(parsed.cardTitle || title).trim(),
             cardSubtitle: String(parsed.cardSubtitle || '').trim(),
             accent: validAccent,
-            facebookPost: String(parsed.facebookPost || '').trim(),
+            facebookPost: String(parsed.facebookPost || '')
+              .replace(/#UzunköprüydeYaşam/gi, '#UzunköprüdeYaşam')
+              .replace(/#UzunkoprudeYasam/gi, '#UzunköprüdeYaşam')
+              .trim(),
           });
         } catch (err) {
           lastErr = err;

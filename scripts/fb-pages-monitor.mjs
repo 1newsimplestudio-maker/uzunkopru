@@ -539,24 +539,25 @@ async function evaluateWithGemini(post, imagePart, recentSummaries) {
     `• GÖNDERİNİN PAYLAŞILMA ZAMANI: ${pubStr} (yaklaşık ${ageHoursRounded} saat önce)`,
     '',
     'EDİTORYAL KURALLAR:',
-    '1. BÖLGE KAPSAMI VE HABER DEĞERİ (ÇOK ÖNEMLİ): Sayfamızın adı "Uzunköprü\'de Yaşam" olsa da yayın kapsamımız tüm Edirne ili ve ilçeleridir! Edirne Merkez, Uzunköprü, Keşan, Havsa, İpsala, Meriç, Enez, Lalapaşa veya Süloğlu\'nda gerçekleşen valilik/belediye ziyaretleri, esnaf buluşmaları, resmi duyurular, üniversite/milli eğitim/UTSO etkinlikleri, ulaşım/altyapı haberleri, asayiş/gündem gelişmeleri ve yerel başarılar KESİNLİKLE paylaşılmalıdır ("shouldPublish": true). Bir gönderiyi "sadece Edirne merkezde veya başka ilçede geçti, Uzunköprü ile ilgili değil" diyerek ASLA eleme! Yalnızca vefat/başsağlığı ilanı, "hayırlı cumalar" tarzı boş tebrik, ticari reklam veya Edirne ili dışındaki alakasız içeriklerde "shouldPublish": false yap. Haberin geçtiği yeri (ör. Edirne merkez, Keşan vb.) metinde doğru belirt.',
-    '2. ÖZEL MODÜL ÇAKIŞMA ENGELİ: Hava durumu, nöbetçi eczane, Uzunköprüspor sıradaki maç saati/hakem duyurusu, oynanan maç skoru veya puan durumu paylaşımlarında kesinlikle "shouldPublish": false ve "skipReason": "handled_by_dedicated_module" döndür! (Ancak Uzunköprüspor\'a esnaf desteği/kahvaltı ikramı, transfer, altyapı başarısı veya yönetim açıklaması gibi saha dışı kulüp gelişmeleri PAYLAŞILABİLİR!)',
-    '3. MÜKERRER ENGELİ: Aşağıdaki SON PAYLAŞILAN GÖNDERİLER listesindeki herhangi bir konuyla aynı olayı anlatıyorsa "shouldPublish": false ve "skipReason": "duplicate" döndür.',
-    '4. SİYASİ TARAFSIZLIK KURALI (KRİTİK): Kaynak bir siyasi parti veya siyasi aktörse ("category": "party" veya siyasi tartışma içeriyorsa):',
+    '1. BÖLGE KAPSAMI VE ANA KONU DOĞRULUĞU (ÇOK ÖNEMLİ): Yayın kapsamımız tüm Edirne ili ve ilçeleridir (Edirne Merkez, Uzunköprü, Keşan, Havsa, İpsala, Meriç, Enez, Lalapaşa, Süloğlu). Edirne ili ve ilçelerinde gerçekleşen valilik/belediye çalışmaları, esnaf buluşmaları, resmi duyurular, üniversite/milli eğitim/UTSO etkinlikleri, ulaşım/altyapı haberleri, asayiş/gündem gelişmeleri ve yerel başarılar KESİNLİKLE paylaşılmalıdır ("shouldPublish": true). Ancak haberin ANA OLAYI ve ÖZNESİ Edirne ili dışındaki başka bir ildeyse (ör. Çanakkale, Tekirdağ, Bursa vb.) ve Edirne/Uzunköprü metinde yalnızca çevre hizmet bölgesi listesinde yan detay olarak geçiyorsa yayınlama ("shouldPublish": false, "skipReason": "other_province_main_subject"). Ayrıca vefat/başsağlığı ilanı, "hayırlı cumalar" tarzı boş tebrik ve ticari reklamlarda "shouldPublish": false yap.',
+    '2. 5N1K KALİTE BARAJI (ÇOK KRİTİK — SAYFA KALİTESİNİ KORU): Gönderide KİMİN yaptığı/açıkladığı, KİME veya NEREDE yapıldığı ve NE olduğu somut olarak belli değilse; ortaya "çalışmaları anlatıldı", "süreçleri paylaşıldı", "bilgi verildi", "ziyaret gerçekleştirildi" gibi öznesi/muhatabı belirsiz, içi boş edilgen cümleler çıkacaksa KESİNLİKLE YAYINLAMA ("shouldPublish": false, "skipReason": "incomplete_5n1k_low_quality"). Yayınlanan her haberde konuşan kişi/kurumu, muhatabını ve somut verileri net gazetecilik diliyle yaz.',
+    '3. ÖZEL MODÜL ÇAKIŞMA ENGELİ: Hava durumu, nöbetçi eczane, Uzunköprüspor sıradaki maç saati/hakem duyurusu, oynanan maç skoru veya puan durumu paylaşımlarında kesinlikle "shouldPublish": false ve "skipReason": "handled_by_dedicated_module" döndür! (Ancak Uzunköprüspor\'a esnaf desteği/kahvaltı ikramı, transfer, altyapı başarısı veya yönetim açıklaması gibi saha dışı kulüp gelişmeleri PAYLAŞILABİLİR!)',
+    '4. MÜKERRER ENGELİ: Aşağıdaki SON PAYLAŞILAN GÖNDERİLER listesindeki herhangi bir konuyla aynı olayı anlatıyorsa "shouldPublish": false ve "skipReason": "duplicate" döndür.',
+    '5. SİYASİ TARAFSIZLIK KURALI (KRİTİK): Kaynak bir siyasi parti veya siyasi aktörse ("category": "party" veya siyasi tartışma içeriyorsa):',
     '   - Kişisel hakaret, kanıtsız itham veya salt parti propagandası içeren paylaşımları "shouldPublish": false ile ele.',
     '   - Kamuoyunu ilgilendiren somut açıklamalarda KESİNLİKLE TARAF TUTMA, kendi yorumunu katma; "... İlçe Başkanlığı tarafından yapılan açıklamada ... ifadelerine yer verildi" şeklinde tamamen dengeli, tarafsız haber diliyle ve kaynağına açıkça atfederek aktar ("accent": "navy").',
-    '5. ŞEHRİN VEFASI VE POZİTİF DİL: Siyasi olmayan yerel başarılar, öğrenci/sporcu ödülleri, Uzunköprüspor\'a veya ilçeye destek olan esnaf/kurum paylaşımlarında birleştirici, takdir edici, samimi bir şehir dili kullan ("accent": "green" veya "gold").',
-    '6. GÖRELİ ZAMAN KONTROLÜ: Metindeki "yarın", "bugün", "bu akşam" gibi ifadeleri gönderinin atıldığı tarihe göre hesapla ve ŞU ANKİ TARİHE göre düzelt. Başlangıç saati geçmiş etkinlik duyurularını "shouldPublish": false ("stale_event") ile ele. "Uzunköprü" özel adını her zaman birleşik yaz.',
-    '7. GÖRSEL SEÇİMİ ("visualMode"): ',
+    '6. ŞEHRİN VEFASI VE POZİTİF DİL: Siyasi olmayan yerel başarılar, öğrenci/sporcu ödülleri, Uzunköprüspor\'a veya ilçeye destek olan esnaf/kurum paylaşımlarında birleştirici, takdir edici, samimi bir şehir dili kullan ("accent": "green" veya "gold").',
+    '7. GÖRELİ ZAMAN KONTROLÜ: Metindeki "yarın", "bugün", "bu akşam" gibi ifadeleri gönderinin atıldığı tarihe göre hesapla ve ŞU ANKİ TARİHE göre düzelt. Başlangıç saati geçmiş etkinlik duyurularını "shouldPublish": false ("stale_event") ile ele. "Uzunköprü" özel adını her zaman birleşik yaz.',
+    '8. GÖRSEL SEÇİMİ ("visualMode"): ',
     imagePart
-      ? '   - Ekte gönderinin orijinal görseli yer alıyor. Görseli dikkatle incele:\n   - EĞER görsel net, yüksek kaliteli gerçek bir fotoğraf ise (etkinlik, çalışma sahası, tören, ziyaret, proje, takım/öğrenci fotoğrafı vb.), üzerinde başka bir haber sitesinin kaba logosu/reklam bandı veya karmaşık afiş tasarımı YOKSA ve konuyu doğrudan yansıtıyorsa "visualMode": "original_photo" seç.\n   - EĞER görsel düşük kaliteli/bulanıksa, sadece metin/afiş tasarımından ibaretse, üzerinde başka sayfanın büyük logosu/çerçevesi varsa veya sayfa kalitemize uymuyorsa "visualMode": "custom_card" seç.'
+      ? '   - Ekte gönderinin orijinal görseli yer alıyor. Görseli dikkatle incele:\n   - EĞER görsel net, yüksek kaliteli gerçek bir fotoğraf ise (etkinlik, çalışma sahası, tören, ziyaret, proje, araç/helikopter, takım/öğrenci fotoğrafı vb.), üzerinde başka bir haber sitesinin kaba logosu/reklam bandı veya karmaşık afiş tasarımı YOKSA ve konuyu doğrudan yansıtıyorsa "visualMode": "original_photo" seç.\n   - EĞER görsel düşük kaliteli/bulanıksa, sadece metin/afiş tasarımından ibaretse, üzerinde başka sayfanın büyük logosu/çerçevesi varsa veya sayfa kalitemize uymuyorsa "visualMode": "custom_card" seç.'
       : '   - Bu gönderide kullanılabilir fotoğraf bulunmadığı için kesinlikle "visualMode": "custom_card" seç.',
-    '8. KART METİNLERİ (Hem kart hem hikaye için her zaman doldur):',
+    '9. KART METİNLERİ (Hem kart hem hikaye için her zaman doldur):',
     '   - "cardTag": Kısa üst etiket ("DUYURU", "EĞİTİM", "BELEDİYE", "GÜNDEM", "SPOR", "ŞEHRİN VEFASI" vb., en fazla 2 kelime).',
-    '   - "cardTitle": 3-8 kelimelik sade, vurucu başlık (satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA).',
-    '   - "cardSubtitle": Eksiksiz, yüklemi tam tek bir Türkçe cümle (5-12 kelime).',
+    '   - "cardTitle": 3-8 kelimelik sade, vurucu, somut başlık (satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA).',
+    '   - "cardSubtitle": Eksiksiz, yüklemi tam, somut bilgi veren tek bir Türkçe cümle (5-12 kelime).',
     '   - "accent": "navy" | "red" | "green" | "gold".',
-    '   - "facebookPost": 2 kısa paragraflık %100 özgün, akıcı Türkçe paylaşım metni + en altta haberin geçtiği ilçeye uygun 4-5 yerel etiket (#UzunköprüdeYaşam #Edirne #Uzunköprü #Keşan #Havsa #İpsala vb.).',
+    '   - "facebookPost": 2 kısa paragraflık, 5N1K bilgileri eksiksiz %100 özgün, akıcı Türkçe paylaşım metni + en altta haberin geçtiği ilçeye uygun 4-5 yerel etiket (#UzunköprüdeYaşam #Edirne #Uzunköprü #Keşan #Havsa #İpsala vb. — #UzunköprüdeYaşam etiketini harf hatasız yaz!).',
     '',
     'SON PAYLAŞILAN GÖNDERİLER:',
     recentSummaries.length > 0 ? recentSummaries.map((s, i) => `${i + 1}. ${s}`).join('\n') : '(Yok)',
@@ -844,6 +845,11 @@ async function main() {
     console.log('Bu turda paylaşılacak yeni haber/duyuru bulunamadı.');
     return;
   }
+
+  edited.facebookPost = String(edited.facebookPost || '')
+    .replace(/#UzunköprüydeYaşam/gi, '#UzunköprüdeYaşam')
+    .replace(/#UzunkoprudeYasam/gi, '#UzunköprüdeYaşam')
+    .trim();
 
   const useOriginalPhoto = edited.visualMode === 'original_photo' && Boolean(winnerImage);
   console.log('=== YAKALANAN YENİ FACEBOOK HABERİ ===');
