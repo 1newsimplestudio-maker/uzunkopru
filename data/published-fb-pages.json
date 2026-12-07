@@ -758,7 +758,23 @@
       "cardTitle": "TEMA Vakfı'ndan Meriç Koleji'nde Anlamlı Eğitim",
       "snippet": "TEMA; Toprak, Erozyon ve İklim Değişikliği Eğitimi Gerçekleştirdi… TEMA Vakfı Eğitim Programları Kapsamında Meriç Koleji",
       "checkedAt": "2026-12-07T21:36:25.540Z"
+    },
+    {
+      "key": "dca1dc3733cfa5ec",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "GEÇMİŞ OLSUN BARTIN! Bartın’ın Amasra ilçesindeki maden ocağında meydana gelen patlama ve göçük nede",
+      "checkedAt": "2026-12-07T22:35:50.767Z"
+    },
+    {
+      "key": "ebb56309e6dae207",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne'nin Lalapaşa ilçesine bağlı Vaysal Köyü yakınlarındaki gölet kenarına geldiği otomobilinde ya",
+      "checkedAt": "2026-12-07T22:35:54.849Z"
     }
   ],
-  "lastUpdated": "2026-12-07T21:36:25.541Z"
+  "lastUpdated": "2026-12-07T22:35:54.849Z"
 }
