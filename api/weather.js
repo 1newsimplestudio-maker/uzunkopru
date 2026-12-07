@@ -2,7 +2,8 @@ import { fetchUzunkopruWeather } from './_lib/weather.js';
 
 export default async function handler(req, res) {
   try {
-    const weather = await fetchUzunkopruWeather();
+    const targetHour = req.query?.targetHour !== undefined ? Number(req.query.targetHour) : null;
+    const weather = await fetchUzunkopruWeather({ targetHour });
     res.setHeader('Cache-Control', 'public, s-maxage=600, stale-while-revalidate=1800');
     return res.status(200).json({
       ok: true,

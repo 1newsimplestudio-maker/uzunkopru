@@ -7,7 +7,7 @@ import crypto from 'node:crypto';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { isSameNewsEvent } from '../api/_lib/newsDedupe.js';
-import { fetchRecentPagePosts } from './daily-tasks.mjs';
+import { fetchRecentPagePosts, runDailyWatchdog } from './daily-tasks.mjs';
 
 const execFileAsync = promisify(execFile);
 
@@ -694,6 +694,9 @@ async function fbPublishStory(pngBuffer) {
 }
 
 async function main() {
+  if (!dryRun && !targetQuery && !replacePostId) {
+    await runDailyWatchdog({ dryRun });
+  }
   const nowMs = Date.now();
   const chromeBin = findChromeBinary();
   console.log(`Facebook kaynak taraması başlıyor (${MONITORED_PAGES.length} sayfa | Chrome: ${chromeBin ? 'Aktif' : 'Yok'})...`);

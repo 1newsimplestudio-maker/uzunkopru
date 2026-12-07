@@ -82,11 +82,16 @@ function buildCaption(weather) {
   return lines.join('\n');
 }
 
-export async function fetchUzunkopruWeather() {
+export async function fetchUzunkopruWeather(opts = {}) {
+  const targetHour =
+    opts && opts.targetHour !== null && opts.targetHour !== undefined && opts.targetHour !== ''
+      ? Number(opts.targetHour)
+      : null;
+
   const url =
     `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}` +
     `&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m` +
-    `&hourly=temperature_2m,weather_code,precipitation_probability` +
+    `&hourly=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m,precipitation_probability` +
     `&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,precipitation_probability_max` +
     `&timezone=${encodeURIComponent(TIMEZONE)}&forecast_days=4`;
 
@@ -144,7 +149,7 @@ export async function fetchUzunkopruWeather() {
     };
   });
 
-  const current = {
+  let current = {
     temp: Math.round(data.current.temperature_2m),
     feelsLike: Math.round(data.current.apparent_temperature),
     humidity: Math.round(data.current.relative_humidity_2m),
@@ -152,6 +157,23 @@ export async function fetchUzunkopruWeather() {
     code: data.current.weather_code,
     ...currentInfo,
   };
+
+  if (Number.isInteger(targetHour) && targetHour >= 0 && targetHour <= 23) {
+    const hStr = String(targetHour).padStart(2, '0');
+    const hIdx = data.hourly.time.indexOf(`${todayIso}T${hStr}:00`);
+    if (hIdx >= 0) {
+      const hCode = data.hourly.weather_code[hIdx];
+      const hInfo = describeWmoCode(hCode);
+      current = {
+        temp: Math.round(data.hourly.temperature_2m[hIdx]),
+        feelsLike: Math.round(data.hourly.apparent_temperature?.[hIdx] ?? data.hourly.temperature_2m[hIdx]),
+        humidity: Math.round(data.hourly.relative_humidity_2m?.[hIdx] ?? data.current.relative_humidity_2m),
+        wind: Math.round(data.hourly.wind_speed_10m?.[hIdx] ?? data.current.wind_speed_10m),
+        code: hCode,
+        ...hInfo,
+      };
+    }
+  }
 
   const today = {
     iso: todayIso,

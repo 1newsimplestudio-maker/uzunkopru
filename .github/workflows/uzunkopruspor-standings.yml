@@ -2,7 +2,8 @@ name: Uzunkopruspor Haftalik Puan Durumu (Carsamba)
 
 on:
   schedule:
-    # Her Çarşamba Türkiye saati ~12:00 civarı yoğunluk dışı dakikalarda + yedek telafi pencereleriyle çalışır
+    # Çarşamba erken pencerede (06:28 TR) uyanıp tam 12:00:00 TR için Facebook'a ön-planlar + öğle yedek pencereleri
+    - cron: "28 3 * * 3"
     - cron: "53 8 * * 3"
     - cron: "21 9 * * 3"
     - cron: "51 9 * * 3"

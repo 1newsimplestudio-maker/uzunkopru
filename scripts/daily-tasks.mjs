@@ -1,5 +1,9 @@
-// Merkezi Günlük & Haftalık Paylaşım Yöneticisi (Mükerrer Paylaşım Korumalı + Otomatik Telafi Destekli)
+// Merkezi Günlük & Haftalık Paylaşım Yöneticisi
+// 1) Meta Native scheduled_publish_time ile tam saniyesinde (08:00:00, 09:00:00, 12:00:00) ön-planlama
+// 2) Hem published_posts hem scheduled_posts kontrolü ile %100 mükerrer paylaşım koruması
+// 3) Tüm iş akışlarından çağrılabilen merkezi runDailyWatchdog() telafi mekanizması
 const GRAPH_VERSION = 'v22.0';
+const MIN_SCHEDULE_LEAD_SEC = 720; // Meta en az 10 dk (600 sn) ister; güvenli marj 12 dk (720 sn)
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -8,6 +12,7 @@ export function getIstanbulNow() {
   const tr = new Date(nowMs + 3 * 3600 * 1000);
   return {
     nowMs,
+    nowUnix: Math.floor(nowMs / 1000),
     dateIso: tr.toISOString().slice(0, 10), // YYYY-MM-DD (Europe/Istanbul)
     hour: tr.getUTCHours(),
     minute: tr.getUTCMinutes(),
@@ -15,11 +20,23 @@ export function getIstanbulNow() {
   };
 }
 
+export function getIstanbulTargetUnix(dateIso, hourTr, minuteTr = 0) {
+  const [y, m, d] = dateIso.split('-').map(Number);
+  // Europe/Istanbul sabit UTC+3
+  return Math.floor(Date.UTC(y, m - 1, d, hourTr - 3, minuteTr, 0) / 1000);
+}
+
 export function toIstanbulDateIso(dateStr) {
   const normalized = String(dateStr || '').replace(/([+-]\d{2})(\d{2})$/, '$1:$2');
   const ms = Date.parse(normalized);
   if (Number.isNaN(ms)) return '';
   return new Date(ms + 3 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+export function unixToIstanbulDateIso(unixSec) {
+  const sec = Number(unixSec || 0);
+  if (!sec) return '';
+  return new Date((sec + 3 * 3600) * 1000).toISOString().slice(0, 10);
 }
 
 async function fetchWithRetry(url, options = {}, retries = 3) {
@@ -76,10 +93,49 @@ export async function fetchRecentPagePosts(pageId, token, limit = 25) {
   return [];
 }
 
-async function fbPostPhoto(pageId, token, pngBuffer, { filename, message, published }) {
+export async function fetchScheduledPagePosts(pageId, token, limit = 25) {
+  try {
+    const url =
+      `https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/scheduled_posts` +
+      `?fields=id,message,scheduled_publish_time,created_time&limit=${limit}&access_token=${encodeURIComponent(token)}`;
+    const res = await fetchWithRetry(url, {}, 2);
+    const data = await res.json();
+    if (res.ok && Array.isArray(data.data)) {
+      return data.data;
+    }
+  } catch {
+    // scheduled_posts erişilemezse boş dön
+  }
+  return [];
+}
+
+function getAllActivePosts(recentPosts, scheduledPosts) {
+  const pub = recentPosts.map((p) => ({
+    id: p.id,
+    message: p.message || '',
+    dateIso: toIstanbulDateIso(p.created_time),
+    tsMs: Date.parse(String(p.created_time || '').replace(/([+-]\d{2})(\d{2})$/, '$1:$2')) || 0,
+    isScheduled: false,
+  }));
+  const sched = scheduledPosts.map((s) => ({
+    id: s.id,
+    message: s.message || '',
+    dateIso: unixToIstanbulDateIso(s.scheduled_publish_time) || toIstanbulDateIso(s.created_time),
+    tsMs: Number(s.scheduled_publish_time || 0) * 1000,
+    isScheduled: true,
+  }));
+  return [...sched, ...pub];
+}
+
+async function fbPostPhoto(pageId, token, pngBuffer, { filename, message, published, scheduledPublishTime = null }) {
   const form = new FormData();
   form.append('source', new Blob([pngBuffer], { type: 'image/png' }), filename);
-  form.append('published', published ? 'true' : 'false');
+  if (scheduledPublishTime) {
+    form.append('published', 'false');
+    form.append('scheduled_publish_time', String(scheduledPublishTime));
+  } else {
+    form.append('published', published ? 'true' : 'false');
+  }
   if (message) form.append('message', message);
   form.append('access_token', token);
 
@@ -138,33 +194,52 @@ export async function runScheduledTask(taskName, opts = {}) {
   }
 
   const trNow = getIstanbulNow();
-  const recentPosts = !dryRun && !force ? await fetchRecentPagePosts(pageId, token, 25) : [];
+  const [recentPosts, scheduledPosts] =
+    !dryRun && !force
+      ? await Promise.all([fetchRecentPagePosts(pageId, token, 25), fetchScheduledPagePosts(pageId, token, 25)])
+      : [[], []];
+  const allPosts = getAllActivePosts(recentPosts, scheduledPosts);
 
   const doPost = mode === 'both' || mode === 'post';
   const doStory = mode === 'both' || mode === 'story';
   const ts = Date.now();
 
   if (taskName === 'weather') {
-    const existing = recentPosts.find((p) => {
-      const pDate = toIstanbulDateIso(p.created_time);
-      const msg = p.message || '';
-      return pDate === trNow.dateIso && (msg.includes('#UzunköprüHavaDurumu') || msg.includes('Günaydın Uzunköprü!'));
-    });
+    const existing = allPosts.find(
+      (p) =>
+        p.dateIso === trNow.dateIso &&
+        (p.message.includes('#UzunköprüHavaDurumu') || p.message.includes('Günaydın Uzunköprü!'))
+    );
     if (existing) {
       if (!quietIfDone) {
-        console.log(`✅ Bugünün (${trNow.dateIso}) hava durumu zaten paylaşılmış (${existing.id}), tekrar atılmadı.`);
+        const stateLabel = existing.isScheduled ? 'Facebook\'ta 08:00 için zaten planlanmış' : 'zaten paylaşılmış';
+        console.log(`✅ Bugünün (${trNow.dateIso}) hava durumu ${stateLabel} (${existing.id}), tekrar atılmadı.`);
       }
-      return { skipped: true, reason: 'already_published', postId: existing.id };
+      return { skipped: true, reason: 'already_published', postId: existing.id, scheduled: existing.isScheduled };
     }
 
-    const wRes = await fetchJson(`${appUrl}/api/weather`);
+    const target0800 = getIstanbulTargetUnix(trNow.dateIso, 8, 0);
+    const canPreSchedule = !force && target0800 - trNow.nowUnix >= MIN_SCHEDULE_LEAD_SEC;
+    const hourParam = trNow.hour < 8 ? '&targetHour=8' : '';
+
+    const wRes = await fetchJson(`${appUrl}/api/weather${trNow.hour < 8 ? '?targetHour=8' : ''}`);
     const weather = wRes.weather;
-    console.log(`Hava durumu: ${weather.dateText} | ${weather.current.temp}°C (${weather.current.label})`);
+    console.log(
+      `Hava durumu (${canPreSchedule ? '08:00:00 Ön-Planlama' : 'Canlı Yayın'}): ${weather.dateText} | ${weather.current.temp}°C (${weather.current.label})`
+    );
 
     if (doPost) {
-      const postPng = await fetchPng(`${appUrl}/api/card?type=post&t=${ts}`);
+      const postPng = await fetchPng(`${appUrl}/api/card?type=post${hourParam}&t=${ts}`);
       if (dryRun) {
         console.log(`[DRY RUN] Hava durumu gönderi kartı hazır (${postPng.length} bytes), atlandı.`);
+      } else if (canPreSchedule) {
+        const postRes = await fbPostPhoto(pageId, token, postPng, {
+          filename: 'uzunkopru-hava-post.png',
+          message: weather.caption,
+          published: false,
+          scheduledPublishTime: target0800,
+        });
+        console.log(`⏰ Hava durumu gönderisi tam 08:00:00 TR için Facebook'a planlandı:`, postRes.post_id || postRes.id);
       } else {
         const postRes = await fbPostPhoto(pageId, token, postPng, {
           filename: 'uzunkopru-hava-post.png',
@@ -175,7 +250,7 @@ export async function runScheduledTask(taskName, opts = {}) {
       }
     }
     if (doStory) {
-      const storyPng = await fetchPng(`${appUrl}/api/card?type=story&t=${ts}`);
+      const storyPng = await fetchPng(`${appUrl}/api/card?type=story${hourParam}&t=${ts}`);
       if (dryRun) {
         console.log(`[DRY RUN] Hava durumu hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
       } else {
@@ -183,30 +258,59 @@ export async function runScheduledTask(taskName, opts = {}) {
         console.log('✅ Hava durumu hikayesi yayınlandı:', JSON.stringify(storyRes));
       }
     }
-    return { skipped: false };
+    return { skipped: false, preScheduled: canPreSchedule };
   }
 
   if (taskName === 'pharmacy') {
-    const existing = recentPosts.find((p) => {
-      const pDate = toIstanbulDateIso(p.created_time);
-      const msg = p.message || '';
-      return pDate === trNow.dateIso && (msg.includes('#UzunköprüNöbetçiEczane') || msg.includes('UZUNKÖPRÜ NÖBETÇİ ECZANE'));
-    });
+    const existing = allPosts.find(
+      (p) =>
+        p.dateIso === trNow.dateIso &&
+        (p.message.includes('#UzunköprüNöbetçiEczane') || p.message.includes('UZUNKÖPRÜ NÖBETÇİ ECZANE'))
+    );
     if (existing) {
       if (!quietIfDone) {
-        console.log(`✅ Bugünün (${trNow.dateIso}) nöbetçi eczanesi zaten paylaşılmış (${existing.id}), tekrar atılmadı.`);
+        const stateLabel = existing.isScheduled ? 'Facebook\'ta 09:00 için zaten planlanmış' : 'zaten paylaşılmış';
+        console.log(`✅ Bugünün (${trNow.dateIso}) nöbetçi eczanesi ${stateLabel} (${existing.id}), tekrar atılmadı.`);
       }
-      return { skipped: true, reason: 'already_published', postId: existing.id };
+      return { skipped: true, reason: 'already_published', postId: existing.id, scheduled: existing.isScheduled };
     }
 
     const pRes = await fetchJson(`${appUrl}/api/pharmacy`);
     const p = pRes.pharmacy;
-    console.log(`Nöbetçi Eczane (${p.source}): ${p.pharmacies.map((x) => x.name).join(', ')} | ${p.period}`);
+
+    // Sabah 08:50 öncesinde Edirne Eczacı Odası listesi henüz dünün gece nöbetçisini gösteriyorsa 09:00 sonrasını bekle
+    if (!force && trNow.hour < 9 && p.source === 'edirneeo.org.tr') {
+      const prevPharmacyPost = recentPosts.find((rp) => {
+        const rpDate = toIstanbulDateIso(rp.created_time);
+        const msg = rp.message || '';
+        return rpDate && rpDate !== trNow.dateIso && msg.includes('UZUNKÖPRÜ NÖBETÇİ ECZANE');
+      });
+      const firstPharmName = p.pharmacies?.[0]?.name || '';
+      if (prevPharmacyPost && firstPharmName && (prevPharmacyPost.message || '').includes(firstPharmName)) {
+        console.log(`⏳ Nöbet değişimi (${firstPharmName}) henüz güncellenmemiş, 09:00 sonrası tekrar denenecek.`);
+        return { skipped: true, reason: 'shift_not_flipped_yet' };
+      }
+    }
+
+    const target0900 = getIstanbulTargetUnix(trNow.dateIso, 9, 0);
+    const canPreSchedule = !force && target0900 - trNow.nowUnix >= MIN_SCHEDULE_LEAD_SEC;
+
+    console.log(
+      `Nöbetçi Eczane (${p.source} | ${canPreSchedule ? '09:00:00 Ön-Planlama' : 'Canlı Yayın'}): ${p.pharmacies.map((x) => x.name).join(', ')} | ${p.period}`
+    );
 
     if (doPost) {
       const postPng = await fetchPng(`${appUrl}/api/pharmacy-card?type=post&t=${ts}`);
       if (dryRun) {
         console.log(`[DRY RUN] Nöbetçi eczane gönderi kartı hazır (${postPng.length} bytes), atlandı.`);
+      } else if (canPreSchedule) {
+        const postRes = await fbPostPhoto(pageId, token, postPng, {
+          filename: 'nobetci-eczane-post.png',
+          message: p.caption,
+          published: false,
+          scheduledPublishTime: target0900,
+        });
+        console.log(`⏰ Nöbetçi eczane gönderisi tam 09:00:00 TR için Facebook'a planlandı:`, postRes.post_id || postRes.id);
       } else {
         const postRes = await fbPostPhoto(pageId, token, postPng, {
           filename: 'nobetci-eczane-post.png',
@@ -225,7 +329,7 @@ export async function runScheduledTask(taskName, opts = {}) {
         console.log('✅ Nöbetçi eczane hikayesi yayınlandı:', JSON.stringify(storyRes));
       }
     }
-    return { skipped: false };
+    return { skipped: false, preScheduled: canPreSchedule };
   }
 
   if (taskName === 'upcoming') {
@@ -251,23 +355,35 @@ export async function runScheduledTask(taskName, opts = {}) {
     }
 
     const weekTag = `(${nextMatch.week}. Hafta)`;
-    const existing = recentPosts.find((p) => {
-      const msg = p.message || '';
-      return (msg.includes('#MaçHaftası') || msg.includes('MAÇ HAFTASI |')) && msg.includes(weekTag);
-    });
+    const existing = allPosts.find(
+      (p) => (p.message.includes('#MaçHaftası') || p.message.includes('MAÇ HAFTASI |')) && p.message.includes(weekTag)
+    );
     if (existing) {
       if (!quietIfDone) {
-        console.log(`✅ ${nextMatch.week}. Hafta maç duyurusu zaten paylaşılmış (${existing.id}), tekrar atılmadı.`);
+        console.log(`✅ ${nextMatch.week}. Hafta maç duyurusu zaten paylaşılmış/planlanmış (${existing.id}), tekrar atılmadı.`);
       }
-      return { skipped: true, reason: 'already_published', postId: existing.id };
+      return { skipped: true, reason: 'already_published', postId: existing.id, scheduled: existing.isScheduled };
     }
 
-    console.log(`Sıradaki Maç (${nextMatch.week}. Hafta): ${nextMatch.home.name} vs ${nextMatch.away.name} | ${nextMatch.dateShort} ${nextMatch.kickoffTime} | ${nextMatch.stadium}`);
+    const target1200 = getIstanbulTargetUnix(trNow.dateIso, 12, 0);
+    const canPreSchedule = !force && trNow.dayOfWeek === 1 && target1200 - trNow.nowUnix >= MIN_SCHEDULE_LEAD_SEC;
+
+    console.log(
+      `Sıradaki Maç (${nextMatch.week}. Hafta | ${canPreSchedule ? '12:00:00 Ön-Planlama' : 'Canlı Yayın'}): ${nextMatch.home.name} vs ${nextMatch.away.name} | ${nextMatch.dateShort} ${nextMatch.kickoffTime} | ${nextMatch.stadium}`
+    );
 
     if (doPost) {
       const postPng = await fetchPng(`${appUrl}/api/sport-card?kind=upcoming&type=post&t=${ts}`);
       if (dryRun) {
         console.log(`[DRY RUN] Sıradaki maç gönderi kartı hazır (${postPng.length} bytes), atlandı.`);
+      } else if (canPreSchedule) {
+        const postRes = await fbPostPhoto(pageId, token, postPng, {
+          filename: 'siradaki-mac-post.png',
+          message: nextMatch.caption,
+          published: false,
+          scheduledPublishTime: target1200,
+        });
+        console.log(`⏰ Sıradaki maç gönderisi tam 12:00:00 TR için Facebook'a planlandı:`, postRes.post_id || postRes.id);
       } else {
         const postRes = await fbPostPhoto(pageId, token, postPng, {
           filename: 'siradaki-mac-post.png',
@@ -286,28 +402,40 @@ export async function runScheduledTask(taskName, opts = {}) {
         console.log('✅ Sıradaki maç hikayesi yayınlandı:', JSON.stringify(storyRes));
       }
     }
-    return { skipped: false };
+    return { skipped: false, preScheduled: canPreSchedule };
   }
 
   if (taskName === 'standings') {
-    const existing = recentPosts.find((p) => {
-      const ageDays = (Date.now() - Date.parse(String(p.created_time || '').replace(/([+-]\d{2})(\d{2})$/, '$1:$2'))) / 86400000;
-      const msg = p.message || '';
-      return ageDays <= 4 && (msg.includes('#PuanDurumu') || msg.includes('HAFTALIK PUAN DURUMU'));
+    const existing = allPosts.find((p) => {
+      const ageDays = Math.abs(Date.now() - p.tsMs) / 86400000;
+      return ageDays <= 4 && (p.message.includes('#PuanDurumu') || p.message.includes('HAFTALIK PUAN DURUMU'));
     });
     if (existing) {
       if (!quietIfDone) {
-        console.log(`✅ Bu haftanın puan durumu zaten paylaşılmış (${existing.id}), tekrar atılmadı.`);
+        console.log(`✅ Bu haftanın puan durumu zaten paylaşılmış/planlanmış (${existing.id}), tekrar atılmadı.`);
       }
-      return { skipped: true, reason: 'already_published', postId: existing.id };
+      return { skipped: true, reason: 'already_published', postId: existing.id, scheduled: existing.isScheduled };
     }
+
+    const target1200 = getIstanbulTargetUnix(trNow.dateIso, 12, 0);
+    const canPreSchedule = !force && trNow.dayOfWeek === 3 && target1200 - trNow.nowUnix >= MIN_SCHEDULE_LEAD_SEC;
 
     const data = await fetchJson(`${appUrl}/api/sport`);
     const standings = data.standings;
 
     if (doPost) {
       const postPng = await fetchPng(`${appUrl}/api/sport-card?kind=standings&type=post&t=${ts}`);
-      if (!dryRun) {
+      if (dryRun) {
+        console.log(`[DRY RUN] Puan durumu gönderi kartı hazır (${postPng.length} bytes), atlandı.`);
+      } else if (canPreSchedule) {
+        const postRes = await fbPostPhoto(pageId, token, postPng, {
+          filename: 'puan-durumu-post.png',
+          message: standings.caption,
+          published: false,
+          scheduledPublishTime: target1200,
+        });
+        console.log(`⏰ Puan durumu gönderisi tam 12:00:00 TR için Facebook'a planlandı:`, postRes.post_id || postRes.id);
+      } else {
         const postRes = await fbPostPhoto(pageId, token, postPng, {
           filename: 'puan-durumu-post.png',
           message: standings.caption,
@@ -318,15 +446,65 @@ export async function runScheduledTask(taskName, opts = {}) {
     }
     if (doStory) {
       const storyPng = await fetchPng(`${appUrl}/api/sport-card?type=story&kind=standings&t=${ts}`);
-      if (!dryRun) {
+      if (dryRun) {
+        console.log(`[DRY RUN] Puan durumu hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
+      } else {
         const storyRes = await fbPublishStory(pageId, token, storyPng, 'puan-durumu-story.png');
         console.log('✅ Puan durumu hikayesi yayınlandı:', JSON.stringify(storyRes));
       }
     }
-    return { skipped: false };
+    return { skipped: false, preScheduled: canPreSchedule };
   }
 
   throw new Error(`Bilinmeyen görev: ${taskName}`);
+}
+
+export async function runDailyWatchdog(opts = {}) {
+  const dryRun = opts.dryRun ?? process.env.DRY_RUN === 'true';
+  const pageId = opts.pageId || process.env.FB_PAGE_ID;
+  const token = opts.token || process.env.FB_PAGE_ACCESS_TOKEN;
+  if (dryRun || !pageId || !token) return;
+
+  const tr = getIstanbulNow();
+
+  // 1) Sabah 05:15'ten itibaren: 08:00 öncesi çalışırsa Facebook'a tam 08:00:00 için ön-planlar; 08:00 sonrası çalışırsa anında telafi eder
+  if ((tr.hour === 5 && tr.minute >= 15) || (tr.hour >= 6 && tr.hour <= 15)) {
+    try {
+      await runScheduledTask('weather', { ...opts, quietIfDone: true });
+    } catch (err) {
+      console.warn('[Watchdog] Hava durumu ön-planlama/telafi uyarısı:', err.message);
+    }
+  }
+
+  // 2) Sabah 08:42'den itibaren (Edirne Eczacı Odası ~08:37 nöbet değişiminden sonra): 09:00 ön-planlama veya telafi
+  if ((tr.hour === 8 && tr.minute >= 42) || (tr.hour >= 9 && tr.hour <= 17)) {
+    try {
+      await runScheduledTask('pharmacy', { ...opts, quietIfDone: true });
+    } catch (err) {
+      console.warn('[Watchdog] Nöbetçi eczane ön-planlama/telafi uyarısı:', err.message);
+    }
+  }
+
+  // 3) Pazartesi 05:30'dan itibaren: 12:00 öncesi çalışırsa tam 12:00:00 için ön-planlar; sonrasında telafi eder
+  if (
+    (tr.dayOfWeek === 1 && ((tr.hour === 5 && tr.minute >= 30) || (tr.hour >= 6 && tr.hour <= 18))) ||
+    (tr.dayOfWeek >= 2 && tr.dayOfWeek <= 6 && tr.hour >= 10 && tr.hour <= 18)
+  ) {
+    try {
+      await runScheduledTask('upcoming', { ...opts, quietIfDone: true });
+    } catch (err) {
+      console.warn('[Watchdog] Sıradaki maç ön-planlama/telafi uyarısı:', err.message);
+    }
+  }
+
+  // 4) Çarşamba 05:30'dan itibaren: 12:00 öncesi çalışırsa tam 12:00:00 için ön-planlar; sonrasında telafi eder
+  if (tr.dayOfWeek === 3 && ((tr.hour === 5 && tr.minute >= 30) || (tr.hour >= 6 && tr.hour <= 18))) {
+    try {
+      await runScheduledTask('standings', { ...opts, quietIfDone: true });
+    } catch (err) {
+      console.warn('[Watchdog] Puan durumu ön-planlama/telafi uyarısı:', err.message);
+    }
+  }
 }
 
 // Doğrudan CLI üzerinden çağrıldığında çalıştır

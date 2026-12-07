@@ -5,8 +5,9 @@ export default async function handler(req, res) {
   try {
     const type = req.query?.type === 'story' ? 'story' : 'post';
     const download = req.query?.download === '1';
+    const targetHour = req.query?.targetHour !== undefined ? Number(req.query.targetHour) : null;
 
-    const weather = await fetchUzunkopruWeather();
+    const weather = await fetchUzunkopruWeather({ targetHour });
     const pngBuffer = await renderWeatherCardBuffer(weather, type);
 
     res.setHeader('Content-Type', 'image/png');

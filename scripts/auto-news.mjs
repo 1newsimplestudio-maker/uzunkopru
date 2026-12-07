@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import { dedupeNewsItems, isSameNewsEvent, isClickbaitTitle, isSocialNoiseSource } from '../api/_lib/newsDedupe.js';
-import { fetchRecentPagePosts, getIstanbulNow, runScheduledTask } from './daily-tasks.mjs';
+import { fetchRecentPagePosts, runDailyWatchdog } from './daily-tasks.mjs';
 
 const GRAPH_VERSION = 'v22.0';
 const STATE_FILE = 'data/published-news.json';
@@ -304,45 +304,8 @@ async function fbPublishStory(pngBuffer) {
   return { photoId: uploaded.id, ...attempt.data };
 }
 
-async function runDailyWatchdog() {
-  if (dryRun || !pageId || !fbToken) return;
-  const tr = getIstanbulNow();
-  // Sabah 08:05 sonrası hava durumu henüz paylaşılmamışsa otomatik telafi et
-  if (tr.hour >= 8 && tr.hour <= 15) {
-    try {
-      await runScheduledTask('weather', { quietIfDone: true });
-    } catch (err) {
-      console.warn('[Watchdog] Hava durumu telafi uyarısı:', err.message);
-    }
-  }
-  // Sabah 09:05 sonrası nöbetçi eczane henüz paylaşılmamışsa otomatik telafi et
-  if ((tr.hour === 9 && tr.minute >= 5) || (tr.hour >= 10 && tr.hour <= 16)) {
-    try {
-      await runScheduledTask('pharmacy', { quietIfDone: true });
-    } catch (err) {
-      console.warn('[Watchdog] Nöbetçi eczane telafi uyarısı:', err.message);
-    }
-  }
-  // Pazartesi 12:00 sonrası (veya hafta içinde henüz duyurulmamış yaklaşan maç varsa) logolu Sıradaki Maç kartını otomatik telafi et
-  if ((tr.dayOfWeek === 1 && tr.hour >= 12) || (tr.dayOfWeek >= 2 && tr.dayOfWeek <= 6 && tr.hour >= 10 && tr.hour <= 18)) {
-    try {
-      await runScheduledTask('upcoming', { quietIfDone: true });
-    } catch (err) {
-      console.warn('[Watchdog] Sıradaki maç telafi uyarısı:', err.message);
-    }
-  }
-  // Çarşamba 12:10 sonrası puan durumu paylaşılmamışsa otomatik telafi et
-  if (tr.dayOfWeek === 3 && tr.hour >= 12 && tr.hour <= 18) {
-    try {
-      await runScheduledTask('standings', { quietIfDone: true });
-    } catch (err) {
-      console.warn('[Watchdog] Puan durumu telafi uyarısı:', err.message);
-    }
-  }
-}
-
 async function main() {
-  await runDailyWatchdog();
+  await runDailyWatchdog({ dryRun });
   const state = readState();
   let fbPagePublished = [];
   try {

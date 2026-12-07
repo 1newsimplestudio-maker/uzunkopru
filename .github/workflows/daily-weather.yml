@@ -2,8 +2,10 @@ name: Uzunkopru Gunluk Hava Durumu
 
 on:
   schedule:
-    # GitHub Actions saat başı (:00) yoğunluğunda iş düşürmemesi için yoğunluk dışı dakikalarda + yedek telafi pencereleriyle çalışır.
-    # Mükerrer paylaşım koruması sayesinde günde yalnızca 1 kez paylaşır (~08:00 TR hedefli).
+    # Sabah yoğunluğu (05:00 UTC) başlamadan önce (05:22 ve 06:34 TR) uyanıp gönderiyi Facebook'a tam 08:00:00 TR için ön-planlar;
+    # ayrıca 07:48, 08:13 ve 08:41 TR yedek pencereleriyle %100 mükerrer korumalı çalışır.
+    - cron: "22 2 * * *"
+    - cron: "34 3 * * *"
     - cron: "48 4 * * *"
     - cron: "13 5 * * *"
     - cron: "41 5 * * *"
