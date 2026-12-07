@@ -2,6 +2,12 @@
 import { dedupeNewsItems, isClickbaitTitle, isSocialNoiseSource } from './_lib/newsDedupe.js';
 
 const RSS_FEEDS = [
+  {
+    name: 'Uzunköprü Atatürk OSB',
+    url: 'https://www.uzataosb.org.tr/tr/osb-paylasimlari/',
+    isGoogle: false,
+    type: 'uzataosb_html',
+  },
   { name: 'Uzunköprü Hür Gazete', url: 'https://uzunkopruhurgazete.com/feed/', isGoogle: false },
   { name: 'Hudut Gazetesi', url: 'https://www.hudutgazetesi.com/rss', isGoogle: false },
   { name: 'Edirne Haber', url: 'https://www.edirnehaber.org/rss', isGoogle: false },
@@ -105,6 +111,77 @@ function buildCardFields(title, desc, source, isGoogle) {
   return { cardTitle, cardSubtitle };
 }
 
+function parseFlexibleDateMs(raw = '') {
+  if (!raw) return NaN;
+  let s = String(raw).split(',')[0].trim();
+  const trMap = {
+    ocak: 'January',
+    şubat: 'February',
+    subat: 'February',
+    mart: 'March',
+    nisan: 'April',
+    mayıs: 'May',
+    mayis: 'May',
+    haziran: 'June',
+    temmuz: 'July',
+    ağustos: 'August',
+    agustos: 'August',
+    eylül: 'September',
+    eylul: 'September',
+    ekim: 'October',
+    kasım: 'November',
+    kasim: 'November',
+    aralık: 'December',
+    aralik: 'December',
+  };
+  s = s.replace(/[A-Za-zÇĞİÖŞÜçğıöşü]+/g, (w) => trMap[w.toLocaleLowerCase('tr-TR')] || w);
+  const ms = Date.parse(s);
+  return Number.isNaN(ms) ? Date.parse(raw) : ms;
+}
+
+function parseUzataOsbHtml(html, feed) {
+  const items = [];
+  const blocks = String(html).split(/<div\s+class=["']item["']\s*>/i).slice(1);
+  for (const rawBlock of blocks) {
+    const block = rawBlock.split(/<footer/i)[0];
+    const h3Match = block.match(/<h3[^>]*>[\s\S]*?<a[^>]+href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/i);
+    if (!h3Match) continue;
+    let link = '';
+    try {
+      link = new URL(decodeEntities(h3Match[1]), 'https://www.uzataosb.org.tr').toString();
+    } catch {
+      continue;
+    }
+    const title = decodeEntities(h3Match[2]);
+    if (!title || !link) continue;
+
+    const desc = decodeEntities(
+      block.match(/<p[^>]*>[\s\S]*?<a[^>]*>([\s\S]*?)<\/a>/i)?.[1] ||
+        block.match(/<p[^>]*>([\s\S]*?)<\/p>/i)?.[1] ||
+        ''
+    );
+    const pubDate = decodeEntities(block.match(/<div\s+class=["']date["'][^>]*>([\s\S]*?)<\/div>/i)?.[1] || '');
+    const ts = parseFlexibleDateMs(pubDate);
+    if (Number.isNaN(ts)) continue;
+    // Stüdyo canlı akışında yalnızca son 14 gün içindeki güncel OSB duyuruları üst sıralarda gösterilsin
+    if ((Date.now() - ts) / 86400000 > 14) continue;
+
+    const { cardTitle, cardSubtitle } = buildCardFields(title, desc, feed.name, false);
+    items.push({
+      title,
+      cardTitle,
+      cardSubtitle,
+      link,
+      source: feed.name,
+      isGoogle: false,
+      pubDate,
+      timestamp: ts,
+      snippet: desc.slice(0, 420),
+    });
+  }
+  return items;
+}
+
 function parseRssItems(xml, feed) {
   const items = [];
   const itemRe = /<item>([\s\S]*?)<\/item>/gi;
@@ -166,8 +243,8 @@ export default async function handler(req, res) {
         });
         clearTimeout(timer);
         if (!r.ok) return [];
-        const xml = await r.text();
-        return parseRssItems(xml, feed);
+        const bodyText = await r.text();
+        return feed.type === 'uzataosb_html' ? parseUzataOsbHtml(bodyText, feed) : parseRssItems(bodyText, feed);
       })
     );
 

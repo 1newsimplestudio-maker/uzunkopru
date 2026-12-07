@@ -73,10 +73,12 @@ async function fetchArticleBody(link, fallbackText) {
       } catch {}
     }
 
-    const html = rawHtml
+    let html = rawHtml
       .replace(/<script[\s\S]*?<\/script>/gi, ' ')
       .replace(/<style[\s\S]*?<\/style>/gi, ' ')
       .replace(/<(?:nav|header|footer|aside)[\s\S]*?<\/(?:nav|header|footer|aside)>/gi, ' ');
+    const otherIdx = html.indexOf('Diğer Duyurular');
+    if (otherIdx > 0) html = html.slice(0, otherIdx);
     const ps = [];
     const pRe = /<p[^>]*>([\s\S]*?)<\/p>/gi;
     let pm;

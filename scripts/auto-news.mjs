@@ -54,6 +54,13 @@ const dryRun = process.env.DRY_RUN === 'true';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const RSS_FEEDS = [
+  {
+    name: 'Uzunköprü Atatürk OSB',
+    url: 'https://www.uzataosb.org.tr/tr/osb-paylasimlari/',
+    isGoogle: false,
+    type: 'uzataosb_html',
+    alwaysLocal: true,
+  },
   { name: 'Uzunköprü Hür Gazete', url: 'https://uzunkopruhurgazete.com/feed/', isGoogle: false },
   { name: 'Hudut Gazetesi', url: 'https://www.hudutgazetesi.com/rss', isGoogle: false },
   { name: 'Edirne Haber', url: 'https://www.edirnehaber.org/rss', isGoogle: false },
@@ -113,6 +120,85 @@ function readState() {
   } catch {
     return { published: [], lastUpdated: null };
   }
+}
+
+function parseFlexibleDateMs(raw = '') {
+  if (!raw) return NaN;
+  let s = String(raw).split(',')[0].trim();
+  const trMap = {
+    ocak: 'January',
+    şubat: 'February',
+    subat: 'February',
+    mart: 'March',
+    nisan: 'April',
+    mayıs: 'May',
+    mayis: 'May',
+    haziran: 'June',
+    temmuz: 'July',
+    ağustos: 'August',
+    agustos: 'August',
+    eylül: 'September',
+    eylul: 'September',
+    ekim: 'October',
+    kasım: 'November',
+    kasim: 'November',
+    aralık: 'December',
+    aralik: 'December',
+  };
+  s = s.replace(/[A-Za-zÇĞİÖŞÜçğıöşü]+/g, (w) => trMap[w.toLocaleLowerCase('tr-TR')] || w);
+  const ms = Date.parse(s);
+  return Number.isNaN(ms) ? Date.parse(raw) : ms;
+}
+
+function parseUzataOsbHtml(html, feed) {
+  const items = [];
+  const blocks = String(html).split(/<div\s+class=["']item["']\s*>/i).slice(1);
+  for (const rawBlock of blocks) {
+    const block = rawBlock.split(/<footer/i)[0];
+    const h3Match = block.match(/<h3[^>]*>[\s\S]*?<a[^>]+href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/i);
+    if (!h3Match) continue;
+    let link = '';
+    try {
+      link = new URL(decodeEntities(h3Match[1]), 'https://www.uzataosb.org.tr').toString();
+    } catch {
+      continue;
+    }
+    const title = decodeEntities(h3Match[2]);
+    if (!title || !link) continue;
+
+    const desc = decodeEntities(
+      block.match(/<p[^>]*>[\s\S]*?<a[^>]*>([\s\S]*?)<\/a>/i)?.[1] ||
+        block.match(/<p[^>]*>([\s\S]*?)<\/p>/i)?.[1] ||
+        ''
+    );
+    const dateRaw = decodeEntities(block.match(/<div\s+class=["']date["'][^>]*>([\s\S]*?)<\/div>/i)?.[1] || '');
+    const ts = parseFlexibleDateMs(dateRaw);
+    if (Number.isNaN(ts)) continue;
+    const ageHours = (Date.now() - ts) / 3600000;
+    if (ageHours > 48) continue;
+
+    const thumbRel = block.match(/data-src=["']([^"']+)["']/i)?.[1] || '';
+    let rssImg = '';
+    if (thumbRel && !/uzunkopru-osb_png|logo|icon/i.test(thumbRel)) {
+      const hdRel = thumbRel.replace(/\.\d+x\d+\.(jpe?g|png|webp)$/i, '.0x960.$1');
+      try {
+        rssImg = new URL(hdRel, 'https://www.uzataosb.org.tr').toString();
+      } catch {}
+    }
+
+    items.push({
+      title,
+      link,
+      source: feed.name,
+      isGoogle: false,
+      alwaysLocal: true,
+      pubDateRaw: dateRaw,
+      timestamp: ts,
+      body: desc.slice(0, 3200),
+      rssImg,
+    });
+  }
+  return items;
 }
 
 function parseRssItems(xml, feed) {
@@ -281,7 +367,7 @@ async function fetchPhotoPart(photoUrl, pageOriginUrl) {
   try {
     const resolvedUrl = new URL(photoUrl, pageOriginUrl || undefined).toString();
     if (!resolvedUrl.startsWith('https://') && !resolvedUrl.startsWith('http://')) return null;
-    if (/logo|avatar|favicon|default|placeholder|icon/i.test(resolvedUrl)) return null;
+    if (/logo|avatar|favicon|default|placeholder|icon|uzunkopru-osb_png/i.test(resolvedUrl)) return null;
 
     const res = await fetch(resolvedUrl, {
       headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0' },
@@ -351,18 +437,28 @@ async function fetchArticleDetails(item) {
         } catch {}
       }
 
+      const galleryImg =
+        rawHtml.match(/<a[^>]+href=["']([^"']+\.(?:jpe?g|png|webp))["'][^>]+data-gallery-item-image/i)?.[1] ||
+        rawHtml.match(/<a[^>]+data-gallery-item-image[^>]+href=["']([^"']+\.(?:jpe?g|png|webp))["']/i)?.[1] ||
+        '';
+
       const ogImg =
+        galleryImg ||
         rawHtml.match(/<meta[^>]+(?:property|name)=["']og:image["'][^>]+content=["']([^"']+)["']/i)?.[1] ||
         rawHtml.match(/<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']og:image["']/i)?.[1] ||
         rawHtml.match(/<meta[^>]+(?:property|name)=["']twitter:image(?::src)?["'][^>]+content=["']([^"']+)["']/i)?.[1] ||
         jsonLdImg ||
         '';
-      if (ogImg) photoUrl = decodeEntities(ogImg);
+      if (ogImg && !/uzunkopru-osb_png/i.test(ogImg)) photoUrl = decodeEntities(ogImg);
 
-      const cleanHtml = rawHtml
+      let cleanHtml = rawHtml
         .replace(/<script[\s\S]*?<\/script>/gi, ' ')
         .replace(/<style[\s\S]*?<\/style>/gi, ' ')
         .replace(/<(?:nav|header|footer|aside)[\s\S]*?<\/(?:nav|header|footer|aside)>/gi, ' ');
+      const otherSectionIdx = cleanHtml.indexOf('Diğer Duyurular');
+      if (otherSectionIdx > 0) {
+        cleanHtml = cleanHtml.slice(0, otherSectionIdx);
+      }
 
       const ps = [];
       const pRe = /<p[^>]*>([\s\S]*?)<\/p>/gi;
@@ -568,7 +664,8 @@ async function main() {
       });
       clearTimeout(timer);
       if (!r.ok) return [];
-      return parseRssItems(await r.text(), feed);
+      const bodyText = await r.text();
+      return feed.type === 'uzataosb_html' ? parseUzataOsbHtml(bodyText, feed) : parseRssItems(bodyText, feed);
     })
   );
 
@@ -579,8 +676,8 @@ async function main() {
   // Doğrudan tam metinli ve fotoğraflı yerel Edirne gazeteleri her zaman Google News tek-satır özetlerinden önceliklidir
   const candidates = dedupeNewsItems(rawCandidates).sort((a, b) => {
     if (a.isGoogle !== b.isGoogle) return a.isGoogle ? 1 : -1;
-    const aUzk = a.title.toLocaleLowerCase('tr-TR').includes('uzunköprü') ? 0 : 1;
-    const bUzk = b.title.toLocaleLowerCase('tr-TR').includes('uzunköprü') ? 0 : 1;
+      const aUzk = a.alwaysLocal || a.title.toLocaleLowerCase('tr-TR').includes('uzunköprü') ? 0 : 1;
+    const bUzk = b.alwaysLocal || b.title.toLocaleLowerCase('tr-TR').includes('uzunköprü') ? 0 : 1;
     if (aUzk !== bUzk) return aUzk - bUzk;
     return b.timestamp - a.timestamp;
   });
@@ -609,8 +706,10 @@ async function main() {
     const { text: articleText, imagePart } = await fetchArticleDetails(item);
 
     // 5N1K Ön-Barajı: Sadece tek cümlelik başlık tekrarından ibaret olan (gövde metni < 260 karakter) sığ içerikleri eliyoruz
+    const minBodyLen = item.alwaysLocal ? 150 : 260;
+    const minStrippedLen = item.alwaysLocal ? 110 : 180;
     const strippedBody = articleText.replace(item.title, '').trim();
-    if (articleText.length < 260 || strippedBody.length < 180) {
+    if (articleText.length < minBodyLen || strippedBody.length < minStrippedLen) {
       console.log(`Yetersiz haber detayı (<260 kr, 5N1K eksik) nedeniyle atlandı: [${item.source}] ${item.title}`);
       continue;
     }
