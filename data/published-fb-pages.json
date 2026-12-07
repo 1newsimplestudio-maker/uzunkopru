@@ -523,7 +523,64 @@
       "skipReason": "duplicate",
       "snippet": "Edirne’de sanayi sitesinde meydana gelen olayda, sobaya benzin döken 15 yaşındaki işçi bir anda alev",
       "checkedAt": "2026-12-07T13:06:24.957Z"
+    },
+    {
+      "key": "27d9cdcd39a06111",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Diyanet İşleri Başkanımız Sayın Prof. Dr. Safi Arpaguş, Valimiz Ahmet Karakaya’yı ziyaret etti. ▪️ 2",
+      "checkedAt": "2026-12-07T13:36:01.685Z"
+    },
+    {
+      "key": "378adab9ee95bcae",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "22 Bin 994 Litre Sahte ve Kaçak İçki Yakalandı https://www.edirneninsesi.com.tr/22-bin-994-litre-sah",
+      "checkedAt": "2026-12-07T13:36:14.588Z"
+    },
+    {
+      "key": "c0b9183715ef11c6",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne'de sobaya benzin dökmesi sonucu alevler içinde kalan işçinin çevredeki esnaf tarafından kurta",
+      "checkedAt": "2026-12-07T13:36:19.331Z"
+    },
+    {
+      "key": "5553d8f1a721dcff",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TED Edirne Koleji'nden Uluslararası Başarı",
+      "snippet": "TED Edirne Koleji Öğrencilerine Uluslararası Takdir https://www.edirneninsesi.com.tr/ted-edirne-koleji-ogrencilerine-ulu",
+      "checkedAt": "2026-12-07T13:36:50.076Z"
+    },
+    {
+      "key": "31e83c45545c4a23",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Gencan: “Evsel Katı Atık Hesaplamalarının Yönetmeliğe Uygun Yapılmasını İstiyoruz” Edirne Belediye B",
+      "checkedAt": "2026-12-07T13:36:53.750Z"
+    },
+    {
+      "key": "4efd330c6ca9d14c",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Katı Atık Bertaraf Ücretine Zam Önerisi Tekrar Komisyonda https://www.edirneninsesi.com.tr/kati-atik",
+      "checkedAt": "2026-12-07T13:37:00.951Z"
+    },
+    {
+      "key": "70417a98d998b0de",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne’de 3 Aralık Dünya Engelliler Günü dolayısıyla düzenlenen programda özel eğitim öğrencileri ve",
+      "checkedAt": "2026-12-07T13:37:04.206Z"
     }
   ],
-  "lastUpdated": "2026-12-07T13:06:24.958Z"
+  "lastUpdated": "2026-12-07T13:37:04.206Z"
 }
