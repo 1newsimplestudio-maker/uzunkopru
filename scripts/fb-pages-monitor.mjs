@@ -24,7 +24,8 @@ const pageId = process.env.FB_PAGE_ID;
 const fbToken = process.env.FB_PAGE_ACCESS_TOKEN;
 const mode = process.env.MODE || 'both';
 const dryRun = process.env.DRY_RUN === 'true';
-const maxAgeHours = Number(process.env.MAX_AGE_HOURS || 4);
+const maxAgeHours = Number(process.env.MAX_AGE_HOURS || 12);
+const maxPostsPerRun = Math.max(1, Math.min(3, Number(process.env.MAX_POSTS_PER_RUN || 2)));
 const maxAlbumPhotos = Number(process.env.MAX_ALBUM_PHOTOS || 10);
 const targetQuery = (process.env.TARGET_QUERY || '').trim().toLocaleLowerCase('tr-TR');
 const replacePostId = (process.env.REPLACE_POST_ID || '').trim();
@@ -108,6 +109,36 @@ function decodeHtmlEntities(str = '') {
     .trim();
 }
 
+let hurGazeteFeedCache = null;
+async function getHurGazeteFeedMap() {
+  if (hurGazeteFeedCache) return hurGazeteFeedCache;
+  hurGazeteFeedCache = new Map();
+  try {
+    const r = await fetch('https://uzunkopruhurgazete.com/feed/', {
+      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0' },
+      signal: AbortSignal.timeout(15000),
+    });
+    if (r.ok) {
+      const xml = await r.text();
+      const itemRe = /<item>([\s\S]*?)<\/item>/gi;
+      let m;
+      while ((m = itemRe.exec(xml)) !== null) {
+        const block = m[1];
+        const link = decodeHtmlEntities(block.match(/<link>([\s\S]*?)<\/link>/i)?.[1] || '').replace(/\/$/, '').toLowerCase();
+        const content = decodeHtmlEntities(
+          block.match(/<content:encoded>([\s\S]*?)<\/content:encoded>/i)?.[1] ||
+            block.match(/<description>([\s\S]*?)<\/description>/i)?.[1] ||
+            ''
+        );
+        if (link && content.length > 120) {
+          hurGazeteFeedCache.set(link, content.slice(0, 3600));
+        }
+      }
+    }
+  } catch {}
+  return hurGazeteFeedCache;
+}
+
 async function fetchExternalArticleFromMessage(message = '') {
   const urls = [...String(message).matchAll(/https?:\/\/[^\s"'<>]+/gi)]
     .map((m) => m[0].replace(/[.,;:!?)]+$/, ''))
@@ -115,10 +146,17 @@ async function fetchExternalArticleFromMessage(message = '') {
 
   if (urls.length === 0) return '';
   const targetUrl = urls[0];
+
+  if (/uzunkopruhurgazete\.com/i.test(targetUrl)) {
+    const feedMap = await getHurGazeteFeedMap();
+    const normKey = targetUrl.replace(/\/$/, '').toLowerCase();
+    if (feedMap.has(normKey)) return feedMap.get(normKey);
+  }
+
   try {
     const res = await fetch(targetUrl, {
       headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0' },
-      signal: AbortSignal.timeout(8500),
+      signal: AbortSignal.timeout(14000),
     });
     if (!res.ok) return '';
     const rawHtml = await res.text();
@@ -847,9 +885,12 @@ async function main() {
 
   console.log(`Toplam çekilen ham gönderi: ${allPosts.length}`);
 
-  // 3. Ön eleme + Öncelik sıralaması (Önce doğrudan Uzunköprü sayfaları, sonra en yeni tarihli olanlar)
+  // 3. Ön eleme + Adil Kurum Öncelikli Yuvarlak Masa (Round-Robin) Sıralaması
+  // Tek bir gazete 6 paylaşım birden attığında diğer belediye/oda/valilik/üniversite sayfalarını tıkamasın!
   const scopeRank = { uzunkopru: 0, province: 1, regional: 2 };
-  const candidates = allPosts
+  const catRank = (cat) => (cat === 'media' ? 1 : 0);
+
+  const filteredCandidates = allPosts
     .filter((post) => {
       if (targetQuery) {
         const hay = `${post.pageName} ${post.message}`.toLocaleLowerCase('tr-TR');
@@ -858,7 +899,6 @@ async function main() {
       if (seenKeys.has(post.key)) return false;
       const check = preFilterPost(post, nowMs);
       if (!check.ok) return false;
-      // Mevcut RSS ve önceki paylaşımlarla metin benzerliği kontrolü
       const fakeTitle = post.message.split('\n')[0].slice(0, 110);
       const dupRss = rssItems.some(
         (r) =>
@@ -874,17 +914,50 @@ async function main() {
     .sort((a, b) => {
       const sr = (scopeRank[a.scope] ?? 2) - (scopeRank[b.scope] ?? 2);
       if (sr !== 0) return sr;
+      const cr = catRank(a.category) - catRank(b.category);
+      if (cr !== 0) return cr;
       return b.timestamp - a.timestamp;
     });
 
-  console.log(`Son ${maxAgeHours} saatteki yeni aday gönderi sayısı: ${candidates.length}`);
+  // Her turda her sayfanın önce en yeni 1. gönderisi, sonra 2. gönderisi sıraya girsin
+  const byPage = new Map();
+  for (const p of filteredCandidates) {
+    if (!byPage.has(p.pageName)) byPage.set(p.pageName, []);
+    byPage.get(p.pageName).push(p);
+  }
+  const candidates = [];
+  let addedInRound = true;
+  while (addedInRound) {
+    addedInRound = false;
+    for (const queue of byPage.values()) {
+      if (queue.length > 0) {
+        candidates.push(queue.shift());
+        addedInRound = true;
+      }
+    }
+  }
+
+  console.log(`Son ${maxAgeHours} saatteki yeni aday gönderi sayısı: ${candidates.length} (Bu tur hedefi: en fazla ${maxPostsPerRun} paylaşım)`);
 
   let stateDirty = false;
-  let winner = null;
-  let edited = null;
-  let winnerImage = null;
+  const winners = [];
 
-  for (const post of candidates.slice(0, 6)) {
+  for (const post of candidates.slice(0, 14)) {
+    if (winners.length >= maxPostsPerRun) break;
+
+    // Bu turda az önce seçilen bir haberle aynı olayı anlatıyorsa atla
+    const fakeTitle = post.message.split('\n')[0].slice(0, 110);
+    if (
+      winners.some((w) =>
+        isSameNewsEvent(
+          { title: fakeTitle, timestamp: post.timestamp },
+          { title: w.edited.cardTitle || w.post.message.slice(0, 110), timestamp: w.post.timestamp }
+        )
+      )
+    ) {
+      continue;
+    }
+
     const extArticle = await fetchExternalArticleFromMessage(post.message);
     const strippedMsg = post.message
       .replace(/https?:\/\/\S+/gi, '')
@@ -938,13 +1011,11 @@ async function main() {
     }
     ai.facebookPost = cleanedPostText;
 
-    winner = post;
-    edited = ai;
-    winnerImage = previewImg;
-    break;
+    winners.push({ post, edited: ai, winnerImage: previewImg });
+    recentSummaries.push(`[${post.pageName}] ${(ai.cardTitle || '').replace(/\n/g, ' ')}`);
   }
 
-  if (!winner || !edited) {
+  if (winners.length === 0) {
     if (!dryRun && stateDirty) {
       fs.mkdirSync('data', { recursive: true });
       fs.writeFileSync(
@@ -960,103 +1031,111 @@ async function main() {
     return;
   }
 
-  edited.facebookPost = sanitizeBrokenNewsPointers(edited.facebookPost || '');
-
-  const useOriginalPhoto = edited.visualMode === 'original_photo' && Boolean(winnerImage);
-  console.log('=== YAKALANAN YENİ FACEBOOK HABERİ ===');
-  console.log(`Kaynak      : ${winner.pageName}`);
-  console.log(`Görsel Modu : ${useOriginalPhoto ? 'ORİJİNAL FOTOĞRAF' : '1080x1080 KURUMSAL KART'} (${edited.visualReason || '-'})`);
-  console.log(`Kart Başlık : ${(edited.cardTitle || '').replace(/\n/g, ' / ')}`);
-  console.log(`Metin       :\n${edited.facebookPost}`);
-
-  const cardParams = new URLSearchParams({
-    title: edited.cardTitle || 'Uzunköprü Gündem',
-    subtitle: edited.cardSubtitle || '',
-    tag: edited.cardTag || '',
-    accent: edited.accent || 'navy',
-    t: String(Date.now()),
-  });
-
   const doPost = mode === 'both' || mode === 'post';
   const doStory = mode === 'both' || mode === 'story';
 
-  if (doPost) {
-    if (useOriginalPhoto) {
-      const candidateUrls = await resolveFullHdPhotoUrls(winner, chromeBin);
-      const downloaded = (await Promise.all(candidateUrls.map((u) => fetchImageInlinePart(u)))).filter(Boolean);
-      const validPhotos = downloaded.filter((img) => {
-        const dims = getImageDimensions(img.buffer);
-        console.log(`İncelenen orijinal fotoğraf boyutu: ${dims.width}x${dims.height} (${img.buffer.length} bytes)`);
-        return dims.width >= 500 && dims.height >= 360;
-      });
+  for (let wIdx = 0; wIdx < winners.length; wIdx++) {
+    const { post: winner, edited, winnerImage } = winners[wIdx];
+    if (wIdx > 0 && !dryRun) await sleep(6000);
 
-      if (validPhotos.length >= 2) {
-        console.log(`📸 Çoklu yüksek çözünürlüklü albüm hazır: ${validPhotos.length} adet fotoğraf kolaj olarak paylaşılacak.`);
-        if (dryRun) {
-          console.log('[DRY RUN] Çoklu fotoğraf albüm gönderisi atlandı.');
-        } else {
-          const albumRes = await fbPostMultiPhotoAlbum(validPhotos, edited.facebookPost);
-          console.log('✅ Çoklu fotoğraflı Facebook gönderisi yayınlandı:', albumRes.id);
-        }
-      } else if (validPhotos.length === 1) {
-        if (dryRun) {
-          console.log('[DRY RUN] Tekli orijinal fotoğraf gönderisi atlandı.');
-        } else {
-          const postRes = await fbPostImage(validPhotos[0].buffer, validPhotos[0].mimeType, {
-            message: edited.facebookPost,
-            published: true,
-          });
-          console.log('✅ Orijinal fotoğraflı Facebook gönderisi yayınlandı:', postRes.post_id || postRes.id);
-        }
-      } else {
-        console.log('⚠️ Görsel küçük önizleme boyutunda olduğu için sayfa kalitesi adına 1080x1080 kurumsal kart üretiliyor.');
-        const cardBuf = await fetchCardPng(`${appUrl}/api/news-card?type=post&${cardParams.toString()}`);
-        if (dryRun) {
-          console.log('[DRY RUN] Facebook kart gönderisi atlandı.');
-        } else {
-          const postRes = await fbPostImage(cardBuf, 'image/png', {
-            message: edited.facebookPost,
-            published: true,
-          });
-          console.log('✅ Facebook kart gönderisi yayınlandı:', postRes.post_id || postRes.id);
-        }
-      }
-    } else {
-      const postBuffer = await fetchCardPng(`${appUrl}/api/news-card?type=post&${cardParams.toString()}`);
-      console.log(`Kurumsal 1080x1080 kart hazır: ${postBuffer.length} bytes`);
-      if (dryRun) {
-        console.log('[DRY RUN] Facebook gönderisi atlandı.');
-      } else {
-        const postRes = await fbPostImage(postBuffer, 'image/png', {
-          message: edited.facebookPost,
-          published: true,
+    edited.facebookPost = sanitizeBrokenNewsPointers(edited.facebookPost || '');
+    const useOriginalPhoto = edited.visualMode === 'original_photo' && Boolean(winnerImage);
+
+    console.log(`=== YAKALANAN YENİ FACEBOOK HABERİ (${wIdx + 1}/${winners.length}) ===`);
+    console.log(`Kaynak      : ${winner.pageName}`);
+    console.log(`Görsel Modu : ${useOriginalPhoto ? 'ORİJİNAL FOTOĞRAF' : '1080x1080 KURUMSAL KART'} (${edited.visualReason || '-'})`);
+    console.log(`Kart Başlık : ${(edited.cardTitle || '').replace(/\n/g, ' / ')}`);
+    console.log(`Metin       :\n${edited.facebookPost}`);
+
+    const cardParams = new URLSearchParams({
+      title: edited.cardTitle || 'Uzunköprü Gündem',
+      subtitle: edited.cardSubtitle || '',
+      tag: edited.cardTag || '',
+      accent: edited.accent || 'navy',
+      t: String(Date.now()),
+    });
+
+    if (doPost) {
+      if (useOriginalPhoto) {
+        const candidateUrls = await resolveFullHdPhotoUrls(winner, chromeBin);
+        const downloaded = (await Promise.all(candidateUrls.map((u) => fetchImageInlinePart(u)))).filter(Boolean);
+        const validPhotos = downloaded.filter((img) => {
+          const dims = getImageDimensions(img.buffer);
+          console.log(`İncelenen orijinal fotoğraf boyutu: ${dims.width}x${dims.height} (${img.buffer.length} bytes)`);
+          return dims.width >= 500 && dims.height >= 360;
         });
-        console.log('✅ Facebook gönderisi yayınlandı:', postRes.post_id || postRes.id);
+
+        if (validPhotos.length >= 2) {
+          console.log(`📸 Çoklu yüksek çözünürlüklü albüm hazır: ${validPhotos.length} adet fotoğraf kolaj olarak paylaşılacak.`);
+          if (dryRun) {
+            console.log('[DRY RUN] Çoklu fotoğraf albüm gönderisi atlandı.');
+          } else {
+            const albumRes = await fbPostMultiPhotoAlbum(validPhotos, edited.facebookPost);
+            console.log('✅ Çoklu fotoğraflı Facebook gönderisi yayınlandı:', albumRes.id);
+          }
+        } else if (validPhotos.length === 1) {
+          if (dryRun) {
+            console.log('[DRY RUN] Tekli orijinal fotoğraf gönderisi atlandı.');
+          } else {
+            const postRes = await fbPostImage(validPhotos[0].buffer, validPhotos[0].mimeType, {
+              message: edited.facebookPost,
+              published: true,
+            });
+            console.log('✅ Orijinal fotoğraflı Facebook gönderisi yayınlandı:', postRes.post_id || postRes.id);
+          }
+        } else {
+          console.log('⚠️ Görsel küçük önizleme boyutunda olduğu için sayfa kalitesi adına 1080x1080 kurumsal kart üretiliyor.');
+          const cardBuf = await fetchCardPng(`${appUrl}/api/news-card?type=post&${cardParams.toString()}`);
+          if (dryRun) {
+            console.log('[DRY RUN] Facebook kart gönderisi atlandı.');
+          } else {
+            const postRes = await fbPostImage(cardBuf, 'image/png', {
+              message: edited.facebookPost,
+              published: true,
+            });
+            console.log('✅ Facebook kart gönderisi yayınlandı:', postRes.post_id || postRes.id);
+          }
+        }
+      } else {
+        const postBuffer = await fetchCardPng(`${appUrl}/api/news-card?type=post&${cardParams.toString()}`);
+        console.log(`Kurumsal 1080x1080 kart hazır: ${postBuffer.length} bytes`);
+        if (dryRun) {
+          console.log('[DRY RUN] Facebook gönderisi atlandı.');
+        } else {
+          const postRes = await fbPostImage(postBuffer, 'image/png', {
+            message: edited.facebookPost,
+            published: true,
+          });
+          console.log('✅ Facebook gönderisi yayınlandı:', postRes.post_id || postRes.id);
+        }
       }
     }
-  }
 
-  if (doStory) {
-    const storyPng = await fetchCardPng(`${appUrl}/api/news-card?type=story&${cardParams.toString()}`);
-    console.log(`Hikaye kartı hazır: ${storyPng.length} bytes`);
-    if (dryRun) {
-      console.log('[DRY RUN] Facebook hikayesi atlandı.');
-    } else {
-      const storyRes = await fbPublishStory(storyPng);
-      console.log('✅ Facebook hikayesi yayınlandı:', JSON.stringify(storyRes));
+    if (doStory) {
+      const storyPng = await fetchCardPng(`${appUrl}/api/news-card?type=story&${cardParams.toString()}`);
+      console.log(`Hikaye kartı hazır: ${storyPng.length} bytes`);
+      if (dryRun) {
+        console.log('[DRY RUN] Facebook hikayesi atlandı.');
+      } else {
+        const storyRes = await fbPublishStory(storyPng);
+        console.log('✅ Facebook hikayesi yayınlandı:', JSON.stringify(storyRes));
+      }
+    }
+
+    if (!dryRun) {
+      stateItems.push({
+        key: winner.key,
+        pageName: winner.pageName,
+        status: 'PUBLISHED',
+        visualMode: useOriginalPhoto ? 'original_photo' : 'custom_card',
+        cardTitle: (edited.cardTitle || '').replace(/\n/g, ' '),
+        snippet: winner.message.replace(/\s+/g, ' ').slice(0, 120),
+        checkedAt: new Date().toISOString(),
+      });
     }
   }
 
   if (!dryRun) {
-    stateItems.push({
-      key: winner.key,
-      pageName: winner.pageName,
-      status: 'PUBLISHED',
-      visualMode: useOriginalPhoto ? 'original_photo' : 'custom_card',
-      cardTitle: (edited.cardTitle || '').replace(/\n/g, ' '),
-      snippet: winner.message.replace(/\s+/g, ' ').slice(0, 120),
-      checkedAt: new Date().toISOString(),
-    });
     fs.mkdirSync('data', { recursive: true });
     fs.writeFileSync(
       STATE_FILE,

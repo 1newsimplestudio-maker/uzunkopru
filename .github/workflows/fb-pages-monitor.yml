@@ -1,9 +1,9 @@
-name: Kurum ve Basın Facebook Sayfa Takipçisi (2 Saatte Bir)
+name: Kurum ve Basın Facebook Sayfa Takipçisi (30 Dakikada Bir)
 
 on:
   schedule:
-    # Yoğunluk dışı dakikalarda her 2 saatte bir 25 yerel kurum, belediye, oda, kulüp, parti ve basın sayfasını tarar
-    - cron: "23 */2 * * *"
+    # Birincil tetikleyici cron-job.org (her 30 dakikada bir :05 ve :35). GitHub cron yedek sigortadır.
+    - cron: "23 * * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -16,9 +16,14 @@ on:
           - post
           - story
       max_age_hours:
-        description: "Son kaç saatteki gönderiler taransın (varsayılan: 4)"
+        description: "Son kaç saatteki gönderiler taransın (varsayılan: 12)"
         required: false
-        default: "4"
+        default: "12"
+        type: string
+      max_posts:
+        description: "Bu turda en fazla kaç yeni gönderi paylaşılsın (1-3, varsayılan: 2)"
+        required: false
+        default: "2"
         type: string
       target_query:
         description: "İsteğe bağlı özel gönderi anahtar kelimesi (boş = tüm yeni gönderiler)"
@@ -60,7 +65,8 @@ jobs:
           GEMINI_FB_API_KEY: ${{ secrets.GEMINI_FB_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MODE: ${{ github.event.inputs.mode || 'both' }}
-          MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '4' }}
+          MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '12' }}
+          MAX_POSTS_PER_RUN: ${{ github.event.inputs.max_posts || '2' }}
           TARGET_QUERY: ${{ github.event.inputs.target_query || '' }}
           REPLACE_POST_ID: ${{ github.event.inputs.replace_post_id || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
