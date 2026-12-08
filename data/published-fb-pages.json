@@ -1510,7 +1510,40 @@
       "skipReason": "duplicate",
       "snippet": "GENCAN’DAN İTFAİYE EKİBİNE TEŞEKKÜR Edirne Belediye Başkanı Av. Filiz Gencan, nehirde mahsur kalan k",
       "checkedAt": "2026-12-08T19:36:35.208Z"
+    },
+    {
+      "key": "a9d16f168696388c",
+      "pageName": "Edirne Postası",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "EDESOB BAŞKANI HARUN ÖZEN, YENİ DÜZENLEMEYLE VERGİ VE TRAFİK CEZALARININ YILLIK YÜZDE 18 TECİL FAİZİ",
+      "checkedAt": "2026-12-08T20:05:56.324Z"
+    },
+    {
+      "key": "ef50a9ca219dd6dc",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "GELDİ, YENİ PARTİ'YE KATILDI CHP'den istifa ederek bağımsız olarak yoluna devam eden Lalapaşa Beledi",
+      "checkedAt": "2026-12-08T20:06:10.711Z"
+    },
+    {
+      "key": "1596d87b18a96fe6",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "SAĞLIK ÇALIŞANLARININ FORMA RENGİNE YÜRÜTMEYİ DURDURMA",
+      "snippet": "DANIŞTAY’DAN SAĞLIK ÇALIŞANLARININ FORMA RENKLERİNE İLİŞKİN DÜZENLEMELERE YÜRÜTMEYİ DURDURMA KARARI… Sağlık Bakanlığı ta",
+      "checkedAt": "2026-12-08T20:06:43.151Z"
+    },
+    {
+      "key": "ad22b2bf03554b42",
+      "pageName": "Edirne Postası",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "BAŞKAN GENCAN SİNEMA ETKİNLİĞİNE KATILDI… Edirne Belediyesi, sosyal belediyecilik anlayışı doğrultus",
+      "checkedAt": "2026-12-08T20:06:47.619Z"
     }
   ],
-  "lastUpdated": "2026-12-08T19:36:35.208Z"
+  "lastUpdated": "2026-12-08T20:06:47.619Z"
 }
