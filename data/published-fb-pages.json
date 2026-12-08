@@ -1158,7 +1158,15 @@
       "skipReason": "commercial_advertisement",
       "snippet": "Yılbaşı ağacınızın her dalında ayrı bir hikaye, her köşesinde ayrı bir parıltı olsun. Birbirinden öz",
       "checkedAt": "2026-12-08T11:00:24.972Z"
+    },
+    {
+      "key": "641a8425479f2fe6",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "obituary",
+      "snippet": "Edirne Gençlik ve Spor İl Müdürlüğü Şube Müdürü Murat Ulaşdır'ın babası Ahmet Ulaşdır, düzenlenen ce",
+      "checkedAt": "2026-12-08T11:06:00.299Z"
     }
   ],
-  "lastUpdated": "2026-12-08T11:00:24.972Z"
+  "lastUpdated": "2026-12-08T11:06:00.299Z"
 }
