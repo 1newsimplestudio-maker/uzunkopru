@@ -1208,7 +1208,33 @@
       "cardTitle": "Uzunköprü'de Kaçak Araca 212 Bin Lira Ceza",
       "snippet": "UZUNKÖPRÜ'DE UYGULAMADAN KAÇAN ARACA 212 BİN LİRA CEZA Edirne'nin Uzunköprü ilçesinde uygulama noktasına gelmeden kaçan ",
       "checkedAt": "2026-12-08T12:06:14.153Z"
+    },
+    {
+      "key": "8beafcdf8bdc4d2a",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Gazi Mahmut İlkokulu'nda Sağlıklı Yaşam Eğitimi",
+      "snippet": "“Sağlıklı Çocuk, Sağlıklı Gelecek Eğitim Programı” Gazi Mahmut İlkokulu’nda Gerçekleştirildi! 🌟🩺 Uzunköprü Kaymakamlığ",
+      "checkedAt": "2026-12-08T12:36:26.085Z"
+    },
+    {
+      "key": "3e4c45f6f401431e",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Alipaşa Çarşısı'nda Kışlık Ürün Hareketliliği",
+      "snippet": "Yerli ve Yabancı Müşteri Kışlık Ürünlere Yöneldi https://www.edirneninsesi.com.tr/yerli-ve-yabanci-musteri-kislik-urunle",
+      "checkedAt": "2026-12-08T12:37:11.104Z"
+    },
+    {
+      "key": "2084af313ca822c4",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "İl Müdürü Sarı'dan Kaymakam Nalbant'a Ziyaret",
+      "checkedAt": "2026-12-08T12:37:35.963Z"
     }
   ],
-  "lastUpdated": "2026-12-08T12:06:14.154Z"
+  "lastUpdated": "2026-12-08T12:37:35.963Z"
 }
