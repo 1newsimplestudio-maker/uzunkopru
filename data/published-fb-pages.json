@@ -901,7 +901,128 @@
       "cardTitle": "ESNAF BORÇLARINA 72 AYA KADAR TAKSİTLENDİRME",
       "snippet": "https://www.edirnegazetesi.com.tr/esnafa-borclarini-72-aya-kadar-taksitlendirme-imkani/51973/",
       "checkedAt": "2026-12-08T08:06:55.068Z"
+    },
+    {
+      "key": "b57c7ca8028db88c",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Uzunköprü Ziraat Odası'nda Delege Seçimleri Tamamlandı",
+      "snippet": "UZUNKÖPRÜ ZİRAAT ODASI'NDA DELEGE SEÇİMİ TAMAMLANDI GÖZLER ŞUBAT'TAKİ BAŞKANLIK YARIŞINDA •Delege desteğini erkenden top",
+      "checkedAt": "2026-12-08T08:36:22.711Z"
+    },
+    {
+      "key": "a40b5c04e38c41d9",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "EDİZ MARTİN'İN ANKET BAŞARI ORANI AÇIKLANDI",
+      "snippet": "EDİZ MARTİN’E YENİDEN OY VERİRİM DİYENLERİN ORANI YÜZDE 52,2 ENA Araştırma tarafından Uzunköprü’de gerçekleştirilen yere",
+      "checkedAt": "2026-12-08T08:36:45.078Z"
+    },
+    {
+      "key": "edea5ddcf0d0d57e",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "İŞÇİ SERVİSİ ŞARAMPOLE DEVRİLDİ: 3 KİŞİ YARALANDI Kırklareli'nin Lüleburgaz ilçesinde işçi servisini",
+      "checkedAt": "2026-12-08T08:36:48.911Z"
+    },
+    {
+      "key": "f7df186f65365176",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/isci-servisi-sarampole-devrildi/51975/",
+      "checkedAt": "2026-12-08T08:36:52.624Z"
+    },
+    {
+      "key": "613d308c6c76f76f",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Kaçtığı Araç Boş Arazide Bulundu",
+      "checkedAt": "2026-12-08T08:36:55.729Z"
+    },
+    {
+      "key": "c54215ecc2ec0bbd",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ÇALIKÖY'DE RES PROJESİNE İKİ YIL SONRA AYNI TEPKİ",
+      "snippet": "ÇALIKÖY SAKİNLERİNDEN RES PROJESİNE İKİ YIL SONRA AYNI TEPKİ: 'BİR KEZ DAHA HAYIR' Merkezi İstanbul'da bulunan bir elekt",
+      "checkedAt": "2026-12-08T08:37:18.444Z"
+    },
+    {
+      "key": "80665adb0ff3c653",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KURTBEYLİ KADINLAR TRT 1 EKRANINDA",
+      "snippet": "Kurtbeyli kadınlar TRT 1 Ekranlarında yayınlanan Alişan İle Hayata Gülümse Programındaa",
+      "checkedAt": "2026-12-08T08:37:44.186Z"
+    },
+    {
+      "key": "24561f2ee9cbaf64",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Edirne Belediyesi Meclisinde Katip Üyeler İstifa Etti",
+      "snippet": "EDİRNE BELEDİYESİNDE KATİP ÜYELER İSTİFA ETTİ Edirne Belediyesi olağan meclis toplantısında 2 katip üye görevlerinden is",
+      "checkedAt": "2026-12-08T08:38:08.955Z"
+    },
+    {
+      "key": "9edd4949eac1adca",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "ENEZ'DE DENİZ SUYU ÇEKİLDİ KRAL YOLU ORTAYA ÇIKTI",
+      "snippet": "KRAL YOLU YENİDEN ORTAYA ÇIKTI Marmara ve Trakya kıyılarında deniz suyunun çekilmesiyle ortaya çıkan görüntülere bir yen",
+      "checkedAt": "2026-12-08T08:38:32.361Z"
+    },
+    {
+      "key": "d22a8bf8cfffa8d8",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Uzunköprü'de 8 Göçmen ve 3 Şüpheli Yakalandı https://www.edirneninsesi.com.tr/uzunkopru-de-8-gocmen-",
+      "checkedAt": "2026-12-08T08:38:37.379Z"
+    },
+    {
+      "key": "b75f61291d587c54",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE KIRSALA YENİ YATIRIMLAR",
+      "snippet": "UZUNKÖPRÜ’DE 53 KÖYE BANK, 4 KÖYE ÇOCUK OYUN PARKI KURULDU Uzunköprü Köylere Hizmet Götürme Birliği, ilçedeki 53 köyün o",
+      "checkedAt": "2026-12-08T08:39:06.977Z"
+    },
+    {
+      "key": "dcbc1285f4fd54bd",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Koruyucu Ailede Yeni Dönem: Model Artık 81 İlde Uygulanacak https://www.edirneninsesi.com.tr/koruyuc",
+      "checkedAt": "2026-12-08T08:39:10.225Z"
+    },
+    {
+      "key": "b2dc2bacd5de34d3",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TÜKD'den Ayla Tufan'a Anlamlı Ödül",
+      "snippet": "TÜKD UZUNKÖPRÜ ŞUBESİ’NDEN ANLAMLI ÖDÜL “Yöresine Değer Katan Önder Kadın Ödülü” emekli öğretmen Ayla Tufan’a takdim edi",
+      "checkedAt": "2026-12-08T08:39:36.729Z"
+    },
+    {
+      "key": "54b21555d4012e30",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TUNÇ GEZER'E LIONS'TAN GURUR VEREN ÖDÜL",
+      "snippet": "GEZER’E TÜRK LIONS’UNDAN GURUR VEREN ÖDÜL Bölgemizin iş insanlarından Tunç Gezer, Edirne, Tekirdağ, Çorlu ve Kırklareli ",
+      "checkedAt": "2026-12-08T08:39:59.350Z"
     }
   ],
-  "lastUpdated": "2026-12-08T08:06:55.069Z"
+  "lastUpdated": "2026-12-08T08:39:59.351Z"
 }
