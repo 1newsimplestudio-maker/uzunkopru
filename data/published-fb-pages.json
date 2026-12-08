@@ -842,7 +842,41 @@
       "cardTitle": "İPSALA BELEDİYE BAŞKANI KERMAN'DAN ZİYARET",
       "snippet": "https://www.edirnegazetesi.com.tr/kerman-dan-kaymakam-mutlu-ya-ziyaret/51969/",
       "checkedAt": "2026-12-08T07:08:02.150Z"
+    },
+    {
+      "key": "efc77e41577cb0e6",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "17 Yaşındaki Milli Güreşçi Türkiye Şampiyonu Oldu",
+      "snippet": "17 YAŞINDAKİ MİLLİ GÜREŞÇİ KIYMET RÜMEYSA TEZCAN TÜRKİYE ŞAMPİYONU OLDU Hemşehrimiz genç milli güreşçi Kıymet Rümeysa Te",
+      "checkedAt": "2026-12-08T07:36:03.468Z"
+    },
+    {
+      "key": "b7fd571737913f3c",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Tekirdağ'da deniz suyunun çekilmesiyle kentte \"Kral Yolu\" olarak bilinen yolun bir bölümü ortaya çık",
+      "checkedAt": "2026-12-08T07:36:07.747Z"
+    },
+    {
+      "key": "5165e240a917c900",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "UZUNKÖPRÜ'DE KAÇAKÇILIK OPERASYONU",
+      "snippet": "https://www.edirnegazetesi.com.tr/uzunkopru-de-kacakcilik-operasyonu/51972/",
+      "checkedAt": "2026-12-08T07:36:33.696Z"
+    },
+    {
+      "key": "a5f680a52e5fa152",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Tekirdağ Sahilinde Dikkat Çeken Manzara: Kral Yolu Ortaya Çıktı https://www.edirneninsesi.com.tr/tek",
+      "checkedAt": "2026-12-08T07:36:44.814Z"
     }
   ],
-  "lastUpdated": "2026-12-08T07:08:02.151Z"
+  "lastUpdated": "2026-12-08T07:36:44.814Z"
 }
