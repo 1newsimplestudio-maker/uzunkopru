@@ -41,32 +41,69 @@ function formatTrUnix(unixSec) {
   return new Date((Number(unixSec) + 3 * 3600) * 1000).toISOString().replace('T', ' ').slice(0, 16) + ' TR';
 }
 
+function getGeminiKeys() {
+  return [
+    ...new Set(
+      [process.env.GEMINI_FB_API_KEY, process.env.GEMINI_API_KEY]
+        .flatMap((s) => String(s || '').split(','))
+        .map((k) => k.trim())
+        .filter(Boolean)
+    ),
+  ];
+}
+
+function parseJsonClean(rawText) {
+  const cleaned = String(rawText || '')
+    .replace(/^```(?:json)?\s*/i, '')
+    .replace(/\s*```$/i, '')
+    .trim();
+  try {
+    return JSON.parse(cleaned);
+  } catch {
+    const first = cleaned.indexOf('{');
+    const last = cleaned.lastIndexOf('}');
+    if (first >= 0 && last > first) {
+      return JSON.parse(cleaned.slice(first, last + 1));
+    }
+    throw new Error('Geçersiz JSON formatı');
+  }
+}
+
 async function callGeminiJson(prompt, temperature = 0.35) {
-  const keys = [...new Set([process.env.GEMINI_FB_API_KEY, process.env.GEMINI_API_KEY].map((k) => (k || '').trim()).filter(Boolean))];
+  const keys = getGeminiKeys();
   if (keys.length === 0) throw new Error('GEMINI_API_KEY tanımlı değil.');
 
-  for (const key of keys) {
-    try {
-      const res = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(key)}`,
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json; charset=utf-8' },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: { temperature, responseMimeType: 'application/json' },
-          }),
-          signal: AbortSignal.timeout(40000),
+  const models = ['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash-lite'];
+  const errors = [];
+
+  for (const model of models) {
+    for (const key of keys) {
+      try {
+        const res = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`,
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json; charset=utf-8' },
+            body: JSON.stringify({
+              contents: [{ parts: [{ text: prompt }] }],
+              generationConfig: { temperature, responseMimeType: 'application/json' },
+            }),
+            signal: AbortSignal.timeout(40000),
+          }
+        );
+        const data = await res.json();
+        const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+        if (!res.ok || !raw) {
+          throw new Error(`${model}: ${data?.error?.message || `HTTP ${res.status}`}`);
         }
-      );
-      const data = await res.json();
-      const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
-      if (res.ok && raw) return JSON.parse(raw);
-    } catch (err) {
-      console.warn('Gemini JSON uyarısı:', err.message);
+        return parseJsonClean(raw);
+      } catch (err) {
+        errors.push(err.message);
+        console.warn('Gemini JSON uyarısı:', err.message);
+      }
     }
   }
-  throw new Error('Yapay zeka yanıtı üretilemedi.');
+  throw new Error(`Yapay zeka yanıtı üretilemedi (${errors[0] || 'tüm anahtarlar denendi'}).`);
 }
 
 function sanitizeCaption(str = '') {
@@ -92,22 +129,135 @@ async function downloadTelegramFile(fileId) {
   };
 }
 
+function getImageDimensions(buf, mime) {
+  try {
+    if (mime === 'image/png' && buf.length >= 24 && buf[0] === 0x89 && buf[1] === 0x50) {
+      return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+    }
+    if (mime === 'image/jpeg' && buf.length > 4 && buf[0] === 0xff && buf[1] === 0xd8) {
+      let offset = 2;
+      while (offset + 9 < buf.length) {
+        if (buf[offset] !== 0xff) {
+          offset++;
+          continue;
+        }
+        const marker = buf[offset + 1];
+        if (marker >= 0xc0 && marker <= 0xcf && marker !== 0xc4 && marker !== 0xc8 && marker !== 0xcc) {
+          return { height: buf.readUInt16BE(offset + 5), width: buf.readUInt16BE(offset + 7) };
+        }
+        const segLen = buf.readUInt16BE(offset + 2);
+        if (segLen < 2) break;
+        offset += 2 + segLen;
+      }
+    }
+  } catch {}
+  return { width: 0, height: 0 };
+}
+
 function ensureJpegOrPngBuffer(buf) {
   // WebP ("RIFF....WEBP") ise ffmpeg ile yüksek kaliteli JPEG'e dönüştür
   if (buf.length > 16 && buf.slice(0, 4).toString('ascii') === 'RIFF' && buf.slice(8, 12).toString('ascii') === 'WEBP') {
-    const tmpIn = path.join(os.tmpdir(), `tg_in_${Date.now()}.webp`);
-    const tmpOut = path.join(os.tmpdir(), `tg_out_${Date.now()}.jpg`);
+    const tmpIn = path.join(os.tmpdir(), `tg_in_${Date.now()}_${Math.random().toString(36).slice(2, 6)}.webp`);
+    const tmpOut = path.join(os.tmpdir(), `tg_out_${Date.now()}_${Math.random().toString(36).slice(2, 6)}.jpg`);
     try {
       fs.writeFileSync(tmpIn, buf);
       execFileSync('ffmpeg', ['-y', '-i', tmpIn, '-q:v', '2', tmpOut], { stdio: 'ignore' });
-      return { buffer: fs.readFileSync(tmpOut), mime: 'image/jpeg', ext: 'jpg' };
+      const out = fs.readFileSync(tmpOut);
+      return { buffer: out, mime: 'image/jpeg', ext: 'jpg', ...getImageDimensions(out, 'image/jpeg') };
     } finally {
       try { fs.unlinkSync(tmpIn); } catch {}
       try { fs.unlinkSync(tmpOut); } catch {}
     }
   }
   const isPng = buf.length > 8 && buf[0] === 0x89 && buf[1] === 0x50;
-  return { buffer: buf, mime: isPng ? 'image/png' : 'image/jpeg', ext: isPng ? 'png' : 'jpg' };
+  const mime = isPng ? 'image/png' : 'image/jpeg';
+  return { buffer: buf, mime, ext: isPng ? 'png' : 'jpg', ...getImageDimensions(buf, mime) };
+}
+
+async function fbPublishMultiPhotos(images, caption, scheduleUnix = null, includeStory = true, storyCardBuf = null) {
+  if (images.length <= 1) {
+    return fbPublishPhoto(images[0].buffer, images[0].mime, caption, scheduleUnix, includeStory, storyCardBuf);
+  }
+
+  const cleanCaption = sanitizeCaption(caption);
+  const mediaIds = [];
+  for (let i = 0; i < images.length; i++) {
+    const im = images[i];
+    const uForm = new FormData();
+    uForm.append('access_token', fbToken);
+    uForm.append('published', 'false');
+    uForm.append('source', new Blob([im.buffer], { type: im.mime }), im.mime === 'image/png' ? `photo_${i}.png` : `photo_${i}.jpg`);
+    const uRes = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/photos`, {
+      method: 'POST',
+      body: uForm,
+    });
+    const uData = await uRes.json();
+    if (uRes.ok && uData?.id) {
+      mediaIds.push(uData.id);
+    }
+  }
+
+  if (mediaIds.length === 0) {
+    throw new Error('Albüm fotoğrafları Facebook sunucusuna yüklenemedi.');
+  }
+
+  const feedParams = new URLSearchParams();
+  feedParams.set('access_token', fbToken);
+  feedParams.set('message', cleanCaption);
+  mediaIds.forEach((mid, idx) => {
+    feedParams.set(`attached_media[${idx}]`, JSON.stringify({ media_fbid: mid }));
+  });
+  if (scheduleUnix) {
+    feedParams.set('published', 'false');
+    feedParams.set('scheduled_publish_time', String(scheduleUnix));
+  } else {
+    feedParams.set('published', 'true');
+  }
+
+  const fRes = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/feed`, {
+    method: 'POST',
+    body: feedParams,
+  });
+  const fData = await fRes.json();
+  if (!fRes.ok || fData.error) {
+    throw new Error(`Çoklu fotoğraf paylaşım hatası: ${fData?.error?.message || fRes.status}`);
+  }
+
+  const postId = fData.id;
+  let storyOk = false;
+  if (!scheduleUnix && includeStory) {
+    try {
+      const sBuf = storyCardBuf || images[0].buffer;
+      const sMime = storyCardBuf ? 'image/png' : images[0].mime;
+      const sForm = new FormData();
+      sForm.append('access_token', fbToken);
+      sForm.append('published', 'false');
+      sForm.append('source', new Blob([sBuf], { type: sMime }), sMime === 'image/png' ? 'story.png' : 'story.jpg');
+      const upRes = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/photos`, {
+        method: 'POST',
+        body: sForm,
+      });
+      const upData = await upRes.json();
+      if (upData?.id) {
+        await sleep(2200);
+        const stParams = new URLSearchParams({ photo_id: upData.id, access_token: fbToken });
+        const stRes = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/photo_stories`, {
+          method: 'POST',
+          body: stParams,
+        });
+        const stData = await stRes.json();
+        storyOk = Boolean(stRes.ok && !stData.error);
+      }
+    } catch {}
+  }
+
+  const shortId = String(postId).split('_').pop();
+  return {
+    postId,
+    photoCount: mediaIds.length,
+    storyOk,
+    permalink: `https://www.facebook.com/uzunkoprudeyasam/posts/${shortId}`,
+  };
 }
 
 async function fbPublishPhoto(imgBuf, mime, caption, scheduleUnix = null, includeStory = true, storyCardBuf = null) {
@@ -232,25 +382,52 @@ async function scrapeWebArticle(targetUrl) {
   const titleMatch = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
   const title = (getMeta('og:title') || (titleMatch ? titleMatch[1] : '')).replace(/<[^>]+>/g, '').trim();
   const desc = getMeta('og:description') || getMeta('description') || '';
-  let imageUrl = getMeta('og:image') || getMeta('twitter:image') || '';
-  if (imageUrl && imageUrl.startsWith('/')) {
-    const base = new URL(targetUrl);
-    imageUrl = `${base.origin}${imageUrl}`;
-  }
 
-  // Paragrafları temizle
-  const cleanHtml = html.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<style[\s\S]*?<\/style>/gi, '');
-  const pMatches = [...cleanHtml.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)];
+  // Yan bar / "Diğer Duyurular" / alt bilgi alanlarını haber gövdesinden ayır
+  let mainSection = html;
+  const otherIdx = mainSection.indexOf('Diğer Duyurular');
+  if (otherIdx > 0) mainSection = mainSection.slice(0, otherIdx);
+
+  // Haberin içindeki tüm gerçek galeri ve içerik fotoğraflarını topla (statik logo ve küçük thumbnail'leri ele)
+  const candidateUrls = [];
+  const pushImg = (rawUrl) => {
+    if (!rawUrl) return;
+    try {
+      const full = new URL(rawUrl.replace(/&amp;/g, '&').trim(), targetUrl).toString();
+      if (!/^https?:\/\//i.test(full)) return;
+      if (/logo|avatar|favicon|icon|placeholder|uzunkopru-osb_png|\.(?:293x180|300x225|150x150|100x100)\./i.test(full)) return;
+      if (!candidateUrls.includes(full)) candidateUrls.push(full);
+    } catch {}
+  };
+
+  // 1. Öncelik: Galeri tam boy bağlantıları (data-gallery-item-image vb.)
+  for (const m of mainSection.matchAll(/<a[^>]+href=["']([^"']+\.(?:jpe?g|png|webp)(?:\?[^"']*)?)["'][^>]*>/gi)) {
+    pushImg(m[1]);
+  }
+  // 2. Öncelik: İçerik <img> etiketleri (nav/header/footer hariç gövde içi)
+  const bodyOnly = mainSection
+    .replace(/<script[\s\S]*?<\/script>/gi, '')
+    .replace(/<style[\s\S]*?<\/style>/gi, '')
+    .replace(/<(?:nav|header|footer|aside)[\s\S]*?<\/(?:nav|header|footer|aside)>/gi, '');
+
+  for (const m of bodyOnly.matchAll(/<img[^>]+(?:data-src|src)=["']([^"']+\.(?:jpe?g|png|webp)(?:\?[^"']*)?)["'][^>]*>/gi)) {
+    pushImg(m[1]);
+  }
+  // 3. Öncelik: og:image / twitter:image
+  pushImg(getMeta('og:image'));
+  pushImg(getMeta('twitter:image'));
+
+  const pMatches = [...bodyOnly.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)];
   const paragraphs = pMatches
     .map((m) => m[1].replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim())
-    .filter((t) => t.length >= 35)
+    .filter((t) => t.length >= 35 && !/çerez|cookie|tüm hakları|yasal uyarı/i.test(t))
     .slice(0, 22);
 
   return {
     title,
     desc,
     bodyText: paragraphs.join('\n\n').slice(0, 3600),
-    imageUrl,
+    imageUrls: candidateUrls.slice(0, 8),
   };
 }
 
@@ -401,38 +578,45 @@ JSON döndür:
   "accent": "red veya navy veya gold veya green"
 }`);
 
-    let postImgBuf = null;
-    let postMime = 'image/jpeg';
-    if (scraped.imageUrl) {
+    const validImages = [];
+    const seenSizes = new Set();
+    for (const imgUrl of scraped.imageUrls || []) {
+      if (validImages.length >= 6) break;
       try {
-        const imgRes = await fetch(scraped.imageUrl, { signal: AbortSignal.timeout(15000) });
-        if (imgRes.ok) {
-          const rawBuf = Buffer.from(await imgRes.arrayBuffer());
-          if (rawBuf.length > 18000) {
-            const conv = ensureJpegOrPngBuffer(rawBuf);
-            postImgBuf = conv.buffer;
-            postMime = conv.mime;
-          }
+        const imgRes = await fetch(imgUrl, {
+          headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0.0.0' },
+          signal: AbortSignal.timeout(12000),
+        });
+        if (!imgRes.ok) continue;
+        const rawBuf = Buffer.from(await imgRes.arrayBuffer());
+        if (rawBuf.length < 16000 || seenSizes.has(rawBuf.length)) continue;
+        const conv = ensureJpegOrPngBuffer(rawBuf);
+        if (conv.width >= 520 && conv.height >= 300) {
+          seenSizes.add(rawBuf.length);
+          validImages.push({ buffer: conv.buffer, mime: conv.mime });
         }
       } catch {}
     }
 
-    if (!postImgBuf) {
-      postImgBuf = await fetchBrandedNewsCard(
+    if (validImages.length === 0) {
+      const cardBuf = await fetchBrandedNewsCard(
         { title: ai.cardTitle, subtitle: ai.cardSubtitle, tag: ai.tag, accent: ai.accent },
         'post'
       );
-      postMime = 'image/png';
+      validImages.push({ buffer: cardBuf, mime: 'image/png' });
     }
-    const storyBuf = includeStory && !scheduleUnix
-      ? await fetchBrandedNewsCard({ title: ai.cardTitle, subtitle: ai.cardSubtitle, tag: ai.tag, accent: ai.accent }, 'story').catch(() => null)
-      : null;
 
-    const pub = await fbPublishPhoto(postImgBuf, postMime, ai.caption, scheduleUnix, includeStory, storyBuf);
+    const storyBuf =
+      includeStory && !scheduleUnix
+        ? await fetchBrandedNewsCard({ title: ai.cardTitle, subtitle: ai.cardSubtitle, tag: ai.tag, accent: ai.accent }, 'story').catch(() => null)
+        : null;
+
+    const pub = await fbPublishMultiPhotos(validImages, ai.caption, scheduleUnix, includeStory, storyBuf);
+    const photoCountLabel = validImages.length > 1 ? ` (${validImages.length} fotoğraflı albüm olarak)` : ' fotoğrafıyla birlikte';
     if (scheduleUnix) {
-      await tgSendMessage(`🗓️ Haber özgünleştirildi ve Facebook'a planlandı!\n⏰ Yayın: ${formatTrUnix(scheduleUnix)}\n\n📝 Metin:\n${sanitizeCaption(ai.caption)}`);
+      await tgSendMessage(`🗓️ Haber özgünleştirildi${photoCountLabel} ve Facebook'a planlandı!\n⏰ Yayın: ${formatTrUnix(scheduleUnix)}\n\n📝 Metin:\n${sanitizeCaption(ai.caption)}`);
     } else {
-      await tgSendMessage(`✅ Haber özgünleştirilip fotoğrafıyla birlikte Facebook Sayfasında${pub.storyOk ? ' ve Hikayede' : ''} paylaşıldı!\n🔗 ${pub.permalink}\n\n📝 Metin:\n${sanitizeCaption(ai.caption)}`);
+      await tgSendMessage(`✅ Haber özgünleştirilip${photoCountLabel} Facebook Sayfasında${pub.storyOk ? ' ve Hikayede' : ''} paylaşıldı!\n🔗 ${pub.permalink}\n\n📝 Metin:\n${sanitizeCaption(ai.caption)}`);
     }
     return;
   }

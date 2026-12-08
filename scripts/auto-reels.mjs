@@ -43,7 +43,14 @@ function parseScheduleUnix(raw) {
 }
 
 async function generateCustomTopicReelSpec(topic) {
-  const keys = [...new Set([process.env.GEMINI_FB_API_KEY, process.env.GEMINI_API_KEY].map((k) => (k || '').trim()).filter(Boolean))];
+  const keys = [
+    ...new Set(
+      [process.env.GEMINI_FB_API_KEY, process.env.GEMINI_API_KEY]
+        .flatMap((s) => String(s || '').split(','))
+        .map((k) => k.trim())
+        .filter(Boolean)
+    ),
+  ];
   if (keys.length === 0) throw new Error('Özel konulu Reels üretimi için GEMINI_API_KEY gerekli!');
 
   const sysPrompt = `Sen Edirne Uzunköprü'nün en sevilen yerel topluluk sayfası "Uzunköprü'de Yaşam"ın baş belgesel ve Reels yönetmenisin.
@@ -213,7 +220,14 @@ function buildVoiceoverParagraphs(type, meta) {
 }
 
 async function synthesizeTurkishVoiceover(paragraphs, gender = 'male') {
-  const keys = [...new Set([process.env.GEMINI_FB_API_KEY, process.env.GEMINI_API_KEY].map((k) => (k || '').trim()).filter(Boolean))];
+  const keys = [
+    ...new Set(
+      [process.env.GEMINI_FB_API_KEY, process.env.GEMINI_API_KEY]
+        .flatMap((s) => String(s || '').split(','))
+        .map((k) => k.trim())
+        .filter(Boolean)
+    ),
+  ];
   if (!voiceoverEnabled || keys.length === 0) {
     console.log('ℹ️ Seslendirme kapalı veya GEMINI_API_KEY tanımlı değil; sadece akustik fon müziği kullanılacak.');
     return null;
