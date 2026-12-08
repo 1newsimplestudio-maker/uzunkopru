@@ -1048,7 +1048,48 @@
       "cardTitle": "SOBAYA BENZİN DÖKTÜ ALEVLER İÇİNDE KALDI",
       "snippet": "EDİRNE'DE SOBAYA BENZİN DÖKTÜ: ALEVLER İÇİNDE KALDI Edirne'de sobaya benzin dökmesi sonucu alevler içinde kalan işçinin ",
       "checkedAt": "2026-12-08T09:07:05.934Z"
+    },
+    {
+      "key": "e17bc51c166d0b99",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Hür Gazete Genel Yayın Yönetmeni Selim Bekar ile Halk TV'nin Sevilen Yüzü Serhan Asker ile Canlı Yay",
+      "checkedAt": "2026-12-08T09:36:07.362Z"
+    },
+    {
+      "key": "63a3f5e8f732f29e",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "REKTÖR HATİPLER'DEN BORSAYA ZİYARET",
+      "snippet": "REKTÖR PROF. DR. MUSTAFA HATİPLER’DEN EDİRNE TİCARET BORSASI BAŞKANI OĞUZ KURBAN’A HAYIRLI OLSUN ZİYARETİ Trakya Ünivers",
+      "checkedAt": "2026-12-08T09:36:37.043Z"
+    },
+    {
+      "key": "92dd87a0462c790c",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Edirne'nin De Aralarında Olduğu 72 İlde Dev Operasyon https://www.edirneninsesi.com.tr/edirne-nin-de",
+      "checkedAt": "2026-12-08T09:36:40.865Z"
+    },
+    {
+      "key": "63b8e9f62eb46359",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Vergi Dairesinin Yakalama Kararı Bulunan Araç Ele Geçirildi",
+      "checkedAt": "2026-12-08T09:36:46.541Z"
+    },
+    {
+      "key": "4a48f7289d0e33f1",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "İçişleri Bakanlığı koordinesinde Edirne dahil 72 ilde kaçakçılık suçlarına yönelik düzenlenen operas",
+      "checkedAt": "2026-12-08T09:36:52.433Z"
     }
   ],
-  "lastUpdated": "2026-12-08T09:07:05.935Z"
+  "lastUpdated": "2026-12-08T09:36:52.433Z"
 }
