@@ -1365,7 +1365,57 @@
       "cardTitle": "600 Yıllık Deva-i Misk Kış Günlerinde İlgi Görüyor",
       "snippet": "Edirne'de Kışın Tadı 600 Yıllık Deva-İ Misk'le Çıkıyor https://www.edirneninsesi.com.tr/edirne-de-kisin-tadi-600-yillik-",
       "checkedAt": "2026-12-08T13:37:43.666Z"
+    },
+    {
+      "key": "62dec25056d8ec0d",
+      "pageName": "Trakya Üniversitesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "🎶 KAMPÜSTE MÜZİK VAR! 🎸 🎤 Trakya Müzik Topluluğu, kampüsümüzün farklı noktalarında müziğin ritmin",
+      "checkedAt": "2026-12-08T14:05:51.401Z"
+    },
+    {
+      "key": "ad11491adce306f7",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "📍Mevlana Camii Valimiz Ahmet Karakaya, Edirne Gençlik ve Spor İl Müdürlüğü Şube Müdürü Murat Ulaşdı",
+      "checkedAt": "2026-12-08T14:05:54.874Z"
+    },
+    {
+      "key": "3ddaae16cd312bce",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "https://www.edirnegazetesi.com.tr/tastan-beton-dan-kurban-a-ziyaret/51988/",
+      "checkedAt": "2026-12-08T14:06:03.373Z"
+    },
+    {
+      "key": "3c5052e622b99e0f",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MERİÇ'TE MAHSUR KALAN KÖPEK KURTARILDI",
+      "snippet": "Meriç Kıyısındaki Kurtarma Operasyonu Mutlu Sonla Bitti https://www.edirneninsesi.com.tr/meric-kiyisindaki-kurtarma-oper",
+      "checkedAt": "2026-12-08T14:06:33.437Z"
+    },
+    {
+      "key": "4206115022fa792b",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ FİLOSUNU YENİ ARAÇLARLA GÜÇLENDİRDİ",
+      "snippet": "TRAKYA ÜNİVERSİTESİNİN ARAÇ FİLOSU VE EKİPMAN ALTYAPISI GÜÇLENDİRİLDİ Trakya Üniversitesi, hizmet kapasitesini artırmak ",
+      "checkedAt": "2026-12-08T14:07:10.201Z"
+    },
+    {
+      "key": "1a3c37a7394a4ba0",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "Edirne’de Meriç Nehri kıyısında mahsur kalan bir köpek, AFAD ve itfaiye ekiplerinin ortak çalışmasıy",
+      "checkedAt": "2026-12-08T14:07:10.202Z"
     }
   ],
-  "lastUpdated": "2026-12-08T13:37:43.667Z"
+  "lastUpdated": "2026-12-08T14:07:10.202Z"
 }
