@@ -1141,7 +1141,24 @@
       "skipReason": "duplicate",
       "snippet": "İpsala Gümrük Kapısı’nda gerçekleştirilen iki ayrı operasyonda yaklaşık 18 kilo uyuşturucu, uyuşturu",
       "checkedAt": "2026-12-08T10:37:05.403Z"
+    },
+    {
+      "key": "d44abb7de5702705",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE VALİSİ KARAKAYA'YA KURUM MÜDÜRLERİNDEN ZİYARET",
+      "snippet": "Valimiz Ahmet Karakaya’ya; 📌Edirne Belediye Başkanı Filiz Gencan, Belediye Başkan Yardımcıları ve Belediye Meclis Üyele",
+      "checkedAt": "2026-12-08T11:00:21.140Z"
+    },
+    {
+      "key": "d00f04fbb5a4c248",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "commercial_advertisement",
+      "snippet": "Yılbaşı ağacınızın her dalında ayrı bir hikaye, her köşesinde ayrı bir parıltı olsun. Birbirinden öz",
+      "checkedAt": "2026-12-08T11:00:24.972Z"
     }
   ],
-  "lastUpdated": "2026-12-08T10:37:05.403Z"
+  "lastUpdated": "2026-12-08T11:00:24.972Z"
 }
