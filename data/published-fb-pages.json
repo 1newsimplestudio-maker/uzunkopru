@@ -1415,7 +1415,32 @@
       "skipReason": "duplicate_in_same_run",
       "snippet": "Edirne’de Meriç Nehri kıyısında mahsur kalan bir köpek, AFAD ve itfaiye ekiplerinin ortak çalışmasıy",
       "checkedAt": "2026-12-08T14:07:10.202Z"
+    },
+    {
+      "key": "6c2b35afb5aa91fc",
+      "pageName": "Trakya Üniversitesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "🚘 TRAKYA ÜNİVERSİTESİNİN ARAÇ FİLOSU GÜÇLENDİ! ⚡ Elektrikli TOGG araçlarından iş makinelerine, sağl",
+      "checkedAt": "2026-12-08T14:35:46.422Z"
+    },
+    {
+      "key": "8b9d05a0539b47ac",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Vali Karakaya'dan İl Özel İdaresi'ne Ziyaret",
+      "snippet": "📍 Edirne İl Özel İdaresi Valimiz Ahmet Karakaya, Edirne İl Özel İdaresi’ni ziyaret etti. İl Özel İdaresi Genel Sekreter",
+      "checkedAt": "2026-12-08T14:36:19.614Z"
+    },
+    {
+      "key": "b138b9952e20298c",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "Vali Karakaya, İl Özel İdaresi'nin Çalışmaları Hakkında Bilgi Aldı https://www.edirneninsesi.com.tr/",
+      "checkedAt": "2026-12-08T14:36:19.616Z"
     }
   ],
-  "lastUpdated": "2026-12-08T14:07:10.202Z"
+  "lastUpdated": "2026-12-08T14:36:19.616Z"
 }
