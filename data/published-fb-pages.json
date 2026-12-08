@@ -1467,7 +1467,24 @@
       "cardTitle": "Trakya'da Doğal Gaza %14'e Varan İndirim",
       "snippet": "Trakya’da Doğal Gaza Yüzde 14’e Varan İndirim AK Parti Edirne Milletvekili Fatma Aksal, Trakya’da doğal gaz abonelerinin",
       "checkedAt": "2026-12-08T16:36:18.396Z"
+    },
+    {
+      "key": "977128df0a452de5",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "BALIK AVI FACİASINDA ENES SELİM ARANIYOR Kırkpınar Ağalığı yapmış olan iş insanı Seyfettin Selim’in ",
+      "checkedAt": "2026-12-08T18:35:52.926Z"
+    },
+    {
+      "key": "aa7ec500e25572a7",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Lalapaşa Belediye Başkanı Zafer Sezgin Geldi Yeni Parti'ye Katılıyor",
+      "snippet": "GELDİ, YENİ PARTİ YOLUNDA CHP'den ayrılarak Yeni Parti'yi kuran Özgür Özel'in ardından, CHP'den istifa eden Lalapaşa Bel",
+      "checkedAt": "2026-12-08T18:36:14.980Z"
     }
   ],
-  "lastUpdated": "2026-12-08T16:36:18.398Z"
+  "lastUpdated": "2026-12-08T18:36:14.981Z"
 }
