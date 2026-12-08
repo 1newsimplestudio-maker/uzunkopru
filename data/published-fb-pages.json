@@ -1125,7 +1125,23 @@
       "cardTitle": "İPSALA'DA DEV OPERASYON: 18 KİLO UYUŞTURUCU YAKALANDI",
       "snippet": "İpsala Sınır Kapısı'nda Uyuşturucu ve Kaçak İlaç Operasyonu https://www.edirneninsesi.com.tr/ipsala-sinir-kapisi-nda-uyu",
       "checkedAt": "2026-12-08T10:08:30.379Z"
+    },
+    {
+      "key": "c302708fe7209514",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "112 Ekiplerinden Zorlu Kış Mesaisi: Ulaşamadıkları Vaka Olmadı https://www.edirneninsesi.com.tr/112-",
+      "checkedAt": "2026-12-08T10:37:00.819Z"
+    },
+    {
+      "key": "bd0086a58e6cd879",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "İpsala Gümrük Kapısı’nda gerçekleştirilen iki ayrı operasyonda yaklaşık 18 kilo uyuşturucu, uyuşturu",
+      "checkedAt": "2026-12-08T10:37:05.403Z"
     }
   ],
-  "lastUpdated": "2026-12-08T10:08:30.380Z"
+  "lastUpdated": "2026-12-08T10:37:05.403Z"
 }
