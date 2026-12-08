@@ -774,7 +774,15 @@
       "skipReason": "duplicate",
       "snippet": "Edirne'nin Lalapaşa ilçesine bağlı Vaysal Köyü yakınlarındaki gölet kenarına geldiği otomobilinde ya",
       "checkedAt": "2026-12-07T22:35:54.849Z"
+    },
+    {
+      "key": "9b14f6a00788009a",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-yanan-otomobilde-mahsur-kalan-kisi-oldu/51968/",
+      "checkedAt": "2026-12-08T06:35:44.825Z"
     }
   ],
-  "lastUpdated": "2026-12-07T22:35:54.849Z"
+  "lastUpdated": "2026-12-08T06:35:44.825Z"
 }
