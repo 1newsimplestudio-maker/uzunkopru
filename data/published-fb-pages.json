@@ -1330,7 +1330,42 @@
       "skipReason": "incomplete_5n1k_low_quality",
       "snippet": "https://www.edirnegazetesi.com.tr/5-aylik-vekillere-yasa-yolu-aciliyor/51981/",
       "checkedAt": "2026-12-08T13:11:12.314Z"
+    },
+    {
+      "key": "7b23bb9afe511fc8",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MÜZE KEŞAN'DA YILBAŞI SÜSÜ ATÖLYESİ",
+      "snippet": "🎄✨ Yeni yılın en güzel heyecanını birlikte yaşamaya ne dersiniz? Müze Keşan’da minik eller, kocaman hayallerle buluşuyo",
+      "checkedAt": "2026-12-08T13:36:18.588Z"
+    },
+    {
+      "key": "12876617e57b7965",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "https://www.edirnegazetesi.com.tr/mutlu-dan-sehit-ailelerine-ziyaret/51986/",
+      "checkedAt": "2026-12-08T13:36:25.964Z"
+    },
+    {
+      "key": "ee902a74a0ee5d68",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "HOTEAD'dan Başkonsolosluğa Kültürlerarası Ziyaret",
+      "snippet": "HOTEAD'dan Kültürlerarası Dostluk Adımı https://www.edirneninsesi.com.tr/hotead-dan-kulturlerarasi-dostluk-adimi/45760/",
+      "checkedAt": "2026-12-08T13:37:01.954Z"
+    },
+    {
+      "key": "afd704deb26b8830",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "600 Yıllık Deva-i Misk Kış Günlerinde İlgi Görüyor",
+      "snippet": "Edirne'de Kışın Tadı 600 Yıllık Deva-İ Misk'le Çıkıyor https://www.edirneninsesi.com.tr/edirne-de-kisin-tadi-600-yillik-",
+      "checkedAt": "2026-12-08T13:37:43.666Z"
     }
   ],
-  "lastUpdated": "2026-12-08T13:11:12.314Z"
+  "lastUpdated": "2026-12-08T13:37:43.667Z"
 }
