@@ -876,7 +876,32 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Tekirdağ Sahilinde Dikkat Çeken Manzara: Kral Yolu Ortaya Çıktı https://www.edirneninsesi.com.tr/tek",
       "checkedAt": "2026-12-08T07:36:44.814Z"
+    },
+    {
+      "key": "8ffe24071b073c83",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Aralık Ayı Sosyal Yardım Ödemeleri Başladı",
+      "checkedAt": "2026-12-08T08:06:28.932Z"
+    },
+    {
+      "key": "f21847d4b3e3169c",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "obituary_or_condolence",
+      "snippet": "https://www.edirnegazetesi.com.tr/murat-ulasdir-in-aci-gunu/51974/",
+      "checkedAt": "2026-12-08T08:06:33.271Z"
+    },
+    {
+      "key": "bb6092ffb0274d2c",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "ESNAF BORÇLARINA 72 AYA KADAR TAKSİTLENDİRME",
+      "snippet": "https://www.edirnegazetesi.com.tr/esnafa-borclarini-72-aya-kadar-taksitlendirme-imkani/51973/",
+      "checkedAt": "2026-12-08T08:06:55.068Z"
     }
   ],
-  "lastUpdated": "2026-12-08T07:36:44.814Z"
+  "lastUpdated": "2026-12-08T08:06:55.069Z"
 }
