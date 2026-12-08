@@ -60,8 +60,8 @@ async function triggerGithubWorkflow(ghToken, workflowFile, mode = 'both', dryRu
 
 async function fetchAllActiveFbPosts(pageId, token) {
   const urls = [
-    `https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/published_posts?fields=id,message,created_time&limit=20&access_token=${encodeURIComponent(token)}`,
-    `https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/scheduled_posts?fields=id,message,scheduled_publish_time,created_time&limit=20&access_token=${encodeURIComponent(token)}`,
+    `https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/published_posts?fields=id,message,created_time&limit=100&access_token=${encodeURIComponent(token)}`,
+    `https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/scheduled_posts?fields=id,message,scheduled_publish_time,created_time&limit=50&access_token=${encodeURIComponent(token)}`,
   ];
   const [pubRes, schedRes] = await Promise.allSettled(urls.map((u) => fetch(u).then((r) => r.json())));
   const pub = (pubRes.status === 'fulfilled' && Array.isArray(pubRes.value?.data) ? pubRes.value.data : []).map((p) => ({

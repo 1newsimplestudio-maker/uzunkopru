@@ -1,9 +1,9 @@
-name: Uzunkopruspor Siradaki Mac Duyurusu (Pazartesi)
+name: Uzunkopruspor Siradaki Mac Duyurusu (Pazartesi ve Persembe 11:00)
 
 on:
   schedule:
-    # Birincil tetikleyici cron-job.org (Pazartesi tam 12:00:00 TR workflow_dispatch). GitHub cron'u 12:25 TR yedek sigortasıdır.
-    - cron: "25 9 * * 1"
+    # Birincil tetikleyici cron-job.org (Pazartesi ve Perşembe tam 11:00:00 TR workflow_dispatch). GitHub cron'u 11:25 TR yedek sigortasıdır.
+    - cron: "25 8 * * 1,4"
   workflow_dispatch:
     inputs:
       mode:

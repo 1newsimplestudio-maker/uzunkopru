@@ -15,6 +15,7 @@ on:
           - both
           - post
           - story
+          - dedupe
       force:
         description: "Bugün paylaşılmış olsa bile tekrar paylaş"
         required: false
