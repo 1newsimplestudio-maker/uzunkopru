@@ -16,11 +16,15 @@ const VO_LEAD_IN_SEC = 0.25;
 const appUrl = (process.env.APP_URL || 'https://uzunkoprudeyasam.vercel.app').replace(/\/$/, '');
 const pageId = process.env.FB_PAGE_ID;
 const fbToken = process.env.FB_PAGE_ACCESS_TOKEN;
-const reelType = process.env.REEL_TYPE || 'intro'; // 'intro' | 'daily_digest' | 'villages_poll' | 'five_facts'
+const reelType = process.env.REEL_TYPE || 'intro'; // 'intro' | 'daily_digest' | 'villages_poll' | 'five_facts' | 'custom_topic'
+const customTopic = (process.env.CUSTOM_TOPIC || '').trim();
 const dryRun = process.env.DRY_RUN === 'true';
 const voiceoverEnabled = process.env.VOICEOVER !== 'false'; // Varsayılan: Türkçe stüdyo seslendirme AÇIK
 const voiceGender = (process.env.VOICE_GENDER || 'male').toLowerCase(); // 'male' (Orus) | 'female' (Aoede)
 const scheduleAtRaw = (process.env.SCHEDULE_AT || '').trim();
+const notifyTelegram = process.env.NOTIFY_TELEGRAM === 'true';
+const tgBotToken = (process.env.TELEGRAM_BOT_TOKEN || '').trim();
+const tgAdminChatId = (process.env.TELEGRAM_ADMIN_CHAT_ID || '').trim();
 const outDir = path.resolve(process.env.OUT_DIR || 'out-reels');
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -36,6 +40,138 @@ function parseScheduleUnix(raw) {
     throw new Error(`Planlı yayın zamanı en az 10 dakika ileride olmalıdır (girilen: ${unix}, şu an: ${nowUnix})`);
   }
   return unix;
+}
+
+async function generateCustomTopicReelSpec(topic) {
+  const keys = [...new Set([process.env.GEMINI_FB_API_KEY, process.env.GEMINI_API_KEY].map((k) => (k || '').trim()).filter(Boolean))];
+  if (keys.length === 0) throw new Error('Özel konulu Reels üretimi için GEMINI_API_KEY gerekli!');
+
+  const sysPrompt = `Sen Edirne Uzunköprü'nün en sevilen yerel topluluk sayfası "Uzunköprü'de Yaşam"ın baş belgesel ve Reels yönetmenisin.
+Kullanıcının istediği konuda (%100 doğrulanmış gerçek bilgilerle, uydurma rakam/tarih kesinlikle kullanmadan) 5 veya 6 sahnelik dikey (1080x1920) sesli Facebook Reels senaryosu hazırlayacaksın.
+
+KULLANILABİLİR GERÇEK UZUNKÖPRÜ FOTOĞRAF ANAHTARLARI (bgKey yalnızca bunlardan biri olabilir):
+- "bridgeSunset": Tarihi Uzunköprü taş köprüsü gün batımı panoraması
+- "kopruGunduz": Gündüz Tarihi Uzunköprü 174 taş kemer ve Ergene Nehri
+- "hukumetKonagi": T.C. Uzunköprü Hükümet Konağı binası
+- "telliCesme": Tarihi Telli Çeşme meydan anıtı
+- "carsiCadde": Uzunköprü çarşı caddesi ve şehir merkezi
+- "koyKarapinar": Uzunköprü Karapınar Köyü gerçek kırsal panoraması
+- "koyCalikoy": Uzunköprü Çalıköy gerçek köy fotoğrafı
+- "koyOvasi": Uzunköprü Ergene Ovası yeşil çeltik tarlaları
+
+KURALLAR:
+1. İlk sahne (index 0) etkileyici giriş/kapak sahnesi olsun. Son sahne kapanış + yorum sorusu + sayfayı takip çağrısı olsun.
+2. Her sahnedeki metinler ekrana tam sığması için KISA ve VURUCU olsun:
+   - pillTag: en fazla 34 karakter (örn: "🎙️ ÖZEL DOSYA • UZUNKÖPRÜ")
+   - headline1: en fazla 22 karakter
+   - headline2: en fazla 22 karakter
+   - heroKicker: en fazla 38 karakter (ara sahneler için)
+   - heroBigStat: en fazla 16 karakter büyük vurgu (örn: "1.392 METRE", "1443 KURULUŞ", "53 KÖYÜMÜZ")
+   - heroMidLine: en fazla 30 karakter
+   - heroSubLine: en fazla 44 karakter
+   - use1908Archive: sadece Osmanlı/1443/tarihi kuruluş sahnesinde true yap (gerçek 1908 arşiv kartpostalını gösterir), diğerlerinde false.
+   - useMapCard: sadece coğrafi konum/Trakya kavşağı sahnesinde true yap, diğerlerinde false.
+   - row1Icon, row1Title (max 30 kr), row1Sub (max 52 kr)
+   - row2Icon, row2Title (max 30 kr), row2Sub (max 52 kr)
+3. "voiceover": Her sahne için spikerin okuyacağı doğal, sıcak, akıcı 1-2 cümlelik Türkçe seslendirme metni. DİKKAT: Seslendirmede tüm sayıları ve yılları Türkçe okunuşuyla YAZIYLA yaz (örn: "1443" yerine "bin dört yüz kırk üç").
+4. "caption": Facebook Reels açıklaması (emojili, maddeli, yorum sorulu ve sonunda #UzunköprüdeYaşam #Uzunköprü #Edirne #Trakya #Reels etiketleriyle).
+
+Sadece aşağıdaki JSON şemasında yanıt döndür:
+{
+  "scenes": [
+    {
+      "bgKey": "bridgeSunset",
+      "pillTag": "...",
+      "headline1": "...",
+      "headline2": "...",
+      "subtitle1": "...",
+      "subtitle2": "...",
+      "heroKicker": "...",
+      "heroBigStat": "...",
+      "heroMidLine": "...",
+      "heroSubLine": "...",
+      "use1908Archive": false,
+      "useMapCard": false,
+      "row1Icon": "🌉",
+      "row1Title": "...",
+      "row1Sub": "...",
+      "row2Icon": "✨",
+      "row2Title": "...",
+      "row2Sub": "...",
+      "ctaQuestion": "Siz ne düşünüyorsunuz? Yorumlara yazın! 👇",
+      "voiceover": "..."
+    }
+  ],
+  "caption": "..."
+}`;
+
+  const payload = JSON.stringify({
+    contents: [{ parts: [{ text: `${sysPrompt}\n\nİSTENEN REELS KONUSU: ${topic}` }] }],
+    generationConfig: {
+      temperature: 0.4,
+      responseMimeType: 'application/json',
+    },
+  });
+
+  for (const apiKey of keys) {
+    try {
+      const res = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json; charset=utf-8' },
+          body: payload,
+          signal: AbortSignal.timeout(45000),
+        }
+      );
+      const data = await res.json();
+      const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed?.scenes) && parsed.scenes.length >= 4) {
+        console.log(`✅ Özel Reels senaryosu hazırlandı ("${topic}"): ${parsed.scenes.length} sahne`);
+        return parsed;
+      }
+    } catch (err) {
+      console.warn(`⚠️ Özel senaryo denemesi başarısız: ${err.message}`);
+    }
+  }
+  throw new Error(`"${topic}" konusu için senaryo üretilemedi.`);
+}
+
+async function notifyTelegramReelDone({ mp4Path, topicLabel, pub, scheduleUnix, dryRunMode, durationSec }) {
+  if (!notifyTelegram || !tgBotToken || !tgAdminChatId) return;
+  try {
+    let statusLine = '🧪 Önizleme (Dry-Run) tamamlandı.';
+    if (!dryRunMode && pub) {
+      if (scheduleUnix) {
+        const trTime = new Date((Number(scheduleUnix) + 3 * 3600) * 1000).toISOString().replace('T', ' ').slice(0, 16);
+        statusLine = `🗓️ Facebook Planlı Taslaklara Yüklendi!\n⏰ Otomatik Yayın: ${trTime} TR\n🆔 Video ID: ${pub.videoId}`;
+      } else {
+        statusLine = `🎉 Facebook Reels'te Yayınlandı!\n🔗 ${pub.permalink}`;
+      }
+    }
+    const summaryText = `🎬 *Sesli Reels Videonuz Hazır!* (${durationSec.toFixed(1)} sn, Full HD)\n📌 Konu: ${topicLabel}\n\n${statusLine}`;
+    const stat = fs.statSync(mp4Path);
+
+    if (stat.size <= 48 * 1024 * 1024) {
+      const form = new FormData();
+      form.append('chat_id', tgAdminChatId);
+      form.append('caption', summaryText.slice(0, 950));
+      form.append('video', new Blob([fs.readFileSync(mp4Path)], { type: 'video/mp4' }), 'uzunkopru-reels.mp4');
+      const vRes = await fetch(`https://api.telegram.org/bot${tgBotToken}/sendVideo`, { method: 'POST', body: form });
+      if (vRes.ok) {
+        console.log('✅ Üretilen Reels MP4 videosu Telegram sohbetine gönderildi!');
+        return;
+      }
+    }
+    await fetch(`https://api.telegram.org/bot${tgBotToken}/sendMessage`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ chat_id: tgAdminChatId, text: summaryText }),
+    });
+  } catch (err) {
+    console.warn('⚠️ Telegram Reels bildirimi gönderilemedi:', err.message);
+  }
 }
 
 function buildVoiceoverParagraphs(type, meta) {
@@ -1858,12 +1994,153 @@ function renderFactScene5(lt, dur = 9.0) {
   ctx.restore();
 }
 
+function makeCustomSceneRenderer(sc, idx, total) {
+  const validBgs = ['bridgeSunset', 'kopruGunduz', 'hukumetKonagi', 'telliCesme', 'carsiCadde', 'koyKarapinar', 'koyCalikoy', 'koyOvasi'];
+  const bgKey = validBgs.includes(sc.bgKey) ? sc.bgKey : validBgs[idx % validBgs.length];
+  return function (lt, dur = 6.0) {
+    const u = clamp(lt / dur, 0, 1);
+    const panDir = idx % 2 === 0 ? -0.07 + u * 0.14 : 0.07 - u * 0.14;
+    drawCoverPhoto(IMGS[bgKey], 1.03 + u * 0.09, panDir, 0.0);
+
+    if (idx === 0) {
+      drawCinematicScrim(0.68, 0.3, 0.9);
+      const logoP = easeOutBack(clamp(lt / 0.65, 0, 1));
+      ctx.save();
+      ctx.translate(W / 2, 395);
+      ctx.scale(0.76 + 0.24 * logoP, 0.76 + 0.24 * logoP);
+      drawCircularLogo(0, 0, 116, 6);
+      ctx.restore();
+
+      drawPillTag(W / 2, 595, sc.pillTag || '🎙️ UZUNKÖPRÜ ÖZEL REELS', smoothstep(0.08, 0.5, lt));
+      drawHeadlinePair(sc.headline1 || "Uzunköprü'de", sc.headline2 || 'Özel Dosya', 735, 68, true, smoothstep(0.16, 0.72, lt));
+
+      const subP = smoothstep(0.42, 0.98, lt);
+      ctx.save();
+      ctx.globalAlpha = subP;
+      ctx.font = '600 34px "Plus Jakarta Sans", sans-serif';
+      ctx.fillStyle = '#EEF5FF';
+      ctx.textAlign = 'center';
+      ctx.shadowColor = 'rgba(0,0,0,0.6)';
+      ctx.shadowBlur = 16;
+      if (sc.subtitle1) ctx.fillText(sc.subtitle1, W / 2, 985);
+      if (sc.subtitle2) ctx.fillText(sc.subtitle2, W / 2, 1036);
+      ctx.restore();
+
+      drawGlassRow(
+        W / 2,
+        1365,
+        880,
+        110,
+        sc.row1Icon || '🌉',
+        sc.row1Title || "Uzunköprü'de Yaşam",
+        sc.row1Sub || 'Sonuna kadar izleyin, yorumlarda buluşalım!',
+        smoothstep(0.58, 1.15, lt)
+      );
+      return;
+    }
+
+    if (idx === total - 1) {
+      drawCinematicScrim(0.8, 0.5, 0.93);
+      drawPillTag(W / 2, 250, sc.pillTag || "💛 UZUNKÖPRÜ'DE YAŞAM", smoothstep(0.04, 0.42, lt));
+      drawHeadlinePair(sc.headline1 || 'Şehrimizden', sc.headline2 || 'Habersiz Kalmayın!', 340, 58, true, smoothstep(0.08, 0.55, lt));
+
+      if (sc.useMapCard) {
+        const mapP = easeOutBack(clamp((lt - 0.15) / 0.62, 0, 1));
+        drawFramedCard(IMGS.mapCard, W / 2, 680 + (1 - mapP) * 70, 345, -2.0, clamp((lt - 0.12) * 3, 0, 1), sc.heroMidLine || "Trakya'nın Kalbi Uzunköprü");
+      } else {
+        const logoP = easeOutBack(clamp((lt - 0.15) / 0.6, 0, 1));
+        ctx.save();
+        ctx.translate(W / 2, 660);
+        ctx.scale(0.82 + 0.18 * logoP, 0.82 + 0.18 * logoP);
+        drawCircularLogo(0, 0, 118, 6);
+        ctx.restore();
+      }
+
+      drawGlassRow(
+        W / 2,
+        995,
+        880,
+        108,
+        sc.row1Icon || '📍',
+        sc.row1Title || "Uzunköprü'nün Dijital Sesi",
+        sc.row1Sub || 'Güncel haberler, tarih, kültür ve şehir rehberi',
+        smoothstep(0.36, 0.88, lt)
+      );
+
+      const btnEntry = easeOutBack(clamp((lt - 0.52) / 0.55, 0, 1));
+      const pulse = lt > 1.2 ? 1 + 0.032 * Math.sin((lt - 1.2) * 6.5) : 1;
+      ctx.save();
+      ctx.globalAlpha = clamp((lt - 0.48) * 2.8, 0, 1);
+      ctx.translate(W / 2, 1175 + (1 - btnEntry) * 55);
+      ctx.scale(pulse, pulse);
+      roundRectPath(-425, -66, 850, 132, 66);
+      const bg = ctx.createLinearGradient(-425, -66, 425, 66);
+      bg.addColorStop(0, '#FCE39D');
+      bg.addColorStop(0.5, '#F4BE46');
+      bg.addColorStop(1, '#E2A225');
+      ctx.fillStyle = bg;
+      ctx.fill();
+      ctx.font = '800 40px "Plus Jakarta Sans", sans-serif';
+      ctx.fillStyle = '#0A1A2F';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('👍  Sayfayı Beğen & Takip Et', 0, 2);
+      ctx.restore();
+
+      const ftP = smoothstep(0.72, 1.2, lt);
+      ctx.save();
+      ctx.globalAlpha = ftP;
+      ctx.font = '700 26px "Plus Jakarta Sans", sans-serif';
+      ctx.fillStyle = '#F6C85F';
+      ctx.textAlign = 'center';
+      ctx.fillText(sc.ctaQuestion || 'Siz ne düşünüyorsunuz? Yorumlara yazın! 👇', W / 2, 1335);
+      ctx.font = '600 22px "Plus Jakarta Sans", sans-serif';
+      ctx.fillStyle = 'rgba(255,255,255,0.85)';
+      ctx.fillText("Uzunköprü'de Yaşam  •  facebook.com/uzunkoprudeyasam", W / 2, 1382);
+      ctx.restore();
+      return;
+    }
+
+    drawCinematicScrim(0.79, 0.38, 0.92);
+    drawPillTag(W / 2, 290, sc.pillTag || `📌 BÖLÜM #${idx}`, smoothstep(0.04, 0.42, lt));
+    drawHeadlinePair(sc.headline1 || 'Uzunköprü', sc.headline2 || 'Özel', 382, 58, true, smoothstep(0.08, 0.55, lt));
+
+    if (sc.use1908Archive) {
+      drawArchivalPhotoFrame(IMGS.kopru1908, W / 2, 732, 860, 346, '📸 1908 Gerçek Arşiv Fotoğrafı • Cisr-i Ergene', clamp((lt - 0.16) / 0.65, 0, 1));
+    } else if (sc.useMapCard) {
+      const mapP = easeOutBack(clamp((lt - 0.16) / 0.62, 0, 1));
+      drawFramedCard(IMGS.mapCard, W / 2, 740 + (1 - mapP) * 70, 355, -2.0, clamp((lt - 0.14) * 3, 0, 1), sc.heroMidLine || "Doğu Trakya'nın Kalbi");
+    } else {
+      drawFactHeroBox(
+        W / 2,
+        745,
+        860,
+        340,
+        sc.heroKicker || "UZUNKÖPRÜ'DE YAŞAM ÖZEL",
+        sc.heroBigStat || `#${idx}`,
+        sc.heroMidLine || '',
+        sc.heroSubLine || '',
+        clamp((lt - 0.16) / 0.62, 0, 1)
+      );
+    }
+
+    if (sc.row1Title) {
+      drawGlassRow(W / 2, 1095, 880, 108, sc.row1Icon || '✨', sc.row1Title, sc.row1Sub || '', smoothstep(0.42, 0.95, lt));
+    }
+    if (sc.row2Title) {
+      drawGlassRow(W / 2, 1230, 880, 108, sc.row2Icon || '📌', sc.row2Title, sc.row2Sub || '', smoothstep(0.62, 1.15, lt));
+    }
+  };
+}
+
 const SCENES =
-  META.reelType === 'five_facts'
-    ? [renderFactScene0, renderFactScene1, renderFactScene2, renderFactScene3, renderFactScene4, renderFactScene5]
-    : META.reelType === 'villages_poll'
-      ? [renderVillageScene0, renderVillageScene1, renderVillageScene2, renderVillageScene3, renderVillageScene4]
-      : [renderScene0, renderScene1, renderScene2, renderScene3, renderScene4];
+  META.customSpec && Array.isArray(META.customSpec.scenes)
+    ? META.customSpec.scenes.map((sc, idx, arr) => makeCustomSceneRenderer(sc, idx, arr.length))
+    : META.reelType === 'five_facts'
+      ? [renderFactScene0, renderFactScene1, renderFactScene2, renderFactScene3, renderFactScene4, renderFactScene5]
+      : META.reelType === 'villages_poll'
+        ? [renderVillageScene0, renderVillageScene1, renderVillageScene2, renderVillageScene3, renderVillageScene4]
+        : [renderScene0, renderScene1, renderScene2, renderScene3, renderScene4];
 
 // Sahne geçişlerinde yumuşak 0.35 sn sinematik cross-fade için ara tampon
 const offCv = document.createElement('canvas');
@@ -2379,8 +2656,14 @@ async function main() {
         : 'Sadece doğrulanmış, fotoğraflı yerel habercilik',
   };
 
+  let customSpec = null;
+  if (reelType === 'custom_topic' || customTopic) {
+    if (!customTopic) throw new Error('REEL_TYPE=custom_topic seçildiğinde CUSTOM_TOPIC boş olamaz!');
+    customSpec = await generateCustomTopicReelSpec(customTopic);
+  }
+
   // Türkçe Stüdyo Seslendirme + Sahne Senkronizasyonu
-  const voParagraphs = buildVoiceoverParagraphs(reelType, baseMeta);
+  const voParagraphs = customSpec ? customSpec.scenes.map((s) => s.voiceover) : buildVoiceoverParagraphs(reelType, baseMeta);
   const sceneCount = voParagraphs.length;
   const voiceover = await synthesizeTurkishVoiceover(voParagraphs, voiceGender);
 
@@ -2391,7 +2674,7 @@ async function main() {
     durationSec = synced.totalDurationSec;
     sceneWindows = synced.sceneWindows;
   } else {
-    const perScene = reelType === 'five_facts' ? 4.0 : 3.0;
+    const perScene = reelType === 'five_facts' || customSpec ? 4.0 : 3.0;
     durationSec = sceneCount * perScene;
     sceneWindows = Array.from({ length: sceneCount }, (_, i) => ({
       start: i * perScene,
@@ -2409,6 +2692,7 @@ async function main() {
 
   const meta = {
     ...baseMeta,
+    customSpec,
     durationSec,
     sceneWindows,
     hasVoiceover: Boolean(voiceover),
@@ -2419,17 +2703,19 @@ async function main() {
   const mp4Path = path.join(outDir, 'uzunkoprude-yasam-reel.mp4');
   const previewDir = path.join(outDir, 'frames');
 
-  generateWarmAcousticWav(wavPath, durationSec, reelType, sceneWindows, voiceover);
+  generateWarmAcousticWav(wavPath, durationSec, customSpec ? 'five_facts' : reelType, sceneWindows, voiceover);
   const htmlContent = buildReelRendererHtml(assets, meta, totalFrames);
 
   await renderReelMp4({ htmlContent, wavPath, mp4Path, previewDir, totalFrames, snapshotFrames });
   try { fs.unlinkSync(wavPath); } catch {}
 
-  const caption = buildReelCaption(meta);
+  const caption = customSpec?.caption ? customSpec.caption : buildReelCaption(meta);
   console.log('=== REELS AÇIKLAMA METNİ ===\n' + caption);
+  const topicLabel = customTopic || reelType;
 
   if (dryRun) {
     console.log(`[DRY RUN] ${durationSec.toFixed(1)} sn Reels MP4 ve ${sceneCount} sahne önizleme karesi üretildi; Facebook yüklemesi atlandı.`);
+    await notifyTelegramReelDone({ mp4Path, topicLabel, pub: null, scheduleUnix, dryRunMode: true, durationSec });
     return;
   }
 
@@ -2439,6 +2725,7 @@ async function main() {
   } else {
     console.log(`🎉 FACEBOOK REELS YAYINLANDI! Video ID: ${pub.videoId} | Link: ${pub.permalink}`);
   }
+  await notifyTelegramReelDone({ mp4Path, topicLabel, pub, scheduleUnix, dryRunMode: false, durationSec });
 }
 
 main().catch((err) => {

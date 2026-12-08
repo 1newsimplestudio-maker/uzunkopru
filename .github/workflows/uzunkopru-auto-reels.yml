@@ -7,15 +7,21 @@ on:
   workflow_dispatch:
     inputs:
       reel_type:
-        description: "Reels türü (five_facts / intro / daily_digest / villages_poll)"
+        description: "Reels türü (custom_topic / five_facts / intro / daily_digest / villages_poll)"
         required: false
         default: "five_facts"
         type: choice
         options:
+          - custom_topic
           - five_facts
           - intro
           - daily_digest
           - villages_poll
+      custom_topic:
+        description: "Özel Reels konusu (reel_type=custom_topic seçildiğinde doldurun)"
+        required: false
+        default: ""
+        type: string
       voiceover:
         description: "Türkçe Stüdyo Seslendirme (true = spiker + fon müziği miksajı)"
         required: false
@@ -30,10 +36,15 @@ on:
           - male
           - female
       schedule_at:
-        description: "Planlı yayın zamanı (boş = hemen yayınla; örn: 2026-12-08T11:00:00+03:00 veya Unix saniye)"
+        description: "Planlı yayın zamanı (boş = hemen yayınla; örn: 2026-12-09T11:00:00+03:00 veya Unix saniye)"
         required: false
         default: ""
         type: string
+      notify_telegram:
+        description: "Tamamlandığında MP4 önizlemesini ve linki Telegram'a gönder"
+        required: false
+        default: false
+        type: boolean
       dry_run:
         description: "Güvenli önizleme (true = Facebook'a yüklemeden MP4 ve sahne karelerini üret)"
         required: false
@@ -66,10 +77,14 @@ jobs:
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_FB_API_KEY: ${{ secrets.GEMINI_FB_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
           REEL_TYPE: ${{ github.event.inputs.reel_type || 'daily_digest' }}
+          CUSTOM_TOPIC: ${{ inputs.custom_topic || '' }}
           VOICEOVER: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.voiceover) || 'true' }}
           VOICE_GENDER: ${{ inputs.voice_gender || 'male' }}
           SCHEDULE_AT: ${{ inputs.schedule_at || '' }}
+          NOTIFY_TELEGRAM: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.notify_telegram) || 'false' }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || 'false' }}
           OUT_DIR: out-reels
         run: node scripts/auto-reels.mjs
