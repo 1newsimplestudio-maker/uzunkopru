@@ -1166,7 +1166,40 @@
       "skipReason": "obituary",
       "snippet": "Edirne Gençlik ve Spor İl Müdürlüğü Şube Müdürü Murat Ulaşdır'ın babası Ahmet Ulaşdır, düzenlenen ce",
       "checkedAt": "2026-12-08T11:06:00.299Z"
+    },
+    {
+      "key": "6776c190e3cc5ece",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/gencan-dan-vali-karakaya-ya-hayirli-olsun-ziyareti/51978/",
+      "checkedAt": "2026-12-08T11:35:50.108Z"
+    },
+    {
+      "key": "cd16b7453245e777",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Kırklareli'nde 112 Acil Sağlık ekipleri, yoğun kar yağışı ve tipinin etkili olduğu bölgelerde hastal",
+      "checkedAt": "2026-12-08T11:35:52.967Z"
+    },
+    {
+      "key": "3aa2385a2f2ee47b",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "BELEDİYE BAŞKANI GENCAN'DAN SÜT ÜRETİCİLERİNE ZİYARET",
+      "snippet": "https://www.edirnegazetesi.com.tr/gencan-dan-sut-ureticileri-birligi-ne-ziyaret/51977/",
+      "checkedAt": "2026-12-08T11:36:18.070Z"
+    },
+    {
+      "key": "0d31c5eb4996a710",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Ulaşdır Ailesinin Acı Günü https://www.edirneninsesi.com.tr/ulasdir-ailesinin-aci-gunu/45754/",
+      "checkedAt": "2026-12-08T11:36:28.584Z"
     }
   ],
-  "lastUpdated": "2026-12-08T11:06:00.299Z"
+  "lastUpdated": "2026-12-08T11:36:28.584Z"
 }
