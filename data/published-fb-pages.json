@@ -1873,7 +1873,23 @@
       "skipReason": "duplicate",
       "snippet": "DOMBAY KÖYÜ CAMİSİNDE YANGIN Edirne’nin Lalapaşa ilçesine bağlı Dombay Köyü Camisi’nde çıkan yangın,",
       "checkedAt": "2026-12-09T12:06:18.576Z"
+    },
+    {
+      "key": "2924f4b8b0f9d310",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Dombay köyünde cami yangını! Alevler köylülerin müdahalesiyle söndürüldü https://www.edirneninsesi.c",
+      "checkedAt": "2026-12-09T12:36:02.955Z"
+    },
+    {
+      "key": "99ef6ea5e732b828",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "\"Farklılıklarımızı Zenginlik Olarak Görelim\" https://www.edirneninsesi.com.tr/farkliliklarimizi-zeng",
+      "checkedAt": "2026-12-09T12:36:05.655Z"
     }
   ],
-  "lastUpdated": "2026-12-09T12:06:27.307Z"
+  "lastUpdated": "2026-12-09T12:36:05.655Z"
 }
