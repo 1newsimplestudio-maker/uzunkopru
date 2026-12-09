@@ -1823,7 +1823,41 @@
       "cardTitle": "EDİRNE'DE ACI ÖLÜM KAPIYA BIRAKILAN EKMEKLERLE ORTAYA ÇIKTI",
       "snippet": "KAPIYA BIRAKILAN EKMEK VE YEMEKLER ACI GERÇEĞİ ORTAYA ÇIKARDI Edirne’de yalnız yaşayan 72 yaşındaki Mehmet Celepgezer’in",
       "checkedAt": "2026-12-09T11:07:06.904Z"
+    },
+    {
+      "key": "d045a4168535e07d",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Canlı Kadın Muhasebecilerin Başarıları Söyleşisi",
+      "checkedAt": "2026-12-09T11:35:50.683Z"
+    },
+    {
+      "key": "5b1a4ec22dafdb68",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "LALAPAŞA'DA CAMİ YANGINI KÖYLÜLERİN MÜDAHALESİYLE SÖNDÜRÜLDÜ",
+      "snippet": "Edirne’nin Lalapaşa İlçesine bağlı Dombay Köyü’nde Yangın çıktı. Dombay Köyü Camii’nde henüz nedeni bilinemeyen bir sebe",
+      "checkedAt": "2026-12-09T11:36:29.046Z"
+    },
+    {
+      "key": "1501818e271d7194",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "EDİRNE'NİN KİŞİ BAŞINA GSYH'Sİ AÇIKLANDI",
+      "snippet": "EDİRNE’NİN KİŞİ BAŞINA DÜŞEN GSYH’Sİ AÇIKLANDI Türkiye İstatistik Kurumu (TÜİK), 2025 yılı il bazında Gayri Safi Yurt İç",
+      "checkedAt": "2026-12-09T11:36:54.128Z"
+    },
+    {
+      "key": "d045a4168535e07d",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Canlı Kadın Muhasebecilerin Başarıları Söyleşisi",
+      "checkedAt": "2026-12-09T11:36:57.719Z"
     }
   ],
-  "lastUpdated": "2026-12-09T11:07:06.906Z"
+  "lastUpdated": "2026-12-09T11:36:57.719Z"
 }
