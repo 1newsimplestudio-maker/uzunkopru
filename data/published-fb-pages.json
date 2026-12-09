@@ -1593,7 +1593,85 @@
       "skipReason": "duplicate",
       "snippet": "112 Çalışanlarına Teşekkür ve Moral Ziyareti https://www.edirneninsesi.com.tr/112-calisanlarina-tese",
       "checkedAt": "2026-12-09T07:35:52.316Z"
+    },
+    {
+      "key": "37990bbc5b21aba1",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Gazi Mahmut İlkokulu'nda Sağlıklı Yaşam Eğitimi",
+      "snippet": "“Sağlıklı Çocuk, Sağlıklı Gelecek Eğitim Programı” Gazi Mahmut İlkokulu’nda Gerçekleştirildi! 🌟🩺 Program kapsamında öğ",
+      "checkedAt": "2026-12-09T08:06:10.420Z"
+    },
+    {
+      "key": "afa1c72917a1a91b",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Uzunköprü'den Türkiye'ye örnek proje SAĞLIKLI ÇOCUK, SAĞLIKLI GELECEK EĞİTİM PROGRAMI UZUNKÖPRÜ'DE İ",
+      "checkedAt": "2026-12-09T08:06:16.773Z"
+    },
+    {
+      "key": "d4079e571daabd8f",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/kirklareli-nde-hayvan-ciftliginde-cikan-yangin-kontrol-altina-alin",
+      "checkedAt": "2026-12-09T08:06:20.234Z"
+    },
+    {
+      "key": "fdfe0c0109a08cee",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "17 Yaşındaki Güreşçimizden Tarihi Türkiye Şampiyonluğu",
+      "snippet": "KIYMET RÜMEYSA'DAN TARİHİ BAŞARI: 17 YAŞINDA U23 ŞAMPİYONU Avrupa Şampiyonu ve dünya ikincisi olan, ilçemizi ve ülkemizi",
+      "checkedAt": "2026-12-09T08:06:50.899Z"
+    },
+    {
+      "key": "af8db1237d5496b2",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "SELİMİYE İMAM HATİP ORTAOKULU DAYANIŞMA KERMESİ DÜZENLENDİ",
+      "snippet": "https://www.edirnegazetesi.com.tr/selimiye-imam-hatip-ortaokulundan-dayanisma-kermesi/51990/",
+      "checkedAt": "2026-12-09T08:07:14.124Z"
+    },
+    {
+      "key": "9c0a5ccc5bf1d23b",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KÖPRÜ RESTAURANT'TA CENGİZ KURTOĞLU RÜZGÂRI",
+      "snippet": "KÖPRÜ RESTAURANT'IN EV SAHİPLİĞİNDE CENGİZ KURTOĞLU RÜZGÂRI ESTİ Türk fantazi müziğinin en önemli isimlerinden Cengiz Ku",
+      "checkedAt": "2026-12-09T08:07:40.081Z"
+    },
+    {
+      "key": "af8db1237d5496b2",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "https://www.edirnegazetesi.com.tr/selimiye-imam-hatip-ortaokulundan-dayanisma-kermesi/51990/",
+      "checkedAt": "2026-12-09T08:07:40.083Z"
+    },
+    {
+      "key": "42b77595c3d193aa",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "VEDA HUTBESİ BAĞLAMINDA İNSAN HAKLARI KONFERANSI",
+      "snippet": "UZUNKÖPRÜ’DE ANLAMLI KONFERANS: VEDA HUTBESİ IŞIĞINDA İNSAN HAKLARI Uzunköprü İlçe Müftülüğü tarafından düzenlenecek ola",
+      "checkedAt": "2026-12-09T08:08:06.116Z"
+    },
+    {
+      "key": "9067a9679da5616c",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "GENÇ JUDOCULARDAN BÜYÜK BAŞARI",
+      "snippet": "Genç judocularımız Olimpia Open'da ülkemizi gururlandırdı 5-6 Aralık 2026 tarihleri arasında gerçekleştirilen ve prestij",
+      "checkedAt": "2026-12-09T08:08:35.597Z"
     }
   ],
-  "lastUpdated": "2026-12-09T07:35:52.316Z"
+  "lastUpdated": "2026-12-09T08:08:35.598Z"
 }
