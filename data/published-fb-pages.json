@@ -2081,7 +2081,15 @@
       "skipReason": "duplicate",
       "snippet": "DOĞALGAZ FATURALARINA İNDİRİM Mİ GELİYOR… AK Parti Edirne Milletvekili Fatma Aksal, Trakya bölgesind",
       "checkedAt": "2026-12-09T20:06:00.944Z"
+    },
+    {
+      "key": "6a3563beb541c873",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "MERİÇ NEHRİ'NDE MAHSUR KALAN KÖPEK KURTARILDI VE SAĞLIĞINA KAVUŞTU Edirne'de düştüğü Meriç Nehri'nde",
+      "checkedAt": "2026-12-09T23:06:10.039Z"
     }
   ],
-  "lastUpdated": "2026-12-09T20:06:33.437Z"
+  "lastUpdated": "2026-12-09T23:06:16.367Z"
 }
