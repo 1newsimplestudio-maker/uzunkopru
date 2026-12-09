@@ -1789,7 +1789,41 @@
       "skipReason": "commercial_advertisement",
       "snippet": "Sevdiklerinize yeni yıl heyecanını hissettirecek en tatlı hediye seçenekleri bir arada! Yılbaşı kupa",
       "checkedAt": "2026-12-09T10:35:55.093Z"
+    },
+    {
+      "key": "3a8801ab6d39e05d",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Başkan Özcan, Keşanlıların Kandilini Kutladı",
+      "checkedAt": "2026-12-09T11:05:48.834Z"
+    },
+    {
+      "key": "7fde8aac50846301",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/hava-sicakligindaki-dusus-kalp-krizi-riskini-artiriyor/51996/",
+      "checkedAt": "2026-12-09T11:05:53.103Z"
+    },
+    {
+      "key": "892b4a680f883280",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "EĞİTİM ÇALIŞANLARINA EŞİT PROMOSYON TALEBİ",
+      "snippet": "https://www.edirnegazetesi.com.tr/egitim-is-ten-merkezi-promosyon-talebi/51995/",
+      "checkedAt": "2026-12-09T11:06:18.005Z"
+    },
+    {
+      "key": "8839d0c42fb3025a",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "EDİRNE'DE ACI ÖLÜM KAPIYA BIRAKILAN EKMEKLERLE ORTAYA ÇIKTI",
+      "snippet": "KAPIYA BIRAKILAN EKMEK VE YEMEKLER ACI GERÇEĞİ ORTAYA ÇIKARDI Edirne’de yalnız yaşayan 72 yaşındaki Mehmet Celepgezer’in",
+      "checkedAt": "2026-12-09T11:07:06.904Z"
     }
   ],
-  "lastUpdated": "2026-12-09T10:35:55.094Z"
+  "lastUpdated": "2026-12-09T11:07:06.906Z"
 }
