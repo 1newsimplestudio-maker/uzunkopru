@@ -1857,7 +1857,23 @@
       "skipReason": "incomplete_5n1k_low_quality",
       "snippet": "Canlı Kadın Muhasebecilerin Başarıları Söyleşisi",
       "checkedAt": "2026-12-09T11:36:57.719Z"
+    },
+    {
+      "key": "a24d0309f6e5c2a1",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "UZMANDAN SOĞUK HAVA UYARISI: KALP KRİZİ RİSKİNİ ARTIRIYOR Trakya Üniversitesi Tıp Fakültesi Kardiyol",
+      "checkedAt": "2026-12-09T12:06:12.138Z"
+    },
+    {
+      "key": "24e1fcd6586ff64a",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "DOMBAY KÖYÜ CAMİSİNDE YANGIN Edirne’nin Lalapaşa ilçesine bağlı Dombay Köyü Camisi’nde çıkan yangın,",
+      "checkedAt": "2026-12-09T12:06:18.576Z"
     }
   ],
-  "lastUpdated": "2026-12-09T11:36:57.719Z"
+  "lastUpdated": "2026-12-09T12:06:27.307Z"
 }
