@@ -1937,7 +1937,15 @@
       "skipReason": "duplicate",
       "snippet": "81 İlde Bakım Merkezlerine Sıkı Denetim https://www.edirneninsesi.com.tr/81-ilde-bakim-merkezlerine-",
       "checkedAt": "2026-12-09T13:36:29.873Z"
+    },
+    {
+      "key": "ee524fb4f177abb1",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Yenimuhacir Belediye Başkanımız Tamer Kıral ve Yenikarpuzlu Belediye Başkanımız Ahmet Köprü ile birl",
+      "checkedAt": "2026-12-09T15:06:39.784Z"
     }
   ],
-  "lastUpdated": "2026-12-09T13:36:29.873Z"
+  "lastUpdated": "2026-12-09T15:07:28.073Z"
 }
