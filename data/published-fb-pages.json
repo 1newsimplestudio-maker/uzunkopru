@@ -1945,7 +1945,23 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Yenimuhacir Belediye Başkanımız Tamer Kıral ve Yenikarpuzlu Belediye Başkanımız Ahmet Köprü ile birl",
       "checkedAt": "2026-12-09T15:06:39.784Z"
+    },
+    {
+      "key": "50ff4f45e6bf1b71",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "🇹🇷🇪🇺Avrupa Birliği Başkanlığı’nın Ulusal Otoritesi olduğu Interreg NEXT Karadeniz Havzası Sınır ",
+      "checkedAt": "2026-12-09T15:37:06.682Z"
+    },
+    {
+      "key": "10788c9fe0dca69e",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "📍 Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte, Millî Saraylar Başkanlığımız",
+      "checkedAt": "2026-12-09T15:37:48.914Z"
     }
   ],
-  "lastUpdated": "2026-12-09T15:07:28.073Z"
+  "lastUpdated": "2026-12-09T15:38:25.462Z"
 }
