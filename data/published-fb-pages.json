@@ -1552,7 +1552,32 @@
       "cardTitle": "ARDA MYO ÖĞRENCİLERİNDEN GASTROTRAKYA'DA BÜYÜK BAŞARI",
       "snippet": "GASTROTRAKYA’DA DERECEYE GİREN ARDA MESLEK YÜKSEKOKULU ÖĞRENCİLERİNE TEBRİK PROGRAMI DÜZENLENDİ GastroTrakya Yemek Yarış",
       "checkedAt": "2026-12-09T06:36:20.959Z"
+    },
+    {
+      "key": "5eae09f38c62b2a9",
+      "pageName": "Trakya Üniversitesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "🏆 GASTROTRAKYA’DA MADALYA GURURU! 👨‍🍳 GastroTrakya Yemek Yarışması’nda Trakya Üniversitesini başa",
+      "checkedAt": "2026-12-09T07:05:46.932Z"
+    },
+    {
+      "key": "bf67ba939b22a25b",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne Valisi Karakaya, İl Özel İdaresini ziyaret etti Edirne Valisi Ahmet Karakaya, İl Özel İdaresi",
+      "checkedAt": "2026-12-09T07:05:57.327Z"
+    },
+    {
+      "key": "b1ae9d7edd83fb95",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "İPSALA SINIR KAPISI'NDA BÜYÜK UYUŞTURUCU OPERASYONU",
+      "snippet": "İpsala Sınır Kapısı'nda 17 kilo 926 gram uyuşturucu ele geçirildi Edirne’nin İpsala Sınır Kapısı’nda düzenlenen operasyo",
+      "checkedAt": "2026-12-09T07:06:29.167Z"
     }
   ],
-  "lastUpdated": "2026-12-09T06:36:20.960Z"
+  "lastUpdated": "2026-12-09T07:06:29.168Z"
 }
