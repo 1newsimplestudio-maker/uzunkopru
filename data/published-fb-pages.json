@@ -1671,7 +1671,33 @@
       "cardTitle": "GENÇ JUDOCULARDAN BÜYÜK BAŞARI",
       "snippet": "Genç judocularımız Olimpia Open'da ülkemizi gururlandırdı 5-6 Aralık 2026 tarihleri arasında gerçekleştirilen ve prestij",
       "checkedAt": "2026-12-09T08:08:35.597Z"
+    },
+    {
+      "key": "e901bc0a17ffffa4",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "EDİRNE'DE KAYMAKAM ADAYIYDI AYM BAŞKANI OLDU",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-kaymakam-adayiydi-aym-baskani-oldu/51992/",
+      "checkedAt": "2026-12-09T08:36:15.227Z"
+    },
+    {
+      "key": "cec9cf3f6e9c8ee1",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "BALKON CAMINDAN DÜŞEN 2 YAŞINDAKİ ÇOCUK AĞIR YARALANDI Tekirdağ'ın Çerkezköy ilçesinde 4'üncü kattan",
+      "checkedAt": "2026-12-09T08:36:20.145Z"
+    },
+    {
+      "key": "6fbcb9633a3e6c72",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "2027 Yılı Asgari Ücret İçin Mesai Başlıyor",
+      "snippet": "Asgari Ücrette 2027 Mesaisi Başlıyor: Gözler İlk Toplantıda https://www.edirneninsesi.com.tr/asgari-ucrette-2027-mesaisi",
+      "checkedAt": "2026-12-09T08:36:49.698Z"
     }
   ],
-  "lastUpdated": "2026-12-09T08:08:35.598Z"
+  "lastUpdated": "2026-12-09T08:36:49.700Z"
 }
