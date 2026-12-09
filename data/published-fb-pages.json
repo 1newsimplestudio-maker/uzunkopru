@@ -1781,7 +1781,15 @@
       "skipReason": "religious_holiday_message",
       "snippet": "https://www.edirnegazetesi.com.tr/baskan-gencan-dan-regaip-kandili-mesaji/51994/",
       "checkedAt": "2026-12-09T10:05:42.054Z"
+    },
+    {
+      "key": "0d3ae7fd750ac8f2",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "commercial_advertisement",
+      "snippet": "Sevdiklerinize yeni yıl heyecanını hissettirecek en tatlı hediye seçenekleri bir arada! Yılbaşı kupa",
+      "checkedAt": "2026-12-09T10:35:55.093Z"
     }
   ],
-  "lastUpdated": "2026-12-09T10:05:42.055Z"
+  "lastUpdated": "2026-12-09T10:35:55.094Z"
 }
