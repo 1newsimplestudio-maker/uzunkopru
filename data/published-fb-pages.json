@@ -2057,7 +2057,23 @@
       "skipReason": "duplicate",
       "snippet": "📍 Sarayiçi Kırkpınar Er Meydanı Valimiz Ahmet Karakaya, şehrimizin önemli simgelerinden ve 665 yıld",
       "checkedAt": "2026-12-09T17:35:49.766Z"
+    },
+    {
+      "key": "599aae4505e4fdfd",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne’nin asırlardır yaşattığı köklü spor ve kültür mirası Kırkpınar Yağlı Güreşleri için yeni bir ",
+      "checkedAt": "2026-12-09T19:36:02.223Z"
+    },
+    {
+      "key": "1ff8db3ec96c8190",
+      "pageName": "Edirne Postası",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "LALAPAŞA BELEDİYE BAŞKANI SEZGİN GELDİ YENİ PARTİYE GEÇTİ… Lalapaşa Belediye Başkanı Zafer Sezgin Ge",
+      "checkedAt": "2026-12-09T19:36:14.433Z"
     }
   ],
-  "lastUpdated": "2026-12-09T17:36:07.983Z"
+  "lastUpdated": "2026-12-09T19:37:05.327Z"
 }
