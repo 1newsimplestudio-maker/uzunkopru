@@ -1961,7 +1961,47 @@
       "skipReason": "duplicate",
       "snippet": "📍 Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte, Millî Saraylar Başkanlığımız",
       "checkedAt": "2026-12-09T15:37:48.914Z"
+    },
+    {
+      "key": "1525583412d12afa",
+      "pageName": "Uzunköprü Uygulamalı Bilimler Yüksekokulu",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Muhasebe Mesleğinin Geleceği Uzunköprü’de Konuşuldu Trakya Üniversitesi Uzunköprü Uygulamalı Bilimle",
+      "checkedAt": "2026-12-09T16:05:44.914Z"
+    },
+    {
+      "key": "13f17e8f012fca80",
+      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "İlçemizin ekonomik ve kurumsal geleceğine yön verecek 2027–2030 Stratejik Planımıza son şeklini veri",
+      "checkedAt": "2026-12-09T16:05:48.292Z"
+    },
+    {
+      "key": "4f754f7aa4387b0f",
+      "pageName": "Trakya Üniversitesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "MERİÇ KAYMAKAMI FEYZA NUR ODABAŞI’NDAN REKTÖR PROF. DR. MUSTAFA HATİPLER’E ZİYARET Meriç Kaymakamı F",
+      "checkedAt": "2026-12-09T16:05:51.154Z"
+    },
+    {
+      "key": "e0b9e3591dd4e391",
+      "pageName": "Edirne Postası",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "LALAPAŞA BELEDİYE BAŞKANI ZAFER SEZGİN GELDİ’DEN YENİ PARTİ KARARI! CHP’den ayrıldıktan sonra bağıms",
+      "checkedAt": "2026-12-09T16:05:57.662Z"
+    },
+    {
+      "key": "05d97ef700c40b42",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/lalapasa-belediye-baskani-yeni-parti-ye-katildi/51997/",
+      "checkedAt": "2026-12-09T16:06:30.732Z"
     }
   ],
-  "lastUpdated": "2026-12-09T15:38:25.462Z"
+  "lastUpdated": "2026-12-09T16:06:39.274Z"
 }
