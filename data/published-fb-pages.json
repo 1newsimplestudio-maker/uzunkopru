@@ -1889,7 +1889,23 @@
       "skipReason": "duplicate",
       "snippet": "\"Farklılıklarımızı Zenginlik Olarak Görelim\" https://www.edirneninsesi.com.tr/farkliliklarimizi-zeng",
       "checkedAt": "2026-12-09T12:36:05.655Z"
+    },
+    {
+      "key": "bb58c7316c0941b1",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Marmara'da Hamsi Bolluğu Yaşanıyor https://www.edirneninsesi.com.tr/marmara-da-hamsi-bollugu-yasaniy",
+      "checkedAt": "2026-12-09T13:06:39.685Z"
+    },
+    {
+      "key": "84d44b34b1f24572",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Regaip Kandili'nde Gönüller Selimiye'de Buluşacak https://www.edirneninsesi.com.tr/regaip-kandili-nd",
+      "checkedAt": "2026-12-09T13:07:16.236Z"
     }
   ],
-  "lastUpdated": "2026-12-09T12:36:05.655Z"
+  "lastUpdated": "2026-12-09T13:07:16.236Z"
 }
