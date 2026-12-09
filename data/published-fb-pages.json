@@ -1905,7 +1905,39 @@
       "skipReason": "duplicate",
       "snippet": "Regaip Kandili'nde Gönüller Selimiye'de Buluşacak https://www.edirneninsesi.com.tr/regaip-kandili-nd",
       "checkedAt": "2026-12-09T13:07:16.236Z"
+    },
+    {
+      "key": "6d69a11e4288c0ab",
+      "pageName": "Trakya Üniversitesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "REKTÖR PROF. DR. MUSTAFA HATİPLER’DEN EDİRNE BAROSU BAŞKANI AV. ÖZGÜR YILDIRIM’A HAYIRLI OLSUN ZİYAR",
+      "checkedAt": "2026-12-09T13:36:04.238Z"
+    },
+    {
+      "key": "07785b3c34d415ef",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "AK Parti'den Selimiye İmam Hatip Ortaokulu'nda Dayanışma Buluşması https://www.edirneninsesi.com.tr/",
+      "checkedAt": "2026-12-09T13:36:08.535Z"
+    },
+    {
+      "key": "2b35785a784580da",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Kalp Hastalarına Kış Uyarısı: İlaçlarınızı Aksatmayın",
+      "checkedAt": "2026-12-09T13:36:25.840Z"
+    },
+    {
+      "key": "6a7ea99e9d951003",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "81 İlde Bakım Merkezlerine Sıkı Denetim https://www.edirneninsesi.com.tr/81-ilde-bakim-merkezlerine-",
+      "checkedAt": "2026-12-09T13:36:29.873Z"
     }
   ],
-  "lastUpdated": "2026-12-09T13:07:16.236Z"
+  "lastUpdated": "2026-12-09T13:36:29.873Z"
 }
