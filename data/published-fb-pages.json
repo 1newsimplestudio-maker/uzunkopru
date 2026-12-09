@@ -1773,7 +1773,15 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Evde Uyuşturucu ve Silah Ele Geçirildi https://www.edirneninsesi.com.tr/evde-uyusturucu-ve-silah-ele",
       "checkedAt": "2026-12-09T09:36:32.555Z"
+    },
+    {
+      "key": "c0c42cd8d7350432",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "religious_holiday_message",
+      "snippet": "https://www.edirnegazetesi.com.tr/baskan-gencan-dan-regaip-kandili-mesaji/51994/",
+      "checkedAt": "2026-12-09T10:05:42.054Z"
     }
   ],
-  "lastUpdated": "2026-12-09T09:36:32.555Z"
+  "lastUpdated": "2026-12-09T10:05:42.055Z"
 }
