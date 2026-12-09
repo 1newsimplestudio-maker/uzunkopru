@@ -1577,7 +1577,23 @@
       "cardTitle": "İPSALA SINIR KAPISI'NDA BÜYÜK UYUŞTURUCU OPERASYONU",
       "snippet": "İpsala Sınır Kapısı'nda 17 kilo 926 gram uyuşturucu ele geçirildi Edirne’nin İpsala Sınır Kapısı’nda düzenlenen operasyo",
       "checkedAt": "2026-12-09T07:06:29.167Z"
+    },
+    {
+      "key": "6fcced537db6c660",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/yasam-mucadelesinin-adi-meric/51989/",
+      "checkedAt": "2026-12-09T07:35:48.893Z"
+    },
+    {
+      "key": "e0f135b0b4e36715",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "112 Çalışanlarına Teşekkür ve Moral Ziyareti https://www.edirneninsesi.com.tr/112-calisanlarina-tese",
+      "checkedAt": "2026-12-09T07:35:52.316Z"
     }
   ],
-  "lastUpdated": "2026-12-09T07:06:29.168Z"
+  "lastUpdated": "2026-12-09T07:35:52.316Z"
 }
