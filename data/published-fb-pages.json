@@ -1697,7 +1697,58 @@
       "cardTitle": "2027 Yılı Asgari Ücret İçin Mesai Başlıyor",
       "snippet": "Asgari Ücrette 2027 Mesaisi Başlıyor: Gözler İlk Toplantıda https://www.edirneninsesi.com.tr/asgari-ucrette-2027-mesaisi",
       "checkedAt": "2026-12-09T08:36:49.698Z"
+    },
+    {
+      "key": "4f27604f5903abb4",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MERİÇ KENARI SOSYAL TESİSLERİ 10 ARALIK'TA KAPıLARıNı AÇıYOR",
+      "snippet": "📢 DUYURU Üniversitemiz Meriç Kenarı Öğrenci Sosyal Tesisleri, düzenlenecek etkinlik nedeniyle 10 Aralık 2026 Perşembe g",
+      "checkedAt": "2026-12-09T09:06:00.365Z"
+    },
+    {
+      "key": "dd1a0781022bf9a7",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "TREDAŞ'tan İş Güvenliğine Müzikli Farkındalık Projesi",
+      "snippet": "TREDAŞ’tan İş Güvenliğine Müzikli Farkındalık Projesi Trakya Elektrik Dağıtım A.Ş. (TREDAŞ), iş sağlığı ve güvenliği bil",
+      "checkedAt": "2026-12-09T09:06:23.497Z"
+    },
+    {
+      "key": "084e726b08de1e7b",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "İPSALA SINIR KAPISI'NDA 17 KİLO 926 GRAM UYUŞTURUCU ELE GEÇİRİLDİ Edirne’nin İpsala Sınır Kapısı’nda",
+      "checkedAt": "2026-12-09T09:06:28.798Z"
+    },
+    {
+      "key": "a31d726d3a95b39a",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "BASKETBOL MAÇINDA ŞİDDETE KARŞI FARKINDALIK MESAJI",
+      "snippet": "Basketbol Maçında Kadına Yönelik Şiddete Karşı Farkındalık Mesajı https://www.edirneninsesi.com.tr/basketbol-macinda-kad",
+      "checkedAt": "2026-12-09T09:07:01.849Z"
+    },
+    {
+      "key": "91dd81d13cffe4f2",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Kırklareli'nin Istranca Ormanları'nda üretilen coğrafi işaretli meşe balı, Slovenya'da düzenlenen 2.",
+      "checkedAt": "2026-12-09T09:07:04.774Z"
+    },
+    {
+      "key": "86c6e1b334d10531",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Kırklareli Meşe Balı Avrupa'da Türkiye'yi Gururlandırdı https://www.edirneninsesi.com.tr/kirklareli-",
+      "checkedAt": "2026-12-09T09:07:07.864Z"
     }
   ],
-  "lastUpdated": "2026-12-09T08:36:49.700Z"
+  "lastUpdated": "2026-12-09T09:07:07.864Z"
 }
