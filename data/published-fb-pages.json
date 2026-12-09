@@ -2009,7 +2009,47 @@
       "skipReason": "duplicate",
       "snippet": "Edirne Valisi Ahmet Karakaya eşi Özlem Karakaya ile birlikte, yaklaşık 150 yıl aradan sonra yeniden ",
       "checkedAt": "2026-12-09T16:37:13.811Z"
+    },
+    {
+      "key": "ec88e3f517a25530",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "📌 Kurumlarımızda Yerinde İnceleme ve Ziyaret Millî Eğitim Bakanlığı Bakan Müşaviri Sayın Kurtuluş A",
+      "checkedAt": "2026-12-09T17:05:49.826Z"
+    },
+    {
+      "key": "246262bf500a482e",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "İşimiz Gücümüz Uzunköprü. 🚧 📌 Şehrimiz genelinde yol ve kaldırım tamir çalışmaları yapıldı. 📌 Şeh",
+      "checkedAt": "2026-12-09T17:06:00.461Z"
+    },
+    {
+      "key": "437343d02310113f",
+      "pageName": "Trakya Üniversitesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "10 Aralık Dünya İnsan Hakları Günü, insan onurunun korunmasının, temel hak ve özgürlüklerin güvence ",
+      "checkedAt": "2026-12-09T17:06:48.896Z"
+    },
+    {
+      "key": "d8017248c5a42d0e",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "CÜCE’DEN ÖĞRETMENLERİN SÜT İZNİ İÇİN ÇAĞRI Eğitim-Bir-Sen Edirne 1 No’lu Şube Başkanı ve Memur-Sen E",
+      "checkedAt": "2026-12-09T17:07:38.702Z"
+    },
+    {
+      "key": "14741c7ca672b733",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Valimiz Ahmet Karakaya’ya Bugün; 📌 Edirne Garnizon Komutanı Tuğgeneral Mahmut Sert, 9. Hudut Tugay ",
+      "checkedAt": "2026-12-09T17:08:36.086Z"
     }
   ],
-  "lastUpdated": "2026-12-09T16:37:30.369Z"
+  "lastUpdated": "2026-12-09T17:08:36.086Z"
 }
