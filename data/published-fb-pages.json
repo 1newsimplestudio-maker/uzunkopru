@@ -1748,7 +1748,32 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Kırklareli Meşe Balı Avrupa'da Türkiye'yi Gururlandırdı https://www.edirneninsesi.com.tr/kirklareli-",
       "checkedAt": "2026-12-09T09:07:07.864Z"
+    },
+    {
+      "key": "c6c44067d61ddbd6",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "HAYVAN ÇİFTLİĞİNDE ÇIKAN YANGIN KONTROL ALTINA ALINDI Kırklareli'nin Demirköy ilçesinde bir hayvan ç",
+      "checkedAt": "2026-12-09T09:36:07.178Z"
+    },
+    {
+      "key": "e3df2581da86f797",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Uluslararası Heyetten İl Müdürlüğüne Ziyaret",
+      "snippet": "https://www.edirnegazetesi.com.tr/tarimsal-destekler-ve-uretim-faaliyetleri-degerlendirildi/51993/",
+      "checkedAt": "2026-12-09T09:36:29.125Z"
+    },
+    {
+      "key": "6dd140b24d227f7f",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Evde Uyuşturucu ve Silah Ele Geçirildi https://www.edirneninsesi.com.tr/evde-uyusturucu-ve-silah-ele",
+      "checkedAt": "2026-12-09T09:36:32.555Z"
     }
   ],
-  "lastUpdated": "2026-12-09T09:07:07.864Z"
+  "lastUpdated": "2026-12-09T09:36:32.555Z"
 }
