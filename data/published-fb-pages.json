@@ -2001,7 +2001,15 @@
       "skipReason": "duplicate",
       "snippet": "https://www.edirnegazetesi.com.tr/lalapasa-belediye-baskani-yeni-parti-ye-katildi/51997/",
       "checkedAt": "2026-12-09T16:06:30.732Z"
+    },
+    {
+      "key": "627ccf3549206d3d",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne Valisi Ahmet Karakaya eşi Özlem Karakaya ile birlikte, yaklaşık 150 yıl aradan sonra yeniden ",
+      "checkedAt": "2026-12-09T16:37:13.811Z"
     }
   ],
-  "lastUpdated": "2026-12-09T16:06:39.274Z"
+  "lastUpdated": "2026-12-09T16:37:30.369Z"
 }
