@@ -1,76 +1,6 @@
 {
   "items": [
     {
-      "key": "ed4d5d71fbfc29a0",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Vali Karakaya'dan Tarihi Mekanlara Ve Esnafa Ziyaret",
-      "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte; 📌Selimiye Cami 📌Taş Odalar 📌 Muradiye Cami ve Me",
-      "checkedAt": "2026-12-06T22:11:08.611Z"
-    },
-    {
-      "key": "9b29db4307e72e9d",
-      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "out_of_region",
-      "snippet": "Anahtar Parti Tekirdağ İl Başkanlığı 1. Olağanüstü Kongresinde İl Başkanlığına tekrardan seçilen Say",
-      "checkedAt": "2026-12-06T22:16:36.865Z"
-    },
-    {
-      "key": "ed4d5d71fbfc29a0",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Vali Karakaya'dan Tarihi Mekanlar Ve Esnaf Ziyareti",
-      "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte; 📌Selimiye Cami 📌Taş Odalar 📌 Muradiye Cami ve Me",
-      "checkedAt": "2026-12-06T22:40:36.180Z"
-    },
-    {
-      "key": "ed4d5d71fbfc29a0",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Vali Karakaya'dan Tarihi Mekanlara Ve Esnafa Ziyaret",
-      "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte; 📌Selimiye Cami 📌Taş Odalar 📌 Muradiye Cami ve Me",
-      "checkedAt": "2026-12-06T22:46:18.449Z"
-    },
-    {
-      "key": "718e173783f711ce",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Günaydın Uzunköprü! Tüm vatandaşlarımıza iyi günler, esnafımıza hayırlı işler diliyoruz.",
-      "checkedAt": "2026-12-07T07:35:43.132Z"
-    },
-    {
-      "key": "fc5ca6cabb3f852b",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Vali Karakaya'dan Çocuk Evine Ziyaret",
-      "snippet": "Edirne Valisi Ahmet Karakaya ve eşi Özlem Karakaya Hanımefendi, Melahat Hulusi Datenin Çocuk Evini ziyaret ederek çocukl",
-      "checkedAt": "2026-12-07T07:36:03.439Z"
-    },
-    {
-      "key": "6eeef37755cb5098",
-      "pageName": "Hür Gazete",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "2027 Yılı Ücretleri Netleşti",
-      "snippet": "EDİRNE’DE 2027 YILI SU, ÇÖP VE İŞ MAKİNESİ KİRALAMA ÜCRETLERİ BELLİ OLDU Haberin detayı: https://uzunkopruhurgazete.com/",
-      "checkedAt": "2026-12-07T09:36:09.749Z"
-    },
-    {
-      "key": "c85c23e8ed4e6299",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "İYİ Parti'den Belediye Meclisi Kararlarına Eleştiri",
-      "snippet": "İYİ PARTİ İLÇE BAŞKANI AKIN’DAN BELEDİYE YÖNETİMİNE VE AK PARTİ’YE ELEŞTİRİ! -Ergene A.Ş.’ye hizmet aktarımı, sosyal yar",
-      "checkedAt": "2026-12-07T10:09:59.077Z"
-    },
-    {
       "key": "c0b4147984ae639c",
       "pageName": "Trakya Üniversitesi",
       "status": "PUBLISHED",
@@ -2527,7 +2457,72 @@
       "skipReason": "incomplete_5n1k_low_quality",
       "snippet": "Kaymakamımız Sayın Muammer Köken’in Cumhuriyet Halk Partisi Uzunköprü İlçe Başkanlığımıza gerçekleşt",
       "checkedAt": "2026-12-10T12:05:53.698Z"
+    },
+    {
+      "key": "1857013126443197",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "UZUNKÖPRÜ ANKETİNDE MARTİN’E YÜZDE 52,2 DESTEK Haberin detayı: https://uzunkopruhurgazete.com/uzunko",
+      "checkedAt": "2026-12-10T12:36:11.454Z"
+    },
+    {
+      "key": "c320dfba5854e729",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-dunya-insan-haklari-gunu-etkinligi-duzenlendi/52010/",
+      "checkedAt": "2026-12-10T12:36:16.674Z"
+    },
+    {
+      "key": "2822fb08d3c2670c",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "SELİM BEKAR YAZDI:HALKIN İÇİNDE BİR BAŞKAN Haberin detayı: https://uzunkopruhurgazete.com/selim-beka",
+      "checkedAt": "2026-12-10T12:36:30.675Z"
+    },
+    {
+      "key": "bf30e6ba90b5d2e8",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ESNAFTAN BAĞ-KUR VE BORÇ FAİZİ ÇAĞRISI",
+      "snippet": "https://www.edirnegazetesi.com.tr/esnaftan-cagri-bag-kur-7-bin-200-gune-dusurulsun-borc-faizleri-silinsin/52009/",
+      "checkedAt": "2026-12-10T12:36:52.202Z"
+    },
+    {
+      "key": "bfa97a04cf5dfb21",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "KASABALI YAZDI:inşallah birisi çıkmaz can sıkmaz moral bozmaz Haberin detayı: https://uzunkopruhurga",
+      "checkedAt": "2026-12-10T12:37:06.206Z"
+    },
+    {
+      "key": "1834beb059097c41",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "EDİRNE’DE CANLI HAYVAN TİCARETİ YAPANLARA EĞİTİM Edirne İl Tarım ve Orman Müdürlüğü tarafından canlı",
+      "checkedAt": "2026-12-10T12:37:09.065Z"
+    },
+    {
+      "key": "478b017f238020d6",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "party",
+      "snippet": "ORHAN KALYONCU YAZDI:BİR İSTİFANIN ARDINDAN Haberin detayı: https://uzunkopruhurgazete.com/orhan-kal",
+      "checkedAt": "2026-12-10T12:37:26.369Z"
+    },
+    {
+      "key": "463b81f3c54378f3",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "MÜFİT DEMİRKOL YAZDI: PALAVRA Haberin detayı: https://uzunkopruhurgazete.com/mufit-demirkol-yazdi-pa",
+      "checkedAt": "2026-12-10T12:37:40.369Z"
     }
   ],
-  "lastUpdated": "2026-12-10T12:05:53.699Z"
+  "lastUpdated": "2026-12-10T12:37:40.369Z"
 }
