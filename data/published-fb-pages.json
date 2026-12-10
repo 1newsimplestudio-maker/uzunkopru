@@ -2316,7 +2316,24 @@
       "skipReason": "incomplete_5n1k_low_quality",
       "snippet": "Gazetemizin YouTube kanalına ücretsiz şekilde abone olarak bize destek olabilirsiniz.",
       "checkedAt": "2026-12-10T08:36:04.536Z"
+    },
+    {
+      "key": "80c2ae3382ca5322",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "İlahi Ve Kasideleriyle 8 Ülkede Gönüllere Dokundu https://www.edirneninsesi.com.tr/ilahi-ve-kasidele",
+      "checkedAt": "2026-12-10T09:36:07.627Z"
+    },
+    {
+      "key": "919d0b110126f4e0",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "EDİRNE'DE İNSAN HAKLARI İÇİN FARKINDALIK STANDI AÇILDI",
+      "snippet": "Edirne’de 10 Aralık Dünya İnsan Hakları Günü dolayısıyla Edirne Valiliği İnsan Hakları Kurulu tarafından Saraçlar Caddes",
+      "checkedAt": "2026-12-10T09:36:24.191Z"
     }
   ],
-  "lastUpdated": "2026-12-10T08:36:04.536Z"
+  "lastUpdated": "2026-12-10T09:36:24.193Z"
 }
