@@ -1,39 +1,6 @@
 {
   "items": [
     {
-      "key": "61f0a86319901693",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "UYUŞTURUCU OPERASYONUNDA YAKALANAN 10 ZANLI TUTUKLANDI Tekirdağ merkezli 3 ilde düzenlenen uyuşturuc",
-      "checkedAt": "2026-12-07T10:28:23.240Z"
-    },
-    {
-      "key": "6fbca31b87313a7e",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "TUNCER IŞIK YAZDI:YASAKLAR GÖNÜLLERE İŞLEMEZ Haberin detayı: https://uzunkopruhurgazete.com/tuncer-i",
-      "checkedAt": "2026-12-07T10:28:37.241Z"
-    },
-    {
-      "key": "519621e01f417612",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Kadın Muhasebecilerin Başarı Hikayeleri Konuşulacak",
-      "snippet": "UZUNKÖPRÜ’DE KADIN MUHASEBECİLERİN BAŞARI HİKAYELERİ KONUŞULACAK Uzunköprü Uygulamalı Bilimler Yüksekokulu tarafından dü",
-      "checkedAt": "2026-12-07T10:29:10.797Z"
-    },
-    {
-      "key": "b5a022b6584e1791",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Gencan:\"Kendi Öz Kaynaklarımızla Kazandırdık\" Edirne Belediyesi, son bir yıl içerisinde öz kaynaklar",
-      "checkedAt": "2026-12-07T10:29:13.722Z"
-    },
-    {
       "key": "f157b513d5148b31",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2523,7 +2490,43 @@
       "cardTitle": "ŞEHİT AİLESİNE KANDİL ZİYARETİ",
       "snippet": "Kaymakam Emre Can ELMAS, İl Müdürümüz Harun TOHUMCU ve İl Müdür yardımcımız, 10.12.2001 tarihinde Muş’ta Şehit olan Ayha",
       "checkedAt": "2026-12-10T13:37:55.329Z"
+    },
+    {
+      "key": "0979a7e447586235",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ BELEDİYESİ'NDEN KANDİL SİMİDİ İKRAMI",
+      "snippet": "UZUNKÖPRÜ BELEDİYESİ’NDEN KANDİL SİMİDİ İKRAMI Uzunköprü Belediyesi, üç ayların başlangıcını müjdeleyen Regaip Kandili d",
+      "checkedAt": "2026-12-10T14:06:17.966Z"
+    },
+    {
+      "key": "db6a38d82af25714",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ŞEHİT AİLESİNE KANDİL ZİYARETİ",
+      "snippet": "Kaymakam Emre Can ELMAS, İl Müdürümüz Harun TOHUMCU ve İl Müdür yardımcımız, 22.05.1995 tarihinde Kırklareli’de görevi b",
+      "checkedAt": "2026-12-10T14:07:01.484Z"
+    },
+    {
+      "key": "55b3fce32a28e387",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "FOTOĞRAFLARLA EDİRNE SERGİSİ AÇILDI",
+      "snippet": "Şengül, Edirne'nin Güzelliklerini Sanatla Buluşturdu https://www.edirneninsesi.com.tr/sengul-edirne-nin-guzelliklerini-s",
+      "checkedAt": "2026-12-10T14:07:45.361Z"
+    },
+    {
+      "key": "69418f768e5f1b25",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Kore Gazisi Arif Bacı'ya Anlamlı Vefa Ziyareti",
+      "snippet": "Kaymakam Sayın Emre Can ELMAS, İl Müdürümüz Sayın Harun TOHUMCU ve İl Müdür Yardımcımız, Kore Gazisi Arif BACI ve kıymet",
+      "checkedAt": "2026-12-10T14:08:18.341Z"
     }
   ],
-  "lastUpdated": "2026-12-10T13:37:55.331Z"
+  "lastUpdated": "2026-12-10T14:08:18.342Z"
 }
