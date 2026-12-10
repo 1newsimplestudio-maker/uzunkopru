@@ -1,22 +1,6 @@
 {
   "items": [
     {
-      "key": "8bb90d26066663ab",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/ucretli-ogretmenlere-kadro-cagrisi/51958/",
-      "checkedAt": "2026-12-07T10:36:26.494Z"
-    },
-    {
-      "key": "2741603f787d2654",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/zeytinyagina-cografi-isaretle-pazar-avantaji/51957/",
-      "checkedAt": "2026-12-07T10:36:29.838Z"
-    },
-    {
       "key": "683e3973a3ab6913",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2531,7 +2515,24 @@
       "skipReason": "duplicate",
       "snippet": "🇹🇷 YENİ PARTİLİ BELEDİYE BAŞKANLARI 1. DEĞERLENDİRME TOPLANTISI’NDAYIZ! Genel Başkanımız Sayın Özg",
       "checkedAt": "2026-12-10T17:06:15.000Z"
+    },
+    {
+      "key": "12c9ca2ccc35cd27",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Çocuk Evlerinde Regaip Kandili Programı Düzenlendi",
+      "snippet": "İl Müdürlüğümüze bağlı Melahat Hulusi Datenin Çocuk Evleri Sitesi Müdürlüğünde Regaip Kandili vesilesiyle kandil program",
+      "checkedAt": "2026-12-10T17:36:22.832Z"
+    },
+    {
+      "key": "d30787154b4fb82b",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "İl Müdürlüğümüze bağlı Edirne Huzurevinde Regaip Kandili vesilesiyle kandil programı düzenlendi. Oku",
+      "checkedAt": "2026-12-10T17:36:22.839Z"
     }
   ],
-  "lastUpdated": "2026-12-10T17:06:15.000Z"
+  "lastUpdated": "2026-12-10T17:36:22.839Z"
 }
