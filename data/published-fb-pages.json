@@ -1,30 +1,6 @@
 {
   "items": [
     {
-      "key": "7fa2f562b99c717f",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "AKP DÖNEMİNDE CEZAEVİ NÜFUSU 7,4 KATINA ÇIKTI Haberin detayı: https://uzunkopruhurgazete.com/akp-don",
-      "checkedAt": "2026-12-07T10:29:34.097Z"
-    },
-    {
-      "key": "4537aa70964abb6d",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "KÖYLERİN 2027 SU VE ATIK TARİFESİ BELLİ OLDU Edirne İl Genel Meclisi'nin Aralık ayı toplantılarında,",
-      "checkedAt": "2026-12-07T10:29:39.347Z"
-    },
-    {
-      "key": "6ec404e4994989bd",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "https://www.edirnegazetesi.com.tr/kafe-restoran-ve-otellerde-yeni-donem-basliyor/51955/",
-      "checkedAt": "2026-12-07T10:29:42.933Z"
-    },
-    {
       "key": "d7b46d79900c2e39",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2527,7 +2503,33 @@
       "cardTitle": "Bülent Kanlılar'dan Hür Gazete'ye Anlamlı Ziyaret",
       "snippet": "Uzunköprü İNŞAAT SANATKARLARI ve İNŞAAT MALZ. YAP. OD. BŞK. Bülent Kanlılar gazetemizi ziyaret etti.Kendisine nazik ziya",
       "checkedAt": "2026-12-10T14:33:50.807Z"
+    },
+    {
+      "key": "823e7dfaee27bebf",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN'DA KİTAP KAFE'DE ÖĞRENCİ BULUŞMASI",
+      "snippet": "📚 KİTAP KAFE’DE KİTAP BULUŞMASI! Trakya Üniversitesi öğrencileri tarafından düzenlenen Kitap Buluşması etkinliğinde öğr",
+      "checkedAt": "2026-12-10T15:06:49.833Z"
+    },
+    {
+      "key": "89f8e2bf26b3eb76",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Edirne'de Dev Operasyon: 26 Ton Kaçak Alkol Ele Geçirildi",
+      "snippet": "Edirne'de 26 Ton 884 Kilo Kaçak Alkol Ele Geçirildi https://www.edirneninsesi.com.tr/edirne-de-26-ton-884-kilo-kacak-alk",
+      "checkedAt": "2026-12-10T15:07:18.559Z"
+    },
+    {
+      "key": "76c2f73c19cf450f",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "DÜNYA ŞAMPİYONU EYLÜL'E OKULUNDA COŞKULU KARŞILAMA Brezilya'nın Rio de Janeiro kentinde düzenlenen D",
+      "checkedAt": "2026-12-10T15:07:23.452Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:33:50.809Z"
+  "lastUpdated": "2026-12-10T15:07:23.452Z"
 }
