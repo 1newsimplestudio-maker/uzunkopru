@@ -1,73 +1,6 @@
 {
   "items": [
     {
-      "key": "c0b4147984ae639c",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Trakya Üniversitesi'nde Osteoporoz Polikliniği 25 Yaşında",
-      "snippet": "TRAKYA ÜNİVERSİTESİ OSTEOPOROZ POLİKLİNİĞİ 25. YILINI BİLİMSEL TOPLANTIYLA KUTLADI Trakya Üniversitesi Tıp Fakültesi Fiz",
-      "checkedAt": "2026-12-07T10:10:29.504Z"
-    },
-    {
-      "key": "1f368da0cbf6fbd4",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "SELİM BEKAR YAZDI:EMEKLİYLE DALGA MI GEÇİYORSUNUZ? Haberin detayı: https://uzunkopruhurgazete.com/se",
-      "checkedAt": "2026-12-07T10:25:15.882Z"
-    },
-    {
-      "key": "d458f5a84cf03b7b",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "AŞÇIOĞLU MAHALLESİ'NDE DEVAMSIZLIĞA TAVİZ YOK",
-      "snippet": "AŞÇIOĞLU MAHALLESİ MUHTARI KANBUR’DAN NET MESAJ: \"OKULA ÇOCUĞUNU GÖNDERMEYENE YARDIM YOK\" Aşçıoğlu Mahallesi Muhtarı Ali",
-      "checkedAt": "2026-12-07T10:25:51.811Z"
-    },
-    {
-      "key": "224a0060b7ad72c2",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDEN KOSOVALI AKADEMİSYENLERE MENTÖRLÜK EĞİTİMİ",
-      "snippet": "TRAKYA ÜNİVERSİTESİNDE “BALKANLARDA EĞİTİMDE KARDEŞLİK KÖPRÜLERİ” PROJESİ KAPSAMINDA KOSOVALI AKADEMİSYENLERE MENTÖRLÜK ",
-      "checkedAt": "2026-12-07T10:26:23.356Z"
-    },
-    {
-      "key": "2e4e9098394a582f",
-      "pageName": "Keşan Belediyesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "ERİKLİ SAHİLİMİZ DOĞALGAZA KAVUŞUYOR! Erikli Sahilimizde GAZDAŞ tarafından başlatılan doğalgaz altya",
-      "checkedAt": "2026-12-07T10:26:28.399Z"
-    },
-    {
-      "key": "4a7236ed231f4919",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/erikli-sahili-dogalgaza-kavusuyor/51956/",
-      "checkedAt": "2026-12-07T10:26:32.280Z"
-    },
-    {
-      "key": "a15a943c375be52f",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Kırklareli'nde, yasa dışı yollarla yurt dışına çıkmaya hazırlandığı belirlenen Fetullahçı Terör Örgü",
-      "checkedAt": "2026-12-07T10:26:35.203Z"
-    },
-    {
-      "key": "6c265e59ed0eb32b",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "BİR KİŞİNİN ÖLDÜĞÜ BIÇAKLI KAVGAYLA İLGİLİ 1 ZANLI TUTUKLANDI Tekirdağ'da bir kişinin öldüğü bıçaklı",
-      "checkedAt": "2026-12-07T10:26:40.368Z"
-    },
-    {
       "key": "af199a115228bd09",
       "pageName": "Hür Gazete",
       "status": "SKIPPED",
@@ -2522,7 +2455,73 @@
       "skipReason": "external_link_unreachable_stub",
       "snippet": "MÜFİT DEMİRKOL YAZDI: PALAVRA Haberin detayı: https://uzunkopruhurgazete.com/mufit-demirkol-yazdi-pa",
       "checkedAt": "2026-12-10T12:37:40.369Z"
+    },
+    {
+      "key": "d5af6c4df1db2de3",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "commercial_advertisement",
+      "snippet": "2027 yılı takvim siparişlerimizi teslim ediyoruz.Bizden fiyat almadan sipariş vermeyiniz.Esnaf ve mu",
+      "checkedAt": "2026-12-10T13:05:54.736Z"
+    },
+    {
+      "key": "91b69562173edc61",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Brezilya'nın Rio de Janeiro kentinde düzenlenen Dünya Liseler Şampiyonası'nda (ISF Gymnasiade 2026) ",
+      "checkedAt": "2026-12-10T13:05:57.995Z"
+    },
+    {
+      "key": "453950ef28191741",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "KİMSESİZ VATANDAŞA MAHALLELİ SAHİP ÇIKTI",
+      "snippet": "Cenazesinde de Kimsesizliği Ortaya Çıktı Geçtiğimiz günlerde kaldığı barakada 72 yaşında hayatını kaybeden Mehmet Celepg",
+      "checkedAt": "2026-12-10T13:06:25.052Z"
+    },
+    {
+      "key": "cb1ec93501617b89",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Kapitan Andreevo'da Modernizasyon: Şerit Sayısı Artırılıyor https://www.edirneninsesi.com.tr/kapitan",
+      "checkedAt": "2026-12-10T13:06:29.038Z"
+    },
+    {
+      "key": "a84d47891a7667c2",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "DÜNYA ŞAMPİYONU EYLÜL'E OKULUNDA COŞKULU KARŞILAMA",
+      "snippet": "https://www.edirnegazetesi.com.tr/dunya-sampiyonu-eylul-e-okulunda-coskulu-karsilama/52011/",
+      "checkedAt": "2026-12-10T13:06:55.689Z"
+    },
+    {
+      "key": "178529a5dfb2cc38",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "Dönmez, Dünya Şampiyonluğuyla Karşılandı https://www.edirneninsesi.com.tr/donmez-dunya-sampiyonluguy",
+      "checkedAt": "2026-12-10T13:06:55.691Z"
+    },
+    {
+      "key": "f72e10ed672c7790",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Kandil Lokmaları Keşanlılara İkram Edildi https://www.edirneninsesi.com.tr/kandil-lokmalari-kesanlil",
+      "checkedAt": "2026-12-10T13:06:59.836Z"
+    },
+    {
+      "key": "98b0bb96d3fa7656",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Yardımlaşma ve Dayanışma İçin Bir Araya Geldiler https://www.edirneninsesi.com.tr/yardimlasma-ve-day",
+      "checkedAt": "2026-12-10T13:07:02.891Z"
     }
   ],
-  "lastUpdated": "2026-12-10T12:37:40.369Z"
+  "lastUpdated": "2026-12-10T13:07:02.891Z"
 }
