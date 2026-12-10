@@ -2409,7 +2409,76 @@
       "cardTitle": "EDİRNE BELEDİYESİ'NDEN KANDİL SİMİDİ İKRAMI",
       "snippet": "Belediyeden Vatandaşa Kandil Simidi İkramı Edirne Belediye Başkanlığı tarafından geleneksel hale getirilen Kandil Simidi",
       "checkedAt": "2026-12-10T10:36:31.589Z"
+    },
+    {
+      "key": "e2fc65bb18cc62d4",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Regaip Kandili dolayısıyla Edirne Belediyesi olarak Saraçlar Caddesi ve Eski Cami önünde hemşehriler",
+      "checkedAt": "2026-12-10T11:05:49.413Z"
+    },
+    {
+      "key": "b850ecae17a7ef8f",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN BELEDİYESİ'NDEN KANDİL LOKMASI İKRAMI",
+      "snippet": "Regaib Kandili’nin bereketini ve manevi huzurunu hemşehrilerimizle paylaştık. Regaib Kandili dolayısıyla hemşehrilerimiz",
+      "checkedAt": "2026-12-10T11:06:22.051Z"
+    },
+    {
+      "key": "c2871cab655f0302",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MERİÇ VE TUNCA'DA BAKIM VE TEMİZLİK",
+      "snippet": "DSİ 11. Bölge Müdürlüğünden Meriç ve Tunca'da Temizlik Çalışması https://www.edirneninsesi.com.tr/dsi-11-bolge-mudurlugu",
+      "checkedAt": "2026-12-10T11:06:48.712Z"
+    },
+    {
+      "key": "f4a16aa2a2c161e5",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "commercial_advertisement",
+      "snippet": "Edirne’de yılbaşı alışverişinin en keyifli adresi hazır! Çam ağacı çeşitleri, yeni yıl dekorasyon ür",
+      "checkedAt": "2026-12-10T11:07:16.369Z"
+    },
+    {
+      "key": "fd27b6f4f3115015",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "AGD EDİRNE ŞUBE BAŞKANI İRİŞ: 'FİLİSTİN'DE YAŞANANLAR İNSAN HAKLARINA AYKIRI'",
+      "snippet": "Dünya İnsan Hakları Günü'nde Filistin Vurgusu https://www.edirneninsesi.com.tr/dunya-insan-haklari-gunu-nde-filistin-vur",
+      "checkedAt": "2026-12-10T11:07:42.117Z"
+    },
+    {
+      "key": "79ee6b1f3b0ed41a",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/tredas-tan-is-guvenligine-muzikli-farkindalik/52008/",
+      "checkedAt": "2026-12-10T11:07:46.134Z"
+    },
+    {
+      "key": "055c1503faf95206",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "İPSALA'DA UZUN TIR KUYRUĞU",
+      "snippet": "https://www.edirnegazetesi.com.tr/ipsala-da-tir-kuyrugu/52006/",
+      "checkedAt": "2026-12-10T11:08:06.382Z"
+    },
+    {
+      "key": "ed625dada11fbab1",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "HAVSA'DA TAŞIMALI EĞİTİM SERVİSLERİ DENETLENDİ",
+      "snippet": "https://www.edirnegazetesi.com.tr/havsa-da-tasimali-egitim-servisleri-denetlendi/52005/",
+      "checkedAt": "2026-12-10T11:08:26.211Z"
     }
   ],
-  "lastUpdated": "2026-12-10T10:36:31.591Z"
+  "lastUpdated": "2026-12-10T11:08:26.212Z"
 }
