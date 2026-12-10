@@ -1,32 +1,6 @@
 {
   "items": [
     {
-      "key": "c7fefcf99270ae44",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "https://www.edirnegazetesi.com.tr/karakaya-devletimiz-engelli-bireylerin-yaninda/51962/",
-      "checkedAt": "2026-12-07T12:07:18.791Z"
-    },
-    {
-      "key": "e2c3590ce03408a2",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Engelliler Günü'nde Duygu Dolu Gösteri",
-      "snippet": "Sevgiyle Büyüyen Yüreklerden Duygu Dolu Gösteri https://www.edirneninsesi.com.tr/sevgiyle-buyuyen-yureklerden-duygu-dolu",
-      "checkedAt": "2026-12-07T12:07:56.889Z"
-    },
-    {
-      "key": "a0dd9ae02d9b8cb6",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Edirne Belediye Meclisinde İki Katip Üye İstifa Etti",
-      "snippet": "BELEDİYE MECLİSİNDE İKİ KATİP ÜYE İSTİFA ETTİ Edirne Belediye Meclisinde geçtiğimiz günlerde yaşanan tartışmanın ardında",
-      "checkedAt": "2026-12-07T12:08:30.214Z"
-    },
-    {
       "key": "9822a4ce70c25af1",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2531,7 +2505,32 @@
       "skipReason": "duplicate_in_same_run",
       "snippet": "TRAKYA ÜNİVERSİTESİ VE İSTANBUL ÜNİVERSİTESİ “PAYİTAHTLAR BULUŞUYOR” TEMASIYLA ORTAK SENATO TOPLANTI",
       "checkedAt": "2026-12-10T19:06:28.501Z"
+    },
+    {
+      "key": "7ff6ed18452951ab",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Üç ayların müjdecisi Regaip Kandili dolayısıyla Valimiz Ahmet Karakaya ve eşi Özlem Karakaya Hanımef",
+      "checkedAt": "2026-12-10T19:36:01.441Z"
+    },
+    {
+      "key": "e177912fee45529c",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Keşan'da Gençlerle Söyleşi Buluşması",
+      "snippet": "AK Parti Keşan Gençlik Kolları tarafından düzenlenen “Söz Gençlikte” programında gençlerimizin konuğu olduk. Gençlerimiz",
+      "checkedAt": "2026-12-10T19:36:26.000Z"
+    },
+    {
+      "key": "d7c1faa9a658cd9d",
+      "pageName": "Edirne Postası",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "TRAKYA ÜNİVERSİTESİ VE İSTANBUL ÜNİVERSİTESİ “PAYİTAHTLAR BULUŞUYOR” TEMASIYLA ORTAK SENATO TOPLANTI",
+      "checkedAt": "2026-12-10T19:36:37.209Z"
     }
   ],
-  "lastUpdated": "2026-12-10T19:06:28.501Z"
+  "lastUpdated": "2026-12-10T19:36:37.209Z"
 }
