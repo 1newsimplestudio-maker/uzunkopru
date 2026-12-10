@@ -2114,7 +2114,90 @@
       "cardTitle": "EMEKLİLERDEN MAAŞ TALEBİ: 'ASGARİ ÜCRET ARTIRILSIN'",
       "snippet": "EMEKLİLER ZAMLAR İÇİN TALEPTE BULUNDU… Emekli Dernekleri Federasyonu (EMDERF) ile Edirne Emekliler Derneği (EED), 2027 y",
       "checkedAt": "2026-12-10T06:06:10.298Z"
+    },
+    {
+      "key": "cdd74bebe4bafae0",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Dün gece Uzunköprü İlçe Müftülüğümüz tarafından düzenlenen, Prof. Dr. İhsan Çapcıoğlu’nun konuşmacı ",
+      "checkedAt": "2026-12-10T06:35:45.366Z"
+    },
+    {
+      "key": "75a68cc53d22c639",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "SKIPPED",
+      "skipReason": "empty_greeting_or_condolence",
+      "snippet": "Regaip Kandilimizin ülkemize ve tüm İslam alemine sağlık, huzur ve barış getirmesi dileğiyle. Kandil",
+      "checkedAt": "2026-12-10T06:35:47.791Z"
+    },
+    {
+      "key": "819584d0bc552546",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "empty_greeting",
+      "snippet": "Regaip Kandilimizin ülkemize ve tüm İslam alemine sağlık, huzur ve barış getirmesi dileğiyle. Kandil",
+      "checkedAt": "2026-12-10T06:35:50.428Z"
+    },
+    {
+      "key": "89e153f5817b6de2",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Trakya Üniversitesinden TÜBİTAK 1002-A Proje Başarısı",
+      "snippet": "TRAKYA ÜNİVERSİTESİNDEN TÜBİTAK 1002-A PROGRAMI KAPSAMINDA BİR PROJE BAŞARISI DAHA Trakya Üniversitesi, bilimsel araştır",
+      "checkedAt": "2026-12-10T06:36:13.844Z"
+    },
+    {
+      "key": "79530c8ef372b640",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE VALİSİ KARAKAYA'DAN İNSAN HAKLARI GÜNÜ MESAJI",
+      "snippet": "Edirne Valisi Ahmet Karakaya’nın 10 Aralık Dünya İnsan Hakları Günü Mesajı İnsan hakları; insanın doğuştan sahip olduğu,",
+      "checkedAt": "2026-12-10T06:36:41.545Z"
+    },
+    {
+      "key": "41b8a1148c8aae02",
+      "pageName": "Havsa Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "empty_greeting",
+      "snippet": "Üç Ayların müjdecisi Regaip Kandili’nin birlik ve beraberliğimizi pekiştirmesini, ilçemize ve ülkemi",
+      "checkedAt": "2026-12-10T06:36:44.566Z"
+    },
+    {
+      "key": "59507c635378802e",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/yil-bitmeden-yaptirana-22-bin-591-tl-tasarruf/52000/",
+      "checkedAt": "2026-12-10T06:36:49.326Z"
+    },
+    {
+      "key": "0603dc0d47a95d40",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "10 ARALIK DÜNYA İNSAN HAKLARI GÜNÜ İnsan hakları; dili, dini, kimliği, düşüncesi ve yaşam biçimi ne ",
+      "checkedAt": "2026-12-10T06:36:49.326Z"
+    },
+    {
+      "key": "3186bd86171637b6",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE, HEKİM SAYISINDA TÜRKİYE İKİNCİSİ OLDU",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-hekim-sayisinda-turkiye-ikincisi/51999/",
+      "checkedAt": "2026-12-10T06:37:16.911Z"
+    },
+    {
+      "key": "9782caa368164984",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/karakaya-kirkpinar-er-meydani-ni-inceledi/51998/",
+      "checkedAt": "2026-12-10T06:37:20.159Z"
     }
   ],
-  "lastUpdated": "2026-12-10T06:06:10.300Z"
+  "lastUpdated": "2026-12-10T06:37:20.159Z"
 }
