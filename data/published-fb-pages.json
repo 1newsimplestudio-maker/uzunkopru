@@ -1,33 +1,6 @@
 {
   "items": [
     {
-      "key": "c7ec8755ce72da6a",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "AVARIZ HEYETİNDEN KÖSE'YE ZİYARET",
-      "snippet": "https://www.edirnegazetesi.com.tr/avariz-heyetinden-islam-kose-ye-ziyaret/51959/",
-      "checkedAt": "2026-12-07T11:07:14.824Z"
-    },
-    {
-      "key": "36442e37e0b7157f",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Süloğlu'ndan Oğuz Kurban'a Hayırlı Olsun Ziyareti",
-      "snippet": "https://www.edirnegazetesi.com.tr/suloglu-ndan-oguz-kurban-a-hayirli-olsun-ziyareti/51960/",
-      "checkedAt": "2026-12-07T11:36:17.493Z"
-    },
-    {
-      "key": "33e9007dd23fbd5e",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Edirne Balık Pazarı'nda İstavrit Fiyatı Düştü",
-      "snippet": "İstavrit Bollaştı, Vatandaş Balığa Koştu https://www.edirneninsesi.com.tr/istavrit-bollasti-vatandas-baliga-kostu/45728/",
-      "checkedAt": "2026-12-07T11:37:09.598Z"
-    },
-    {
       "key": "badddd2c9173b924",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2532,7 +2505,33 @@
       "skipReason": "duplicate",
       "snippet": "Regaip Kandili vesilesiyle Muradiye Camii’nde ilçe örgütümüzle birlikte hemşehrilerimizle bir araya ",
       "checkedAt": "2026-12-10T18:06:06.573Z"
+    },
+    {
+      "key": "dd0692ab246d2c5b",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Vali Karakaya'ya Kurumlarca Anlamlı Ziyaret",
+      "snippet": "Valimiz Ahmet Karakaya’ya bugün; 📌 İstanbul Üniversitesi Rektörü Prof. Dr. Osman Bülent Zülfikar, Trakya Üniversitesi R",
+      "checkedAt": "2026-12-10T18:36:15.397Z"
+    },
+    {
+      "key": "0960e538cabf723a",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE BELEDİYESİ'NDEN KANDİL SİMİDİ İKRAMI",
+      "snippet": "EDİRNE BELEDİYESİ REGAİP KANDİLİ’NDE KANDİL SİMİDİ İKRAM ETTİ… Edirne Belediyesi, Regaip Kandili dolayısıyla vatandaşlar",
+      "checkedAt": "2026-12-10T18:36:46.557Z"
+    },
+    {
+      "key": "fe034ce4f1199084",
+      "pageName": "Edirne Postası",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "LALAPAŞA BELEDİYE BAŞKANI GELDİ‘NİN YENİ PARTİ ROZETİNİ ÖZGÜR ÖZEL TAKTI.. YENİ Parti tarafından Ank",
+      "checkedAt": "2026-12-10T18:36:50.788Z"
     }
   ],
-  "lastUpdated": "2026-12-10T18:06:06.573Z"
+  "lastUpdated": "2026-12-10T18:36:50.788Z"
 }
