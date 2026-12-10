@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "b5849372fca75907",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "Değerli takipçilerimiz gazetemizin youtube kanalına abone olarak bize ücretsiz şekilde destek olabil",
-      "checkedAt": "2026-12-07T10:35:47.391Z"
-    },
-    {
       "key": "5af6e8d8dfdb6b63",
       "pageName": "Trakya Üniversitesi",
       "status": "PUBLISHED",
@@ -2530,7 +2522,16 @@
       "skipReason": "duplicate",
       "snippet": "Edirne'de şehit Ayhan Bücük'ün ailesine Regaip Kandili ziyareti Edirne'de şehit Ayhan Bücük'ün ailes",
       "checkedAt": "2026-12-10T15:36:44.491Z"
+    },
+    {
+      "key": "409dae9e6ffa4492",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Lalapaşa Belediye Başkanı Geldi YENİ Parti'ye Katıldı",
+      "snippet": "Geldi'nin Rozetinin Özel Taktı Edirne’nin Lalapaşa Belediye Başkanı Zafer Sezgin Geldi ve dört belediye meclis üyesi, An",
+      "checkedAt": "2026-12-10T16:36:35.780Z"
     }
   ],
-  "lastUpdated": "2026-12-10T15:36:44.491Z"
+  "lastUpdated": "2026-12-10T16:36:35.782Z"
 }
