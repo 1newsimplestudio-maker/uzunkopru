@@ -2300,7 +2300,23 @@
       "cardTitle": "BAĞIMLILIĞA KARŞI BİLİNÇLİ TOPLUM KONFERANSI",
       "snippet": "AK PARTİ UZUNKÖPRÜ'DEN BAĞIMLILIĞA KARŞI FARKINDALIK HAMLESİ Uzunköprü'de \"Bağımlılığa Karşı Bilinçli Toplum, Sağlıklı G",
       "checkedAt": "2026-12-10T08:08:08.355Z"
+    },
+    {
+      "key": "4f68e601b9d5064a",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "holiday_greeting_or_empty_celebration",
+      "snippet": "Her insanın eşit, özgür ve onurlu bir yaşam sürmesi en temel haktır.🕊️ İnsan haklarına saygı göster",
+      "checkedAt": "2026-12-10T08:36:01.227Z"
+    },
+    {
+      "key": "a22e1ca1310e2878",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Gazetemizin YouTube kanalına ücretsiz şekilde abone olarak bize destek olabilirsiniz.",
+      "checkedAt": "2026-12-10T08:36:04.536Z"
     }
   ],
-  "lastUpdated": "2026-12-10T08:08:08.356Z"
+  "lastUpdated": "2026-12-10T08:36:04.536Z"
 }
