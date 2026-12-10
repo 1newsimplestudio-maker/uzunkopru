@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "5af6e8d8dfdb6b63",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Prof. Dr. Füsun Varol Onuruna Perinatoloji Sempozyumu Düzenlendi",
-      "snippet": "TRAKYA ÜNİVERSİTESİNDE PROF. DR. FÜSUN VAROL ONURUNA PERİNATOLOJİ SEMPOZYUMU DÜZENLENDİ Trakya Üniversitesi Tıp Fakültes",
-      "checkedAt": "2026-12-07T10:36:17.932Z"
-    },
-    {
-      "key": "da240478c9b3c998",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "out_of_scope_lifestyle",
-      "snippet": "Soğuk Hava Cilt Bariyerini Zayıflatıyor https://www.edirneninsesi.com.tr/soguk-hava-cilt-bariyerini-",
-      "checkedAt": "2026-12-07T10:36:22.041Z"
-    },
-    {
       "key": "8bb90d26066663ab",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2531,7 +2514,24 @@
       "cardTitle": "Lalapaşa Belediye Başkanı Geldi YENİ Parti'ye Katıldı",
       "snippet": "Geldi'nin Rozetinin Özel Taktı Edirne’nin Lalapaşa Belediye Başkanı Zafer Sezgin Geldi ve dört belediye meclis üyesi, An",
       "checkedAt": "2026-12-10T16:36:35.780Z"
+    },
+    {
+      "key": "509a05c4b2fadcc3",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Uzunköprü'de Altyapı ve Yol Çalışmaları Sürüyor",
+      "snippet": "İşimiz Gücümüz Uzunköprü. 🚧 📌 Şehrimiz genelinde yol düzenleme çalışmaları yapıldı. 📌 Şehrimiz genelinde su arızaları",
+      "checkedAt": "2026-12-10T17:06:00.578Z"
+    },
+    {
+      "key": "9b33c492dbf9392f",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "🇹🇷 YENİ PARTİLİ BELEDİYE BAŞKANLARI 1. DEĞERLENDİRME TOPLANTISI’NDAYIZ! Genel Başkanımız Sayın Özg",
+      "checkedAt": "2026-12-10T17:06:15.000Z"
     }
   ],
-  "lastUpdated": "2026-12-10T16:36:35.782Z"
+  "lastUpdated": "2026-12-10T17:06:15.000Z"
 }
