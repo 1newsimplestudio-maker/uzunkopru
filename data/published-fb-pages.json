@@ -2231,7 +2231,76 @@
       "cardTitle": "Trakya Üniversitesinden Geçmişten Bugüne Anlamlı Yolculuk",
       "snippet": "Aynı yer, başka zamanlar… 🎞️ Üniversite Hastanemizde şifaya dönüşen umutlar, Devlet Konservatuvarımızdan yükselen melod",
       "checkedAt": "2026-12-10T07:36:26.117Z"
+    },
+    {
+      "key": "7e26ced31cd7b6ff",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE BİTKİSEL YAĞ TESİSİNE KAPASİTE ARTIŞI",
+      "snippet": "UZUNKÖPRÜ’DE BİTKİSEL HAM YAĞ TESİSİNE KAPASİTE ARTIŞI ÇED süreci başlatıldı: Üretim kapasitesi yaklaşık 2,5 kat artacak",
+      "checkedAt": "2026-12-10T08:06:19.898Z"
+    },
+    {
+      "key": "a7860b360813b63a",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "KORKUTAN YANGIN: 50 KİŞİ TAHLİYE EDİLDİ https://www.edirneninsesi.com.tr/korkutan-yangin-50-kisi-tah",
+      "checkedAt": "2026-12-10T08:06:23.919Z"
+    },
+    {
+      "key": "7674cb506f554e9a",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "1 Ocak 2017 Öncesi GSS Borçları Siliniyor",
+      "snippet": "GSS PRİM BORÇLARI SİLİNECEK Genel Sağlık Sigortası (GSS) kapsamında 1 Ocak 2017 öncesine ait ödenmemiş prim borçları, Re",
+      "checkedAt": "2026-12-10T08:06:48.156Z"
+    },
+    {
+      "key": "54c0c5ed077d22bf",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Lalapaşa Belediye Başkanı Zafer Sezgin Geldi YENİ Parti'ye Katıldı",
+      "snippet": "LALAPAŞA BELEDİYE BAŞKANI ZAFER SEZGİN GELDİ YENİ PARTİ’YE KATILDI Edirne siyasetinde hareketli günler yaşanıyor. Lalapa",
+      "checkedAt": "2026-12-10T08:07:13.911Z"
+    },
+    {
+      "key": "4f90867e66ab1f47",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "KORKUTAN YANGIN: ÇOCUKLAR DA TAHLİYE EDİLDİ -Binada yaşayan yaklaşık 50 kişi, itfaiye ve jandarma ek",
+      "checkedAt": "2026-12-10T08:07:16.391Z"
+    },
+    {
+      "key": "7c592b714d7f9bea",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "GREEN URBAN RESİLİENCE PROJESİ SONUÇLARINI UZUNKÖPRÜ'DE KAMUOYUYLA PAYLAŞTI Uzunköprü Belediyesi'nin",
+      "checkedAt": "2026-12-10T08:07:18.684Z"
+    },
+    {
+      "key": "f107d79eb5ed927a",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Uzunköprü'de Kadın Muhasebecilerin Başarı Hikayeleri Paylaşıldı",
+      "snippet": "UZUNKÖPRÜ'DE KADIN MUHASEBECİLERİN BAŞARI HİKAYELERİ KONUŞULDU Uzunköprü Uygulamalı Bilimler Yüksekokulu tarafından düze",
+      "checkedAt": "2026-12-10T08:07:40.315Z"
+    },
+    {
+      "key": "9b8e30826b634804",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "BAĞIMLILIĞA KARŞI BİLİNÇLİ TOPLUM KONFERANSI",
+      "snippet": "AK PARTİ UZUNKÖPRÜ'DEN BAĞIMLILIĞA KARŞI FARKINDALIK HAMLESİ Uzunköprü'de \"Bağımlılığa Karşı Bilinçli Toplum, Sağlıklı G",
+      "checkedAt": "2026-12-10T08:08:08.355Z"
     }
   ],
-  "lastUpdated": "2026-12-10T07:36:26.123Z"
+  "lastUpdated": "2026-12-10T08:08:08.356Z"
 }
