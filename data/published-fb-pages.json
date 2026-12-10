@@ -2333,7 +2333,58 @@
       "cardTitle": "EDİRNE'DE İNSAN HAKLARI İÇİN FARKINDALIK STANDI AÇILDI",
       "snippet": "Edirne’de 10 Aralık Dünya İnsan Hakları Günü dolayısıyla Edirne Valiliği İnsan Hakları Kurulu tarafından Saraçlar Caddes",
       "checkedAt": "2026-12-10T09:36:24.191Z"
+    },
+    {
+      "key": "6954e8a49f9054c8",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "GO2RECYCLING PROJESİ KAPANIŞ TOPLANTISI GERÇEKLEŞTİRİLDİ",
+      "snippet": "🇹🇷🇪🇺 Belediyemizin paydaşlarıyla birlikte yürüttüğü, Avrupa Birliği destekli Interreg NEXT Karadeniz Havzası Program",
+      "checkedAt": "2026-12-10T10:06:05.742Z"
+    },
+    {
+      "key": "8e320604a993ad77",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "Gazetemizin 10 Aralık 2026 Perşembe Sayısı https://uzunkopruhurgazete.com/",
+      "checkedAt": "2026-12-10T10:06:34.747Z"
+    },
+    {
+      "key": "0192e8613cd0a63a",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TEKNOFEST VE TÜBİTAK AR-GE KAMPINA BAŞVURULAR BAŞLADI",
+      "snippet": "Bir teknoloji yarışmasında kendi fikrinle yer almak ister misin? 🚀 Seni Millî Teknoloji Atölyelerinde düzenleyeceğimiz ",
+      "checkedAt": "2026-12-10T10:06:59.273Z"
+    },
+    {
+      "key": "fb5aa42ed22e6acb",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Edirne Belediye Meclisi Yarın Toplanıyor",
+      "snippet": "Edirne Belediye Meclisi Aralık Ayı Olağan Toplantısı II. Birleşimi, Belediye Başkanımız Filiz Gencan’ın başkanlığında 11",
+      "checkedAt": "2026-12-10T10:07:23.794Z"
+    },
+    {
+      "key": "c323036cba972acd",
+      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "empty_greeting",
+      "snippet": "Kandiller; gönüllerin birleştiği, duaların umutla buluştuğu müstesna gecelerdir. Bu mübarek gecenin ",
+      "checkedAt": "2026-12-10T10:07:26.291Z"
+    },
+    {
+      "key": "1aae899e85c1e6fb",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Kırklareli'nde \"yanık sesli müezzin\" olarak tanınan 48 yaşındaki Necmettin Ötün, kendine özgü yorumu",
+      "checkedAt": "2026-12-10T10:07:29.081Z"
     }
   ],
-  "lastUpdated": "2026-12-10T09:36:24.193Z"
+  "lastUpdated": "2026-12-10T10:07:29.081Z"
 }
