@@ -6,6 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { fetchRecentPagePosts, fetchScheduledPagePosts, toIstanbulDateIso, unixToIstanbulDateIso } from './daily-tasks.mjs';
+import { renderNewsCardBuffer } from '../api/_lib/newsCard.js';
 
 const GRAPH_VERSION = 'v22.0';
 const appUrl = (process.env.APP_URL || 'https://uzunkoprudeyasam.vercel.app').replace(/\/$/, '');
@@ -349,16 +350,13 @@ async function fbPublishVideo(mp4Buf, description, scheduleUnix = null) {
 }
 
 async function fetchBrandedNewsCard(cardSpec, type = 'post') {
-  const u = new URL(`${appUrl}/api/news-card`);
-  u.searchParams.set('type', type);
-  u.searchParams.set('title', cardSpec.title || 'Uzunköprü Gündem');
-  if (cardSpec.subtitle) u.searchParams.set('subtitle', cardSpec.subtitle);
-  if (cardSpec.tag) u.searchParams.set('tag', cardSpec.tag);
-  if (cardSpec.accent) u.searchParams.set('accent', cardSpec.accent);
-  u.searchParams.set('t', String(Date.now()));
-  const res = await fetch(u.toString(), { signal: AbortSignal.timeout(20000) });
-  if (!res.ok) throw new Error(`Kart üretilemedi: HTTP ${res.status}`);
-  return Buffer.from(await res.arrayBuffer());
+  return renderNewsCardBuffer({
+    title: cardSpec.title || 'Uzunköprü Gündem',
+    subtitle: cardSpec.subtitle || '',
+    tag: cardSpec.tag || '',
+    accent: cardSpec.accent || 'red',
+    type,
+  });
 }
 
 async function scrapeWebArticle(targetUrl) {

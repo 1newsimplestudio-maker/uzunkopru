@@ -55,6 +55,12 @@ jobs:
       - name: Depoyu indir
         uses: actions/checkout@v4
 
+      - name: Node.js ve Yerel Kart Motorunu Hazırla
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --prefer-offline --no-audit --no-fund
+
       - name: Facebook Sayfalarını Tara ve Uygun Haberi Paylaş
         id: monitor
         env:
@@ -78,4 +84,4 @@ jobs:
           git config user.name "Uzunkoprude Yasam Bot"
           git config user.email "bot@uzunkoprudeyasam.local"
           git add data/published-fb-pages.json
-          git diff --cached --quiet || (git commit -m "chore: update monitored Facebook pages state" && git pull --rebase origin main && git push)
+          git diff --cached --quiet || (git commit -m "chore: update monitored Facebook pages state [skip ci]" && git pull --rebase origin main && git push)

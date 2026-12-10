@@ -1,0 +1,43 @@
+name: Telegram 7-24 Canli Komuta Dinleyicisi
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: uzunkopru-telegram-live-poller
+  cancel-in-progress: false
+
+jobs:
+  listen-telegram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Node.js ve Yerel Kart Motorunu Hazırla
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --prefer-offline --no-audit --no-fund
+
+      - name: FFmpeg Kurulumu
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          fi
+
+      - name: Telegram Mesajlarını Gerçek Zamanlı Dinle ve Uygula
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_FB_API_KEY: ${{ secrets.GEMINI_FB_API_KEY }}
+          CRONJOB_API_KEY: ${{ secrets.CRONJOB_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+          POLL_DURATION_SEC: "265"
+        run: node scripts/telegram-poller.mjs

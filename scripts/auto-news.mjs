@@ -5,6 +5,7 @@ import { pathToFileURL } from 'node:url';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { dedupeNewsItems, isSameNewsEvent, isClickbaitTitle, isSocialNoiseSource } from '../api/_lib/newsDedupe.js';
+import { renderNewsCardBuffer } from '../api/_lib/newsCard.js';
 import { fetchRecentPagePosts, runDailyWatchdog } from './daily-tasks.mjs';
 
 const execFileAsync = promisify(execFile);
@@ -794,7 +795,12 @@ async function main() {
         console.log('✅ Orijinal fotoğraflı haber gönderisi yayınlandı:', postRes.post_id || postRes.id);
       }
     } else {
-      const postPng = await fetchPng(`${appUrl}/api/news-card?type=post&${params.toString()}`);
+      const postPng = await renderNewsCardBuffer({
+        title: edited.cardTitle,
+        subtitle: edited.cardSubtitle || '',
+        accent: edited.accent || 'red',
+        type: 'post',
+      });
       console.log(`Haber gönderi kartı hazır: ${postPng.length} bytes`);
       if (dryRun) {
         console.log('[DRY RUN] Facebook haber gönderisi atlandı.');
@@ -806,7 +812,12 @@ async function main() {
   }
 
   if (doStory) {
-    const storyPng = await fetchPng(`${appUrl}/api/news-card?type=story&${params.toString()}`);
+    const storyPng = await renderNewsCardBuffer({
+      title: edited.cardTitle,
+      subtitle: edited.cardSubtitle || '',
+      accent: edited.accent || 'red',
+      type: 'story',
+    });
     console.log(`Haber hikaye kartı hazır: ${storyPng.length} bytes`);
     if (dryRun) {
       console.log('[DRY RUN] Facebook haber hikayesi atlandı.');

@@ -7,6 +7,7 @@ import crypto from 'node:crypto';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { isSameNewsEvent } from '../api/_lib/newsDedupe.js';
+import { renderNewsCardBuffer } from '../api/_lib/newsCard.js';
 import { fetchRecentPagePosts, runDailyWatchdog } from './daily-tasks.mjs';
 
 const execFileAsync = promisify(execFile);
@@ -1166,7 +1167,13 @@ async function main() {
             }
           } else {
             console.log('⚠️ Görsel küçük önizleme boyutunda olduğu için sayfa kalitesi adına 1080x1080 kurumsal kart üretiliyor.');
-            const cardBuf = await fetchCardPng(`${appUrl}/api/news-card?type=post&${cardParams.toString()}`);
+            const cardBuf = await renderNewsCardBuffer({
+              title: edited.cardTitle || 'Uzunköprü Gündem',
+              subtitle: edited.cardSubtitle || '',
+              tag: edited.cardTag || '',
+              accent: edited.accent || 'navy',
+              type: 'post',
+            });
             if (dryRun) {
               console.log('[DRY RUN] Facebook kart gönderisi atlandı.');
             } else {
@@ -1178,7 +1185,13 @@ async function main() {
             }
           }
         } else {
-          const postBuffer = await fetchCardPng(`${appUrl}/api/news-card?type=post&${cardParams.toString()}`);
+          const postBuffer = await renderNewsCardBuffer({
+            title: edited.cardTitle || 'Uzunköprü Gündem',
+            subtitle: edited.cardSubtitle || '',
+            tag: edited.cardTag || '',
+            accent: edited.accent || 'navy',
+            type: 'post',
+          });
           console.log(`Kurumsal 1080x1080 kart hazır: ${postBuffer.length} bytes`);
           if (dryRun) {
             console.log('[DRY RUN] Facebook gönderisi atlandı.');
@@ -1193,7 +1206,13 @@ async function main() {
       }
 
       if (doStory) {
-        const storyPng = await fetchCardPng(`${appUrl}/api/news-card?type=story&${cardParams.toString()}`);
+        const storyPng = await renderNewsCardBuffer({
+          title: edited.cardTitle || 'Uzunköprü Gündem',
+          subtitle: edited.cardSubtitle || '',
+          tag: edited.cardTag || '',
+          accent: edited.accent || 'navy',
+          type: 'story',
+        });
         console.log(`Hikaye kartı hazır: ${storyPng.length} bytes`);
         if (dryRun) {
           console.log('[DRY RUN] Facebook hikayesi atlandı.');

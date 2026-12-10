@@ -1,4 +1,5 @@
 {
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- public/ api/ package.json vercel.json",
   "functions": {
     "api/*.js": {
       "includeFiles": "assets/**",

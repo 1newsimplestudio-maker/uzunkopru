@@ -37,6 +37,12 @@ jobs:
       - name: Depoyu indir
         uses: actions/checkout@v4
 
+      - name: Node.js ve Yerel Kart Motorunu Hazırla
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --prefer-offline --no-audit --no-fund
+
       - name: Uzunköprüspor Sıradaki Maç Kartlarını Üret ve Facebook'ta Paylaş
         env:
           APP_URL: ${{ secrets.VERCEL_APP_URL }}

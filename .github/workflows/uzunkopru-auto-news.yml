@@ -36,6 +36,12 @@ jobs:
       - name: Depoyu indir
         uses: actions/checkout@v4
 
+      - name: Node.js ve Yerel Kart Motorunu Hazırla
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --prefer-offline --no-audit --no-fund
+
       - name: Yeni Uzunköprü Haberini Bul, Gemini ile Özetle ve Paylaş
         id: news
         env:
@@ -55,4 +61,4 @@ jobs:
           git config user.email "bot@uzunkoprudeyasam.local"
           git pull --rebase origin main || true
           git add data/published-news.json
-          git diff --cached --quiet || (git commit -m "chore: record published Uzunkopru news item" && git push)
+          git diff --cached --quiet || (git commit -m "chore: record published Uzunkopru news item [skip ci]" && git push)

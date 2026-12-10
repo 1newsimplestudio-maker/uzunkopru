@@ -2,6 +2,13 @@
 // 1) Meta Native scheduled_publish_time ile tam saniyesinde (08:00:00, 09:00:00, 12:00:00) ön-planlama
 // 2) Hem published_posts hem scheduled_posts kontrolü ile %100 mükerrer paylaşım koruması
 // 3) Tüm iş akışlarından çağrılabilen merkezi runDailyWatchdog() telafi mekanizması
+import { fetchUzunkopruWeather } from '../api/_lib/weather.js';
+import { renderWeatherCardBuffer } from '../api/_lib/card.js';
+import { fetchUzunkopruPharmacy } from '../api/_lib/pharmacy.js';
+import { renderPharmacyCardBuffer } from '../api/_lib/pharmacyCard.js';
+import { fetchUzunkopruGroupData, fetchUpcomingMatchDetails } from '../api/_lib/sport.js';
+import { renderUpcomingCardBuffer, renderStandingsCardBuffer } from '../api/_lib/sportCard.js';
+
 const GRAPH_VERSION = 'v22.0';
 const MIN_SCHEDULE_LEAD_SEC = 720; // Meta en az 10 dk (600 sn) ister; güvenli marj 12 dk (720 sn)
 const MATCH_CRON_JOB_ID = 9025730; // cron-job.org üzerindeki 7. Görev (Uzunköprüspor Maç Sonucu Takibi)
@@ -311,16 +318,14 @@ export async function runScheduledTask(taskName, opts = {}) {
 
     const target0800 = getIstanbulTargetUnix(trNow.dateIso, 8, 0);
     const canPreSchedule = !force && target0800 - trNow.nowUnix >= MIN_SCHEDULE_LEAD_SEC;
-    const hourParam = trNow.hour < 8 ? '&targetHour=8' : '';
 
-    const wRes = await fetchJson(`${appUrl}/api/weather${trNow.hour < 8 ? '?targetHour=8' : ''}`);
-    const weather = wRes.weather;
+    const weather = await fetchUzunkopruWeather({ targetHour: trNow.hour < 8 ? 8 : null });
     console.log(
       `Hava durumu (${canPreSchedule ? '08:00:00 Ön-Planlama' : 'Canlı Yayın'}): ${weather.dateText} | ${weather.current.temp}°C (${weather.current.label})`
     );
 
     if (doPost) {
-      const postPng = await fetchPng(`${appUrl}/api/card?type=post${hourParam}&t=${ts}`);
+      const postPng = await renderWeatherCardBuffer(weather, 'post');
       if (dryRun) {
         console.log(`[DRY RUN] Hava durumu gönderi kartı hazır (${postPng.length} bytes), atlandı.`);
       } else if (canPreSchedule) {
@@ -341,7 +346,7 @@ export async function runScheduledTask(taskName, opts = {}) {
       }
     }
     if (doStory) {
-      const storyPng = await fetchPng(`${appUrl}/api/card?type=story${hourParam}&t=${ts}`);
+      const storyPng = await renderWeatherCardBuffer(weather, 'story');
       if (dryRun) {
         console.log(`[DRY RUN] Hava durumu hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
       } else {
@@ -370,8 +375,7 @@ export async function runScheduledTask(taskName, opts = {}) {
       return { skipped: true, reason: 'already_published', postId: existing.id, scheduled: existing.isScheduled };
     }
 
-    const pRes = await fetchJson(`${appUrl}/api/pharmacy`);
-    const p = pRes.pharmacy;
+    const p = await fetchUzunkopruPharmacy();
 
     // Sabah 08:50 öncesinde Edirne Eczacı Odası listesi henüz dünün gece nöbetçisini gösteriyorsa 09:00 sonrasını bekle
     if (!force && trNow.hour < 9 && p.source === 'edirneeo.org.tr') {
@@ -395,7 +399,7 @@ export async function runScheduledTask(taskName, opts = {}) {
     );
 
     if (doPost) {
-      const postPng = await fetchPng(`${appUrl}/api/pharmacy-card?type=post&t=${ts}`);
+      const postPng = await renderPharmacyCardBuffer(p, 'post');
       if (dryRun) {
         console.log(`[DRY RUN] Nöbetçi eczane gönderi kartı hazır (${postPng.length} bytes), atlandı.`);
       } else if (canPreSchedule) {
@@ -416,7 +420,7 @@ export async function runScheduledTask(taskName, opts = {}) {
       }
     }
     if (doStory) {
-      const storyPng = await fetchPng(`${appUrl}/api/pharmacy-card?type=story&t=${ts}`);
+      const storyPng = await renderPharmacyCardBuffer(p, 'story');
       if (dryRun) {
         console.log(`[DRY RUN] Nöbetçi eczane hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
       } else {
@@ -437,8 +441,8 @@ export async function runScheduledTask(taskName, opts = {}) {
       return { skipped: true, reason: 'not_scheduled_day' };
     }
 
-    const data = await fetchJson(`${appUrl}/api/sport`);
-    const nextMatch = data.nextMatch;
+    const groupData = await fetchUzunkopruGroupData();
+    const nextMatch = await fetchUpcomingMatchDetails(groupData.nextMatch, groupData.standings);
     if (!nextMatch) {
       await syncMatchResultCronJob(null, { dryRun });
       console.log('Planlı yaklaşan maç bulunamadı, paylaşım atlandı.');
@@ -484,7 +488,7 @@ export async function runScheduledTask(taskName, opts = {}) {
     );
 
     if (doPost) {
-      const postPng = await fetchPng(`${appUrl}/api/sport-card?kind=upcoming&type=post&t=${ts}`);
+      const postPng = await renderUpcomingCardBuffer(nextMatch, 'post');
       if (dryRun) {
         console.log(`[DRY RUN] Sıradaki maç gönderi kartı hazır (${postPng.length} bytes), atlandı.`);
       } else if (canPreSchedule) {
@@ -505,7 +509,7 @@ export async function runScheduledTask(taskName, opts = {}) {
       }
     }
     if (doStory) {
-      const storyPng = await fetchPng(`${appUrl}/api/sport-card?kind=upcoming&type=story&t=${ts}`);
+      const storyPng = await renderUpcomingCardBuffer(nextMatch, 'story');
       if (dryRun) {
         console.log(`[DRY RUN] Sıradaki maç hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
       } else {
@@ -531,11 +535,11 @@ export async function runScheduledTask(taskName, opts = {}) {
     const target1200 = getIstanbulTargetUnix(trNow.dateIso, 12, 0);
     const canPreSchedule = !force && trNow.dayOfWeek === 3 && target1200 - trNow.nowUnix >= MIN_SCHEDULE_LEAD_SEC;
 
-    const data = await fetchJson(`${appUrl}/api/sport`);
-    const standings = data.standings;
+    const groupData = await fetchUzunkopruGroupData();
+    const standings = groupData.standings;
 
     if (doPost) {
-      const postPng = await fetchPng(`${appUrl}/api/sport-card?kind=standings&type=post&t=${ts}`);
+      const postPng = await renderStandingsCardBuffer(groupData.standings, groupData.nextMatch, 'post');
       if (dryRun) {
         console.log(`[DRY RUN] Puan durumu gönderi kartı hazır (${postPng.length} bytes), atlandı.`);
       } else if (canPreSchedule) {
@@ -556,7 +560,7 @@ export async function runScheduledTask(taskName, opts = {}) {
       }
     }
     if (doStory) {
-      const storyPng = await fetchPng(`${appUrl}/api/sport-card?type=story&kind=standings&t=${ts}`);
+      const storyPng = await renderStandingsCardBuffer(groupData.standings, groupData.nextMatch, 'story');
       if (dryRun) {
         console.log(`[DRY RUN] Puan durumu hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
       } else {

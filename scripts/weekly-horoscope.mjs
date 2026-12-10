@@ -1,5 +1,6 @@
 // Her Pazar 20:00 — Gemini AI Otomatik Haftalık Burç Yorumları (4'lü Aydınlık Kart Albümü + Hikaye)
 import { fetchRecentPagePosts, fetchScheduledPagePosts } from './daily-tasks.mjs';
+import { renderHoroscopeCardBuffer } from '../api/_lib/horoscopeCard.js';
 
 const GRAPH_VERSION = 'v22.0';
 const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash-lite'];
@@ -120,16 +121,7 @@ async function generateWeeklyHoroscopesWithGemini(weekLabel, fullRange) {
 }
 
 async function renderCardViaApi(payload) {
-  const res = await fetch(`${appUrl}/api/news-card`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ kind: 'horoscope', ...payload }),
-  });
-  if (!res.ok) {
-    const txt = await res.text().catch(() => '');
-    throw new Error(`Burç kartı üretilemedi (HTTP ${res.status}): ${txt}`);
-  }
-  return Buffer.from(await res.arrayBuffer());
+  return renderHoroscopeCardBuffer(payload);
 }
 
 async function fbUploadUnpublishedPhoto(pngBuffer, filename) {

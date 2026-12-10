@@ -5,6 +5,12 @@ import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
+import { fetchUzunkopruWeather } from '../api/_lib/weather.js';
+import { renderWeatherCardBuffer } from '../api/_lib/card.js';
+import { fetchUzunkopruPharmacy } from '../api/_lib/pharmacy.js';
+import { renderPharmacyCardBuffer } from '../api/_lib/pharmacyCard.js';
+import { fetchUzunkopruGroupData } from '../api/_lib/sport.js';
+import { renderStandingsCardBuffer } from '../api/_lib/sportCard.js';
 
 const GRAPH_VERSION = 'v22.0';
 const WIDTH = 1080;
@@ -2611,13 +2617,25 @@ async function main() {
 
   fs.mkdirSync(outDir, { recursive: true });
 
-  const [weatherJson, pharmacyJson, weatherCard, pharmacyCard, sportCard] = await Promise.all([
-    fetchJsonSafe(`${appUrl}/api/weather`),
-    fetchJsonSafe(`${appUrl}/api/pharmacy`),
-    fetchLiveCardDataUri(`${appUrl}/api/card?type=post&t=${Date.now()}`, 'public/assets/reels/sample-map.png'),
-    fetchLiveCardDataUri(`${appUrl}/api/pharmacy-card?type=post&t=${Date.now()}`, 'public/assets/reels/sample-news.png'),
-    fetchLiveCardDataUri(`${appUrl}/api/sport-card?kind=standings&type=post&t=${Date.now()}`, 'public/assets/reels/sample-news.png'),
+  const [weatherObj, pharmacyObj, groupObj] = await Promise.all([
+    fetchUzunkopruWeather().catch(() => null),
+    fetchUzunkopruPharmacy().catch(() => null),
+    fetchUzunkopruGroupData().catch(() => null),
   ]);
+
+  const [weatherCard, pharmacyCard, sportCard] = await Promise.all([
+    weatherObj
+      ? renderWeatherCardBuffer(weatherObj, 'post').then((b) => `data:image/png;base64,${b.toString('base64')}`).catch(() => readLocalAssetDataUri('public/assets/reels/sample-map.png', 'image/png'))
+      : Promise.resolve(readLocalAssetDataUri('public/assets/reels/sample-map.png', 'image/png')),
+    pharmacyObj
+      ? renderPharmacyCardBuffer(pharmacyObj, 'post').then((b) => `data:image/png;base64,${b.toString('base64')}`).catch(() => readLocalAssetDataUri('public/assets/reels/sample-news.png', 'image/png'))
+      : Promise.resolve(readLocalAssetDataUri('public/assets/reels/sample-news.png', 'image/png')),
+    groupObj
+      ? renderStandingsCardBuffer(groupObj.standings, groupObj.nextMatch, 'post').then((b) => `data:image/png;base64,${b.toString('base64')}`).catch(() => readLocalAssetDataUri('public/assets/reels/sample-news.png', 'image/png'))
+      : Promise.resolve(readLocalAssetDataUri('public/assets/reels/sample-news.png', 'image/png')),
+  ]);
+  const weatherJson = weatherObj;
+  const pharmacyJson = pharmacyObj;
 
   let latestNewsTitle = '';
   try {

@@ -44,6 +44,12 @@ jobs:
       - name: Depoyu indir
         uses: actions/checkout@v4
 
+      - name: Node.js ve Yerel Kart Motorunu Hazırla
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --prefer-offline --no-audit --no-fund
+
       - name: Biten Uzunköprüspor Maçını Kontrol Et ve Paylaş
         id: publish
         env:
@@ -59,10 +65,11 @@ jobs:
           node --input-type=module << 'EOF'
           import fs from 'node:fs';
           import { syncMatchResultCronJob } from './scripts/daily-tasks.mjs';
+          import { fetchUzunkopruGroupData, fetchMatchDetails, fetchUpcomingMatchDetails } from './api/_lib/sport.js';
+          import { renderMatchCardBuffer } from './api/_lib/sportCard.js';
           const GRAPH_VERSION = 'v22.0';
           const STATE_FILE = 'data/last-published-match.json';
 
-          const appUrl = (process.env.APP_URL || 'https://uzunkoprudeyasam.vercel.app').replace(/\/$/, '');
           const pageId = process.env.FB_PAGE_ID;
           const token = process.env.FB_PAGE_ACCESS_TOKEN;
           const mode = process.env.MODE || 'both';
@@ -77,19 +84,6 @@ jobs:
             } catch {
               return { publishedMatchIds: [], lastUpdated: null };
             }
-          }
-
-          async function fetchJson(url) {
-            const res = await fetch(url);
-            const data = await res.json();
-            if (!res.ok || data.ok === false) throw new Error(`API hatası: ${data.error || res.status}`);
-            return data;
-          }
-
-          async function fetchPng(url) {
-            const res = await fetch(url);
-            if (!res.ok) throw new Error(`Kart indirilemedi: HTTP ${res.status}`);
-            return Buffer.from(await res.arrayBuffer());
           }
 
           async function fbPostPhoto(pngBuffer, { message, published }) {
@@ -133,11 +127,16 @@ jobs:
 
           (async () => {
             const state = readState();
-            const sportUrl = requestedId
-              ? `${appUrl}/api/sport?matchId=${encodeURIComponent(requestedId)}`
-              : `${appUrl}/api/sport`;
-            const data = await fetchJson(sportUrl);
-            const match = data.latestMatch;
+            const groupData = await fetchUzunkopruGroupData();
+            let targetSummary = groupData.latestPlayed;
+            if (requestedId) {
+              targetSummary = groupData.played.find((m) => String(m.matchId) === String(requestedId)) || targetSummary;
+            }
+            const [match, nextMatch] = await Promise.all([
+              targetSummary ? fetchMatchDetails(targetSummary) : Promise.resolve(null),
+              fetchUpcomingMatchDetails(groupData.nextMatch, groupData.standings),
+            ]);
+            const data = { latestMatch: match, nextMatch };
 
             if (!match) {
               console.log('Tamamlanmış maç bulunamadı.');
@@ -231,7 +230,7 @@ jobs:
             const doStory = mode === 'both' || mode === 'story';
 
             if (doPost) {
-              const postPng = await fetchPng(`${appUrl}/api/sport-card?kind=match&type=post&matchId=${encodeURIComponent(match.matchId)}&t=${ts}`);
+              const postPng = await renderMatchCardBuffer(match, 'post');
               console.log(`Maç gönderi kartı hazır: ${postPng.length} bytes`);
               if (dryRun) {
                 console.log('[DRY RUN] Maç gönderisi atlandı.');
@@ -242,7 +241,7 @@ jobs:
             }
 
             if (doStory) {
-              const storyPng = await fetchPng(`${appUrl}/api/sport-card?kind=match&type=story&matchId=${encodeURIComponent(match.matchId)}&t=${ts}`);
+              const storyPng = await renderMatchCardBuffer(match, 'story');
               console.log(`Maç hikaye kartı hazır: ${storyPng.length} bytes`);
               if (dryRun) {
                 console.log('[DRY RUN] Maç hikayesi atlandı.');
@@ -277,4 +276,4 @@ jobs:
           git config user.email "bot@uzunkoprudeyasam.local"
           git pull --rebase origin main || true
           git add data/last-published-match.json
-          git diff --cached --quiet || (git commit -m "chore: record published Uzunkopruspor match" && git push)
+          git diff --cached --quiet || (git commit -m "chore: record published Uzunkopruspor match [skip ci]" && git push)
