@@ -2478,7 +2478,48 @@
       "cardTitle": "HAVSA'DA TAŞIMALI EĞİTİM SERVİSLERİ DENETLENDİ",
       "snippet": "https://www.edirnegazetesi.com.tr/havsa-da-tasimali-egitim-servisleri-denetlendi/52005/",
       "checkedAt": "2026-12-10T11:08:26.211Z"
+    },
+    {
+      "key": "8dfd99a36bf743fe",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "SKIPPED",
+      "skipReason": "empty_greeting_or_holiday_message",
+      "snippet": "Mübarek üç ayların müjdecisi Regaip Kandilimiz mübarek olsun.🌙 T.C. Millî Eğitim Bakanlığı T.C. Edi",
+      "checkedAt": "2026-12-10T11:35:47.127Z"
+    },
+    {
+      "key": "dbb6cc8aa5d179fd",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Taşımalı Eğitimde Denetim Seferberliği https://www.edirneninsesi.com.tr/tasimali-egitimde-denetim-se",
+      "checkedAt": "2026-12-10T11:35:51.689Z"
+    },
+    {
+      "key": "03cde6439b2895a9",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Müzik Topluluğu Öğrencileri Meslek Yüksekokulu'nda Sahne Aldı https://www.edirneninsesi.com.tr/muzik",
+      "checkedAt": "2026-12-10T11:35:57.812Z"
+    },
+    {
+      "key": "1d3fef8bf53024de",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "CANLI HAYVAN TİCARETİ YAPANLARA ZORUNLU EĞİTİM",
+      "snippet": "Hayvan Ticareti Yapanlara Kritik Duyuru https://www.edirneninsesi.com.tr/hayvan-ticareti-yapanlara-kritik-duyuru/45788/",
+      "checkedAt": "2026-12-10T11:36:27.783Z"
+    },
+    {
+      "key": "aee1a59e017f5021",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne'de İnsan Hakları İçin Farkındalık Standı Açıldı https://www.edirneninsesi.com.tr/edirne-de-in",
+      "checkedAt": "2026-12-10T11:36:31.523Z"
     }
   ],
-  "lastUpdated": "2026-12-10T11:08:26.212Z"
+  "lastUpdated": "2026-12-10T11:36:31.523Z"
 }
