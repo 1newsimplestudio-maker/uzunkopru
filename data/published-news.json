@@ -1,18 +1,6 @@
 {
   "published": [
     {
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3B0cEFadkxSWGFFQXJRQ2pfVUpBUGZUSF9pbjNiLW04Vm9VVUxORm9oSEE5ZmNmNGdNdGRVazFJWXZQWXVDSkRjZUV2cHhFajdwWmotY0F2WDRfS3VwbzVlWWY0Qm91SklhX0Jsc010cjVGZDM2V21KYUFsN19WT3J3?oc=5",
-      "title": "Uzunköprü'de Düzensiz Göçe Geçit Yok!",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-06T15:55:32.201Z"
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzRvQklDcGhWSWYwX0k4V19MMnNqRVFaRU1SbUM5MkZ0YzJhbDd4NVM0UmJOd0RDaTlvVmZzVVlsSlRqOFQtNFVWaE9XSlIwQlU5dkt4bFp1R1BUYWIwTDZZMmg1Z3JrVVhrSGc1QWlfbmtwaTJFa3ZmaWlkcmZKU3NIYTVFWFlOSU1PejlvUkJYSjhoblhqTG9KQ1dWRGRGczBvUHllRQ?oc=5",
-      "title": "Uzunköprü kırsalında gece operasyonu: Sınırı geçemeden yakalandılar",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-06T15:55:34.206Z"
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGVkeURyaUpsN0FnbzB6alZZeTlRcG1SZTYwekJwZGhnRFFGS1lYY0d3RDBfcE42SG9xNlhVVjl3M1dkWjZGUXBQdjdCdXpTUlc1REJDR3UxUk5NcjFZaWQtM25jV0s2UFRCZl9RLTUyeVlSdk96UVVUOGRoM0ZIM29CTWFXQ0VvSGVRSUhDZURCTm9PdnE3RWwwUUk3UQ?oc=5",
       "title": "Uzunköprü kırsalında yasa dışı geçiş girişimi engellendi",
       "cardTitle": "SKIPPED",
@@ -562,7 +550,19 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-10T19:16:11.864Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/selimiye-ile-cihannuma-kasri-150-yil-sonra-ayni-kadrajda/201925",
+      "title": "Selimiye ile Cihannüma Kasrı 150 yıl sonra aynı kadrajda",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-10T20:15:52.439Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-26-bin-884-litre-kacak-alkol-ele-gecirildi-227690",
+      "title": "Edirne'de 26 Bin 884 Litre Kaçak Alkol Ele Geçirildi",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-10T20:15:56.182Z"
     }
   ],
-  "lastUpdated": "2026-12-10T19:16:11.864Z"
+  "lastUpdated": "2026-12-10T20:15:56.200Z"
 }
