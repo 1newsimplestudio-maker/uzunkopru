@@ -1,13 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-sydv-mutevelli-heyetine-yeni-uye-secimi-226580",
-      "title": "Edirne’de SYDV Mütevelli Heyetine Yeni Üye Seçimi",
-      "cardTitle": "Uzunköprü SYDV Mütevelli Heyeti Üyeleri Belirlendi",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-05T13:44:00.175Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-12-duzensiz-gocmen-yakalandi-226607",
       "title": "Edirne'de 12 Düzensiz Göçmen Yakalandı",
       "cardTitle": "Uzunköprü'de Kaçakçılık Operasyonu: 12 Göçmen Yakalandı",
@@ -553,7 +546,21 @@
       "visualMode": "original_photo",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-10T14:16:10.400Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/edirne-de-sehit-ayhan-bucuk-un-ailesine-regaip-kandili-ziyareti-227684",
+      "title": "Edirne'de Şehit Ayhan Bücük'ün Ailesine Regaip Kandili Ziyareti",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-10T15:15:56.172Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/cilingirler-caddesinde-bekleyis-suruyor/201898",
+      "title": "Çilingirler Caddesi’nde bekleyiş sürüyor",
+      "cardTitle": "ÇİLİNGİRLER CADDESİ'NDE YENİRLEME ÇALIŞMALARI BEKLENİYOR",
+      "visualMode": "original_photo",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-10T15:16:12.849Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:16:10.400Z"
+  "lastUpdated": "2026-12-10T15:16:12.849Z"
 }
