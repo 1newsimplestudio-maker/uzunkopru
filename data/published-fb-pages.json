@@ -1,39 +1,6 @@
 {
   "items": [
     {
-      "key": "d7b46d79900c2e39",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne'deki Silahlı Saldırıda Zanlılar Cezaevine Gönderildi https://www.edirneninsesi.com.tr/edirne-",
-      "checkedAt": "2026-12-07T10:29:49.527Z"
-    },
-    {
-      "key": "946100bf3110589e",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "AYDIN:“ATANMIŞLAR BİZE HAKKI, ADALETİ ÖĞRETEMEZ” Haberin detayı: https://uzunkopruhurgazete.com/aydi",
-      "checkedAt": "2026-12-07T10:30:03.529Z"
-    },
-    {
-      "key": "ce2931a0d5414427",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/vize-devine-rekabet-sorusturmasi/51954/",
-      "checkedAt": "2026-12-07T10:30:07.124Z"
-    },
-    {
-      "key": "de683adcf45049b0",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Uluslararası Öğrenciler Kahvaltıda Buluştu",
-      "snippet": "Kültürler Arası Dostluk İçin Buluştular https://www.edirneninsesi.com.tr/kulturler-arasi-dostluk-icin-bulustular/45723/",
-      "checkedAt": "2026-12-07T10:30:32.077Z"
-    },
-    {
       "key": "b5849372fca75907",
       "pageName": "Hür Gazete",
       "status": "SKIPPED",
@@ -2529,7 +2496,41 @@
       "skipReason": "other_province_main_subject",
       "snippet": "DÜNYA ŞAMPİYONU EYLÜL'E OKULUNDA COŞKULU KARŞILAMA Brezilya'nın Rio de Janeiro kentinde düzenlenen D",
       "checkedAt": "2026-12-10T15:07:23.452Z"
+    },
+    {
+      "key": "674a085e468044e2",
+      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Çorlu’da gerçekleştirilen teknoloji ve inovasyon odaklı girişimlere sunulan destekler ile bölgesel g",
+      "checkedAt": "2026-12-10T15:35:54.906Z"
+    },
+    {
+      "key": "1c6325e3fda19ca7",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Edirne'de Yeni Lezzet: Raggo Burger Açıldı",
+      "snippet": "EDİRNE’DE YOK BÖYLE HAMBURGER Edirne’de hizmet veren Raggo Burger, günlük hazırlanan tereyağlı ekmekleri, özel reçeteli ",
+      "checkedAt": "2026-12-10T15:36:16.104Z"
+    },
+    {
+      "key": "e57723d86445a218",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Lalapaşa Kaymakamı Nalbant Pazar Esnafını Ziyaret Etti",
+      "snippet": "Lalapaşa Kaymakamı Nalbant, esnaf ve vatandaşlarla bir araya geldi Lalapaşa Kaymakamı Furkan Recep Nalbant, ilçe pazar y",
+      "checkedAt": "2026-12-10T15:36:37.956Z"
+    },
+    {
+      "key": "d8d1455e7591207d",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne'de şehit Ayhan Bücük'ün ailesine Regaip Kandili ziyareti Edirne'de şehit Ayhan Bücük'ün ailes",
+      "checkedAt": "2026-12-10T15:36:44.491Z"
     }
   ],
-  "lastUpdated": "2026-12-10T15:07:23.452Z"
+  "lastUpdated": "2026-12-10T15:36:44.491Z"
 }
