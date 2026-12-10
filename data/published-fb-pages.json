@@ -2097,7 +2097,15 @@
       "skipReason": "duplicate",
       "snippet": "ÖNCE TEBRİK ETTİLER SONRADA İCRA TAKİBİ BAŞLATTILAR… Edirne’de 112 çalışanları, kullandıkları ambula",
       "checkedAt": "2026-12-10T03:05:55.064Z"
+    },
+    {
+      "key": "de0b39d21cd889d8",
+      "pageName": "Trakya Üniversitesi",
+      "status": "SKIPPED",
+      "skipReason": "empty_greeting",
+      "snippet": "Rahmet, bereket ve manevi huzurun müjdecisi olan üç ayların başlangıcını simgeleyen Regaip Kandili’n",
+      "checkedAt": "2026-12-10T04:05:56.786Z"
     }
   ],
-  "lastUpdated": "2026-12-10T03:06:02.112Z"
+  "lastUpdated": "2026-12-10T04:06:02.472Z"
 }
