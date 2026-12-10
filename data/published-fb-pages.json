@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "7a6974d8fb4c6b54",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Edirne Sanayi Sitesi'nde Sobaya Benzin Döken İşçi Alevler İçinde Kaldı",
-      "snippet": "Edirne'de 15 Yaşındaki İşçi Alevlerin Arasında Kaldı https://www.edirneninsesi.com.tr/edirne-de-15-yasindaki-isci-alevle",
-      "checkedAt": "2026-12-07T12:37:00.149Z"
-    },
-    {
       "key": "75305a525f6e56b5",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2529,7 +2520,15 @@
       "cardTitle": "Serhattaki Payitaht Edirne Fotoğraf Sergisi Açıldı",
       "snippet": "ENVER ŞENGÜL’ÜN “SERHATTAKİ PAYİTAHT: EDİRNE” ADLI FOTOĞRAF SERGİSİ AÇILDI Üniversitemiz Rektör Danışmanı, Sağlık Müzesi",
       "checkedAt": "2026-12-10T20:36:25.843Z"
+    },
+    {
+      "key": "6e71b09167d0a4ed",
+      "pageName": "Trakya Üniversitesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "📸 Serhattaki Payitaht: Edirne Trakya Üniversitesi ve İstanbul Üniversitesinin “Payitahtlar Buluşuyo",
+      "checkedAt": "2026-12-10T21:05:59.439Z"
     }
   ],
-  "lastUpdated": "2026-12-10T20:36:25.844Z"
+  "lastUpdated": "2026-12-10T21:05:59.439Z"
 }
