@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "key": "af199a115228bd09",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "opinion_column_not_news",
-      "snippet": "KASABALI YAZDI:DEDİĞİME MUTLAKA GELECEKSİNİZ DEMİŞTİ SERSERİ DİYECEKSİNİZ Haberin detayı: https://uz",
-      "checkedAt": "2026-12-07T10:26:54.751Z"
-    },
-    {
-      "key": "fe4a01f18e29dbb7",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Uzunköprülü Emre Kaplaner'in Yapay Zeka Girişimi Dünya Zirvesinde",
-      "snippet": "İLÇEMİZİN GURURU EMRE KAPLANER'İN GİRİŞİMİ DÜNYA SES TEKNOLOJİLERİNDE ZİRVEYE OTURDU İlçemizin yetiştirdiği en önemli is",
-      "checkedAt": "2026-12-07T10:27:25.368Z"
-    },
-    {
-      "key": "bfabb5cec9b6eeb1",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Murâdiye Mevlevîhânesi'nde Tasavvuf Semineri",
-      "snippet": "Dinle Neyden | Seminer Programı T.C. Kültür ve Turizm Bakanlığı, Edirne Valiliği ve Trakya Üniversitesi iş birliğinde Mu",
-      "checkedAt": "2026-12-07T10:27:48.942Z"
-    },
-    {
-      "key": "aedb2b75d73788fb",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Gencan: “Engelli Vatandaşlarımızın Ulaşımını Kolaylaştıracağız” Edirne Belediye Başkanı Filiz Gencan",
-      "checkedAt": "2026-12-07T10:28:00.823Z"
-    },
-    {
-      "key": "f121482f5b465a74",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "FETÖ Hükümlüsünün Kaçmasına Fırsat Verilmedi https://www.edirneninsesi.com.tr/feto-hukumlusunun-kacm",
-      "checkedAt": "2026-12-07T10:28:18.837Z"
-    },
-    {
       "key": "61f0a86319901693",
       "pageName": "İlkhaber Gazetesi",
       "status": "SKIPPED",
@@ -2521,7 +2479,51 @@
       "skipReason": "duplicate",
       "snippet": "Yardımlaşma ve Dayanışma İçin Bir Araya Geldiler https://www.edirneninsesi.com.tr/yardimlasma-ve-day",
       "checkedAt": "2026-12-10T13:07:02.891Z"
+    },
+    {
+      "key": "56d7ac76466eaefc",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "UZUNKÖPRÜ’DE İKİ ÇEVRE PROJESİNİN SONUÇLARI DEĞERLENDİRİLDİ Uzunköprü Belediyesi, Avrupa Birliği des",
+      "checkedAt": "2026-12-10T13:35:49.081Z"
+    },
+    {
+      "key": "90ec347e594cf835",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "HUZUREVİNDE MANEVİ ANLAR REGAİP KANDİLİ'NDE MEVLİT PROGRAMI",
+      "snippet": "İl Müdürlüğümüze bağlı Süleybe Şefik Öztürk Huzurevi Yaşlı Bakım ve Rehabilitasyon Merkezi Müdürlüğümüzde, Regaip Kandil",
+      "checkedAt": "2026-12-10T13:36:18.005Z"
+    },
+    {
+      "key": "b1d04ffc1c8164b7",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN BELEDİYESİ'NDEN ATIK TOPLAMA ÇAĞRISI",
+      "snippet": "GERİ DÖNÜŞÜM İÇİN ATIKLARINIZI KAPINIZDAN TESLİM ALIYORUZ! Keşan Belediyesi İklim Değişikliği ve Sıfır Atık Müdürlüğü ek",
+      "checkedAt": "2026-12-10T13:37:02.169Z"
+    },
+    {
+      "key": "10278d740e8e3b4e",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Gökçen Seven Kızılay Anaokulu Dayanışma Kahvaltısı Düzenliyor",
+      "snippet": "Gökçen Seven Kızılay Anaokulundan dayanışma kahvaltısı Edirne’nin Uzunköprü ilçesindeki Gökçen Seven Kızılay Anaokulu Ok",
+      "checkedAt": "2026-12-10T13:37:24.722Z"
+    },
+    {
+      "key": "5f204a193fa84c66",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ŞEHİT AİLESİNE KANDİL ZİYARETİ",
+      "snippet": "Kaymakam Emre Can ELMAS, İl Müdürümüz Harun TOHUMCU ve İl Müdür yardımcımız, 10.12.2001 tarihinde Muş’ta Şehit olan Ayha",
+      "checkedAt": "2026-12-10T13:37:55.329Z"
     }
   ],
-  "lastUpdated": "2026-12-10T13:07:02.891Z"
+  "lastUpdated": "2026-12-10T13:37:55.331Z"
 }
