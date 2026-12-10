@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "f157b513d5148b31",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "2 Bin Zeytin Üreticisine Yeni Pazar Fırsatı https://www.edirneninsesi.com.tr/2-bin-zeytin-ureticisin",
-      "checkedAt": "2026-12-07T10:29:20.096Z"
-    },
-    {
       "key": "7fa2f562b99c717f",
       "pageName": "Hür Gazete",
       "status": "SKIPPED",
@@ -2526,7 +2518,16 @@
       "cardTitle": "Kore Gazisi Arif Bacı'ya Anlamlı Vefa Ziyareti",
       "snippet": "Kaymakam Sayın Emre Can ELMAS, İl Müdürümüz Sayın Harun TOHUMCU ve İl Müdür Yardımcımız, Kore Gazisi Arif BACI ve kıymet",
       "checkedAt": "2026-12-10T14:08:18.341Z"
+    },
+    {
+      "key": "d8b2fb8eb374230e",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Bülent Kanlılar'dan Hür Gazete'ye Anlamlı Ziyaret",
+      "snippet": "Uzunköprü İNŞAAT SANATKARLARI ve İNŞAAT MALZ. YAP. OD. BŞK. Bülent Kanlılar gazetemizi ziyaret etti.Kendisine nazik ziya",
+      "checkedAt": "2026-12-10T14:33:50.807Z"
     }
   ],
-  "lastUpdated": "2026-12-10T14:08:18.342Z"
+  "lastUpdated": "2026-12-10T14:33:50.809Z"
 }
