@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "badddd2c9173b924",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Tarım Müdürlüğünden Engelli Personele Anlamlı Buluşma",
-      "snippet": "https://www.edirnegazetesi.com.tr/tarim-mudurlugunden-engelli-personele-anlamli-bulusma/51963/",
-      "checkedAt": "2026-12-07T12:06:44.655Z"
-    },
-    {
-      "key": "923a76bd4a710b57",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Süloğlu İlçe Heyeti Kurban'ı Ziyaret Etti https://www.edirneninsesi.com.tr/suloglu-ilce-heyeti-kurba",
-      "checkedAt": "2026-12-07T12:06:48.579Z"
-    },
-    {
       "key": "c7fefcf99270ae44",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2531,7 +2514,24 @@
       "skipReason": "duplicate",
       "snippet": "LALAPAŞA BELEDİYE BAŞKANI GELDİ‘NİN YENİ PARTİ ROZETİNİ ÖZGÜR ÖZEL TAKTI.. YENİ Parti tarafından Ank",
       "checkedAt": "2026-12-10T18:36:50.788Z"
+    },
+    {
+      "key": "3d52aaca27087bd1",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Trakya ve İstanbul Üniversitesi Ortak Senatoda Buluştu",
+      "snippet": "Valimiz Ahmet Karakaya, Trakya Üniversitesi ile İstanbul Üniversitesi arasında “Payitahtlar Buluşuyor” temasıyla gerçekl",
+      "checkedAt": "2026-12-10T19:06:28.494Z"
+    },
+    {
+      "key": "a67fe1bf1e042301",
+      "pageName": "Trakya Üniversitesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "TRAKYA ÜNİVERSİTESİ VE İSTANBUL ÜNİVERSİTESİ “PAYİTAHTLAR BULUŞUYOR” TEMASIYLA ORTAK SENATO TOPLANTI",
+      "checkedAt": "2026-12-10T19:06:28.501Z"
     }
   ],
-  "lastUpdated": "2026-12-10T18:36:50.788Z"
+  "lastUpdated": "2026-12-10T19:06:28.501Z"
 }
