@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "1df5126565e3777c",
-      "pageName": "Edirne Valiliği",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Diyanet İşleri Başkanımız Sayın Prof. Dr. Safi Arpaguş, Valimiz Ahmet Karakaya’yı ziyaret etti. ▪️ Ç",
-      "checkedAt": "2026-12-07T12:35:48.238Z"
-    },
-    {
-      "key": "917bc998cdf5ea25",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Personele Yıl Sonu Eğitimi Verildi",
-      "snippet": "İl Müdürlüğümüze bağlı hizmet birimlerinin İdari ve Mali Hizmetler birimlerinde görev yapan personele yönelik olarak İl ",
-      "checkedAt": "2026-12-07T12:36:28.049Z"
-    },
-    {
       "key": "7a6974d8fb4c6b54",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2529,7 +2512,24 @@
       "skipReason": "duplicate",
       "snippet": "Kaza, Atatürk Mahallesi Prof. Dr. Tayyip Gökbilgin Sokak üzerinde bulunan bir sitenin bahçesinde mey",
       "checkedAt": "2026-12-10T20:06:54.853Z"
+    },
+    {
+      "key": "c71a1c38fe3496e7",
+      "pageName": "Trakya Üniversitesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "🏛️ TRAKYA ÜNİVERSİTESİ VE İSTANBUL ÜNİVERSİTESİ “PAYİTAHTLAR BULUŞUYOR” TEMASIYLA BİR ARAYA GELDİ T",
+      "checkedAt": "2026-12-10T20:35:57.109Z"
+    },
+    {
+      "key": "bd9cdac1497e2fa4",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Serhattaki Payitaht Edirne Fotoğraf Sergisi Açıldı",
+      "snippet": "ENVER ŞENGÜL’ÜN “SERHATTAKİ PAYİTAHT: EDİRNE” ADLI FOTOĞRAF SERGİSİ AÇILDI Üniversitemiz Rektör Danışmanı, Sağlık Müzesi",
+      "checkedAt": "2026-12-10T20:36:25.843Z"
     }
   ],
-  "lastUpdated": "2026-12-10T20:06:54.853Z"
+  "lastUpdated": "2026-12-10T20:36:25.844Z"
 }
