@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "683e3973a3ab6913",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Kırklareli'nde, yasa dışı yollarla yurt dışına çıkmaya hazırlandığı belirlenen Fetullahçı Terör Örgü",
-      "checkedAt": "2026-12-07T11:06:53.896Z"
-    },
-    {
       "key": "c7ec8755ce72da6a",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2532,7 +2524,15 @@
       "skipReason": "duplicate_in_same_run",
       "snippet": "İl Müdürlüğümüze bağlı Edirne Huzurevinde Regaip Kandili vesilesiyle kandil programı düzenlendi. Oku",
       "checkedAt": "2026-12-10T17:36:22.839Z"
+    },
+    {
+      "key": "e48e6679ffc0e24f",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Regaip Kandili vesilesiyle Muradiye Camii’nde ilçe örgütümüzle birlikte hemşehrilerimizle bir araya ",
+      "checkedAt": "2026-12-10T18:06:06.573Z"
     }
   ],
-  "lastUpdated": "2026-12-10T17:36:22.839Z"
+  "lastUpdated": "2026-12-10T18:06:06.573Z"
 }
