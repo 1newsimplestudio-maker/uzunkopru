@@ -2197,7 +2197,32 @@
       "skipReason": "duplicate",
       "snippet": "https://www.edirnegazetesi.com.tr/karakaya-kirkpinar-er-meydani-ni-inceledi/51998/",
       "checkedAt": "2026-12-10T06:37:20.159Z"
+    },
+    {
+      "key": "617dd2964b232001",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "UZUNKÖPRÜ'DE YEŞİL KENT DİRENCİ PROJESİ TAMAMLANDI",
+      "snippet": "https://www.edirnegazetesi.com.tr/uzunkopru-de-yesil-kent-direnci-projesi-tamamlandi/52003/",
+      "checkedAt": "2026-12-10T07:06:05.813Z"
+    },
+    {
+      "key": "f4c6aaafe4316aee",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/apartmanda-yangin-panigi-50-kisi-tahliye-edildi/52002/",
+      "checkedAt": "2026-12-10T07:06:09.504Z"
+    },
+    {
+      "key": "ecfedebda7cab2f7",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/karakaya-dan-dunya-insan-haklari-gunu-mesaji/52001/",
+      "checkedAt": "2026-12-10T07:06:12.438Z"
     }
   ],
-  "lastUpdated": "2026-12-10T06:37:20.159Z"
+  "lastUpdated": "2026-12-10T07:06:12.438Z"
 }
