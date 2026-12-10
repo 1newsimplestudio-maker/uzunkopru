@@ -1,40 +1,6 @@
 {
   "items": [
     {
-      "key": "9822a4ce70c25af1",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Genç Judoculardan Uluslararası Başarı",
-      "snippet": "Genç Judoculardan Uluslararası Başarı https://www.edirneninsesi.com.tr/genc-judoculardan-uluslararasi-basari/45731/",
-      "checkedAt": "2026-12-07T12:09:02.278Z"
-    },
-    {
-      "key": "fd27ac44a5e8dc4a",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "EDİRNE BELEDİYE MECLİSİ ARALIK AYI TOPLANTISI",
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-belediye-meclisi-aralik-ayi-toplantisi-basladi/51961/",
-      "checkedAt": "2026-12-07T12:09:27.258Z"
-    },
-    {
-      "key": "0a062c0448e86246",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Gıda Denetimlerinde 197,3 Milyon TL Ceza Kesildi",
-      "checkedAt": "2026-12-07T12:09:31.474Z"
-    },
-    {
-      "key": "1c2fb1b929cd315b",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Tekirdağ'ın Şarköy ilçesinde üretilen zeytinyağının coğrafi işaretle tescillenmesinin ürünün tanıtım",
-      "checkedAt": "2026-12-07T12:09:34.528Z"
-    },
-    {
       "key": "1df5126565e3777c",
       "pageName": "Edirne Valiliği",
       "status": "SKIPPED",
@@ -2530,7 +2496,40 @@
       "skipReason": "duplicate",
       "snippet": "TRAKYA ÜNİVERSİTESİ VE İSTANBUL ÜNİVERSİTESİ “PAYİTAHTLAR BULUŞUYOR” TEMASIYLA ORTAK SENATO TOPLANTI",
       "checkedAt": "2026-12-10T19:36:37.209Z"
+    },
+    {
+      "key": "fc4875a5cce703fc",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "AK Parti Edirne Teşkilatı Üç Camide Buluştu",
+      "snippet": "AK Parti Edirne teşkilatı, Regaip Kandili dolayısıyla kentin üç farklı camisinde vatandaşlarla bir araya gelerek kandil ",
+      "checkedAt": "2026-12-10T20:06:32.104Z"
+    },
+    {
+      "key": "d8f1c01fac07d108",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne’de otomobil 3 metre yükseklikten site bahçesine düştü: Anne ve kızı hastaneye kaldırıldı Edir",
+      "checkedAt": "2026-12-10T20:06:41.383Z"
+    },
+    {
+      "key": "cdb0b275664eea79",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne’de Regaip Kandili dolayısıyla başta Mimar Sinan’ın ustalık eseri Selimiye Camii olmak üzere k",
+      "checkedAt": "2026-12-10T20:06:48.647Z"
+    },
+    {
+      "key": "83d1a61d73276359",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Kaza, Atatürk Mahallesi Prof. Dr. Tayyip Gökbilgin Sokak üzerinde bulunan bir sitenin bahçesinde mey",
+      "checkedAt": "2026-12-10T20:06:54.853Z"
     }
   ],
-  "lastUpdated": "2026-12-10T19:36:37.209Z"
+  "lastUpdated": "2026-12-10T20:06:54.853Z"
 }
