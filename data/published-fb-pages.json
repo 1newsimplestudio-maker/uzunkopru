@@ -2519,7 +2519,15 @@
       "skipReason": "duplicate",
       "snippet": "Edirne'de İnsan Hakları İçin Farkındalık Standı Açıldı https://www.edirneninsesi.com.tr/edirne-de-in",
       "checkedAt": "2026-12-10T11:36:31.523Z"
+    },
+    {
+      "key": "b7180f19409e9208",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Kaymakamımız Sayın Muammer Köken’in Cumhuriyet Halk Partisi Uzunköprü İlçe Başkanlığımıza gerçekleşt",
+      "checkedAt": "2026-12-10T12:05:53.698Z"
     }
   ],
-  "lastUpdated": "2026-12-10T11:36:31.523Z"
+  "lastUpdated": "2026-12-10T12:05:53.699Z"
 }
