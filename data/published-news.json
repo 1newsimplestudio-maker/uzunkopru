@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZkZWbVZZTUpxclF6bl9OWVF1YzdtRkV4dGNOR3ZNS1lWV09WNnNnS29sRVdJRnZwR2RZb3FOSXZHdjVsRVZXZ1BCVUFLMzZPSFBmR3I5aVVTSTlleWIwNmY1bmVvaFZFQVFPREwtbEFMbC1vR3lwWHBCZDdGUm1LSnhSRnJxclB0T2VSbmtBRUhGaTZ1eGlLaEg4cGlvd0lLaFAzYzNWdjN0bzVyZ0xNYTBB?oc=5",
-      "title": "Uzunköprü yolunda gece yarısı operasyonu: Avrupa hayali minibüste son buldu",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-06T06:08:08.761Z"
-    },
-    {
       "link": "https://hudutgazetesi.com/spor/pglde-edirne-derbisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pglde-edirne-derbisi",
       "title": "PGL’de Edirne derbisi",
       "cardTitle": "Uzunköprüspor Levent Futbol ile Karşılaşıyor",
@@ -559,7 +553,15 @@
       "title": "YENİ Parti Rozetlerini Özgür Özel Taktı",
       "cardTitle": "SKIPPED",
       "publishedAt": "2026-12-10T17:15:51.393Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/spor/voleybolda-muhtesem-final/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=voleybolda-muhtesem-final",
+      "title": "Voleybolda muhteşem final!",
+      "cardTitle": "EDİRNE'DE VOLEYBOL FİNALİ NEFES KESTİ",
+      "visualMode": "original_photo",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-10T18:16:13.563Z"
     }
   ],
-  "lastUpdated": "2026-12-10T17:15:51.426Z"
+  "lastUpdated": "2026-12-10T18:16:13.563Z"
 }
