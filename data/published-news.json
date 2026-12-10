@@ -1,13 +1,6 @@
 {
   "published": [
     {
-      "link": "https://hudutgazetesi.com/spor/pglde-edirne-derbisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pglde-edirne-derbisi",
-      "title": "PGL’de Edirne derbisi",
-      "cardTitle": "Uzunköprüspor Levent Futbol ile Karşılaşıyor",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-06T06:08:26.642Z"
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3B0cEFadkxSWGFFQXJRQ2pfVUpBUGZUSF9pbjNiLW04Vm9VVUxORm9oSEE5ZmNmNGdNdGRVazFJWXZQWXVDSkRjZUV2cHhFajdwWmotY0F2WDRfS3VwbzVlWWY0Qm91SklhX0Jsc010cjVGZDM2V21KYUFsN19WT3J3?oc=5",
       "title": "Uzunköprü'de Düzensiz Göçe Geçit Yok!",
       "cardTitle": "SKIPPED",
@@ -561,7 +554,15 @@
       "visualMode": "original_photo",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-10T18:16:13.563Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-otomobil-bahceye-dustu-2-yarali-227702",
+      "title": "Edirne’de Otomobil Bahçeye Düştü: 2 Yaralı",
+      "cardTitle": "EDİRNE'DE OTOMOBİL BAHÇEYE UÇTU: 2 YARALI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-10T19:16:11.864Z"
     }
   ],
-  "lastUpdated": "2026-12-10T18:16:13.563Z"
+  "lastUpdated": "2026-12-10T19:16:11.864Z"
 }
