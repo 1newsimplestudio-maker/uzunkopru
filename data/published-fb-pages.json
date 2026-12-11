@@ -1,40 +1,6 @@
 {
   "items": [
     {
-      "key": "dd3c3b0207b09af7",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "SAĞLIK ÇALIŞANLARININ FORMA RENKLERİNE YARGI ENGELİ",
-      "snippet": "https://www.edirnegazetesi.com.tr/saglik-calisanlarinin-forma-renklerine-yargi-engeli/51976/",
-      "checkedAt": "2026-12-08T09:06:21.497Z"
-    },
-    {
-      "key": "45da88f245d2fdca",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "PARK HALİNDEKİ OTOMOBİL YANDI: MAHSUR KALAN KİŞİ ÖLDÜ Edirne’nin Lalapaşa ilçesinde park halindeki o",
-      "checkedAt": "2026-12-08T09:06:33.456Z"
-    },
-    {
-      "key": "b0c296fbc0694cab",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "SOBAYA BENZİN DÖKTÜ ALEVLER İÇİNDE KALDI",
-      "snippet": "EDİRNE'DE SOBAYA BENZİN DÖKTÜ: ALEVLER İÇİNDE KALDI Edirne'de sobaya benzin dökmesi sonucu alevler içinde kalan işçinin ",
-      "checkedAt": "2026-12-08T09:07:05.934Z"
-    },
-    {
-      "key": "e17bc51c166d0b99",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Hür Gazete Genel Yayın Yönetmeni Selim Bekar ile Halk TV'nin Sevilen Yüzü Serhan Asker ile Canlı Yay",
-      "checkedAt": "2026-12-08T09:36:07.362Z"
-    },
-    {
       "key": "63a3f5e8f732f29e",
       "pageName": "Trakya Üniversitesi",
       "status": "PUBLISHED",
@@ -2534,7 +2500,42 @@
       "cardTitle": "HSK Üyesi Hakan Yüksel Edirne Adliyesi'nde",
       "snippet": "Hsk Üyesi Hakan Yüksel Edirne'de Yargı Mensuplarıyla Buluştu https://www.edirneninsesi.com.tr/hsk-uyesi-hakan-yuksel-edi",
       "checkedAt": "2026-12-11T13:37:03.969Z"
+    },
+    {
+      "key": "1c78addea4e2b276",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Dinle Neyden Seminerinde Mevlevîlik Konuşulacak",
+      "snippet": "DİNLE NEYDEN | SEMİNER PROGRAMI \"MEVLEVÎLİK TERİMLERİ VE ŞİİRLERDE MEVLEVÎLİK\" T.C. Kültür ve Turizm Bakanlığı, Edirne V",
+      "checkedAt": "2026-12-11T14:06:34.207Z"
+    },
+    {
+      "key": "1941433e76bddcef",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "EDİRNE'NİN TURİZMİ TRABZON'DA TANITILIYOR",
+      "snippet": "Lokum Turizm tarafından Trabzon’da düzenlenen organizasyonla Edirne’nin turizm potansiyeli Karadeniz bölgesine tanıtılıy",
+      "checkedAt": "2026-12-11T14:07:03.894Z"
+    },
+    {
+      "key": "016c87a3194379b5",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Trabzon'dan Edirne'ye Turizm Köprüsü",
+      "snippet": "Karadeniz'den Edirne'ye Turizm Köprüsü https://www.edirneninsesi.com.tr/karadeniz-den-edirne-ye-turizm-koprusu/45816/",
+      "checkedAt": "2026-12-11T14:07:35.512Z"
+    },
+    {
+      "key": "9e011765003d2b07",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "snippet": "Fırtına Yarın Öğle Saatlerinde Başlayacak https://www.edirneninsesi.com.tr/firtina-yarin-ogle-saatle",
+      "checkedAt": "2026-12-11T14:07:48.705Z"
     }
   ],
-  "lastUpdated": "2026-12-11T13:37:03.970Z"
+  "lastUpdated": "2026-12-11T14:07:48.705Z"
 }
