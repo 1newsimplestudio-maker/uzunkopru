@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "b75f61291d587c54",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜ'DE KIRSALA YENİ YATIRIMLAR",
-      "snippet": "UZUNKÖPRÜ’DE 53 KÖYE BANK, 4 KÖYE ÇOCUK OYUN PARKI KURULDU Uzunköprü Köylere Hizmet Götürme Birliği, ilçedeki 53 köyün o",
-      "checkedAt": "2026-12-08T08:39:06.977Z"
-    },
-    {
-      "key": "dcbc1285f4fd54bd",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Koruyucu Ailede Yeni Dönem: Model Artık 81 İlde Uygulanacak https://www.edirneninsesi.com.tr/koruyuc",
-      "checkedAt": "2026-12-08T08:39:10.225Z"
-    },
-    {
       "key": "b2dc2bacd5de34d3",
       "pageName": "Uzunköprü Gazetesi",
       "status": "PUBLISHED",
@@ -2533,7 +2516,25 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Halep’ten İstanbul’a Bir Ritim ve Nefes: Gaziantep’te İbrahim Müslimani ve Muvaşşah https://www.edir",
       "checkedAt": "2026-12-11T12:37:46.152Z"
+    },
+    {
+      "key": "db8f7904d84ce15d",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDEN AKREDİTASYON BAŞARISI",
+      "snippet": "TRAKYA ÜNİVERSİTESİ TIP FAKÜLTESİ GÖZ HASTALIKLARI ANABİLİM DALININ AKREDİTASYON BAŞARISI Trakya Üniversitesi Tıp Fakült",
+      "checkedAt": "2026-12-11T13:06:09.489Z"
+    },
+    {
+      "key": "ffca41bc46b0e504",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EVSEL KATI ATIK TARİFESİNE 3'ÜNCÜ KEZ RET",
+      "snippet": "2027 yılı evsel katı atık tarifesi, olağanüstü meclis toplantısında üçüncü kez gündeme geldi. YENİ Parti kabul, Cumhur İ",
+      "checkedAt": "2026-12-11T13:06:34.551Z"
     }
   ],
-  "lastUpdated": "2026-12-11T12:37:46.152Z"
+  "lastUpdated": "2026-12-11T13:06:34.552Z"
 }
