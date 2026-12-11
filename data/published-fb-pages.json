@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "bd0086a58e6cd879",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "İpsala Gümrük Kapısı’nda gerçekleştirilen iki ayrı operasyonda yaklaşık 18 kilo uyuşturucu, uyuşturu",
-      "checkedAt": "2026-12-08T10:37:05.403Z"
-    },
-    {
       "key": "d44abb7de5702705",
       "pageName": "Edirne Valiliği",
       "status": "PUBLISHED",
@@ -2537,7 +2529,16 @@
       "cardTitle": "VALİ KARAKAYA'YA KOMUTANLARDAN ZİYARET",
       "snippet": "Valimiz Ahmet Karakaya’ya bugün; 📌 5’inci Kolordu Komutanı Gazi Tümgeneral Davut Ala 📌 Jandarma Genel Komutanlığı Tayi",
       "checkedAt": "2026-12-11T16:38:04.403Z"
+    },
+    {
+      "key": "03d499f3bef6c408",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE BELEDİYE ÇALIŞMALARI SÜRÜYOR",
+      "snippet": "🟡 UZUNKÖPRÜ BELEDİYESİ'NDE BU HAFTA! Şehrimizin dört bir yanında çalışmalarımız aralıksız devam ediyor. Daha modern, da",
+      "checkedAt": "2026-12-11T17:06:04.274Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:38:04.433Z"
+  "lastUpdated": "2026-12-11T17:06:04.277Z"
 }
