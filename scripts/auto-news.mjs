@@ -78,6 +78,45 @@ const RSS_FEEDS = [
 const BLOCKED_RE =
   /hava durumu|saatlik hava|namaz vakit|imsakiye|nöbetçi eczane|günlük burç|haftalık burç|altın fiyat|döviz kuru|sayısal loto|şans topu|süper loto|uzunköprüspor.*puan durumu|vefat ve başsağlığı|vefat ilanı|vefat etti/i;
 
+// Rakip yerel gazete ve haber sitelerinin kendi ofis ziyaretlerini, takip/abonelik duyurularını ve marka etiketlerini engelleyen kalkan
+const COMPETITOR_MEDIA_NAMES_SRC =
+  '(?:uzunköprü\\s+hür\\s+gazete(?:si)?|hür\\s+gazete(?:si)?|uzunköprü\\s+gazetesi|adalet\\s+gazetesi|hudut\\s+gazetesi|gündem\\s+saros|edirne\\s+gazetesi|edirne[\'’]?nin\\s+sesi|edirnenin\\s+sesi|edirne\\s+postası|edirne\\s+medya|ilkhaber\\s+gazetesi|edirne\\s+haber|edirne\\s+ahval|batı\\s+ekspres|edirne\\s+sonhaber|keşan\\s+postası|trakya\\s+gazetesi)';
+
+const COMPETITOR_SELF_PROMO_RE = new RegExp(
+  [
+    '\\bgazetemizi\\s+ziyaret\\b',
+    '\\bgazetemize\\s+(?:nezaket\\s+)?ziyaret',
+    '\\bgazetemiz(?:i|e|in|den|de)?\\s+(?:imtiyaz\\s+sahibi|yazı\\s+işleri|genel\\s+yayın|muhabir|kuruluş\\s+yıl|yayın\\s+hayatı|ofis|matbaa)',
+    '\\b(?:haber\\s+merkezimizi|yayın\\s+grubumuzu|medya\\s+grubumuzu)\\s+ziyaret\\b',
+    '\\bwhatsapp\\s+ihbar\\s+hattı',
+    '\\bgazetemize\\s+abone\\b',
+    '\\b(?:gazetemizi|sayfamızı)\\s+takipte\\s+kalın\\b',
+    `\\b${COMPETITOR_MEDIA_NAMES_SRC}['’\\s]*(?:yi|ye|yı|ya|ni|ne|nı|na|nin|nın|nden|ndan|de|da)?\\s+(?:ziyaret\\s+et|ziyaret\\s+eden|nezaket\\s+ziyareti|anlamlı\\s+ziyaret|ziyarette\\s+bulun|takipte\\s+kalın|takip\\s+edin|abone\\s+ol|kuruluş\\s+yıl|yeni\\s+yaş)`,
+    `(?:['’]dan|['’]den|['’]tan|['’]ten|başkanı[^.\\n]{0,45})\\s+${COMPETITOR_MEDIA_NAMES_SRC}['’\\s]*(?:ye|ya|yi|yı|ne|na)\\s+(?:anlamlı\\s+|nezaket\\s+)?ziyaret`,
+  ].join('|'),
+  'i'
+);
+
+const COMPETITOR_HASHTAG_RE =
+  /#(?:uzunköprühürgazete|uzunkopruhurgazete|hürgazete|hurgazete|uzunköprügazetesi|uzunkoprugazetesi|adaletgazetesi|hudutgazetesi|gündemsaros|gundemsaros|edirnegazetesi|edirneninsesi|edirnepostası|edirnepostasi|edirnemedya|ilkhabergazetesi|edirnehaber|edirneahval|batıekspres|batiekspres|edirnesonhaber|keşanpostası|kesanpostasi|trakyagazetesi)\b/gi;
+
+const COMPETITOR_ATTRIBUTION_PHRASE_RE = new RegExp(
+  `\\b${COMPETITOR_MEDIA_NAMES_SRC}(?:['’]?(?:ye|ya|ne|na|nde|nda|nden|ndan))?\\s+(?:konuşan|açıklamalarda\\s+bulunan|demeç\\s+veren|yaptığı\\s+açıklamada)\\b`,
+  'gi'
+);
+
+function isCompetitorSelfPromoText(text = '') {
+  const low = String(text || '').toLocaleLowerCase('tr-TR');
+  if (COMPETITOR_SELF_PROMO_RE.test(low)) return true;
+  if (
+    /\b(?:gazetemizi|gazetemize|haber\s+merkezimizi|imtiyaz\s+sahibimiz|yazı\s+işleri\s+müdürümüz)\b/i.test(low) &&
+    /\b(?:ziyaret|tebrik|kutla|hatıra\s+fotoğrafı|teşekkür)\b/i.test(low)
+  ) {
+    return true;
+  }
+  return false;
+}
+
 const EDIRNE_REGION_RE =
   /uzunköprü|edirne|keşan|ipsala|havsa|meriç|enez|lalapaşa|süloğlu|karaağaç|kapıkule|pazarkule|hamzabeyli|saros|erikli|trakya üniversitesi|selimiye/;
 
@@ -107,6 +146,10 @@ function sanitizePostHashtags(text = '') {
   return String(text)
     .replace(BROKEN_POINTER_SENTENCE_RE, '')
     .replace(/https?:\/\/\S+/gi, '')
+    .replace(COMPETITOR_HASHTAG_RE, '')
+    .replace(COMPETITOR_ATTRIBUTION_PHRASE_RE, 'açıklamalarda bulunan')
+    .replace(/\bgazetemize\s+yaptığı\s+açıklamada\b/gi, 'yaptığı açıklamada')
+    .replace(/\bgazetemize\s+konuşan\b/gi, 'konuşan')
     .replace(/#UzunköprüydeYaşam/gi, '#UzunköprüdeYaşam')
     .replace(/#UzunkoprudeYasam/gi, '#UzunköprüdeYaşam')
     .replace(/[ \t]{2,}/g, ' ')
@@ -234,6 +277,7 @@ function parseRssItems(xml, feed) {
     const titleLow = title.toLocaleLowerCase('tr-TR');
     const descLow = desc.toLocaleLowerCase('tr-TR');
     if (BLOCKED_RE.test(titleLow)) continue;
+    if (isCompetitorSelfPromoText(`${title}\n${desc}`)) continue;
     if (OTHER_PROVINCE_TITLE_RE.test(titleLow) && !EDIRNE_REGION_RE.test(titleLow)) continue;
     if (!EDIRNE_REGION_RE.test(titleLow) && !EDIRNE_REGION_RE.test(descLow)) continue;
     if (feed.isGoogle && !EDIRNE_REGION_RE.test(titleLow)) continue;
@@ -510,6 +554,7 @@ async function callGeminiEditor(item, articleText, imagePart, recentTitles) {
     '',
     'KESİN EDİTORYAL KALİTE KURALLARI:',
     '1. ANA KONU VE BÖLGE DOĞRULUĞU (ÇOK ÖNEMLİ): Haberin ANA OLAYI ve ÖZNESİ doğrudan Edirne ilinde veya ilçelerinde (Uzunköprü, Edirne Merkez, Keşan, İpsala, Havsa, Meriç, Enez, Lalapaşa, Süloğlu) geçmelidir! Eğer haberin asıl konusu BAŞKA BİR İLDEYSE (örneğin "Çanakkale\'de ambulans helikopter...", "Tekirdağ\'da...", "Bursa\'da...") ve Edirne/Uzunköprü metinde sadece hizmet verilen çevre ilçeler listesinde yan detay olarak geçiyorsa KESİNLİKLE YAYINLAMA -> "shouldPublish": false, "skipReason": "other_province_main_subject".',
+    '1b. RAKİP YEREL GAZETE / MEDYA REKLAMI KESİN YASAĞI (ÇOK KRİTİK!): Biz "Uzunköprü\'de Yaşam" olarak kendi bağımsız yayın markamızız. Başka bir yerel gazetenin, haber sitesinin veya medya kuruluşunun (Hür Gazete, Uzunköprü Gazetesi, Adalet Gazetesi, Hudut Gazetesi, Gündem Saros, Edirne Gazetesi, Edirne\'nin Sesi, Edirne Postası, Edirne Haber, Edirne Ahval, Batı Ekspres, Edirne Sonhaber vb.) ofisine yapılan ziyaretleri ("gazetemizi ziyaret etti", "Hür Gazete\'ye ziyaret"), gazete yönetimiyle çekilen hatıra fotoğraflarını, gazete yıldönümü/abonelik/yayın/reklam duyurularını KESİNLİKLE YAYINLAMA -> "shouldPublish": false, "skipReason": "competitor_media_self_promo"! Gerçek kamu haberlerinde dahi metin içinde veya hashtag\'lerde ASLA kaynak/rakip gazete adı ("Hür Gazete", "#HürGazete", "Hudut Gazetesi\'ne konuşan", "gazetemize yaptığı açıklamada" vb.) GEÇİRME!',
     '2. 5N1K VE TAM VERİ BARAJI (ÇOK KRİTİK — SAYFA KALİTESİNİ KORU): Haberde KİMİN yaptığı veya açıkladığı (kişi/kurum adı ve unvanı), KİME/NEREDE yapıldığı, NE olduğu ve somut olgular/rakamlar NET DEĞİLSE; metin "çalışmaları anlatıldı", "süreçleri paylaşıldı", "bilgi verildi", "değerlendirmelerde bulunuldu" gibi öznesi veya muhatabı belirsiz, içi boş, saçma edilgen cümlelerden ibaret kalacaksa KESİNLİKLE YAYINLAMA -> "shouldPublish": false, "skipReason": "incomplete_5n1k_low_quality". Haberde ücret tarifesi, fiyat/zam listesi, ceza/destek tutarı, tarih/saat gibi somut rakamlar varsa tamamını gönderi metnine AÇIKÇA YAZ; başlıkta vaat edilen rakamlar/detaylar metinde yoksa yayınlama ("missing_promised_details").',
     '2b. "DETAYLAR HABERİMİZDE / LİNKTE" KESİN YASAĞI: Sayfamızda Facebook gönderilerine dış web sitesi linki EKLENMEMEKTEDİR; okuyucu tüm haberi doğrudan gönderi metnimizin içinde okur! Metinde ASLA "Detaylar haberimizde", "Gelişmeler haberimizde", "Ayrıntılar haberimizde", "Haberin devamı sitemizde / linkte / yorumlarda", "Detaylar için tıklayın" gibi olmayan bir habere yönlendiren cümleler KULLANMA!',
     '3. ÖZEL MODÜL VE TEKRAR ENGELİ:',
@@ -517,9 +562,9 @@ async function callGeminiEditor(item, articleText, imagePart, recentTitles) {
     '   - SON PAYLAŞILAN BAŞLIKLAR VE GÖNDERİLER listesindeki herhangi bir konuyla aynı olayı anlatıyorsa "shouldPublish": false, "skipReason": "duplicate" yap.',
     '   - Zamanı geçmiş etkinlik ön duyurularını ("stale_event") ele.',
     '4. GÖRELİ ZAMAN VE DOĞRULUK: Haberdeki "yarın", "bugün", "dün" ifadelerini ŞU ANKİ TARİHE göre düzelt. Haberde geçmeyen hiçbir bilgiyi UYDURMA. Siyasi haberlerde tarafsız haber dili kullan.',
-    '5. GÖRSEL SEÇİMİ ("visualMode" — ÖNCELİK HER ZAMAN GERÇEK HABER FOTOĞRAFINDA):',
+    '5. GÖRSEL SEÇİMİ ("visualMode" — ÖNCELİK GERÇEK VE LOGOSUZ HABER FOTOĞRAFINDA):',
     imagePart
-      ? '   - Ekte haberin orijinal fotoğrafı yer alıyor. Fotoğrafı dikkatle incele:\n   - EĞER görsel olayı doğrudan gösteren net, gerçek bir haber fotoğrafıysa (helikopter, araç, saha çalışması, tören, ziyaret, operasyon, bina, proje fotoğrafı vb.) VEYA resmi bir üniversite/belediye/kurum etkinlik-panel afişiyse ve üzerinde başka bir gazetenin büyük logosu/reklam şeridi YOKSA kesinlikle "visualMode": "original_photo" seç (okuyucu haberin gerçek görselini görsün!).\n   - YALNIZCA fotoğrafın üzerinde başka bir haber sitesinin büyük logosu/filigranı varsa veya görsel çok bulanık/alakasız bir jenerik stok logosuysa "visualMode": "custom_card" seç.'
+      ? '   - Ekte haberin orijinal fotoğrafı yer alıyor. Fotoğrafı dikkatle incele:\n   - EĞER görsel olayı doğrudan gösteren net, gerçek bir haber fotoğrafıysa (helikopter, araç, saha çalışması, tören, ziyaret, operasyon, bina, proje fotoğrafı vb.) VEYA resmi bir üniversite/belediye/kurum etkinlik-panel afişiyse ve üzerinde başka bir yerel gazetenin logosu, ofis duvarındaki gazete tabelası ("HÜR GAZETE" vb.), "TAKİPTE KALIN" reklam şeridi veya haber kartı çerçevesi YOKSA kesinlikle "visualMode": "original_photo" seç (okuyucu haberin gerçek görselini görsün!).\n   - EĞER fotoğrafın üzerinde veya arka planında başka bir gazetenin/haber sitesinin logosu, duvar tabelası, "bizi takipte kalın" afişi, filigranı varsa veya görsel çok bulanık/alakasız bir stok logosuysa KESİNLİKLE "visualMode": "custom_card" seç!'
       : '   - Kullanılabilir haber fotoğrafı bulunmadığı için "visualMode": "custom_card" seç.',
     '6. METİN VE KART ALANLARI:',
     '   - "cardTitle": 3-8 kelimelik vurucu, somut başlık (satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, "anlatıldı/paylaşıldı" gibi zayıf başlıklar yerine somut olayı yaz).',
@@ -706,6 +751,20 @@ async function main() {
 
     const { text: articleText, imagePart } = await fetchArticleDetails(item);
 
+    if (isCompetitorSelfPromoText(`${item.title}\n${articleText}`)) {
+      console.log(`⏭️ Rakip gazete/medya öz-tanıtım içeriği engellendi: [${item.source}] ${item.title}`);
+      if (!dryRun) {
+        state.published.push({
+          link: item.link,
+          title: item.title,
+          cardTitle: 'SKIPPED',
+          publishedAt: new Date().toISOString(),
+        });
+        skippedAdded = true;
+      }
+      continue;
+    }
+
     // 5N1K Ön-Barajı: Sadece tek cümlelik başlık tekrarından ibaret olan (gövde metni < 260 karakter) sığ içerikleri eliyoruz
     const minBodyLen = item.alwaysLocal ? 150 : 260;
     const minStrippedLen = item.alwaysLocal ? 110 : 180;
@@ -728,8 +787,8 @@ async function main() {
       continue;
     }
 
-    if (!ai.shouldPublish) {
-      console.log(`Gemini kalite filtresi eledi (${ai.skipReason || 'uygun değil'}): ${item.title}`);
+    if (!ai.shouldPublish || isCompetitorSelfPromoText(`${ai.cardTitle || ''}\n${ai.facebookPost || ''}`)) {
+      console.log(`Gemini kalite/rakip reklam filtresi eledi (${ai.skipReason || 'competitor_promo'}): ${item.title}`);
       if (!dryRun) {
         state.published.push({
           link: item.link,

@@ -158,7 +158,7 @@ export default async function handler(req, res) {
       '3. "cardTitle": Görsel haber kartı için vurucu, sade ve okunaklı başlık (toplam 3-8 kelime, satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, normal başlık düzeninde ve %100 doğru Türkçe imla ile yaz).',
       '4. "cardSubtitle": Karttaki renkli alt başlık (mutlaka anlamlı, eksiksiz, yüklemi tam tek bir Türkçe cümle; 5-12 kelime, asla yarım veya virgülle biten ifade yazma).',
       '5. "accent": Haber türüne göre sadece biri: "red" (asayiş, kaza, operasyon, son dakika), "navy" (belediye, kaymakamlık, atama, resmi duyuru), "green" (spor, başarı, yatırım, müjde), "gold" (kültür, tarih, tarım, etkinlik).',
-      '6. "facebookPost": Facebook gönderisi için 5N1K bilgileri ve tüm somut rakamlar/tarifeler/tarihler eksiksiz 2 kısa paragraflık özgün Türkçe haber özeti + en alta uygun 4-5 yerel etiket (#UzunköprüdeYaşam #Uzunköprü #Edirne vb.). DİKKAT: Sayfamızda dış link paylaşılmadığı için metinde ASLA "Detaylar haberimizde", "Gelişmeler haberimizde", "Haberin devamı sitemizde/linkte" gibi ifadeler KULLANMA!',
+      '6. "facebookPost": Facebook gönderisi için 5N1K bilgileri ve tüm somut rakamlar/tarifeler/tarihler eksiksiz 2 kısa paragraflık özgün Türkçe haber özeti + en alta uygun 4-5 yerel etiket (#UzunköprüdeYaşam #Uzunköprü #Edirne vb.). DİKKAT: Sayfamızda dış link paylaşılmadığı için metinde ASLA "Detaylar haberimizde", "Gelişmeler haberimizde", "Haberin devamı sitemizde/linkte" gibi ifadeler KULLANMA! Ayrıca metinde veya hashtag\'lerde ASLA başka bir yerel gazetenin/haber sitesinin adını veya reklamını ("Hür Gazete", "#HürGazete", "gazetemize konuşan" vb.) geçirme!',
       '',
       `Kaynak: ${source}`,
       `Haber Yayın Tarihi: ${pubStr}`,
@@ -203,6 +203,7 @@ export default async function handler(req, res) {
             accent: validAccent,
             facebookPost: String(parsed.facebookPost || '')
               .replace(/[^.!?\n]*\b(?:detaylar|ayrıntılar|gelişmeler|haberin\s+(?:detayı|detayları|devamı|tamamı))[^.!?\n]*\b(?:haberimizde|sitemizde|linkte|bağlantıda|yorumda|yorumlarda|tıklayın|tıklayınız)\b[^.!?\n]*[.!?]?/gi, '')
+              .replace(/#(?:uzunköprühürgazete|uzunkopruhurgazete|hürgazete|hurgazete|uzunköprügazetesi|uzunkoprugazetesi|adaletgazetesi|hudutgazetesi|gündemsaros|gundemsaros|edirnegazetesi|edirneninsesi|edirnepostası|edirnepostasi|edirnemedya|ilkhabergazetesi|edirnehaber|edirneahval|batıekspres|batiekspres|edirnesonhaber|keşanpostası|kesanpostasi|trakyagazetesi)\b/gi, '')
               .replace(/#UzunköprüydeYaşam/gi, '#UzunköprüdeYaşam')
               .replace(/#UzunkoprudeYasam/gi, '#UzunköprüdeYaşam')
               .replace(/[ \t]{2,}/g, ' ')

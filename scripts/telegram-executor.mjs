@@ -680,16 +680,20 @@ JSON döndür:
 
   // 6) GÖNDERİ DÜZENLEME
   if (action === 'edit_post') {
-    const recent = await fetchRecentPagePosts(pageId, fbToken, 25);
+    const recent = await fetchRecentPagePosts(pageId, fbToken, 80);
     if (recent.length === 0) throw new Error('Düzenlenecek gönderi bulunamadı.');
 
-    let target = recent[0];
+    let target = null;
     if (cmd.searchKeyword) {
       const kw = cmd.searchKeyword.toLocaleLowerCase('tr-TR');
-      const found = recent.find((p) => (p.message || '').toLocaleLowerCase('tr-TR').includes(kw));
-      if (found) target = found;
+      target = recent.find((p) => (p.message || '').toLocaleLowerCase('tr-TR').includes(kw)) || null;
+      if (!target) {
+        throw new Error(`Son 80 gönderi içinde "${cmd.searchKeyword}" ifadesini içeren bir paylaşım bulunamadı.`);
+      }
     } else if (cmd.targetIndex && cmd.targetIndex >= 1 && cmd.targetIndex <= recent.length) {
       target = recent[cmd.targetIndex - 1];
+    } else {
+      target = recent[0];
     }
 
     const ai = await callGeminiJson(`Aşağıdaki mevcut Facebook gönderi metnini yöneticinin talimatına göre düzenle.
@@ -719,22 +723,31 @@ Sadece güncellenmiş tam metni JSON olarak döndür: {"updatedMessage":"..."}`,
   // 7) GÖNDERİ SİLME
   if (action === 'delete_post') {
     const [recent, scheduled] = await Promise.all([
-      fetchRecentPagePosts(pageId, fbToken, 25),
-      fetchScheduledPagePosts(pageId, fbToken, 25),
+      fetchRecentPagePosts(pageId, fbToken, 80),
+      fetchScheduledPagePosts(pageId, fbToken, 30),
     ]);
     const pool = cmd.fromScheduled ? scheduled : recent;
     if (pool.length === 0) throw new Error('Silinecek gönderi bulunamadı.');
 
-    let target = pool[0];
+    let target = null;
     if (cmd.searchKeyword) {
       const kw = cmd.searchKeyword.toLocaleLowerCase('tr-TR');
-      const found = pool.find((p) => (p.message || '').toLocaleLowerCase('tr-TR').includes(kw));
-      if (found) target = found;
+      target = pool.find((p) => (p.message || '').toLocaleLowerCase('tr-TR').includes(kw)) || null;
+      if (!target) {
+        console.log(`ℹ️ "${cmd.searchKeyword}" ifadesini içeren aktif gönderi bulunamadı (zaten silinmiş olabilir).`);
+        if (!cmd.silent) {
+          await tgSendMessage(`ℹ️ Son ${pool.length} gönderi içinde "${cmd.searchKeyword}" ifadesini içeren paylaşım bulunamadı (zaten kaldırılmış).`);
+        }
+        return;
+      }
     } else if (cmd.targetIndex && cmd.targetIndex >= 1 && cmd.targetIndex <= pool.length) {
       target = pool[cmd.targetIndex - 1];
+    } else {
+      target = pool[0];
     }
 
-    const preview = (target.message || '(Görsel/Video paylaşımı)').replace(/\s+/g, ' ').slice(0, 120);
+    const preview = (target.message || '(Görsel/Video paylaşımı)').replace(/\s+/g, ' ').slice(0, 140);
+    console.log(`🗑️ Silinen Gönderi ID: ${target.id} | Önizleme: "${preview}"`);
     const delRes = await fetch(
       `https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(target.id)}?access_token=${encodeURIComponent(fbToken)}`,
       { method: 'DELETE' }
@@ -743,7 +756,10 @@ Sadece güncellenmiş tam metni JSON olarak döndür: {"updatedMessage":"..."}`,
     if (!delRes.ok || delData.error) {
       throw new Error(`Gönderi silinemedi: ${delData?.error?.message || delRes.status}`);
     }
-    await tgSendMessage(`🗑️ Gönderi Facebook sayfasından silindi!\n🆔 ${target.id}\n📄 Silinen İçerik: "${preview}..."`);
+    console.log(`✅ Gönderi başarıyla silindi: ${target.id}`);
+    if (!cmd.silent) {
+      await tgSendMessage(`🗑️ Gönderi Facebook sayfasından silindi!\n🆔 ${target.id}\n📄 Silinen İçerik: "${preview}..."`);
+    }
     return;
   }
 
