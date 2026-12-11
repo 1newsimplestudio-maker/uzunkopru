@@ -1,49 +1,6 @@
 {
   "items": [
     {
-      "key": "63b8e9f62eb46359",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Vergi Dairesinin Yakalama Kararı Bulunan Araç Ele Geçirildi",
-      "checkedAt": "2026-12-08T09:36:46.541Z"
-    },
-    {
-      "key": "4a48f7289d0e33f1",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "İçişleri Bakanlığı koordinesinde Edirne dahil 72 ilde kaçakçılık suçlarına yönelik düzenlenen operas",
-      "checkedAt": "2026-12-08T09:36:52.433Z"
-    },
-    {
-      "key": "4affdfd8ff772efe",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Üniversitede Fikirden Patente Konferansı Düzenlendi",
-      "snippet": "TRAKYA ÜNİVERSİTESİNDE “FİKİRDEN PATENTE: ÜNİVERSİTEDEN SANAYİYE” KONFERANSI DÜZENLENDİ Trakya Üniversitesi Teknoloji Tr",
-      "checkedAt": "2026-12-08T10:06:34.235Z"
-    },
-    {
-      "key": "9c74eed07b46f166",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE'DE DİN HİZMETLERİ MASAYA YATIRILDI",
-      "snippet": "Din Hizmetlerinin Geleceği Edirne'de Değerlendirildi https://www.edirneninsesi.com.tr/din-hizmetlerinin-gelecegi-edirne-",
-      "checkedAt": "2026-12-08T10:07:22.883Z"
-    },
-    {
-      "key": "5539374fb3f12f7b",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "BAŞKAN GENCAN SAHADA ESNAfla BİR ARADA",
-      "snippet": "Gencan Sahayı Bırakmıyor Göreve seçildiği günden bu yana vatandaşlarla ve esnafla sık sık bir araya gelmeyi tercih eden ",
-      "checkedAt": "2026-12-08T10:07:52.663Z"
-    },
-    {
       "key": "d93cad79150c39c1",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2536,7 +2493,50 @@
       "cardTitle": "Kocasinan Mahallesi'nde Yol Çalışmaları",
       "snippet": "Kocasinan Mahallemizde yol bakım ve onarım çalışmalarımız devam ediyor. Fen İşleri Müdürlüğü ekiplerimiz, TREDAŞ tarafın",
       "checkedAt": "2026-12-11T14:36:40.655Z"
+    },
+    {
+      "key": "10cecebddf54a15b",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "G02RECYCLING PROJESİ KAPANIŞ TOPLANTISI",
+      "snippet": "🇹🇷🇪🇺 Avrupa Birliği Başkanlığın Ulusal Otorite görevini yürüttüğü Interreg NEXT Karadeniz Havzasında Sınır Ötesi İşb",
+      "checkedAt": "2026-12-11T15:06:10.958Z"
+    },
+    {
+      "key": "ed9e4499cfc6efed",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "VALİ KARAKAYA'DAN LALAPAŞA ZİYARETİ",
+      "snippet": "📍Lalapaşa ▪️ Valimiz Ahmet Karakaya, Lalapaşa Kaymakam V. Furkan Recep Nalbant’ı ziyaret ederek, yeni görevinde başarıl",
+      "checkedAt": "2026-12-11T15:06:53.693Z"
+    },
+    {
+      "key": "f859a3cde0c4dfb7",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Keşan'da Botla Kaçış Operasyonu: 34 Göçmen Yakalandı",
+      "snippet": "Keşan'da Botla Yurt Dışına Çıkmaya Çalışan 34 Düzensiz Göçmen Yakalandı https://www.edirneninsesi.com.tr/kesan-da-botla-",
+      "checkedAt": "2026-12-11T15:07:19.149Z"
+    },
+    {
+      "key": "f0f3c934f690e666",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "CUMHUR İTTİFAKI VE CHP’DEN EVET, YENİ PARTİ’DEN ŞERH Edirne Belediye Meclisi’nde 2027 yılı evsel kat",
+      "checkedAt": "2026-12-11T15:07:25.810Z"
+    },
+    {
+      "key": "153e74b9d7769225",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne'de 16 Milyon Liralık Zam Yükü Önlendi https://www.edirneninsesi.com.tr/edirne-de-16-milyon-li",
+      "checkedAt": "2026-12-11T15:07:48.009Z"
     }
   ],
-  "lastUpdated": "2026-12-11T14:36:40.656Z"
+  "lastUpdated": "2026-12-11T15:07:48.009Z"
 }
