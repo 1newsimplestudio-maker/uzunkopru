@@ -1,20 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/havsa-hayvan-pazarinda-siki-kontrol/201221",
-      "title": "Havsa Hayvan Pazarı’nda sıkı kontrol",
-      "cardTitle": "HAVSA HAYVAN PAZARI'NDA SIKI SAĞLIK DENETİMİ",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-07T11:16:17.619Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/gundem/edirne-il-tarim-ve-orman-mudurlugunde-engelli-personelle-bulusma-226976",
-      "title": "Edirne İl Tarım ve Orman Müdürlüğünde Engelli Personelle Buluşma",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-07T12:16:16.371Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-belediye-meclisi-hareketli-basladi-226970",
       "title": "Edirne’de Belediye Meclisi Hareketli Başladı",
       "cardTitle": "SKIPPED",
@@ -563,7 +549,21 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-11T08:16:14.434Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/edirne-de-su-urunleri-kontrolorlerine-egitim-ve-degerlendirme-toplantisi-227813",
+      "title": "Edirne’de Su Ürünleri Kontrolörlerine Eğitim ve Değerlendirme Toplantısı",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-11T09:15:52.133Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-dahil-tum-madenler-bu-harita-ile-listeleniyor-227810",
+      "title": "Edirne Dahil Tüm Madenler Bu Harita ile Listeleniyor",
+      "cardTitle": "EDİRNE'DEKİ MADEN RUHSATLARI HARİTALANDI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-11T09:16:10.960Z"
     }
   ],
-  "lastUpdated": "2026-12-11T08:16:14.434Z"
+  "lastUpdated": "2026-12-11T09:16:10.960Z"
 }
