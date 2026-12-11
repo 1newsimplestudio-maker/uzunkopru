@@ -1,22 +1,6 @@
 {
   "items": [
     {
-      "key": "6776c190e3cc5ece",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/gencan-dan-vali-karakaya-ya-hayirli-olsun-ziyareti/51978/",
-      "checkedAt": "2026-12-08T11:35:50.108Z"
-    },
-    {
-      "key": "cd16b7453245e777",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Kırklareli'nde 112 Acil Sağlık ekipleri, yoğun kar yağışı ve tipinin etkili olduğu bölgelerde hastal",
-      "checkedAt": "2026-12-08T11:35:52.967Z"
-    },
-    {
       "key": "3aa2385a2f2ee47b",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2539,7 +2523,23 @@
       "skipReason": "duplicate",
       "snippet": "Mescit Mahallemizde Yurdagül ablamızın evine konuk olduk. Bizleri büyük bir sıcaklık ve samimiyetle ",
       "checkedAt": "2026-12-11T19:36:44.919Z"
+    },
+    {
+      "key": "893fd290d7b6128e",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne Emniyet Müdürlüğü’ne bağlı gönüllü polis memurları tarafından ‘Yarınlara geç kalmadan’ adlı t",
+      "checkedAt": "2026-12-11T21:35:58.479Z"
+    },
+    {
+      "key": "893fd290d7b6128e",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne Emniyet Müdürlüğü’ne bağlı gönüllü polis memurları tarafından ‘Yarınlara geç kalmadan’ adlı t",
+      "checkedAt": "2026-12-11T21:36:10.084Z"
     }
   ],
-  "lastUpdated": "2026-12-11T19:36:44.919Z"
+  "lastUpdated": "2026-12-11T21:36:10.085Z"
 }
