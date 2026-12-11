@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "key": "ebb56309e6dae207",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne'nin Lalapaşa ilçesine bağlı Vaysal Köyü yakınlarındaki gölet kenarına geldiği otomobilinde ya",
-      "checkedAt": "2026-12-07T22:35:54.849Z"
-    },
-    {
-      "key": "9b14f6a00788009a",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-yanan-otomobilde-mahsur-kalan-kisi-oldu/51968/",
-      "checkedAt": "2026-12-08T06:35:44.825Z"
-    },
-    {
-      "key": "82e0518b24c7e6ef",
-      "pageName": "T.C. Edirne Belediye Başkanlığı",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Edirne Belediyesi'nden Çocuklar İçin Hızlı Okuma Atölyesi",
-      "snippet": "📚 Hızlı Okuma Atölyemiz çocuklarımızı bekliyor! Çocuklarımızın okuma becerilerini geliştirmek, okuduğunu anlama yetenek",
-      "checkedAt": "2026-12-08T07:06:34.524Z"
-    },
-    {
-      "key": "217c0de2300e830d",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "EDİRNE'DE HAYVANCILIKTA DİJİTAL DÖNEM BAŞLADI",
-      "snippet": "EDİRNE’DE HAYVANCILIKTA DİJİTAL DÖNEM Edirne’de hayvancılık sektöründe dijitalleşme çalışmaları kapsamında ilk GEKİS küp",
-      "checkedAt": "2026-12-08T07:07:01.831Z"
-    },
-    {
-      "key": "2287a97266a80108",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Kırklareli'nde Feci Kaza: İşçi Servisinde 3 Kişi Yaralandı https://www.edirneninsesi.com.tr/kirklare",
-      "checkedAt": "2026-12-08T07:07:05.433Z"
-    },
-    {
       "key": "6ce63aa365951045",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2535,7 +2493,49 @@
       "cardTitle": "Keşan Belediyesi'nden Personeline İndirim Desteği",
       "snippet": "Belediye personelimizin alışverişlerinde yararlanabilmesi amacıyla Süvari Giyim Mağazası ile indirim protokolü imzaladık",
       "checkedAt": "2026-12-11T10:36:57.959Z"
+    },
+    {
+      "key": "1248c97560792828",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Edirne Belediyesi Kent Rehberini Yeniledi",
+      "snippet": "📍 Kent Rehberimizi Yeniledik! Edirne’yi keşfetmek ve kentimize ilişkin bilgilere ulaşmak artık çok daha hızlı ve kolay!",
+      "checkedAt": "2026-12-11T11:06:25.797Z"
+    },
+    {
+      "key": "3780c931179c0fe0",
+      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "condolence_or_greeting",
+      "snippet": "MİLLETİMİZİN BAŞI SAĞ OLSUN! Erzurum’da meydana gelen elim trafik kazasında şehit olan Jandarma Uzma",
+      "checkedAt": "2026-12-11T11:06:42.600Z"
+    },
+    {
+      "key": "4ac73cc5883cc280",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "UYKU SAĞLIĞI İÇİN İDEAL SICAKLIK",
+      "snippet": "Kış aylarında soğuk havanın etkisiyle evlerin fazla ısıtılması uyku kalitesini olumsuz etkileyebilirken, uzmanlar yatak ",
+      "checkedAt": "2026-12-11T11:07:12.485Z"
+    },
+    {
+      "key": "c4dfe4607900c320",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "https://www.edirnegazetesi.com.tr/tekin-den-edirne-gazeteciler-dernegi-ne-ziyaret/52024/",
+      "checkedAt": "2026-12-11T11:07:20.859Z"
+    },
+    {
+      "key": "66caf6bfff90eb3f",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "https://www.edirnegazetesi.com.tr/mgf-baskani-ergun-den-edirne-gazeteciler-dernegi-ne-ziyaret/52023/",
+      "checkedAt": "2026-12-11T11:07:26.902Z"
     }
   ],
-  "lastUpdated": "2026-12-11T10:36:57.960Z"
+  "lastUpdated": "2026-12-11T11:07:26.903Z"
 }
