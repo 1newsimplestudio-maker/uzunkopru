@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "c302708fe7209514",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "112 Ekiplerinden Zorlu Kış Mesaisi: Ulaşamadıkları Vaka Olmadı https://www.edirneninsesi.com.tr/112-",
-      "checkedAt": "2026-12-08T10:37:00.819Z"
-    },
-    {
       "key": "bd0086a58e6cd879",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2536,7 +2528,16 @@
       "cardTitle": "Balkanlarda Alevilik Ve Bektaşilik Sempozyumu Bildiriler Kitabı Yayımlandı",
       "snippet": "TRAKYA ÜNİVERSİTESİNİN EV SAHİPLİĞİNDE DÜZENLENEN ULUSLARARASI BALKANLARDA ALEVİLİK VE BEKTAŞİLİK SEMPOZYUMUNUN BİLDİRİL",
       "checkedAt": "2026-12-11T15:35:58.881Z"
+    },
+    {
+      "key": "56eb89ae8f898b48",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "VALİ KARAKAYA'YA KOMUTANLARDAN ZİYARET",
+      "snippet": "Valimiz Ahmet Karakaya’ya bugün; 📌 5’inci Kolordu Komutanı Gazi Tümgeneral Davut Ala 📌 Jandarma Genel Komutanlığı Tayi",
+      "checkedAt": "2026-12-11T16:38:04.403Z"
     }
   ],
-  "lastUpdated": "2026-12-11T15:35:58.883Z"
+  "lastUpdated": "2026-12-11T16:38:04.433Z"
 }
