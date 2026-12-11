@@ -1,57 +1,6 @@
 {
   "items": [
     {
-      "key": "06668bd87712041a",
-      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "SAĞLIKLI ÇOCUK, SAĞLIKLI GELECEK",
-      "snippet": "Sağlıklı Çocuk, Sağlıklı Gelecek Eğitim Programı Başlıyor! 🌟 Uzunköprü Kaymakamlığı, Sağlık Bakanlığı ve Millî Eğitim B",
-      "checkedAt": "2026-12-07T14:36:25.177Z"
-    },
-    {
-      "key": "d8fb3cfd3142d6ba",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "İslam Köse Engelli Personelle Buluştu https://www.edirneninsesi.com.tr/islam-kose-engelli-personelle",
-      "checkedAt": "2026-12-07T14:36:31.833Z"
-    },
-    {
-      "key": "ad635ae41a85bdbe",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "İçişleri Bakanlığı'ndan Valilere Yeni Talimat",
-      "snippet": "İÇİŞLERİ’NDEN VALİLERE YENİ TALİMAT Bazı valilerin göreve başlama törenlerinde kullanılan lüks makam araçları ve gösteri",
-      "checkedAt": "2026-12-07T14:37:36.592Z"
-    },
-    {
-      "key": "a655db74c4e533b2",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne’de sobayı yakmak isterken benzinin alev alması sonucu alevler içinde kalan çırağın yeni görün",
-      "checkedAt": "2026-12-07T15:06:19.397Z"
-    },
-    {
-      "key": "6be60257b9ec73ff",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Kent Konseyinden Belediyeye Ziyaret",
-      "snippet": "Uzunköprü Kent Konseyi Başkanımız Seçkin İnceoğlu ve değerli Yönetim Kurulu Üyelerimiz ile bir araya geldik. Ziyaretleri",
-      "checkedAt": "2026-12-07T16:06:30.604Z"
-    },
-    {
-      "key": "432b0e1200fcaa5c",
-      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Genel Başkanımız Kemal Kılıçdaroğlu, engelli yurttaşlarımızın yaşam koşullarını iyileştirmeye yöneli",
-      "checkedAt": "2026-12-07T16:35:51.174Z"
-    },
-    {
       "key": "844c850bfa7a00a3",
       "pageName": "Uzunköprü Belediyesi",
       "status": "SKIPPED",
@@ -2535,7 +2484,58 @@
       "cardTitle": "UTSO'da Stratejik Plan Hazırlıklarında Son Aşama",
       "snippet": "UTSO'DA STRATEJİK PLAN HAZIRLIKLARINDA SON AŞAMAYA GELİNDİ Uzunköprü Ticaret ve Sanayi Odası'nın (UTSO) ilçenin ekonomik",
       "checkedAt": "2026-12-11T08:09:42.725Z"
+    },
+    {
+      "key": "8efbe8a05d4108b2",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "SÜT KARDEŞLER OYUNU UZUNKÖPRÜ'DE SAHNELENECEK",
+      "snippet": "🎭 Tiyatro Severleri “Süt Kardeşler” Oyununa Bekliyoruz! Çanakkale Belediye Tiyatrosu tarafından sahnelenen, İsmail Gali",
+      "checkedAt": "2026-12-11T08:36:08.251Z"
+    },
+    {
+      "key": "22fcfb4dc195898d",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ULTRASLAN UZUNKÖPRÜ'DEN KANDİL İKRAMI",
+      "snippet": "ULTRASLAN UZUNKÖPRÜ’DEN KANDİL İKRAMI ultrAslan Uzunköprü Temsilciliği, mübarek üç ayların başlangıcı ve Regaip Kandili ",
+      "checkedAt": "2026-12-11T08:36:39.133Z"
+    },
+    {
+      "key": "1de263bb9794b43b",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/profillerin-icinden-uyusturucu-cikti/52021/",
+      "checkedAt": "2026-12-11T08:36:52.477Z"
+    },
+    {
+      "key": "689b0ed09a55a086",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-nin-ihracat-rotasi-bulgaristan/52020/",
+      "checkedAt": "2026-12-11T08:37:00.055Z"
+    },
+    {
+      "key": "5f4f89ce8d9ecefa",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "commercial_ad",
+      "snippet": "Evinizde o sıcak yeni yıl atmosferini kurma vakti geldi! Işıl ışıl çam ağaçlarından her tarza uygun ",
+      "checkedAt": "2026-12-11T08:37:07.700Z"
+    },
+    {
+      "key": "22ed5b4e5f42b393",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "BULGARİSTAN'DAN KAPIDA VİZE ADIMI",
+      "snippet": "Bulgaristan, Türk turist sayısını artırmak amacıyla Türkiye ile kapıda vize uygulamasını hayata geçirmek için çalışma ba",
+      "checkedAt": "2026-12-11T08:37:37.108Z"
     }
   ],
-  "lastUpdated": "2026-12-11T08:09:42.727Z"
+  "lastUpdated": "2026-12-11T08:37:37.109Z"
 }
