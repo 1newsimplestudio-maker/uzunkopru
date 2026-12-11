@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://hudutgazetesi.com/guncel/temadan-ogrencilere-egitim/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=temadan-ogrencilere-egitim",
-      "title": "TEMA’dan öğrencilere eğitim",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-08T03:15:47.976Z"
-    },
-    {
       "link": "https://hudutgazetesi.com/spor/edirnede-voleybol-heyecani/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnede-voleybol-heyecani",
       "title": "Edirne'de voleybol heyecanı",
       "cardTitle": "EDİRNE'DE VOLEYBOL HEYECANI YAŞANDI",
@@ -567,7 +561,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-11T18:16:21.136Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-aday-futbol-hakemi-kursu-basladi-227924",
+      "title": "Edirne’de Aday Futbol Hakemi Kursu Başladı",
+      "cardTitle": "EDİRNE'DE ADAY FUTBOL HAKEMİ KURSU BAŞLATILDI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-11T23:15:59.412Z"
     }
   ],
-  "lastUpdated": "2026-12-11T18:16:21.136Z"
+  "lastUpdated": "2026-12-11T23:15:59.412Z"
 }
