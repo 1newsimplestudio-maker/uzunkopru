@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "key": "47ee976e83f3293b",
-      "pageName": "Edirne Postası",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "BECAN,”25 YILDA HANGİ VATANDAŞIN SORUNU ÇÖZÜLDÜ”.. CHP Edirne İl Başkanı Özlem Becan, Türkiye’nin ek",
-      "checkedAt": "2026-12-07T17:37:08.066Z"
-    },
-    {
-      "key": "e62c7ee50248e33f",
-      "pageName": "Edirne Postası",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TGD'den ETSO Başkanı Irmak'a Ziyaret",
-      "snippet": "TGD’DEN IRMAK’A ZİYARET… Trakya Gazeteciler Derneği (TGD) yönetimi, yeniden Edirne Ticaret ve Sanayi Odası (ETSO) Başkan",
-      "checkedAt": "2026-12-07T17:37:41.157Z"
-    },
-    {
-      "key": "3ba99c82647b7d9c",
-      "pageName": "Edirne Postası",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Hz. Mevlana Camii'nde Sabah Namazı Buluşması",
-      "snippet": "SABAH NAMAZINDA BİRARAYA GELDİLER… Hz. Mevlana Camii’nde düzenlenen sabah namazı buluşmasında vatandaşlar aynı safta bul",
-      "checkedAt": "2026-12-07T17:38:22.243Z"
-    },
-    {
-      "key": "1b09f6ce66e160b5",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "VALİ KARAKAYA'DAN JANDARMA KOMUTANLIĞINA ZİYARET",
-      "snippet": "📍 Edirne İl Jandarma Komutanlığı Valimiz Ahmet Karakaya, Edirne İl Jandarma Komutanlığı’nı ziyaret etti. İl Jandarma Ko",
-      "checkedAt": "2026-12-07T18:36:28.955Z"
-    },
-    {
       "key": "ce92eaea1f7c200a",
       "pageName": "Edirne SYDV",
       "status": "SKIPPED",
@@ -2533,7 +2498,41 @@
       "skipReason": "duplicate",
       "snippet": "KAPIKULE'DE PLASTİK PROFİLLERE GİZLENMİŞ 163 KİLO ESRAR ELE GEÇİRİLDİ Kapıkule Sınır Kapısı'nda bir ",
       "checkedAt": "2026-12-11T09:06:03.802Z"
+    },
+    {
+      "key": "c9e49338446b88f9",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ İLE ŞİŞECAM ARASINDA MESLEKİ EĞİTİM İŞ BİRLİĞİ",
+      "snippet": "TRAKYA ÜNİVERSİTESİ İLE ŞİŞECAM ARASINDA MESLEKİ EĞİTİM İŞ BİRLİĞİ PROTOKOLÜ İMZALANDI Trakya Üniversitesi Meslek Yüksek",
+      "checkedAt": "2026-12-11T09:36:17.211Z"
+    },
+    {
+      "key": "060088311c2f57a8",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Edirne Sarayı İçin Porselen Müjdesi",
+      "snippet": "Osmanlı'nın Porselen Hazineleri Edirne Sarayı'nda Sergilenecek https://www.edirneninsesi.com.tr/osmanli-nin-porselen-haz",
+      "checkedAt": "2026-12-11T09:36:50.700Z"
+    },
+    {
+      "key": "288a969f442a629b",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "https://www.edirnegazetesi.com.tr/uykunun-sirri-20-derece/52022/",
+      "checkedAt": "2026-12-11T09:36:56.456Z"
+    },
+    {
+      "key": "63762995e55f32fc",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Kaliteli Uyku İçin İdeal Sıcaklık 19-20 Derece https://www.edirneninsesi.com.tr/kaliteli-uyku-icin-i",
+      "checkedAt": "2026-12-11T09:37:06.609Z"
     }
   ],
-  "lastUpdated": "2026-12-11T09:06:03.802Z"
+  "lastUpdated": "2026-12-11T09:37:06.609Z"
 }
