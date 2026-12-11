@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "641a8425479f2fe6",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "obituary",
-      "snippet": "Edirne Gençlik ve Spor İl Müdürlüğü Şube Müdürü Murat Ulaşdır'ın babası Ahmet Ulaşdır, düzenlenen ce",
-      "checkedAt": "2026-12-08T11:06:00.299Z"
-    },
-    {
       "key": "6776c190e3cc5ece",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2539,7 +2531,15 @@
       "cardTitle": "UZUNKÖPRÜ'DE HALK BULUŞMASI: MESCİT MAHALLESİ'NDE BİR ARAYA GELİNDİ",
       "snippet": "🇹🇷 MESCİT MAHALLEMİZDE HALKIMIZLA OMUZ OMUZA, AYNI İNANÇLA! 🤝 Mescit Mahallemizde hemşehrilerimizle bir araya gelerek",
       "checkedAt": "2026-12-11T19:06:22.278Z"
+    },
+    {
+      "key": "696a1fe6aaeed320",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Mescit Mahallemizde Yurdagül ablamızın evine konuk olduk. Bizleri büyük bir sıcaklık ve samimiyetle ",
+      "checkedAt": "2026-12-11T19:36:44.919Z"
     }
   ],
-  "lastUpdated": "2026-12-11T19:06:22.280Z"
+  "lastUpdated": "2026-12-11T19:36:44.919Z"
 }
