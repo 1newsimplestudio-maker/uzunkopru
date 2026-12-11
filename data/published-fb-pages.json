@@ -1,31 +1,6 @@
 {
   "items": [
     {
-      "key": "8662452da69dd410",
-      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "GEÇMİŞ OLSUN BARTIN… Bartın’ın Amasra ilçesinde bir maden ocağında meydana gelen patlama ve göçük ha",
-      "checkedAt": "2026-12-07T21:35:52.562Z"
-    },
-    {
-      "key": "0311e0a0244be0f0",
-      "pageName": "Edirne Postası",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TEMA Vakfı'ndan Meriç Koleji'nde Anlamlı Eğitim",
-      "snippet": "TEMA; Toprak, Erozyon ve İklim Değişikliği Eğitimi Gerçekleştirdi… TEMA Vakfı Eğitim Programları Kapsamında Meriç Koleji",
-      "checkedAt": "2026-12-07T21:36:25.540Z"
-    },
-    {
-      "key": "dca1dc3733cfa5ec",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "GEÇMİŞ OLSUN BARTIN! Bartın’ın Amasra ilçesindeki maden ocağında meydana gelen patlama ve göçük nede",
-      "checkedAt": "2026-12-07T22:35:50.767Z"
-    },
-    {
       "key": "ebb56309e6dae207",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2534,7 +2509,33 @@
       "cardTitle": "Trakya'da İhracat Hedefi 2,7 Milyar Dolar",
       "snippet": "Trakya'nın 2,7 Milyar Dolarlık Dış Satım Beklentisi https://www.edirneninsesi.com.tr/trakya-nin-2-7-milyar-dolarlik-dis-",
       "checkedAt": "2026-12-11T10:06:36.176Z"
+    },
+    {
+      "key": "22fef70e3bcd7493",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "snippet": "UZUNKÖPRÜSPOR’DA FATİH ANLAR DÖNEMİ Uzunköprüspor Kulübü 1970, teknik direktörlük görevine Fatih Anl",
+      "checkedAt": "2026-12-11T10:36:15.097Z"
+    },
+    {
+      "key": "ddcc4d56f764b976",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİNDEN KADIN ÇALIŞANLARA EĞİTİM DESTEĞİ",
+      "snippet": "TRAKYA ÜNİVERSİTESİNDEN LİMAK ÇİMENTO ÇALIŞANLARINA YÖNELİK SOSYAL FARKINDALIK EĞİTİMİ Trakya Üniversitesi Kadın ve Aile",
+      "checkedAt": "2026-12-11T10:36:36.900Z"
+    },
+    {
+      "key": "3feb8468a5ce87e9",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Keşan Belediyesi'nden Personeline İndirim Desteği",
+      "snippet": "Belediye personelimizin alışverişlerinde yararlanabilmesi amacıyla Süvari Giyim Mağazası ile indirim protokolü imzaladık",
+      "checkedAt": "2026-12-11T10:36:57.959Z"
     }
   ],
-  "lastUpdated": "2026-12-11T10:06:36.177Z"
+  "lastUpdated": "2026-12-11T10:36:57.960Z"
 }
