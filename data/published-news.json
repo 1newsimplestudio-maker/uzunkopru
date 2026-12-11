@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/gundem/uzunkopru-belediyesinden-pazarci-esnafina-sicak-corba-ikrami-227009",
-      "title": "Uzunköprü Belediyesinden Pazarcı Esnafına Sıcak Çorba İkramı",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-07T14:15:50.559Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/mecliste-kati-atik-ucreti-cikmazi/201266",
       "title": "Mecliste katı atık ücreti çıkmazı",
       "cardTitle": "SKIPPED",
@@ -561,7 +555,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-11T11:16:05.293Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/losemiye-yenik-dustu-genc-veterinere-son-gorev-227867",
+      "title": "Lösemiye Yenik Düştü; Genç Veterinere Son Görev",
+      "cardTitle": "GENÇ VETERİNER HEKİM SENAY TATLIOĞLU BARLAS SON YOLCULUĞUNA UĞURLANDI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-11T12:16:19.117Z"
     }
   ],
-  "lastUpdated": "2026-12-11T11:16:05.293Z"
+  "lastUpdated": "2026-12-11T12:16:19.117Z"
 }
