@@ -1,29 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/gundem/canakkale-de-ambulans-helikopter-adeta-bir-hava-hastanesine-donustu-226868",
-      "title": "Çanakkale'de Ambulans Helikopter Adeta Bir Hava Hastanesine Dönüştü",
-      "cardTitle": "Bölgeye Hizmet Veren Ambulans Helikopterin Çalışmaları Anlatıldı",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-07T07:16:03.878Z"
-    },
-    {
-      "link": "https://edirnesonhaber.com/akivades-kacakciligina-948-bin-lira-ceza/201189",
-      "title": "Akivades kaçakçılığına 948 bin lira ceza",
-      "cardTitle": "KAPIKULE'DE KAÇAK AVLANAN MIDYELER YAKALANDI",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-07T08:16:04.398Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/uzunkopru-de-bitkisel-ham-yag-ve-kuspe-uretimi-kapasite-artisi-projesi-226928",
-      "title": "Uzunköprü’de Bitkisel Ham Yağ ve Küspe Üretimi Kapasite Artışı Projesi",
-      "cardTitle": "UZUNKÖPRÜ'DE DEV YATIRIM KAPASİTE ARTIŞI PROJESİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-07T10:16:10.854Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/havsa-hayvan-pazarinda-siki-kontrol/201221",
       "title": "Havsa Hayvan Pazarı’nda sıkı kontrol",
       "cardTitle": "HAVSA HAYVAN PAZARI'NDA SIKI SAĞLIK DENETİMİ",
@@ -566,7 +543,27 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-11T07:16:09.323Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/asayis/kapikule-de-tirda-profillere-gizlenmis-163-kilo-676-gram-uyusturucu-ele-gecirildi-227798",
+      "title": "Kapıkule'de Tırda Profillere Gizlenmiş 163 Kilo 676 Gram Uyuşturucu Ele Geçirildi",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-11T08:15:52.456Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/edirne-de-emekli-emniyet-personeli-onuruna-program-duzenlendi-227783",
+      "title": "Edirne'de Emekli Emniyet Personeli Onuruna Program Düzenlendi",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-11T08:15:55.545Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/kesan-kaymakami-mercan-dan-koy-ziyaretleri-227774",
+      "title": "Keşan Kaymakamı Mercan'dan Köy Ziyaretleri",
+      "cardTitle": "KEŞAN'DA KÖY YOLLARI BETONLAŞIYOR",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-11T08:16:14.434Z"
     }
   ],
-  "lastUpdated": "2026-12-11T07:16:09.323Z"
+  "lastUpdated": "2026-12-11T08:16:14.434Z"
 }
