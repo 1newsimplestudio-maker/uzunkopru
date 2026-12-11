@@ -1,22 +1,6 @@
 {
   "items": [
     {
-      "key": "75305a525f6e56b5",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/diyanet-isleri-baskani-arpagus-tan-karakaya-ya-ziyaret/51965/",
-      "checkedAt": "2026-12-07T12:37:04.361Z"
-    },
-    {
-      "key": "eaf0bd06ccdd3cb0",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "YENİ Partili Üyelerle Gerginlik Yaşayan CHP'li Özcan İstifa Etti https://www.edirneninsesi.com.tr/ye",
-      "checkedAt": "2026-12-07T12:37:17.145Z"
-    },
-    {
       "key": "101f6b14ab261eee",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2528,7 +2512,24 @@
       "skipReason": "duplicate",
       "snippet": "📸 Serhattaki Payitaht: Edirne Trakya Üniversitesi ve İstanbul Üniversitesinin “Payitahtlar Buluşuyo",
       "checkedAt": "2026-12-10T21:05:59.439Z"
+    },
+    {
+      "key": "718e173783f711ce",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Günaydın Uzunköprü! Tüm vatandaşlarımıza iyi günler, esnafımıza hayırlı işler diliyoruz.",
+      "checkedAt": "2026-12-11T06:36:05.785Z"
+    },
+    {
+      "key": "fbf8c3fdfcbc427e",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "CİHANNÜMA KASRI İLE SELİMİYE 150 YIL SONRA AYNI KADRAJDA",
+      "snippet": "Selimiye ile Cihannüma Kasrı 150 yıl sonra aynı kadrajda Milli Saraylar Başkanlığınca yürütülen ihya çalışmalarıyla yeni",
+      "checkedAt": "2026-12-11T06:36:24.906Z"
     }
   ],
-  "lastUpdated": "2026-12-10T21:05:59.439Z"
+  "lastUpdated": "2026-12-11T06:36:24.908Z"
 }
