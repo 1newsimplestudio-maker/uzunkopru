@@ -1,66 +1,6 @@
 {
   "items": [
     {
-      "key": "f7df186f65365176",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/isci-servisi-sarampole-devrildi/51975/",
-      "checkedAt": "2026-12-08T08:36:52.624Z"
-    },
-    {
-      "key": "613d308c6c76f76f",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Kaçtığı Araç Boş Arazide Bulundu",
-      "checkedAt": "2026-12-08T08:36:55.729Z"
-    },
-    {
-      "key": "c54215ecc2ec0bbd",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ÇALIKÖY'DE RES PROJESİNE İKİ YIL SONRA AYNI TEPKİ",
-      "snippet": "ÇALIKÖY SAKİNLERİNDEN RES PROJESİNE İKİ YIL SONRA AYNI TEPKİ: 'BİR KEZ DAHA HAYIR' Merkezi İstanbul'da bulunan bir elekt",
-      "checkedAt": "2026-12-08T08:37:18.444Z"
-    },
-    {
-      "key": "80665adb0ff3c653",
-      "pageName": "Hür Gazete",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KURTBEYLİ KADINLAR TRT 1 EKRANINDA",
-      "snippet": "Kurtbeyli kadınlar TRT 1 Ekranlarında yayınlanan Alişan İle Hayata Gülümse Programındaa",
-      "checkedAt": "2026-12-08T08:37:44.186Z"
-    },
-    {
-      "key": "24561f2ee9cbaf64",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Edirne Belediyesi Meclisinde Katip Üyeler İstifa Etti",
-      "snippet": "EDİRNE BELEDİYESİNDE KATİP ÜYELER İSTİFA ETTİ Edirne Belediyesi olağan meclis toplantısında 2 katip üye görevlerinden is",
-      "checkedAt": "2026-12-08T08:38:08.955Z"
-    },
-    {
-      "key": "9edd4949eac1adca",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "ENEZ'DE DENİZ SUYU ÇEKİLDİ KRAL YOLU ORTAYA ÇIKTI",
-      "snippet": "KRAL YOLU YENİDEN ORTAYA ÇIKTI Marmara ve Trakya kıyılarında deniz suyunun çekilmesiyle ortaya çıkan görüntülere bir yen",
-      "checkedAt": "2026-12-08T08:38:32.361Z"
-    },
-    {
-      "key": "d22a8bf8cfffa8d8",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Uzunköprü'de 8 Göçmen ve 3 Şüpheli Yakalandı https://www.edirneninsesi.com.tr/uzunkopru-de-8-gocmen-",
-      "checkedAt": "2026-12-08T08:38:37.379Z"
-    },
-    {
       "key": "b75f61291d587c54",
       "pageName": "Uzunköprü Gazetesi",
       "status": "PUBLISHED",
@@ -2535,7 +2475,65 @@
       "cardTitle": "VALİ KARAKAYA'DAN HAMZABEYLİ GÜMRÜK KAPISI'NA ZİYARET",
       "snippet": "📍 Hamzabeyli Gümrük Kapısı Valimiz Ahmet Karakaya, Hamzabeyli Gümrük Kapısı’nı ziyaret etti. Ziyaretin ilk kısmında Ham",
       "checkedAt": "2026-12-11T12:07:34.029Z"
+    },
+    {
+      "key": "58367ea8b4dce9de",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Saadet Partisi'nden CHP'ye Nazik Ziyaret",
+      "snippet": "Saadet Partisi Uzunköprü İlçe Başkanı Sayın Ahmet Ergen ve İlçe Yöneticisi Sayın Hamit Tanır’a nazik ziyaretleri ve sami",
+      "checkedAt": "2026-12-11T12:36:18.531Z"
+    },
+    {
+      "key": "98acd84f77d6b31d",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "snippet": "Meteorolojik Uyarı ‼️🌧️🌪️ 🌧️ İlimizde Kuvvetli Yağış Bekleniyor! Yapılan son değerlendirmelere gö",
+      "checkedAt": "2026-12-11T12:36:25.737Z"
+    },
+    {
+      "key": "02332276d6bc9f73",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Aralık Ayı Olağan Toplantısı II. Birleşimi",
+      "checkedAt": "2026-12-11T12:36:38.538Z"
+    },
+    {
+      "key": "c7d29e6c2113920b",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Hamzabeyli'de Gümrük Çalışmaları, Dombay'da Köy Talepleri Ele Alındı https://www.edirneninsesi.com.t",
+      "checkedAt": "2026-12-11T12:36:47.551Z"
+    },
+    {
+      "key": "cab8c15a585ae21f",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Margi AVM'de Garaj İndirim Günleri Başladı",
+      "snippet": "Margi AVM’de Garaj İndirim Günleri tüm hızıyla sürüyor Margi AVM’de başlayan U.S. Polo Assn. ve Pierre Cardin Garaj İndi",
+      "checkedAt": "2026-12-11T12:37:13.230Z"
+    },
+    {
+      "key": "6194268edaf4697c",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Sürdürülebilir Balıkçılık İçin Kontrolörler Bilgilerini Tazeledi",
+      "checkedAt": "2026-12-11T12:37:30.501Z"
+    },
+    {
+      "key": "9107fdfed52f39dd",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Halep’ten İstanbul’a Bir Ritim ve Nefes: Gaziantep’te İbrahim Müslimani ve Muvaşşah https://www.edir",
+      "checkedAt": "2026-12-11T12:37:46.152Z"
     }
   ],
-  "lastUpdated": "2026-12-11T12:07:34.029Z"
+  "lastUpdated": "2026-12-11T12:37:46.152Z"
 }
