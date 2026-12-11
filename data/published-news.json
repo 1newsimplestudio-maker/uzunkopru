@@ -1,13 +1,6 @@
 {
   "published": [
     {
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ENmZVVzNlZmk5dnp3ME1saG5adXRldXdxRUpIa05ZdjR4eFlFOHc3b282YUp4TW00a01qblFudTc1SFhudlZBX0FmMnhnd2xVRXNQSGFwOUNNNXpSQ3Z1b1B5b2hZTjNBOUtoZGpOVnp1SGJNUUhkVndDZXjSAYoBQVVfeXFMTTJITlNiZDdYUlotb2xxMVFVOEpmV2lJUkVweDhZLWJzOV9wVmZPRjV1SnNseDhMUGdqWFpENGlpeERvTkdEamdMVjNqd09qRWVOcWdrUFJVOG0wX3hVVkFOS0JvMUhuY2x1VmVaOHVTUVlzazZFZ0lxQUMyZEREN1AteUcyRVJXQ1hR?oc=5",
-      "title": "Uzunköprü'de Kayıp Cüzdan İhbarı",
-      "cardTitle": "Uzunköprü'de Kayıp Cüzdan İhbarı Yapıldı",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-07T06:15:53.954Z"
-    },
-    {
       "link": "https://www.batiekspres.com/gundem/canakkale-de-ambulans-helikopter-adeta-bir-hava-hastanesine-donustu-226868",
       "title": "Çanakkale'de Ambulans Helikopter Adeta Bir Hava Hastanesine Dönüştü",
       "cardTitle": "Bölgeye Hizmet Veren Ambulans Helikopterin Çalışmaları Anlatıldı",
@@ -565,7 +558,15 @@
       "visualMode": "original_photo",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-11T06:16:10.523Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/uzunkopru-de-ihtiyac-sahibi-ailelere-gida-destegi-ulastirildi-227780",
+      "title": "Uzunköprü'de İhtiyaç Sahibi Ailelere Gıda Desteği Ulaştırıldı",
+      "cardTitle": "UZUNKÖPRÜ'DE İHTİYAÇ SAHİPLERİNE GIDA DESTEĞİ",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-11T07:16:09.323Z"
     }
   ],
-  "lastUpdated": "2026-12-11T06:16:10.523Z"
+  "lastUpdated": "2026-12-11T07:16:09.323Z"
 }
