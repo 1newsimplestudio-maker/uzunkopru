@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "d44abb7de5702705",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE VALİSİ KARAKAYA'YA KURUM MÜDÜRLERİNDEN ZİYARET",
-      "snippet": "Valimiz Ahmet Karakaya’ya; 📌Edirne Belediye Başkanı Filiz Gencan, Belediye Başkan Yardımcıları ve Belediye Meclis Üyele",
-      "checkedAt": "2026-12-08T11:00:21.140Z"
-    },
-    {
       "key": "d00f04fbb5a4c248",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2538,7 +2529,16 @@
       "cardTitle": "UZUNKÖPRÜ'DE BELEDİYE ÇALIŞMALARI SÜRÜYOR",
       "snippet": "🟡 UZUNKÖPRÜ BELEDİYESİ'NDE BU HAFTA! Şehrimizin dört bir yanında çalışmalarımız aralıksız devam ediyor. Daha modern, da",
       "checkedAt": "2026-12-11T17:06:04.274Z"
+    },
+    {
+      "key": "5943b127968818d4",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Vali Karakaya'dan Bağımlılıkla Mücadele Tiyatrosu",
+      "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte İl Emniyet Müdürlüğümüz tarafından “Emniyetli Yarınl",
+      "checkedAt": "2026-12-11T17:36:15.282Z"
     }
   ],
-  "lastUpdated": "2026-12-11T17:06:04.277Z"
+  "lastUpdated": "2026-12-11T17:36:15.284Z"
 }
