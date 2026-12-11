@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "key": "e952b9b0052478ee",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Kaymakam Odabaşı'ndan Yaşlı ve Gazi Ziyareti",
-      "snippet": "Kaymakam Odabaşı'ndan Gönüllere Dokunan Ziyaret https://www.edirneninsesi.com.tr/kaymakam-odabasi-ndan-gonullere-dokunan",
-      "checkedAt": "2026-12-07T12:38:28.788Z"
-    },
-    {
-      "key": "f972e79992675188",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Edirne'de Katı Atık Bedeli Krizi",
-      "snippet": "Katı Atık Bedelinde Kriz Çözülemedi Edirne Belediye Başkanı Av. Filiz Gencan tarafından hukuka aykırılık gerekçesiyle ye",
-      "checkedAt": "2026-12-07T12:38:52.337Z"
-    },
-    {
       "key": "b780827f78414e0f",
       "pageName": "Uzunköprü Belediyesi",
       "status": "PUBLISHED",
@@ -2529,7 +2511,25 @@
       "cardTitle": "KEŞAN KENT MÜZESİ'NDE DRAMA ATÖLYESİ",
       "snippet": "🎭✨ KAHKAHALAR,OYUNLAR VE BOLCA EĞLENCE! Çocuklarla gerçekleştirdiğimiz drama atölyesinde hayal gücümüzü özgür bıraktık,",
       "checkedAt": "2026-12-11T07:06:13.396Z"
+    },
+    {
+      "key": "f33f316c86986c4a",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "İSTANBUL ÜNİVERSİTESİ SENatosu SAĞLIK MÜZESİ'Nİ ZİYARET ETTİ",
+      "snippet": "İSTANBUL ÜNİVERSİTESİ SENATO ÜYELERİ TRAKYA ÜNİVERSİTESİ SULTAN II. BAYEZİD KÜLLİYESİ SAĞLIK MÜZESİNİ ZİYARET ETTİ Traky",
+      "checkedAt": "2026-12-11T07:36:34.945Z"
+    },
+    {
+      "key": "c3c0884096cfbc96",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "EMNİYETTEN EMEKLİLERE VEDA PROGRAMI",
+      "snippet": "https://www.edirnegazetesi.com.tr/emniyetten-emeklilere-veda-programi/52015/",
+      "checkedAt": "2026-12-11T07:37:04.977Z"
     }
   ],
-  "lastUpdated": "2026-12-11T07:06:13.402Z"
+  "lastUpdated": "2026-12-11T07:37:04.978Z"
 }
