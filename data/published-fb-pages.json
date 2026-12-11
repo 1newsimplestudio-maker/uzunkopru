@@ -1,113 +1,6 @@
 {
   "items": [
     {
-      "key": "b780827f78414e0f",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Pazaryerinde Esnafa Sıcak Çorba İkramı",
-      "snippet": "Uzunköprü Belediyesi olarak sabahın ilk saatlerinde Pazartesi Pazarımızdaki esnafımıza sıcak çorba dağıtımımızı yaptık. ",
-      "checkedAt": "2026-12-07T13:06:18.767Z"
-    },
-    {
-      "key": "045d4ed580ee2f7c",
-      "pageName": "Edirne Valiliği",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Diyanet İşleri Başkanımız Sayın Prof. Dr. Safi Arpaguş, Valimiz Ahmet Karakaya’yı ziyaret etti. ▪️\"M",
-      "checkedAt": "2026-12-07T13:06:22.225Z"
-    },
-    {
-      "key": "e20d7f141319ded7",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne’de sanayi sitesinde meydana gelen olayda, sobaya benzin döken 15 yaşındaki işçi bir anda alev",
-      "checkedAt": "2026-12-07T13:06:24.957Z"
-    },
-    {
-      "key": "27d9cdcd39a06111",
-      "pageName": "Edirne Valiliği",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Diyanet İşleri Başkanımız Sayın Prof. Dr. Safi Arpaguş, Valimiz Ahmet Karakaya’yı ziyaret etti. ▪️ 2",
-      "checkedAt": "2026-12-07T13:36:01.685Z"
-    },
-    {
-      "key": "378adab9ee95bcae",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "22 Bin 994 Litre Sahte ve Kaçak İçki Yakalandı https://www.edirneninsesi.com.tr/22-bin-994-litre-sah",
-      "checkedAt": "2026-12-07T13:36:14.588Z"
-    },
-    {
-      "key": "c0b9183715ef11c6",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne'de sobaya benzin dökmesi sonucu alevler içinde kalan işçinin çevredeki esnaf tarafından kurta",
-      "checkedAt": "2026-12-07T13:36:19.331Z"
-    },
-    {
-      "key": "5553d8f1a721dcff",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TED Edirne Koleji'nden Uluslararası Başarı",
-      "snippet": "TED Edirne Koleji Öğrencilerine Uluslararası Takdir https://www.edirneninsesi.com.tr/ted-edirne-koleji-ogrencilerine-ulu",
-      "checkedAt": "2026-12-07T13:36:50.076Z"
-    },
-    {
-      "key": "31e83c45545c4a23",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Gencan: “Evsel Katı Atık Hesaplamalarının Yönetmeliğe Uygun Yapılmasını İstiyoruz” Edirne Belediye B",
-      "checkedAt": "2026-12-07T13:36:53.750Z"
-    },
-    {
-      "key": "4efd330c6ca9d14c",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Katı Atık Bertaraf Ücretine Zam Önerisi Tekrar Komisyonda https://www.edirneninsesi.com.tr/kati-atik",
-      "checkedAt": "2026-12-07T13:37:00.951Z"
-    },
-    {
-      "key": "70417a98d998b0de",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne’de 3 Aralık Dünya Engelliler Günü dolayısıyla düzenlenen programda özel eğitim öğrencileri ve",
-      "checkedAt": "2026-12-07T13:37:04.206Z"
-    },
-    {
-      "key": "a21a222da88e7fa6",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Genç Sağlık Sendikası'ndan Üyelerine Hukuki Destek",
-      "snippet": "https://www.edirnegazetesi.com.tr/genc-saglik-sendikasi-edirne-subesi-nden-uyelerine-hukuki-destek/51966/",
-      "checkedAt": "2026-12-07T14:06:22.118Z"
-    },
-    {
-      "key": "ec174e952a2425a2",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Kaçak ve sahte alkollü içki üretimi ile ticaretine yönelik 18 ilde eş zamanlı operasyon düzenlendi. ",
-      "checkedAt": "2026-12-07T14:06:27.968Z"
-    },
-    {
-      "key": "b508db3c0cf54dec",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Diyanet İşleri Başkanı Arpaguş'tan Vali Karakaya'ya Ziyaret https://www.edirneninsesi.com.tr/diyanet",
-      "checkedAt": "2026-12-07T14:06:33.645Z"
-    },
-    {
       "key": "06668bd87712041a",
       "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
       "status": "PUBLISHED",
@@ -2529,7 +2422,120 @@
       "cardTitle": "EMNİYETTEN EMEKLİLERE VEDA PROGRAMI",
       "snippet": "https://www.edirnegazetesi.com.tr/emniyetten-emeklilere-veda-programi/52015/",
       "checkedAt": "2026-12-11T07:37:04.977Z"
+    },
+    {
+      "key": "7b3e24d1f2fa7c68",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ ZİRAAT ODASI'NDA YENİ DÖNEM BAŞKAN ADAYI BELLİ OLDU",
+      "snippet": "ZİRAAT ODASINDA GENÇLİK VE TECRÜBE EL ELE VERDİ DELEGELER BAŞKANLIK İÇİN HASAN TOYGAR İSMİNDE BİRLEŞTİ 2027-2031 yılları",
+      "checkedAt": "2026-12-11T08:06:09.186Z"
+    },
+    {
+      "key": "b5849372fca75907",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "Değerli takipçilerimiz gazetemizin youtube kanalına abone olarak bize ücretsiz şekilde destek olabil",
+      "checkedAt": "2026-12-11T08:06:09.189Z"
+    },
+    {
+      "key": "0f733bf6836d4373",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE BELEDİYE BAŞKANI ANKARA'DAKİ TOPLANTIYA KATILDI",
+      "snippet": "https://www.edirnegazetesi.com.tr/yeni-parti-nin-belediye-baskanlari-ankara-da-bulustu/52017/",
+      "checkedAt": "2026-12-11T08:06:31.275Z"
+    },
+    {
+      "key": "5fc427f67355b78d",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KAPIKULE'DE DEV OPERASYON: 163 KİLO ESRAR ELE GEÇİRİLDİ",
+      "snippet": "Gümrük Muhafaza Ekiplerinden Zehir Tacirlerine Darbe https://www.edirneninsesi.com.tr/gumruk-muhafaza-ekiplerinden-zehir",
+      "checkedAt": "2026-12-11T08:06:55.502Z"
+    },
+    {
+      "key": "efb935e6aa657f22",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE OTOMOBİL SİTE BAHÇESİNE UÇTU: 2 YARALI",
+      "snippet": "ARAÇ SİTE BAHÇESİNE DÜŞTÜ: SÜRÜCÜ VE YOLCU YARALANDI Edirne'de site bahçesine düşen hafif ticari araçtaki 2 kişi yaralan",
+      "checkedAt": "2026-12-11T08:07:22.067Z"
+    },
+    {
+      "key": "0737b9343e2f9a14",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Serhattaki Payitaht: Edirne Sergisi Açıldı",
+      "snippet": "ENVER ŞENGÜL’ÜN “SERHATTAKİ PAYİTAHT: EDİRNE” ADLI FOTOĞRAF SERGİSİNE YOĞUN İLGİ… T.Ü. Rektör Danışmanı, Sağlık Müzesi S",
+      "checkedAt": "2026-12-11T08:07:49.964Z"
+    },
+    {
+      "key": "c1e63df1acf59288",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Edirne Sağlıkta Türkiye İkincisi Oldu",
+      "snippet": "EDİRNE KİŞİYE DÜŞEN TOPLAM HEKİM SAYISINDA TÜRKİYE İKİNCİSİ OLDU Sağlık Bakanlığı tarafından yayımlanan Sağlık İstatisti",
+      "checkedAt": "2026-12-11T08:08:11.280Z"
+    },
+    {
+      "key": "043d8de8cb37b387",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE SÜPER AMATÖR'DE ZİRVE HEYECANI",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-super-amator-de-zirve-sinavi/52016/",
+      "checkedAt": "2026-12-11T08:08:42.661Z"
+    },
+    {
+      "key": "833904aa84b63944",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "Edirne Kapıkule Gümrük Kapısı’nda gerçekleştirilen başarılı operasyonda, bir tırda bulunan 74 plasti",
+      "checkedAt": "2026-12-11T08:08:42.663Z"
+    },
+    {
+      "key": "69f0614697ea4163",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "JANDARMADAN KAÇAK ALKOL OPERASYONU: 26 BİN LİTRE ELE GEÇİRİLDİ Edirne'de jandarma ekiplerince düzenl",
+      "checkedAt": "2026-12-11T08:08:42.663Z"
+    },
+    {
+      "key": "1acb97eee0e3cd0e",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Kimya Öğrencilerinden Laboratuvar Eğitimi",
+      "snippet": "KİMYA BÖLÜMÜ ÖĞRENCİLERİNDEN LABORATUVARDA UYGULAMALI EĞİTİM Uzunköprü Mimar Muslihiddin Mesleki ve Teknik Anadolu Lises",
+      "checkedAt": "2026-12-11T08:09:09.421Z"
+    },
+    {
+      "key": "39c6713ec7ada1cd",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "MİLLÎ EĞİTİM BAKAN MÜŞAVİRİ AYBİRDİ EĞİTİM YATIRIMLARI YERİNDE İNCELENDİ Millî Eğitim Bakanlığı Baka",
+      "checkedAt": "2026-12-11T08:09:15.430Z"
+    },
+    {
+      "key": "fc30538727c5b4b4",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "UTSO'da Stratejik Plan Hazırlıklarında Son Aşama",
+      "snippet": "UTSO'DA STRATEJİK PLAN HAZIRLIKLARINDA SON AŞAMAYA GELİNDİ Uzunköprü Ticaret ve Sanayi Odası'nın (UTSO) ilçenin ekonomik",
+      "checkedAt": "2026-12-11T08:09:42.725Z"
     }
   ],
-  "lastUpdated": "2026-12-11T07:37:04.978Z"
+  "lastUpdated": "2026-12-11T08:09:42.727Z"
 }
