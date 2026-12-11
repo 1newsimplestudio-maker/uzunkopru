@@ -1,22 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/trakya-universitesi-osteoporoz-poliklinigi-25-yasinda/201240",
-      "title": "Trakya Üniversitesi Osteoporoz Polikliniği 25 yaşında",
-      "cardTitle": "Trakya Üniversitesinde Osteoporoz Polikliniği 25. Yılını Kutladı",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-07T12:16:42.011Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-soguga-ragmen-pazara-ilgi-yogun-227000",
-      "title": "Edirne’de Soğuğa Rağmen Pazara İlgi Yoğun",
-      "cardTitle": "EDİRNE PAZARINDA SOĞUK HAVA ENGEL OLAMADI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-07T13:16:13.095Z"
-    },
-    {
       "link": "https://www.batiekspres.com/gundem/uzunkopru-belediyesinden-pazarci-esnafina-sicak-corba-ikrami-227009",
       "title": "Uzunköprü Belediyesinden Pazarcı Esnafına Sıcak Çorba İkramı",
       "cardTitle": "SKIPPED",
@@ -563,7 +547,21 @@
       "title": "Trakya Üniversitesi ile Şişecam arasında iş birliği",
       "cardTitle": "SKIPPED",
       "publishedAt": "2026-12-11T10:15:57.865Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/uzunkopru-de-sut-kardesler-tiyatro-oyunu-sahnelenecek-227837",
+      "title": "Uzunköprü’de “Süt Kardeşler” Tiyatro Oyunu Sahnelenecek",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-11T11:15:49.243Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/asayis/edirne-de-uyusturucu-operasyonunda-6-supheli-gozaltina-alindi-227843",
+      "title": "Edirne'de Uyuşturucu Operasyonunda 6 Şüpheli Gözaltına Alındı",
+      "cardTitle": "KEŞAN'DA UYUŞTURUCU OPERASYONU: 6 ŞÜPHELİ YAKALANDI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-11T11:16:05.293Z"
     }
   ],
-  "lastUpdated": "2026-12-11T10:16:05.192Z"
+  "lastUpdated": "2026-12-11T11:16:05.293Z"
 }
