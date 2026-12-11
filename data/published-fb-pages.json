@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "d00f04fbb5a4c248",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "commercial_advertisement",
-      "snippet": "Yılbaşı ağacınızın her dalında ayrı bir hikaye, her köşesinde ayrı bir parıltı olsun. Birbirinden öz",
-      "checkedAt": "2026-12-08T11:00:24.972Z"
-    },
-    {
       "key": "641a8425479f2fe6",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2538,7 +2530,16 @@
       "cardTitle": "Vali Karakaya'dan Bağımlılıkla Mücadele Tiyatrosu",
       "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte İl Emniyet Müdürlüğümüz tarafından “Emniyetli Yarınl",
       "checkedAt": "2026-12-11T17:36:15.282Z"
+    },
+    {
+      "key": "6318678db94c458b",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "UZUNKÖPRÜ'DE HALK BULUŞMASI: MESCİT MAHALLESİ'NDE BİR ARAYA GELİNDİ",
+      "snippet": "🇹🇷 MESCİT MAHALLEMİZDE HALKIMIZLA OMUZ OMUZA, AYNI İNANÇLA! 🤝 Mescit Mahallemizde hemşehrilerimizle bir araya gelerek",
+      "checkedAt": "2026-12-11T19:06:22.278Z"
     }
   ],
-  "lastUpdated": "2026-12-11T17:36:15.284Z"
+  "lastUpdated": "2026-12-11T19:06:22.280Z"
 }
