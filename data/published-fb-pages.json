@@ -1,30 +1,6 @@
 {
   "items": [
     {
-      "key": "ce92eaea1f7c200a",
-      "pageName": "Edirne SYDV",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Bugün AK Parti Edirne İl Kadın Kolları Başkanı Yıldız Yeşilkurt ve beraberindeki heyeti vakfımızda a",
-      "checkedAt": "2026-12-07T18:36:33.714Z"
-    },
-    {
-      "key": "fc3e3ef5af6af4e6",
-      "pageName": "Edirne Valiliği",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte “Dünya Engelliler Günü” nedeniyl",
-      "checkedAt": "2026-12-07T19:35:58.421Z"
-    },
-    {
-      "key": "eaa1b700258fdfe6",
-      "pageName": "Edirne Valiliği",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte \"Dünya Engelliler Günü\" nedeniyl",
-      "checkedAt": "2026-12-07T21:05:58.794Z"
-    },
-    {
       "key": "8662452da69dd410",
       "pageName": "Anahtar Parti Edirne İl Başkanlığı",
       "status": "SKIPPED",
@@ -2532,7 +2508,33 @@
       "skipReason": "incomplete_5n1k_low_quality",
       "snippet": "Kaliteli Uyku İçin İdeal Sıcaklık 19-20 Derece https://www.edirneninsesi.com.tr/kaliteli-uyku-icin-i",
       "checkedAt": "2026-12-11T09:37:06.609Z"
+    },
+    {
+      "key": "fa48eb316810fda4",
+      "pageName": "Uzunköprüspor Kulübü 1970",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜSPOR'DA YENİ DÖNEM BAŞLADI",
+      "snippet": "YENİ TEKNİK DİREKTÖRÜMÜZ: FATİH ANLAR Kulübümüzün teknik direktörlük görevine Fatih Anlar getirilmiştir. Yeni dönemle bi",
+      "checkedAt": "2026-12-11T10:06:02.215Z"
+    },
+    {
+      "key": "cb22dfe8be26159f",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Avrupa ve İstanbul'a yakınlığının yanı sıra deniz, demir yolu ve kara yolu gibi lojistik imkanlarıyl",
+      "checkedAt": "2026-12-11T10:06:07.667Z"
+    },
+    {
+      "key": "b46a5adff32d10ad",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Trakya'da İhracat Hedefi 2,7 Milyar Dolar",
+      "snippet": "Trakya'nın 2,7 Milyar Dolarlık Dış Satım Beklentisi https://www.edirneninsesi.com.tr/trakya-nin-2-7-milyar-dolarlik-dis-",
+      "checkedAt": "2026-12-11T10:06:36.176Z"
     }
   ],
-  "lastUpdated": "2026-12-11T09:37:06.609Z"
+  "lastUpdated": "2026-12-11T10:06:36.177Z"
 }
