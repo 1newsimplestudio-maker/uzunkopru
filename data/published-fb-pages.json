@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "63a3f5e8f732f29e",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "REKTÖR HATİPLER'DEN BORSAYA ZİYARET",
-      "snippet": "REKTÖR PROF. DR. MUSTAFA HATİPLER’DEN EDİRNE TİCARET BORSASI BAŞKANI OĞUZ KURBAN’A HAYIRLI OLSUN ZİYARETİ Trakya Ünivers",
-      "checkedAt": "2026-12-08T09:36:37.043Z"
-    },
-    {
-      "key": "92dd87a0462c790c",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Edirne'nin De Aralarında Olduğu 72 İlde Dev Operasyon https://www.edirneninsesi.com.tr/edirne-nin-de",
-      "checkedAt": "2026-12-08T09:36:40.865Z"
-    },
-    {
       "key": "63b8e9f62eb46359",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2535,7 +2518,25 @@
       "skipReason": "handled_by_dedicated_module",
       "snippet": "Fırtına Yarın Öğle Saatlerinde Başlayacak https://www.edirneninsesi.com.tr/firtina-yarin-ogle-saatle",
       "checkedAt": "2026-12-11T14:07:48.705Z"
+    },
+    {
+      "key": "75244009ee597679",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "FİZYOTERAPİ ÖĞRENCİLERİNDEN ERGOTERAPİ SALONUNA DESTEK",
+      "snippet": "TRAKYA ÜNİVERSİTESİ FİZYOTERAPİ PROGRAMI ÖĞRENCİLERİNİN GELİŞTİRDİĞİ TERAPİ MATERYALLERİ TIP FAKÜLTESİ ERGOTERAPİ SALONU",
+      "checkedAt": "2026-12-11T14:36:14.492Z"
+    },
+    {
+      "key": "d962d5e0dc515890",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Kocasinan Mahallesi'nde Yol Çalışmaları",
+      "snippet": "Kocasinan Mahallemizde yol bakım ve onarım çalışmalarımız devam ediyor. Fen İşleri Müdürlüğü ekiplerimiz, TREDAŞ tarafın",
+      "checkedAt": "2026-12-11T14:36:40.655Z"
     }
   ],
-  "lastUpdated": "2026-12-11T14:07:48.705Z"
+  "lastUpdated": "2026-12-11T14:36:40.656Z"
 }
