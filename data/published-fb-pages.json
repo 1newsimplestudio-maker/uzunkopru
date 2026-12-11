@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "101f6b14ab261eee",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "İHSAN MERT MUTLU GÖREVİNE BAŞLADI",
-      "snippet": "https://www.edirnegazetesi.com.tr/ihsan-mert-mutlu-gorevine-basladi/51964/",
-      "checkedAt": "2026-12-07T12:37:56.756Z"
-    },
-    {
       "key": "e952b9b0052478ee",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2529,7 +2520,16 @@
       "cardTitle": "CİHANNÜMA KASRI İLE SELİMİYE 150 YIL SONRA AYNI KADRAJDA",
       "snippet": "Selimiye ile Cihannüma Kasrı 150 yıl sonra aynı kadrajda Milli Saraylar Başkanlığınca yürütülen ihya çalışmalarıyla yeni",
       "checkedAt": "2026-12-11T06:36:24.906Z"
+    },
+    {
+      "key": "406ce7aa85bc8efe",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN KENT MÜZESİ'NDE DRAMA ATÖLYESİ",
+      "snippet": "🎭✨ KAHKAHALAR,OYUNLAR VE BOLCA EĞLENCE! Çocuklarla gerçekleştirdiğimiz drama atölyesinde hayal gücümüzü özgür bıraktık,",
+      "checkedAt": "2026-12-11T07:06:13.396Z"
     }
   ],
-  "lastUpdated": "2026-12-11T06:36:24.908Z"
+  "lastUpdated": "2026-12-11T07:06:13.402Z"
 }
