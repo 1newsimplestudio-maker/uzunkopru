@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "key": "b2dc2bacd5de34d3",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TÜKD'den Ayla Tufan'a Anlamlı Ödül",
-      "snippet": "TÜKD UZUNKÖPRÜ ŞUBESİ’NDEN ANLAMLI ÖDÜL “Yöresine Değer Katan Önder Kadın Ödülü” emekli öğretmen Ayla Tufan’a takdim edi",
-      "checkedAt": "2026-12-08T08:39:36.729Z"
-    },
-    {
-      "key": "54b21555d4012e30",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TUNÇ GEZER'E LIONS'TAN GURUR VEREN ÖDÜL",
-      "snippet": "GEZER’E TÜRK LIONS’UNDAN GURUR VEREN ÖDÜL Bölgemizin iş insanlarından Tunç Gezer, Edirne, Tekirdağ, Çorlu ve Kırklareli ",
-      "checkedAt": "2026-12-08T08:39:59.350Z"
-    },
-    {
       "key": "dd3c3b0207b09af7",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2534,7 +2516,25 @@
       "cardTitle": "EVSEL KATI ATIK TARİFESİNE 3'ÜNCÜ KEZ RET",
       "snippet": "2027 yılı evsel katı atık tarifesi, olağanüstü meclis toplantısında üçüncü kez gündeme geldi. YENİ Parti kabul, Cumhur İ",
       "checkedAt": "2026-12-11T13:06:34.551Z"
+    },
+    {
+      "key": "daae84ddc9a6305e",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ DİLMER ÖSYM ÇALIŞTAYINDA",
+      "snippet": "TRAKYA ÜNİVERSİTESİ DİLMER, ÖSYM TARAFINDAN DÜZENLENEN D-AOBM EĞİTİM ÇALIŞTAYINA KATILDI Trakya Üniversitesi Dil Eğitimi",
+      "checkedAt": "2026-12-11T13:36:17.486Z"
+    },
+    {
+      "key": "7b2ee2e5cef746b8",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "HSK Üyesi Hakan Yüksel Edirne Adliyesi'nde",
+      "snippet": "Hsk Üyesi Hakan Yüksel Edirne'de Yargı Mensuplarıyla Buluştu https://www.edirneninsesi.com.tr/hsk-uyesi-hakan-yuksel-edi",
+      "checkedAt": "2026-12-11T13:37:03.969Z"
     }
   ],
-  "lastUpdated": "2026-12-11T13:06:34.552Z"
+  "lastUpdated": "2026-12-11T13:37:03.970Z"
 }
