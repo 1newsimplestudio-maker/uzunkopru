@@ -1,82 +1,6 @@
 {
   "items": [
     {
-      "key": "6ce63aa365951045",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "EDİRNE BELEDİYESİNDEN HIZLI OKUMA ATÖLYESİ Edirne Belediyesi, çocukların okuma becerilerini geliştir",
-      "checkedAt": "2026-12-08T07:07:05.433Z"
-    },
-    {
-      "key": "a41e38292a716e0a",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/karakaya-dan-jandarmaya-ziyaret/51971/",
-      "checkedAt": "2026-12-08T07:07:14.475Z"
-    },
-    {
-      "key": "64eb2f544d3b1160",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "GENCAN EMEKLİLERLE BULUŞTU",
-      "snippet": "https://www.edirnegazetesi.com.tr/gencan-emeklilerle-bulustu/51970/",
-      "checkedAt": "2026-12-08T07:07:37.859Z"
-    },
-    {
-      "key": "b724ae221d514ca6",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "İPSALA BELEDİYE BAŞKANI KERMAN'DAN ZİYARET",
-      "snippet": "https://www.edirnegazetesi.com.tr/kerman-dan-kaymakam-mutlu-ya-ziyaret/51969/",
-      "checkedAt": "2026-12-08T07:08:02.150Z"
-    },
-    {
-      "key": "efc77e41577cb0e6",
-      "pageName": "Hür Gazete",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "17 Yaşındaki Milli Güreşçi Türkiye Şampiyonu Oldu",
-      "snippet": "17 YAŞINDAKİ MİLLİ GÜREŞÇİ KIYMET RÜMEYSA TEZCAN TÜRKİYE ŞAMPİYONU OLDU Hemşehrimiz genç milli güreşçi Kıymet Rümeysa Te",
-      "checkedAt": "2026-12-08T07:36:03.468Z"
-    },
-    {
-      "key": "b7fd571737913f3c",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Tekirdağ'da deniz suyunun çekilmesiyle kentte \"Kral Yolu\" olarak bilinen yolun bir bölümü ortaya çık",
-      "checkedAt": "2026-12-08T07:36:07.747Z"
-    },
-    {
-      "key": "5165e240a917c900",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "UZUNKÖPRÜ'DE KAÇAKÇILIK OPERASYONU",
-      "snippet": "https://www.edirnegazetesi.com.tr/uzunkopru-de-kacakcilik-operasyonu/51972/",
-      "checkedAt": "2026-12-08T07:36:33.696Z"
-    },
-    {
-      "key": "a5f680a52e5fa152",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Tekirdağ Sahilinde Dikkat Çeken Manzara: Kral Yolu Ortaya Çıktı https://www.edirneninsesi.com.tr/tek",
-      "checkedAt": "2026-12-08T07:36:44.814Z"
-    },
-    {
-      "key": "8ffe24071b073c83",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Aralık Ayı Sosyal Yardım Ödemeleri Başladı",
-      "checkedAt": "2026-12-08T08:06:28.932Z"
-    },
-    {
       "key": "f21847d4b3e3169c",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2535,7 +2459,83 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "https://www.edirnegazetesi.com.tr/mgf-baskani-ergun-den-edirne-gazeteciler-dernegi-ne-ziyaret/52023/",
       "checkedAt": "2026-12-11T11:07:26.902Z"
+    },
+    {
+      "key": "a8687afc334cb170",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Şehitlik Parkı'nda Çalışmalar Sürüyor",
+      "snippet": "Şehitlik Parkı’nda bakım, onarım ve düzenleme çalışmalarımızı sürdürüyoruz. Şehitlerimizin aziz hatırasını yaşatan bu an",
+      "checkedAt": "2026-12-11T11:36:08.036Z"
+    },
+    {
+      "key": "199aaa13adcf6c9f",
+      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Partimizin Kurucular Kurulu Üyesi ve Kurucu Teşkilat Başkanımız Sayın Ayhan EREL, Parti Sözcülüğü gö",
+      "checkedAt": "2026-12-11T11:36:14.512Z"
+    },
+    {
+      "key": "183a59e7c94cd6bb",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "6 Bin 676 Adet Tıbbi Ürün Ele Geçirildi https://www.edirneninsesi.com.tr/6-bin-676-adet-tibbi-urun-e",
+      "checkedAt": "2026-12-11T11:36:22.265Z"
+    },
+    {
+      "key": "6344d2e71e427fdb",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "BAŞKAN GENCAN ESNAFLA BULUŞTU",
+      "snippet": "https://www.edirnegazetesi.com.tr/gencan-esnafla-bulustu/52026/",
+      "checkedAt": "2026-12-11T11:36:47.459Z"
+    },
+    {
+      "key": "b1d026dc376f14ff",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "obituary_or_condolence",
+      "snippet": "Veteriner Hekim Barlas'a Gözyaşlarıyla Veda https://www.edirneninsesi.com.tr/veteriner-hekim-barlas-",
+      "checkedAt": "2026-12-11T11:37:05.689Z"
+    },
+    {
+      "key": "22b302e50e58deda",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "condolence_notice",
+      "snippet": "https://www.edirnegazetesi.com.tr/genc-kadinin-aci-vedasi/52025/",
+      "checkedAt": "2026-12-11T11:37:12.334Z"
+    },
+    {
+      "key": "c92c961834654f93",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Balkanlar'da Kandil Gecesi Dualarla Yaşandı https://www.edirneninsesi.com.tr/balkanlar-da-kandil-gec",
+      "checkedAt": "2026-12-11T11:37:30.616Z"
+    },
+    {
+      "key": "545957c4759ed7af",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "BULGARİSTAN'DAN VİZE KOLAYLIĞI ADIMI",
+      "snippet": "Bulgaristan'dan Türkiye'ye Turizm Hamlesi https://www.edirneninsesi.com.tr/bulgaristan-dan-turkiye-ye-turizm-hamlesi/458",
+      "checkedAt": "2026-12-11T11:37:57.608Z"
+    },
+    {
+      "key": "4da665f6945489ea",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Halkalı-Çerkezköy-Uzunköprü Bölgesel Treni Seferde",
+      "snippet": "Raylarda Trakya Manzarası, Hedef Edirne https://www.edirneninsesi.com.tr/raylarda-trakya-manzarasi-hedef-edirne/45806/",
+      "checkedAt": "2026-12-11T11:38:32.367Z"
     }
   ],
-  "lastUpdated": "2026-12-11T11:07:26.903Z"
+  "lastUpdated": "2026-12-11T11:38:32.368Z"
 }
