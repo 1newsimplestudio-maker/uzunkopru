@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/edirne-belediyesinin-arac-filosuna-24-yeni-arac-katildi/201247",
-      "title": "Edirne Belediyesinin araç filosuna 24 yeni araç katıldı",
-      "cardTitle": "EDİRNE BELEDİYESİ'NDEN FİLOYA 24 YENİ ARAÇ",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-07T14:16:26.843Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/balkanli-acikladi-kiragasi-yeni-parti-kadin-kollari-il-baskani-227036",
       "title": "Balkanlı Açıkladı: Kırağası, YENİ Parti Kadın Kolları İl Başkanı",
       "cardTitle": "YENİ PARTİ EDİRNE KADIN KOLLARI BAŞKANLIĞINA ASLI KIRAĞASI GETİRİLDİ",
@@ -567,7 +559,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-11T14:16:09.460Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-valiligi-nden-kuvvetli-yagis-ve-firtina-uyarisi-227888",
+      "title": "Edirne Valiliği’nden Kuvvetli Yağış ve Fırtına Uyarısı",
+      "cardTitle": "EDİRNE VALİLİĞİNDEN KUVVETLİ YAĞIŞ VE FIRTINA UYARISI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-11T15:16:33.030Z"
     }
   ],
-  "lastUpdated": "2026-12-11T14:16:09.460Z"
+  "lastUpdated": "2026-12-11T15:16:33.030Z"
 }
