@@ -1,22 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/asayis/edirne-de-yakalama-karari-bulunan-otomobil-otoparka-cekildi-227141",
-      "title": "Edirne'de Yakalama Kararı Bulunan Otomobil Otoparka Çekildi",
-      "cardTitle": "UZUNKÖPRÜ'DE YAKALAMA KARARI OLAN OTOMOBİL OTOPARKA ÇEKİLDİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-08T09:16:07.997Z"
-    },
-    {
-      "link": "https://edirnesonhaber.com/lalapasa-ormanlarinda-kisin-guzelligini-kesfettiler/201397",
-      "title": "Lalapaşa ormanlarında kışın güzelliğini keşfettiler",
-      "cardTitle": "LALAPAŞA ORMANLARINDA 14 KİLOMETRELİK KIŞ YÜRÜYÜŞÜ",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-08T10:16:00.588Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/ahmet-ulasdir-son-yolculuguna-ugurlandi-227189",
       "title": "Ahmet Ulaşdır Son Yolculuğuna Uğurlandı",
       "cardTitle": "AHMET ULAŞDIR SON YOLCULUĞUNA UĞURLANDI",
@@ -569,7 +553,21 @@
       "visualMode": "original_photo",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-12T10:16:27.726Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/cerkezkoy-edirne-hattinda-15-aralik-iptali/202227",
+      "title": "Çerkezköy-Edirne hattında 15 Aralık iptali",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-12T11:15:49.387Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-beklenen-yagmur-basladi-228050",
+      "title": "Edirne’de Beklenen Yağmur Başladı",
+      "cardTitle": "EDİRNE'DE BEKLENEN YAĞMUR BAŞLADI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-12T11:16:06.717Z"
     }
   ],
-  "lastUpdated": "2026-12-12T10:16:27.726Z"
+  "lastUpdated": "2026-12-12T11:16:06.717Z"
 }
