@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "e3df2581da86f797",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Uluslararası Heyetten İl Müdürlüğüne Ziyaret",
-      "snippet": "https://www.edirnegazetesi.com.tr/tarimsal-destekler-ve-uretim-faaliyetleri-degerlendirildi/51993/",
-      "checkedAt": "2026-12-09T09:36:29.125Z"
-    },
-    {
       "key": "6dd140b24d227f7f",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2530,7 +2521,15 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "Okullarda tatil takvimi belirlendi… Milli Eğitim Bakanlığı,2026-2027 Eğitim öğretim yılı,tatil takvi",
       "checkedAt": "2026-12-12T17:35:56.744Z"
+    },
+    {
+      "key": "f22469f967e41fd1",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "private_event_social_post",
+      "snippet": "Meltem kardeşimizin biricik torunu Umay’ın 6 ay kınası mutluluğuna İl Yöneticimiz Yeşim Demir ile bi",
+      "checkedAt": "2026-12-12T19:37:29.151Z"
     }
   ],
-  "lastUpdated": "2026-12-12T17:35:56.744Z"
+  "lastUpdated": "2026-12-12T19:37:29.151Z"
 }
