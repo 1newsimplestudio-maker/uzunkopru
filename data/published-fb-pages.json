@@ -1,31 +1,6 @@
 {
   "items": [
     {
-      "key": "4206115022fa792b",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ FİLOSUNU YENİ ARAÇLARLA GÜÇLENDİRDİ",
-      "snippet": "TRAKYA ÜNİVERSİTESİNİN ARAÇ FİLOSU VE EKİPMAN ALTYAPISI GÜÇLENDİRİLDİ Trakya Üniversitesi, hizmet kapasitesini artırmak ",
-      "checkedAt": "2026-12-08T14:07:10.201Z"
-    },
-    {
-      "key": "1a3c37a7394a4ba0",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "Edirne’de Meriç Nehri kıyısında mahsur kalan bir köpek, AFAD ve itfaiye ekiplerinin ortak çalışmasıy",
-      "checkedAt": "2026-12-08T14:07:10.202Z"
-    },
-    {
-      "key": "6c2b35afb5aa91fc",
-      "pageName": "Trakya Üniversitesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "🚘 TRAKYA ÜNİVERSİTESİNİN ARAÇ FİLOSU GÜÇLENDİ! ⚡ Elektrikli TOGG araçlarından iş makinelerine, sağl",
-      "checkedAt": "2026-12-08T14:35:46.422Z"
-    },
-    {
       "key": "8b9d05a0539b47ac",
       "pageName": "Edirne Valiliği",
       "status": "PUBLISHED",
@@ -2534,7 +2509,33 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "Türkiye'ye Geçişte Beyan Edilmemiş Dövizlere El Konuldu https://www.edirneninsesi.com.tr/turkiye-ye-",
       "checkedAt": "2026-12-12T08:37:25.735Z"
+    },
+    {
+      "key": "aa557e4c2da141dd",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Mevlana'nın 36 Yıllık Mesnevi Nüshası Edirne'de Sergileniyor https://www.edirneninsesi.com.tr/mevlan",
+      "checkedAt": "2026-12-12T09:06:11.385Z"
+    },
+    {
+      "key": "b11d73ff0766ebd8",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Çerkezköy-Edirne Tren Seferleri İptal Edildi",
+      "snippet": "Çerkezköy-Edirne tren seferleri iptal edildi Türkiye Cumhuriyeti Devlet Demiryolları (TCDD), 15 Aralık 2026 Salı günü Çe",
+      "checkedAt": "2026-12-12T09:06:31.317Z"
+    },
+    {
+      "key": "5260eff5345871e2",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Şehit Asım İlkokulu'nda Afet Bilinci Eğitimi",
+      "snippet": "Şehit Asım İlkokulu Öğrencilerine Afet Eğitimi Verildi https://www.edirneninsesi.com.tr/sehit-asim-ilkokulu-ogrencilerin",
+      "checkedAt": "2026-12-12T09:07:03.563Z"
     }
   ],
-  "lastUpdated": "2026-12-12T08:37:25.735Z"
+  "lastUpdated": "2026-12-12T09:07:03.565Z"
 }
