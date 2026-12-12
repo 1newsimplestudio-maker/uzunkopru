@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/ahmet-ulasdir-son-yolculuguna-ugurlandi-227189",
-      "title": "Ahmet Ulaşdır Son Yolculuğuna Uğurlandı",
-      "cardTitle": "AHMET ULAŞDIR SON YOLCULUĞUNA UĞURLANDI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-08T11:16:05.971Z"
-    },
-    {
       "link": "https://www.batiekspres.com/gundem/kesan-da-ilkokul-ogrencisi-ingilizce-cocuk-kitabi-cikardi-227123",
       "title": "Keşan'da İlkokul Öğrencisi İngilizce Çocuk Kitabı Çıkardı",
       "cardTitle": "KEŞAN'DA KÜÇÜK YAZARDAN İNGİLİZCE ÇOCUK KİTABI",
@@ -567,7 +559,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-12T11:16:06.717Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-buzlanmaya-dikkat-228074",
+      "title": "Edirne'de Buzlanmaya Dikkat!",
+      "cardTitle": "EDİRNE'DE KAR YAĞIŞI VE BUZLANMA UYARISI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-12T12:16:01.627Z"
     }
   ],
-  "lastUpdated": "2026-12-12T11:16:06.717Z"
+  "lastUpdated": "2026-12-12T12:16:01.627Z"
 }
