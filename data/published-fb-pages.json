@@ -1,50 +1,6 @@
 {
   "items": [
     {
-      "key": "f8c2606956218913",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "TED EDİRNE KOLEJİ'NİN İYİLİK TRENİ 8'İNCİ YILINDA",
-      "snippet": "TED Edirne Koleji Anaokulu tarafından geleneksel hale getirilen Sorumluluk Treni Sosyal Sorumluluk Projesi, 8’inci yılın",
-      "checkedAt": "2026-12-08T15:36:49.603Z"
-    },
-    {
-      "key": "c5de5472cb19a574",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Trakya'da Doğal Gaza %14'e Varan İndirim",
-      "snippet": "Trakya’da Doğal Gaza Yüzde 14’e Varan İndirim AK Parti Edirne Milletvekili Fatma Aksal, Trakya’da doğal gaz abonelerinin",
-      "checkedAt": "2026-12-08T16:36:18.396Z"
-    },
-    {
-      "key": "977128df0a452de5",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "BALIK AVI FACİASINDA ENES SELİM ARANIYOR Kırkpınar Ağalığı yapmış olan iş insanı Seyfettin Selim’in ",
-      "checkedAt": "2026-12-08T18:35:52.926Z"
-    },
-    {
-      "key": "aa7ec500e25572a7",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Lalapaşa Belediye Başkanı Zafer Sezgin Geldi Yeni Parti'ye Katılıyor",
-      "snippet": "GELDİ, YENİ PARTİ YOLUNDA CHP'den ayrılarak Yeni Parti'yi kuran Özgür Özel'in ardından, CHP'den istifa eden Lalapaşa Bel",
-      "checkedAt": "2026-12-08T18:36:14.980Z"
-    },
-    {
-      "key": "5e0543646a84619e",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "GİZEM ÖRGE TRAKYA'DA ÖĞRENCİLERLE BULUŞUYOR",
-      "snippet": "🌟 GENÇLERİN HAYALLERİ TRAKYA ÜNİVERSİTESİNDE GİRİŞİME DÖNÜŞÜYOR! 🚀 Trakya Üniversitesi, Etisan Holding’in 50. yılı kap",
-      "checkedAt": "2026-12-08T19:06:14.491Z"
-    },
-    {
       "key": "5041e7bfe5b98d15",
       "pageName": "CHP Uzunköprü İlçe Başkanlığı",
       "status": "PUBLISHED",
@@ -2535,7 +2491,50 @@
       "skipReason": "duplicate",
       "snippet": "16 MİLYON LİRA EDİRNELİLERİN CEBİNDE KALACAK!”.. Edirne Belediye Meclisi’nin Aralık ayı ikinci birle",
       "checkedAt": "2026-12-12T09:37:22.367Z"
+    },
+    {
+      "key": "0faad4ee1c489e5c",
+      "pageName": "İYİ Parti Uzunköprü İlçe Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "party_propaganda_or_subjective_political_debate",
+      "snippet": "Belediye başkanı mı ? İlçe Başkanı mı ?",
+      "checkedAt": "2026-12-12T10:35:53.906Z"
+    },
+    {
+      "key": "a0d23f4f735c0ec0",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE ÜÇ AYLARIN BEREKETİ ÖĞRENCİLERLE PAYLAŞILDI",
+      "snippet": "ÜÇ AYLARIN BEREKETİ ÖĞRENCİLERİMİZLE PAYLAŞILDI 🌙 Mübarek Üç Ayların başlangıcı vesilesiyle, İlçe Millî Eğitim Müdürümü",
+      "checkedAt": "2026-12-12T10:36:12.129Z"
+    },
+    {
+      "key": "6752c14d20d5fa55",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "GÖKÇEN SEVEN ANAOKULU'NDA KAHVALTI BULUŞMASI",
+      "snippet": "Gökçen Seven Kızılay Anaokulu tarafından düzenlenen kahvaltı etkinliğinde değerli öğretmenlerimiz, kıymetli velilerimiz ",
+      "checkedAt": "2026-12-12T10:36:35.423Z"
+    },
+    {
+      "key": "6fc94c6280fd35cf",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KAPIKULE YOLUNDA KAZA: 3 YARALI",
+      "snippet": "Tırla otomobilin çarpışması sonucu 3 kişi yaralandı Edirne'de tırla otomobilin çarpıştığı kazada 3 kişi yaralandı. Z.Ö'n",
+      "checkedAt": "2026-12-12T10:36:55.481Z"
+    },
+    {
+      "key": "1b6a7273f84c3f54",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/emekliler-asgari-ucretin-bile-altinda-yasamaya-mahkum-edildi/52031",
+      "checkedAt": "2026-12-12T10:37:12.212Z"
     }
   ],
-  "lastUpdated": "2026-12-12T09:37:22.367Z"
+  "lastUpdated": "2026-12-12T10:37:12.212Z"
 }
