@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "key": "fdfe0c0109a08cee",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "17 Yaşındaki Güreşçimizden Tarihi Türkiye Şampiyonluğu",
-      "snippet": "KIYMET RÜMEYSA'DAN TARİHİ BAŞARI: 17 YAŞINDA U23 ŞAMPİYONU Avrupa Şampiyonu ve dünya ikincisi olan, ilçemizi ve ülkemizi",
-      "checkedAt": "2026-12-09T08:06:50.899Z"
-    },
-    {
-      "key": "af8db1237d5496b2",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "SELİMİYE İMAM HATİP ORTAOKULU DAYANIŞMA KERMESİ DÜZENLENDİ",
-      "snippet": "https://www.edirnegazetesi.com.tr/selimiye-imam-hatip-ortaokulundan-dayanisma-kermesi/51990/",
-      "checkedAt": "2026-12-09T08:07:14.124Z"
-    },
-    {
-      "key": "9c0a5ccc5bf1d23b",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KÖPRÜ RESTAURANT'TA CENGİZ KURTOĞLU RÜZGÂRI",
-      "snippet": "KÖPRÜ RESTAURANT'IN EV SAHİPLİĞİNDE CENGİZ KURTOĞLU RÜZGÂRI ESTİ Türk fantazi müziğinin en önemli isimlerinden Cengiz Ku",
-      "checkedAt": "2026-12-09T08:07:40.081Z"
-    },
-    {
-      "key": "af8db1237d5496b2",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "https://www.edirnegazetesi.com.tr/selimiye-imam-hatip-ortaokulundan-dayanisma-kermesi/51990/",
-      "checkedAt": "2026-12-09T08:07:40.083Z"
-    },
-    {
       "key": "42b77595c3d193aa",
       "pageName": "Uzunköprü Gazetesi",
       "status": "PUBLISHED",
@@ -2533,7 +2498,40 @@
       "skipReason": "duplicate",
       "snippet": "KAVŞAKTA TIR-OTOMOBİL ÇARPIŞMASI: 3 YARALI Edirne'de tırla otomobilin çarpıştığı kazada 3 kişi yaral",
       "checkedAt": "2026-12-12T12:36:44.511Z"
+    },
+    {
+      "key": "6540de75f8492b93",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Belediye Başkan Yardımcısı FLZMUN Konferansına Katıldı",
+      "snippet": "Belediye Başkan Yardımcımız Gökce Onur Öktem, Filiz Okulları tarafından bu yıl ikincisi düzenlenen FLZMUN ve FLZJMUN kon",
+      "checkedAt": "2026-12-12T13:06:26.906Z"
+    },
+    {
+      "key": "56c556ddd88bff17",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "snippet": "Yeni Haftada Geceler Donduracak",
+      "checkedAt": "2026-12-12T13:06:28.785Z"
+    },
+    {
+      "key": "da39a389da124650",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "EGD BAŞKANI TUZLADAN'DAN GAZETECİLERE YEŞİL PASAPORT VE DİJİTAL MEDYA ÇAĞRISI “Gazetecilik sosyal me",
+      "checkedAt": "2026-12-12T13:06:32.885Z"
+    },
+    {
+      "key": "b653a5ae7eb6718d",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Tekirdağ'da 1. Lig'de mücadele eden Çorlu İşitme Engelliler Trakya Spor Kulübü futbol takımı, antren",
+      "checkedAt": "2026-12-12T13:06:37.981Z"
     }
   ],
-  "lastUpdated": "2026-12-12T12:36:44.511Z"
+  "lastUpdated": "2026-12-12T13:06:37.981Z"
 }
