@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/gundem/uzunkopru-de-belediye-calismalari-suruyor-227075",
-      "title": "Uzunköprü’de Belediye Çalışmaları Sürüyor",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-08T07:15:49.352Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-uluslararasi-isci-filmleri-festivali-basladi-227090",
       "title": "Edirne’de Uluslararası İşçi Filmleri Festivali Başladı",
       "cardTitle": "EDİRNE'DE ULUSLARARASI İŞÇİ FİLMLERİ FESTİVALİ BAŞLADI",
@@ -567,7 +561,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-12T08:16:00.542Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/selimiye-yazma-eser-kutuphanesi-nin-450-yillik-zengin-mirasi-30-yazma-eserle-ziyaretcilerle-bulusuyor-227996",
+      "title": "Selimiye Yazma Eser Kütüphanesi'nin 450 Yıllık Zengin Mirası 30 Yazma Eserle Ziyaretçilerle Buluşuyor",
+      "cardTitle": "SELİMİYE YAZMA ESER KÜTÜPHANESİ İLK SERGİSİNİ AÇTI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-12T08:24:01.667Z"
     }
   ],
-  "lastUpdated": "2026-12-12T08:16:00.542Z"
+  "lastUpdated": "2026-12-12T08:24:01.667Z"
 }
