@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://hudutgazetesi.com/guncel/cagdas-ve-begumun-guzel-mevsimi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=cagdas-ve-begumun-guzel-mevsimi",
-      "title": "Çağdaş ve Begüm’ün güzel mevsimi",
-      "cardTitle": "Edirne Belediyesi Personeli Çağdaş ile Begüm Evlendi",
-      "visualMode": "original_photo",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-08T04:16:10.129Z"
-    },
-    {
       "link": "https://hudutgazetesi.com/spor/salda-liderlik-yarisi-kizisti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=salda-liderlik-yarisi-kizisti",
       "title": "SAL’da liderlik yarışı kızıştı",
       "cardTitle": "EDİRNE SÜPER AMATÖR'DE LİDERLİK YARIŞI KIZIŞTI",
@@ -567,7 +559,15 @@
       "title": "EDİRNE GENÇLİK VE SPOR İL MÜDÜRLÜĞÜ",
       "cardTitle": "SKIPPED",
       "publishedAt": "2026-12-12T02:15:50.705Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/ipsala-da-kaymakam-mutlu-ve-baskan-kerman-dan-esnaf-ziyareti-227957",
+      "title": "İpsala’da Kaymakam Mutlu ve Başkan Kerman’dan Esnaf Ziyareti",
+      "cardTitle": "İPSALA'DA ESNAF VE VATANDAŞ ZİYARETİ",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-12T07:16:02.415Z"
     }
   ],
-  "lastUpdated": "2026-12-12T02:15:50.722Z"
+  "lastUpdated": "2026-12-12T07:16:02.415Z"
 }
