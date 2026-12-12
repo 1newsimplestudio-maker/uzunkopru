@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "a31d726d3a95b39a",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "BASKETBOL MAÇINDA ŞİDDETE KARŞI FARKINDALIK MESAJI",
-      "snippet": "Basketbol Maçında Kadına Yönelik Şiddete Karşı Farkındalık Mesajı https://www.edirneninsesi.com.tr/basketbol-macinda-kad",
-      "checkedAt": "2026-12-09T09:07:01.849Z"
-    },
-    {
       "key": "91dd81d13cffe4f2",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2529,7 +2520,16 @@
       "skipReason": "duplicate",
       "snippet": "EDİRNE’DE DÜNYANIN GENÇ SESLERİ FİLİZ OKULLARINDA BULUŞTU: FLZMUN VE FLZJMUN KONFERANSLARI BAŞLADI! ",
       "checkedAt": "2026-12-12T14:37:14.927Z"
+    },
+    {
+      "key": "663c39fd7be4c315",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "OSMAN AYDIN'DAN BÜLENT AKIN'A SERT YANIT",
+      "snippet": "AYDIN’DAN AKIN’A SERT YANIT: “MEMLEKET YANGIN YERİ, SEN NEYLE UĞRAŞIYORSUN?” İYİ Parti Uzunköprü İlçe Başkanı Bülent Akı",
+      "checkedAt": "2026-12-12T15:06:15.355Z"
     }
   ],
-  "lastUpdated": "2026-12-12T14:37:14.927Z"
+  "lastUpdated": "2026-12-12T15:06:15.357Z"
 }
