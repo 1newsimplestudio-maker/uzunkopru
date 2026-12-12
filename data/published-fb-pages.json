@@ -1,32 +1,6 @@
 {
   "items": [
     {
-      "key": "3aa2385a2f2ee47b",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "BELEDİYE BAŞKANI GENCAN'DAN SÜT ÜRETİCİLERİNE ZİYARET",
-      "snippet": "https://www.edirnegazetesi.com.tr/gencan-dan-sut-ureticileri-birligi-ne-ziyaret/51977/",
-      "checkedAt": "2026-12-08T11:36:18.070Z"
-    },
-    {
-      "key": "0d31c5eb4996a710",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Ulaşdır Ailesinin Acı Günü https://www.edirneninsesi.com.tr/ulasdir-ailesinin-aci-gunu/45754/",
-      "checkedAt": "2026-12-08T11:36:28.584Z"
-    },
-    {
-      "key": "f8ab1c22149d2ffe",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Uzunköprü'de Kaçak Araca 212 Bin Lira Ceza",
-      "snippet": "UZUNKÖPRÜ'DE UYGULAMADAN KAÇAN ARACA 212 BİN LİRA CEZA Edirne'nin Uzunköprü ilçesinde uygulama noktasına gelmeden kaçan ",
-      "checkedAt": "2026-12-08T12:06:14.153Z"
-    },
-    {
       "key": "8beafcdf8bdc4d2a",
       "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
       "status": "PUBLISHED",
@@ -2539,7 +2513,32 @@
       "skipReason": "duplicate",
       "snippet": "Edirne Emniyet Müdürlüğü’ne bağlı gönüllü polis memurları tarafından ‘Yarınlara geç kalmadan’ adlı t",
       "checkedAt": "2026-12-11T21:36:10.084Z"
+    },
+    {
+      "key": "bcb933b6253d1d1f",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Evinde ölü bulundu Kırklareli'nin Lüleburgaz ilçesinde kendisinden dört gündür haber alınamayan 50 y",
+      "checkedAt": "2026-12-12T07:06:00.402Z"
+    },
+    {
+      "key": "120adb3eeafe7c91",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "HSK ÜYESİ HAKAN YÜKSEL EDİRNE ADLİYESİ'NDE",
+      "snippet": "HSK 1. Daire Üyesi Hakan Yüksel, Edirne Adliyesini ziyaret etti Hakimler ve Savcılar Kurulu (HSK) 1. Daire Üyesi Hakan Y",
+      "checkedAt": "2026-12-12T07:06:19.108Z"
+    },
+    {
+      "key": "939e4d3615c6bc61",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Polisler ve ailelerinden bağımlılığa karşı tiyatroyla farkındalık mesajı Edirne'de polisler ve ailel",
+      "checkedAt": "2026-12-12T07:06:29.664Z"
     }
   ],
-  "lastUpdated": "2026-12-11T21:36:10.085Z"
+  "lastUpdated": "2026-12-12T07:06:29.664Z"
 }
