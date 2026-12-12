@@ -1,76 +1,6 @@
 {
   "items": [
     {
-      "key": "8beafcdf8bdc4d2a",
-      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Gazi Mahmut İlkokulu'nda Sağlıklı Yaşam Eğitimi",
-      "snippet": "“Sağlıklı Çocuk, Sağlıklı Gelecek Eğitim Programı” Gazi Mahmut İlkokulu’nda Gerçekleştirildi! 🌟🩺 Uzunköprü Kaymakamlığ",
-      "checkedAt": "2026-12-08T12:36:26.085Z"
-    },
-    {
-      "key": "3e4c45f6f401431e",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Alipaşa Çarşısı'nda Kışlık Ürün Hareketliliği",
-      "snippet": "Yerli ve Yabancı Müşteri Kışlık Ürünlere Yöneldi https://www.edirneninsesi.com.tr/yerli-ve-yabanci-musteri-kislik-urunle",
-      "checkedAt": "2026-12-08T12:37:11.104Z"
-    },
-    {
-      "key": "2084af313ca822c4",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "İl Müdürü Sarı'dan Kaymakam Nalbant'a Ziyaret",
-      "checkedAt": "2026-12-08T12:37:35.963Z"
-    },
-    {
-      "key": "fd900ebb69571c3f",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "RÖKTÖR HATİPLER'DEN ETSO BAŞKANI IRMAK'A ZİYARET",
-      "snippet": "REKTÖR PROF. DR. MUSTAFA HATİPLER’DEN EDİRNE TİCARET VE SANAYİ ODASI BAŞKANI SEZAİ IRMAK’A HAYIRLI OLSUN ZİYARETİ Trakya",
-      "checkedAt": "2026-12-08T13:06:10.617Z"
-    },
-    {
-      "key": "3f825281f376b694",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Lalaşahin Paşa Cami'nde Koruyucu Aile Bilgilendirmesi",
-      "snippet": "📍İl Müdürlüğümüz tarafından Edirne lalaşahin Paşa Cami Kur’an kursundaki kursiyerlere yönelik Koruyucu Aile farkındalık",
-      "checkedAt": "2026-12-08T13:06:43.139Z"
-    },
-    {
-      "key": "0b36730f036cca4a",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "OKAN GAYTANCIOĞLU: BORÇ BORÇLA KAPANMIYOR",
-      "snippet": "https://www.edirnegazetesi.com.tr/borc-borcla-kapanmiyor/51985/",
-      "checkedAt": "2026-12-08T13:07:14.092Z"
-    },
-    {
-      "key": "ab18868151eba3f0",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Kamu Personeline Dezenformasyonla Mücadele ve Kurumsal İletişim Eğitimi https://www.edirneninsesi.co",
-      "checkedAt": "2026-12-08T13:07:20.099Z"
-    },
-    {
-      "key": "faa05606ed3ff1cc",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TRAKYA MÜZİK TOPLULUĞUNDAN FAKÜLTELERDE KONSER",
-      "snippet": "TRAKYA MÜZİK TOPLULUĞUNDAN MİMARLIK VE GÜZEL SANATLAR FAKÜLTELERİNDE MÜZİK DİNLETİSİ Trakya Üniversitesi Trakya Müzik To",
-      "checkedAt": "2026-12-08T13:07:55.153Z"
-    },
-    {
       "key": "c6eabadbcbe59980",
       "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
       "status": "PUBLISHED",
@@ -2538,7 +2468,76 @@
       "skipReason": "duplicate",
       "snippet": "Polisler ve ailelerinden bağımlılığa karşı tiyatroyla farkındalık mesajı Edirne'de polisler ve ailel",
       "checkedAt": "2026-12-12T07:06:29.664Z"
+    },
+    {
+      "key": "814c1f105714bcae",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE SAHA ÇALIŞMASI BİR ARAYA GELİNDİ",
+      "snippet": "Yeni Parti Uzunköprü'den Fon Krizi İçin Saha Çalışması • Aydın: \"Süreç örtbas edilmeden, tüm sorumlularıyla açığa çıkarı",
+      "checkedAt": "2026-12-12T07:35:58.665Z"
+    },
+    {
+      "key": "8249c2488dc6f88a",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Balkanlarda Alevilik ve Bektaşilik sempozyumunun bildirileri kitaplaştırıldı Trakya Üniversitesinin ",
+      "checkedAt": "2026-12-12T07:36:03.816Z"
+    },
+    {
+      "key": "040faeaad40a07f2",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜSPOR'DA FATİH ANLAR DÖNEMİ",
+      "snippet": "UZUNKÖPRÜSPOR'DA FATİH ANLAR DÖNEMİ Uzunköprüspor Kulübü, 12 Aralık Cumartesi günü (bugün) Keşanspor deplasmanında mutla",
+      "checkedAt": "2026-12-12T07:36:23.941Z"
+    },
+    {
+      "key": "6c8c1dba11e159e2",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ETSO YÖNETİMİNDEN TOBB'A ANKARA ZİYARETİ",
+      "snippet": "ETSO’DAN ANKARA ÇIKARMASI Edirne Ticaret ve Sanayi Odası (ETSO) yönetimi, Türkiye Odalar ve Borsalar Birliği (TOBB) Başk",
+      "checkedAt": "2026-12-12T07:36:44.729Z"
+    },
+    {
+      "key": "5936b5688421835a",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Çorlu'da Girişimcilik Buluşması: Genç Girişimcilere Destek Mesajı Çorlu'da gerçekleştirilen teknoloj",
+      "checkedAt": "2026-12-12T07:36:52.111Z"
+    },
+    {
+      "key": "297bf49fb81c597b",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE KAZA: 4 YARALI",
+      "snippet": "ALKOLLÜ SÜRÜCÜ KAZA YAPTI: 4 YARALI Edirne’nin Uzunköprü ilçesinde iki aracın karıştığı trafik kazasında biri 1 yaşında ",
+      "checkedAt": "2026-12-12T07:37:13.714Z"
+    },
+    {
+      "key": "7c41159810e6507c",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "KIZILAY'IN MİNİK GÖNÜLLÜLERİ GELECEĞE UMUT OLUYOR Türk Kızılay Uzunköprü Temsilciliği, toplumda yard",
+      "checkedAt": "2026-12-12T07:37:21.399Z"
+    },
+    {
+      "key": "9e82ca17ac4cc6a6",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Süt Kardeşler Oyunu Bugün Sahneleniyor",
+      "snippet": "ÇANAKKALE BELEDİYE TİYATROSU'NDAN \"SÜT KARDEŞLER\" KOMEDİSİ UZUNKÖPRÜ'DE Uzunköprü Belediyesi'nin davetiyle sahnelenecek ",
+      "checkedAt": "2026-12-12T07:37:43.301Z"
     }
   ],
-  "lastUpdated": "2026-12-12T07:06:29.664Z"
+  "lastUpdated": "2026-12-12T07:37:43.302Z"
 }
