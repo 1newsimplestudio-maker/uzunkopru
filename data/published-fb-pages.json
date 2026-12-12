@@ -1,32 +1,6 @@
 {
   "items": [
     {
-      "key": "8b9d05a0539b47ac",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Vali Karakaya'dan İl Özel İdaresi'ne Ziyaret",
-      "snippet": "📍 Edirne İl Özel İdaresi Valimiz Ahmet Karakaya, Edirne İl Özel İdaresi’ni ziyaret etti. İl Özel İdaresi Genel Sekreter",
-      "checkedAt": "2026-12-08T14:36:19.614Z"
-    },
-    {
-      "key": "b138b9952e20298c",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "Vali Karakaya, İl Özel İdaresi'nin Çalışmaları Hakkında Bilgi Aldı https://www.edirneninsesi.com.tr/",
-      "checkedAt": "2026-12-08T14:36:19.616Z"
-    },
-    {
-      "key": "85e062fae791027c",
-      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UTSO'DA STRATEJİK PLAN HAZIRLIKLARINDA SON AŞAMA",
-      "snippet": "Uzunköprü Ticaret ve Sanayi Odası olarak, ilçemizin ekonomik ve kurumsal geleceğine yön verecek 2027–2030 Stratejik Plan",
-      "checkedAt": "2026-12-08T15:36:10.425Z"
-    },
-    {
       "key": "f8c2606956218913",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2535,7 +2509,33 @@
       "cardTitle": "Şehit Asım İlkokulu'nda Afet Bilinci Eğitimi",
       "snippet": "Şehit Asım İlkokulu Öğrencilerine Afet Eğitimi Verildi https://www.edirneninsesi.com.tr/sehit-asim-ilkokulu-ogrencilerin",
       "checkedAt": "2026-12-12T09:07:03.563Z"
+    },
+    {
+      "key": "d514fcfeaf0b81a8",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Bağımlılıkla Mücadele İçin Sahneye Çıktılar",
+      "snippet": "Edirne'de Duygulandıran Oyun: \"Çocuklarınızı İhmal Etmeyin\" https://www.edirneninsesi.com.tr/edirne-de-duygulandiran-oyu",
+      "checkedAt": "2026-12-12T09:36:41.424Z"
+    },
+    {
+      "key": "763ab154e7a8a71c",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KATI ATIK ÜCRETİNE YÜZDE 15 ZAM",
+      "snippet": "Becan; “ Edirnelilerin ekonomik çıkarlarını korumaya devam”… Edirne Belediye Meclisi’nde görüşülen katı atık bertaraf üc",
+      "checkedAt": "2026-12-12T09:37:08.202Z"
+    },
+    {
+      "key": "7a3462491f38613e",
+      "pageName": "Edirne Postası",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "16 MİLYON LİRA EDİRNELİLERİN CEBİNDE KALACAK!”.. Edirne Belediye Meclisi’nin Aralık ayı ikinci birle",
+      "checkedAt": "2026-12-12T09:37:22.367Z"
     }
   ],
-  "lastUpdated": "2026-12-12T09:07:03.565Z"
+  "lastUpdated": "2026-12-12T09:37:22.367Z"
 }
