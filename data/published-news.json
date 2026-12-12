@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/gundem/kesan-da-ilkokul-ogrencisi-ingilizce-cocuk-kitabi-cikardi-227123",
-      "title": "Keşan'da İlkokul Öğrencisi İngilizce Çocuk Kitabı Çıkardı",
-      "cardTitle": "KEŞAN'DA KÜÇÜK YAZARDAN İNGİLİZCE ÇOCUK KİTABI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-08T12:17:18.154Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/edirnede-hamile-kadinin-beynindeki-tumor-genel-anestezi-uygulanmadan-cikarildi/201528",
       "title": "Edirne'de hamile kadının beynindeki tümör genel anestezi uygulanmadan çıkarıldı",
       "cardTitle": "EDİRNE'DE BİR İLK: HAMİLE KADININ BEYNİNDEKİ  TÜMÖR UYANIKKEN ALINDI",
@@ -567,7 +559,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-12T12:16:01.627Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/tezgahlarda-istavrit-bereketi-400-liradan-100-liraya-dustu/202295",
+      "title": "Tezgahlarda istavrit bereketi: 400 liradan 100 liraya düştü",
+      "cardTitle": "EDİRNE BALIK PAZARI'NDA İSTAVRİT FİYATI DÜŞTÜ",
+      "visualMode": "original_photo",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-12T13:16:03.997Z"
     }
   ],
-  "lastUpdated": "2026-12-12T12:16:01.627Z"
+  "lastUpdated": "2026-12-12T13:16:03.997Z"
 }
