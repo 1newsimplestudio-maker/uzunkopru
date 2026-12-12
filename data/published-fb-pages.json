@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "c0c42cd8d7350432",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "religious_holiday_message",
-      "snippet": "https://www.edirnegazetesi.com.tr/baskan-gencan-dan-regaip-kandili-mesaji/51994/",
-      "checkedAt": "2026-12-09T10:05:42.054Z"
-    },
-    {
       "key": "0d3ae7fd750ac8f2",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2530,7 +2522,15 @@
       "cardTitle": "SÜT KARDEŞLER TİYATROSU UZUNKÖPRÜ'DE SAHNELENDİ",
       "snippet": "Atatürk Kültür Merkezi Konferans Salonumuzda, Çanakkale Belediye Tiyatrosu tarafından sahnelenen “Süt Kardeşler” adlı ti",
       "checkedAt": "2026-12-12T20:06:20.052Z"
+    },
+    {
+      "key": "f6f32243b38cecd6",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "condolence_notice",
+      "snippet": "Kıbrıs Gazimiz Sadık Serbest’in vefatını derin bir üzüntüyle öğrenmiş bulunuyoruz. Vatanımız için ve",
+      "checkedAt": "2026-12-12T22:05:56.054Z"
     }
   ],
-  "lastUpdated": "2026-12-12T20:06:20.053Z"
+  "lastUpdated": "2026-12-12T22:05:56.054Z"
 }
