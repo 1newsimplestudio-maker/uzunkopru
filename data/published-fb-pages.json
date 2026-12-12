@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "key": "5041e7bfe5b98d15",
-      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "CHP UZUNKÖPRÜ'DE TOPLANTI DÜZENLENDİ",
-      "snippet": "BİRLİKTE YÖNETMEK, BİRLİKTE ÜRETMEK, UZUNKÖPRÜ İÇİN ÇALIŞMAK! İl Başkanımız Sayın Özlem Becan, İl Genel Meclis Üyemiz At",
-      "checkedAt": "2026-12-08T19:36:28.973Z"
-    },
-    {
-      "key": "9adc2083d1a29b8b",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "GENCAN’DAN İTFAİYE EKİBİNE TEŞEKKÜR Edirne Belediye Başkanı Av. Filiz Gencan, nehirde mahsur kalan k",
-      "checkedAt": "2026-12-08T19:36:35.208Z"
-    },
-    {
-      "key": "a9d16f168696388c",
-      "pageName": "Edirne Postası",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "EDESOB BAŞKANI HARUN ÖZEN, YENİ DÜZENLEMEYLE VERGİ VE TRAFİK CEZALARININ YILLIK YÜZDE 18 TECİL FAİZİ",
-      "checkedAt": "2026-12-08T20:05:56.324Z"
-    },
-    {
-      "key": "ef50a9ca219dd6dc",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "GELDİ, YENİ PARTİ'YE KATILDI CHP'den istifa ederek bağımsız olarak yoluna devam eden Lalapaşa Beledi",
-      "checkedAt": "2026-12-08T20:06:10.711Z"
-    },
-    {
-      "key": "1596d87b18a96fe6",
-      "pageName": "Edirne Postası",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "SAĞLIK ÇALIŞANLARININ FORMA RENGİNE YÜRÜTMEYİ DURDURMA",
-      "snippet": "DANIŞTAY’DAN SAĞLIK ÇALIŞANLARININ FORMA RENKLERİNE İLİŞKİN DÜZENLEMELERE YÜRÜTMEYİ DURDURMA KARARI… Sağlık Bakanlığı ta",
-      "checkedAt": "2026-12-08T20:06:43.151Z"
-    },
-    {
       "key": "ad22b2bf03554b42",
       "pageName": "Edirne Postası",
       "status": "SKIPPED",
@@ -2534,7 +2492,49 @@
       "skipReason": "other_province_main_subject",
       "snippet": "https://www.edirnegazetesi.com.tr/emekliler-asgari-ucretin-bile-altinda-yasamaya-mahkum-edildi/52031",
       "checkedAt": "2026-12-12T10:37:12.212Z"
+    },
+    {
+      "key": "8a9b1e9c8e7dcba9",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "LALAPAŞA'DA KAR YAĞIŞI",
+      "snippet": "Edirne’de hava sıcaklıklarının düşmesiyle birlikte sınır köylerinde kar yağışı etkisini göstermeye başladı. Lalapaşa ilç",
+      "checkedAt": "2026-12-12T11:06:09.729Z"
+    },
+    {
+      "key": "aac00e125e033969",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE İKİ KÖYDE 17 GÖÇMEN YAKALANDI",
+      "snippet": "Hudut Ekiplerinden İki Ayrı Operasyon https://www.edirneninsesi.com.tr/hudut-ekiplerinden-iki-ayri-operasyon/45831/",
+      "checkedAt": "2026-12-12T11:06:39.556Z"
+    },
+    {
+      "key": "fba4ff89adadecd5",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "snippet": "Yağış Başladı, Sokaklar Boş Kaldı https://www.edirneninsesi.com.tr/yagis-basladi-sokaklar-bos-kaldi/",
+      "checkedAt": "2026-12-12T11:06:59.171Z"
+    },
+    {
+      "key": "f63cc0eba4aef543",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Minderde Rakiplerini Geride Bıraktı, Şampiyon Oldu",
+      "checkedAt": "2026-12-12T11:07:05.774Z"
+    },
+    {
+      "key": "15bbd1b4c0a377d4",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Kapıkule Kavşağında Kaza! 3 Kişi Yaralandı",
+      "checkedAt": "2026-12-12T11:07:13.137Z"
     }
   ],
-  "lastUpdated": "2026-12-12T10:37:12.212Z"
+  "lastUpdated": "2026-12-12T11:07:13.137Z"
 }
