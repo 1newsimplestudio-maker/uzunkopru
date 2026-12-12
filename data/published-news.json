@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/asayis/kesan-da-is-yerinde-cikan-yangin-buyumeden-sonduruldu-227231",
-      "title": "Keşan'da İş Yerinde Çıkan Yangın Büyümeden Söndürüldü",
-      "cardTitle": "KEŞAN'DA MERMER ATÖLYESİNDE YANGIN ÇIKTI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-08T17:06:49.497Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/hoteaddan-bulgaristan-baskonsolosluguna-dostluk-ziyareti/201543",
       "title": "HOTEAD’dan Bulgaristan Başkonsolosluğuna dostluk ziyareti",
       "cardTitle": "SKIPPED",
@@ -567,7 +559,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-12T17:16:04.617Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/livaneli-kendi-sarkisini-edirneli-muzisyenlerden-dinledi-228122",
+      "title": "Livaneli Kendi Şarkısını Edirneli Müzisyenlerden Dinledi",
+      "cardTitle": "TAKSAV'DA LİVANELİ ŞARKILARI GECESİ",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-12T20:16:06.109Z"
     }
   ],
-  "lastUpdated": "2026-12-12T17:16:04.617Z"
+  "lastUpdated": "2026-12-12T20:16:06.109Z"
 }
