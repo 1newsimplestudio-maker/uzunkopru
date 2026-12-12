@@ -1,74 +1,6 @@
 {
   "items": [
     {
-      "key": "7b23bb9afe511fc8",
-      "pageName": "Keşan Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "MÜZE KEŞAN'DA YILBAŞI SÜSÜ ATÖLYESİ",
-      "snippet": "🎄✨ Yeni yılın en güzel heyecanını birlikte yaşamaya ne dersiniz? Müze Keşan’da minik eller, kocaman hayallerle buluşuyo",
-      "checkedAt": "2026-12-08T13:36:18.588Z"
-    },
-    {
-      "key": "12876617e57b7965",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "https://www.edirnegazetesi.com.tr/mutlu-dan-sehit-ailelerine-ziyaret/51986/",
-      "checkedAt": "2026-12-08T13:36:25.964Z"
-    },
-    {
-      "key": "ee902a74a0ee5d68",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "HOTEAD'dan Başkonsolosluğa Kültürlerarası Ziyaret",
-      "snippet": "HOTEAD'dan Kültürlerarası Dostluk Adımı https://www.edirneninsesi.com.tr/hotead-dan-kulturlerarasi-dostluk-adimi/45760/",
-      "checkedAt": "2026-12-08T13:37:01.954Z"
-    },
-    {
-      "key": "afd704deb26b8830",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "600 Yıllık Deva-i Misk Kış Günlerinde İlgi Görüyor",
-      "snippet": "Edirne'de Kışın Tadı 600 Yıllık Deva-İ Misk'le Çıkıyor https://www.edirneninsesi.com.tr/edirne-de-kisin-tadi-600-yillik-",
-      "checkedAt": "2026-12-08T13:37:43.666Z"
-    },
-    {
-      "key": "62dec25056d8ec0d",
-      "pageName": "Trakya Üniversitesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "🎶 KAMPÜSTE MÜZİK VAR! 🎸 🎤 Trakya Müzik Topluluğu, kampüsümüzün farklı noktalarında müziğin ritmin",
-      "checkedAt": "2026-12-08T14:05:51.401Z"
-    },
-    {
-      "key": "ad11491adce306f7",
-      "pageName": "Edirne Valiliği",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "📍Mevlana Camii Valimiz Ahmet Karakaya, Edirne Gençlik ve Spor İl Müdürlüğü Şube Müdürü Murat Ulaşdı",
-      "checkedAt": "2026-12-08T14:05:54.874Z"
-    },
-    {
-      "key": "3ddaae16cd312bce",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "https://www.edirnegazetesi.com.tr/tastan-beton-dan-kurban-a-ziyaret/51988/",
-      "checkedAt": "2026-12-08T14:06:03.373Z"
-    },
-    {
-      "key": "3c5052e622b99e0f",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "MERİÇ'TE MAHSUR KALAN KÖPEK KURTARILDI",
-      "snippet": "Meriç Kıyısındaki Kurtarma Operasyonu Mutlu Sonla Bitti https://www.edirneninsesi.com.tr/meric-kiyisindaki-kurtarma-oper",
-      "checkedAt": "2026-12-08T14:06:33.437Z"
-    },
-    {
       "key": "4206115022fa792b",
       "pageName": "Trakya Üniversitesi",
       "status": "PUBLISHED",
@@ -2535,7 +2467,74 @@
       "cardTitle": "ÜRETİCİLERE TARIMSAL DESTEK VE PLANLAMA ANLATILDI",
       "snippet": "Üreticilere tarımsal destek ve üretim planlaması bilgilendirmesi Edirne İl Tarım ve Orman Müdürlüğünce, merkez ve ilçele",
       "checkedAt": "2026-12-12T08:07:28.722Z"
+    },
+    {
+      "key": "554f6d1eda8fb217",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "TCDD TAŞIMACILIK’TAN UZUNKÖPRÜ TREN HATTINA TANITIM TCDD Taşımacılık, “Raylarda Memleket Panoraması”",
+      "checkedAt": "2026-12-12T08:35:48.011Z"
+    },
+    {
+      "key": "5a62ff1448c2f5e2",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "İPSALA'DA HUBUBAT ÇEŞİTLERİ DEMONSTRASYONU BAŞLATILDI",
+      "snippet": "İpsala'nın İklimine Uygun Hububat Çeşitleri Belirlenecek https://www.edirneninsesi.com.tr/ipsala-nin-iklimine-uygun-hubu",
+      "checkedAt": "2026-12-12T08:36:11.005Z"
+    },
+    {
+      "key": "c1bde7e039a62ed4",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ÖĞRENCİLER SELİMİYE'DE SABAH NAMAZINDA BULUŞTU",
+      "snippet": "Öğrenciler Selimiye Camisi'nde sabah namazında buluştu Edirne'de imam hatip ortaokulu ve lisesi öğrencileri, öğretmenler",
+      "checkedAt": "2026-12-12T08:36:30.511Z"
+    },
+    {
+      "key": "91c87d25efca223e",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Akaryakıt İstasyonu Önünde İki Araç Çarpıştı: 4 Yaralı https://www.edirneninsesi.com.tr/akaryakit-is",
+      "checkedAt": "2026-12-12T08:36:41.019Z"
+    },
+    {
+      "key": "1c7a8a8c7647ea38",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Tevfikiye'de Buğday, Arpa ve Yulaf Çeşitleri İçin Deneme Ekimi Yapıldı İpsala’ya bağlı Tevfikiye köy",
+      "checkedAt": "2026-12-12T08:36:48.870Z"
+    },
+    {
+      "key": "908966435cc44006",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "Sabah Namazı Programı Selimiye'de Düzenlendi https://www.edirneninsesi.com.tr/sabah-namazi-programi-",
+      "checkedAt": "2026-12-12T08:36:48.870Z"
+    },
+    {
+      "key": "7c0ebd59e202dcb5",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KIZILAY'DAN DARÜLHADİS CAMİİ'NDE HELVA İKRAMI",
+      "snippet": "Kızılay'dan Darülhadis Camii'nde Helva İkramı https://www.edirneninsesi.com.tr/kizilay-dan-darulhadis-camii-nde-helva-ik",
+      "checkedAt": "2026-12-12T08:37:16.183Z"
+    },
+    {
+      "key": "66d5f84d15d40b0d",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Türkiye'ye Geçişte Beyan Edilmemiş Dövizlere El Konuldu https://www.edirneninsesi.com.tr/turkiye-ye-",
+      "checkedAt": "2026-12-12T08:37:25.735Z"
     }
   ],
-  "lastUpdated": "2026-12-12T08:07:28.724Z"
+  "lastUpdated": "2026-12-12T08:37:25.735Z"
 }
