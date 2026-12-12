@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "e901bc0a17ffffa4",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "EDİRNE'DE KAYMAKAM ADAYIYDI AYM BAŞKANI OLDU",
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-kaymakam-adayiydi-aym-baskani-oldu/51992/",
-      "checkedAt": "2026-12-09T08:36:15.227Z"
-    },
-    {
-      "key": "cec9cf3f6e9c8ee1",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "BALKON CAMINDAN DÜŞEN 2 YAŞINDAKİ ÇOCUK AĞIR YARALANDI Tekirdağ'ın Çerkezköy ilçesinde 4'üncü kattan",
-      "checkedAt": "2026-12-09T08:36:20.145Z"
-    },
-    {
       "key": "6fbcb9633a3e6c72",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2530,7 +2513,24 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Okullarda Enfeksiyon Riskine Karşı Ailelere Uyarı https://www.edirneninsesi.com.tr/okullarda-enfeksi",
       "checkedAt": "2026-12-12T13:36:15.900Z"
+    },
+    {
+      "key": "abe1a54cf2bda07a",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE İLK YARDIM EĞİTİMİ TAMAMLANDI",
+      "snippet": "Doğru Müdahale İçin İlk Yardım Eğitimi Aldılar https://www.edirneninsesi.com.tr/dogru-mudahale-icin-ilk-yardim-egitimi-a",
+      "checkedAt": "2026-12-12T14:06:14.778Z"
+    },
+    {
+      "key": "2c0afcea1d8fc5d0",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Yeni Plaka Düzenlemesi 2027'de Uygulanacak",
+      "checkedAt": "2026-12-12T14:06:16.708Z"
     }
   ],
-  "lastUpdated": "2026-12-12T13:36:15.900Z"
+  "lastUpdated": "2026-12-12T14:06:16.708Z"
 }
