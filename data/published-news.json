@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://hudutgazetesi.com/spor/salda-liderlik-yarisi-kizisti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=salda-liderlik-yarisi-kizisti",
-      "title": "SAL’da liderlik yarışı kızıştı",
-      "cardTitle": "EDİRNE SÜPER AMATÖR'DE LİDERLİK YARIŞI KIZIŞTI",
-      "visualMode": "original_photo",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-08T05:16:22.950Z"
-    },
-    {
       "link": "https://www.batiekspres.com/gundem/uzunkopru-de-belediye-calismalari-suruyor-227075",
       "title": "Uzunköprü’de Belediye Çalışmaları Sürüyor",
       "cardTitle": "SKIPPED",
@@ -567,7 +559,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-12T07:16:02.415Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirneli-sporcu-gures-turnuvasinda-sampiyon-oldu-227984",
+      "title": "Edirneli Sporcu Güreş Turnuvasında Şampiyon Oldu",
+      "cardTitle": "EDİRNELİ SPORCU ŞAMPİYONLUKLA DÖNDÜ",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-12T08:16:00.542Z"
     }
   ],
-  "lastUpdated": "2026-12-12T07:16:02.415Z"
+  "lastUpdated": "2026-12-12T08:16:00.542Z"
 }
