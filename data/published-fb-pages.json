@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "bf67ba939b22a25b",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne Valisi Karakaya, İl Özel İdaresini ziyaret etti Edirne Valisi Ahmet Karakaya, İl Özel İdaresi",
-      "checkedAt": "2026-12-09T07:05:57.327Z"
-    },
-    {
       "key": "b1ae9d7edd83fb95",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2533,7 +2525,16 @@
       "skipReason": "other_province_main_subject",
       "snippet": "İşitme engelli futbolcuların hedefi Süper Lig Tekirdağ'da 1. Lig'de mücadele eden Çorlu İşitme Engel",
       "checkedAt": "2026-12-12T11:36:25.896Z"
+    },
+    {
+      "key": "a6c4445141193dd8",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "İYİ PARTİ'DEN BAŞKAN MARTİN'E ROZET ELEŞTİRİSİ",
+      "snippet": "AKIN: BELEDİYE BAŞKANLIĞI PARTİ ROZETİYLE DEĞİL, TARAFSIZLIKLA TEMSİL EDİLİR! İYİ Parti Uzunköprü İlçe Başkanı Bülent Ak",
+      "checkedAt": "2026-12-12T12:05:59.150Z"
     }
   ],
-  "lastUpdated": "2026-12-12T11:36:25.902Z"
+  "lastUpdated": "2026-12-12T12:05:59.159Z"
 }
