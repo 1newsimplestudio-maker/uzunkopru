@@ -1,56 +1,6 @@
 {
   "items": [
     {
-      "key": "b1ae9d7edd83fb95",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "İPSALA SINIR KAPISI'NDA BÜYÜK UYUŞTURUCU OPERASYONU",
-      "snippet": "İpsala Sınır Kapısı'nda 17 kilo 926 gram uyuşturucu ele geçirildi Edirne’nin İpsala Sınır Kapısı’nda düzenlenen operasyo",
-      "checkedAt": "2026-12-09T07:06:29.167Z"
-    },
-    {
-      "key": "6fcced537db6c660",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/yasam-mucadelesinin-adi-meric/51989/",
-      "checkedAt": "2026-12-09T07:35:48.893Z"
-    },
-    {
-      "key": "e0f135b0b4e36715",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "112 Çalışanlarına Teşekkür ve Moral Ziyareti https://www.edirneninsesi.com.tr/112-calisanlarina-tese",
-      "checkedAt": "2026-12-09T07:35:52.316Z"
-    },
-    {
-      "key": "37990bbc5b21aba1",
-      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Gazi Mahmut İlkokulu'nda Sağlıklı Yaşam Eğitimi",
-      "snippet": "“Sağlıklı Çocuk, Sağlıklı Gelecek Eğitim Programı” Gazi Mahmut İlkokulu’nda Gerçekleştirildi! 🌟🩺 Program kapsamında öğ",
-      "checkedAt": "2026-12-09T08:06:10.420Z"
-    },
-    {
-      "key": "afa1c72917a1a91b",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Uzunköprü'den Türkiye'ye örnek proje SAĞLIKLI ÇOCUK, SAĞLIKLI GELECEK EĞİTİM PROGRAMI UZUNKÖPRÜ'DE İ",
-      "checkedAt": "2026-12-09T08:06:16.773Z"
-    },
-    {
-      "key": "d4079e571daabd8f",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/kirklareli-nde-hayvan-ciftliginde-cikan-yangin-kontrol-altina-alin",
-      "checkedAt": "2026-12-09T08:06:20.234Z"
-    },
-    {
       "key": "fdfe0c0109a08cee",
       "pageName": "Uzunköprü Gazetesi",
       "status": "PUBLISHED",
@@ -2534,7 +2484,56 @@
       "cardTitle": "İYİ PARTİ'DEN BAŞKAN MARTİN'E ROZET ELEŞTİRİSİ",
       "snippet": "AKIN: BELEDİYE BAŞKANLIĞI PARTİ ROZETİYLE DEĞİL, TARAFSIZLIKLA TEMSİL EDİLİR! İYİ Parti Uzunköprü İlçe Başkanı Bülent Ak",
       "checkedAt": "2026-12-12T12:05:59.150Z"
+    },
+    {
+      "key": "25f259ec783c2b0b",
+      "pageName": "Uzunköprüspor Futbol Akademisi 1970",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜSPOR U14 DEPLASMANDAN GALİBİYETLE DÖNDÜ",
+      "snippet": "🟡🟢U14 LİGİ MAÇ SONUCU SUBAŞI SPOR 1 - 2 UZUNKÖPRÜSPOR 📢Deplasmanda şidddetli yağış altında oynanan maçta rakibini mağ",
+      "checkedAt": "2026-12-12T12:35:58.788Z"
+    },
+    {
+      "key": "a0b58af31c8bf3fb",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Sessiz Mücadelede Büyük Hedef: Süper Lig https://www.edirneninsesi.com.tr/sessiz-mucadelede-buyuk-he",
+      "checkedAt": "2026-12-12T12:36:12.881Z"
+    },
+    {
+      "key": "c8521a6d6aa9d60a",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/balkanli-dan-uc-partiye-soru-zamlara-neden-sessizsiniz/52034/",
+      "checkedAt": "2026-12-12T12:36:20.085Z"
+    },
+    {
+      "key": "48e9f0321f5f5380",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "4 GÜNDÜR HABER ALINAMAYAN ADAM EVİNDE ÖLÜ BULUNDU Kırklareli'nin Lüleburgaz ilçesinde kendisinden dö",
+      "checkedAt": "2026-12-12T12:36:29.886Z"
+    },
+    {
+      "key": "e99c980e8d37c20f",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "https://www.edirnegazetesi.com.tr/becan-milyonlarca-lira-edirnelinin-cebinde-kaldi/52032/",
+      "checkedAt": "2026-12-12T12:36:37.113Z"
+    },
+    {
+      "key": "4fb57e2a17b7e9de",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "KAVŞAKTA TIR-OTOMOBİL ÇARPIŞMASI: 3 YARALI Edirne'de tırla otomobilin çarpıştığı kazada 3 kişi yaral",
+      "checkedAt": "2026-12-12T12:36:44.511Z"
     }
   ],
-  "lastUpdated": "2026-12-12T12:05:59.159Z"
+  "lastUpdated": "2026-12-12T12:36:44.511Z"
 }
