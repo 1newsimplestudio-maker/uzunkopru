@@ -1,58 +1,6 @@
 {
   "items": [
     {
-      "key": "c6eabadbcbe59980",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KEŞAN'DA AİLE VE SOSYAL HİZMETLERDEN BİLİNÇLENDİRME EĞİTİMLERİ",
-      "snippet": "📍İl Müdürlüğümüze bağlı Keşan Sosyal Hizmet Merkezi Müdürlüğü tarafından, Sosyal Dayanışma Merkezi kursiyerlerine yönel",
-      "checkedAt": "2026-12-08T13:08:38.293Z"
-    },
-    {
-      "key": "7c665da70280e4ce",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/trakya-universitesinde-muzik-dinletisi/51984/",
-      "checkedAt": "2026-12-08T13:08:50.516Z"
-    },
-    {
-      "key": "05041b1198b5adab",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "İSMAİL GÜNER ORTAOKULU ERASMUS+ KONSORSİYUMUNDA",
-      "snippet": "İsmail Güner Ortaokulu Erasmus+ Konsorsiyumunda",
-      "checkedAt": "2026-12-08T13:09:20.931Z"
-    },
-    {
-      "key": "5831184833246366",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Kadına Yönelik Şiddetle Mücadele İçin Parkart Açıldı",
-      "snippet": "📍İl Müdürlüğümüze bağlı Şiddet Önleme ve İzleme Merkezi Müdürlüğünce Edirne Büyük Erkekler Basketbol Ligi maçında Bakan",
-      "checkedAt": "2026-12-08T13:10:09.863Z"
-    },
-    {
-      "key": "2c7ae551c42bc71b",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "ERİKLİ SAHİLİNDE DOĞAL GAZ ÇALIŞMASI",
-      "snippet": "https://www.edirnegazetesi.com.tr/yayla-ve-danisment-sahillerine-dogal-gaz-yatirimi/51982/",
-      "checkedAt": "2026-12-08T13:10:50.146Z"
-    },
-    {
-      "key": "bebcf89eb3e5ced6",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "https://www.edirnegazetesi.com.tr/5-aylik-vekillere-yasa-yolu-aciliyor/51981/",
-      "checkedAt": "2026-12-08T13:11:12.314Z"
-    },
-    {
       "key": "7b23bb9afe511fc8",
       "pageName": "Keşan Belediyesi",
       "status": "PUBLISHED",
@@ -2537,7 +2485,57 @@
       "cardTitle": "Süt Kardeşler Oyunu Bugün Sahneleniyor",
       "snippet": "ÇANAKKALE BELEDİYE TİYATROSU'NDAN \"SÜT KARDEŞLER\" KOMEDİSİ UZUNKÖPRÜ'DE Uzunköprü Belediyesi'nin davetiyle sahnelenecek ",
       "checkedAt": "2026-12-12T07:37:43.301Z"
+    },
+    {
+      "key": "c9007d0f25f8ce25",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "🎭 Tiyatro Severleri “Süt Kardeşler” Oyununa Bekliyoruz! Çanakkale Belediye Tiyatrosu tarafından sah",
+      "checkedAt": "2026-12-12T08:05:58.890Z"
+    },
+    {
+      "key": "813b3c5e1feaa6f3",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "SÜT KARDEŞLER UZUNKÖPRÜ’DE TİYATROSEVERLERLE BULUŞACAK Uzunköprü Belediyesi, kültür ve sanat etkinli",
+      "checkedAt": "2026-12-12T08:06:05.475Z"
+    },
+    {
+      "key": "e2d7c84e4da90522",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Yola Duba ve Zincir Koyanlara Hapis Uyarısı https://www.edirneninsesi.com.tr/yola-duba-ve-zincir-koy",
+      "checkedAt": "2026-12-12T08:06:20.468Z"
+    },
+    {
+      "key": "e0b09266938b70ca",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE BELEDİYESİ KENT REHBERİ YENİLENDİ",
+      "snippet": "EDİRNE BELEDİYESİ KENT REHBERİ’Nİ YENİLEDİ Edirne Belediyesi, Kent Rehberi’ni güncel teknolojilerle yenileyerek vatandaş",
+      "checkedAt": "2026-12-12T08:06:57.455Z"
+    },
+    {
+      "key": "d87c782b3084b5f0",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "UZUNKÖPRÜ’DE ALKOLLÜ SÜRÜCÜ KAZAYA KARIŞTI: 4 YARALI Uzunköprü’de Alay Kavşağı Shell akaryakıt istas",
+      "checkedAt": "2026-12-12T08:07:07.347Z"
+    },
+    {
+      "key": "81ed334445caa58b",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ÜRETİCİLERE TARIMSAL DESTEK VE PLANLAMA ANLATILDI",
+      "snippet": "Üreticilere tarımsal destek ve üretim planlaması bilgilendirmesi Edirne İl Tarım ve Orman Müdürlüğünce, merkez ve ilçele",
+      "checkedAt": "2026-12-12T08:07:28.722Z"
     }
   ],
-  "lastUpdated": "2026-12-12T07:37:43.302Z"
+  "lastUpdated": "2026-12-12T08:07:28.724Z"
 }
