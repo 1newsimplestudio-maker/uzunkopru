@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "key": "42b77595c3d193aa",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "VEDA HUTBESİ BAĞLAMINDA İNSAN HAKLARI KONFERANSI",
-      "snippet": "UZUNKÖPRÜ’DE ANLAMLI KONFERANS: VEDA HUTBESİ IŞIĞINDA İNSAN HAKLARI Uzunköprü İlçe Müftülüğü tarafından düzenlenecek ola",
-      "checkedAt": "2026-12-09T08:08:06.116Z"
-    },
-    {
-      "key": "9067a9679da5616c",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "GENÇ JUDOCULARDAN BÜYÜK BAŞARI",
-      "snippet": "Genç judocularımız Olimpia Open'da ülkemizi gururlandırdı 5-6 Aralık 2026 tarihleri arasında gerçekleştirilen ve prestij",
-      "checkedAt": "2026-12-09T08:08:35.597Z"
-    },
-    {
       "key": "e901bc0a17ffffa4",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2531,7 +2513,24 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Tekirdağ'da 1. Lig'de mücadele eden Çorlu İşitme Engelliler Trakya Spor Kulübü futbol takımı, antren",
       "checkedAt": "2026-12-12T13:06:37.981Z"
+    },
+    {
+      "key": "c611b7b5e54760a4",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Yazar Ender Bilar'dan 36. Kitap İçin İmza Günü",
+      "snippet": "Edirneli yazar Ender Bilar, çıkardığı 36. kitapla kentin edebi hayatına katkı sağlıyor Edirneli yazar Ender Bilar, çıkar",
+      "checkedAt": "2026-12-12T13:36:08.904Z"
+    },
+    {
+      "key": "def43ea9eea1219b",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Okullarda Enfeksiyon Riskine Karşı Ailelere Uyarı https://www.edirneninsesi.com.tr/okullarda-enfeksi",
+      "checkedAt": "2026-12-12T13:36:15.900Z"
     }
   ],
-  "lastUpdated": "2026-12-12T13:06:37.981Z"
+  "lastUpdated": "2026-12-12T13:36:15.900Z"
 }
