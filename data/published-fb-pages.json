@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "6dd140b24d227f7f",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Evde Uyuşturucu ve Silah Ele Geçirildi https://www.edirneninsesi.com.tr/evde-uyusturucu-ve-silah-ele",
-      "checkedAt": "2026-12-09T09:36:32.555Z"
-    },
-    {
       "key": "c0c42cd8d7350432",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2529,7 +2521,16 @@
       "skipReason": "private_event_social_post",
       "snippet": "Meltem kardeşimizin biricik torunu Umay’ın 6 ay kınası mutluluğuna İl Yöneticimiz Yeşim Demir ile bi",
       "checkedAt": "2026-12-12T19:37:29.151Z"
+    },
+    {
+      "key": "add03398045ccc6e",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "SÜT KARDEŞLER TİYATROSU UZUNKÖPRÜ'DE SAHNELENDİ",
+      "snippet": "Atatürk Kültür Merkezi Konferans Salonumuzda, Çanakkale Belediye Tiyatrosu tarafından sahnelenen “Süt Kardeşler” adlı ti",
+      "checkedAt": "2026-12-12T20:06:20.052Z"
     }
   ],
-  "lastUpdated": "2026-12-12T19:37:29.151Z"
+  "lastUpdated": "2026-12-12T20:06:20.053Z"
 }
