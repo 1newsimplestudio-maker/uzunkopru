@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "91dd81d13cffe4f2",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Kırklareli'nin Istranca Ormanları'nda üretilen coğrafi işaretli meşe balı, Slovenya'da düzenlenen 2.",
-      "checkedAt": "2026-12-09T09:07:04.774Z"
-    },
-    {
       "key": "86c6e1b334d10531",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2529,7 +2521,16 @@
       "cardTitle": "OSMAN AYDIN'DAN BÜLENT AKIN'A SERT YANIT",
       "snippet": "AYDIN’DAN AKIN’A SERT YANIT: “MEMLEKET YANGIN YERİ, SEN NEYLE UĞRAŞIYORSUN?” İYİ Parti Uzunköprü İlçe Başkanı Bülent Akı",
       "checkedAt": "2026-12-12T15:06:15.355Z"
+    },
+    {
+      "key": "64243a8fc7f939dd",
+      "pageName": "Uzunköprüspor Futbol Akademisi 1970",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜSPOR U17'DEN FARKLI GALİBİYET",
+      "snippet": "🟡🟢U17 MAÇ SONUCU⚽ UZUNKÖPRÜSPOR 5 - 2 EDİRNE ÇARŞI SPOR 📢 Kendi sahamızda yüksek mücadele yaşanan maçta ilk hafta ald",
+      "checkedAt": "2026-12-12T16:06:23.806Z"
     }
   ],
-  "lastUpdated": "2026-12-12T15:06:15.357Z"
+  "lastUpdated": "2026-12-12T16:06:23.813Z"
 }
