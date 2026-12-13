@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-hat-dosendi-yol-bozuk-kaldi-227426",
-      "title": "‎Edirne'de Hat Döşendi, Yol Bozuk Kaldı",
-      "cardTitle": "EDİRNE'DE ALTYAPI ÇALIŞMASI KALDIRIMLARI BOZUK BIRAKTI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-09T11:16:04.368Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-valisi-karakaya-dan-dunya-insan-haklari-gunu-mesaji-227468",
       "title": "Edirne Valisi Karakaya'dan Dünya İnsan Hakları Günü Mesajı",
       "cardTitle": "SKIPPED",
@@ -575,7 +567,13 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-13T15:16:16.299Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/cop-2/202271",
+      "title": "Çöp",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-13T21:15:47.382Z"
     }
   ],
-  "lastUpdated": "2026-12-13T15:16:16.299Z"
+  "lastUpdated": "2026-12-13T21:15:47.398Z"
 }
