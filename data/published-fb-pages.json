@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "24e1fcd6586ff64a",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "DOMBAY KÖYÜ CAMİSİNDE YANGIN Edirne’nin Lalapaşa ilçesine bağlı Dombay Köyü Camisi’nde çıkan yangın,",
-      "checkedAt": "2026-12-09T12:06:18.576Z"
-    },
-    {
       "key": "2924f4b8b0f9d310",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2530,7 +2522,16 @@
       "cardTitle": "ENEZ'DE BANKA ÖNÜNDE ŞAŞIRTAN MANZARA",
       "snippet": "Enez merkezde Ziraat Bankası önünde görüntülenen iki büyükbaş hayvan, \"Çiftçinin sesini doğrudan bankaya duyurmaya gelmi",
       "checkedAt": "2026-12-13T10:05:56.298Z"
+    },
+    {
+      "key": "b4b998ad19b9d23a",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MOTORLU BİSİKLETLERE ZORUNLU SİGORTA GELİYOR",
+      "snippet": "https://www.edirnegazetesi.com.tr/motorlu-bisikletlere-zorunlu-trafik-sigortasi-geliyor/52035/",
+      "checkedAt": "2026-12-13T10:36:08.300Z"
     }
   ],
-  "lastUpdated": "2026-12-13T10:05:56.300Z"
+  "lastUpdated": "2026-12-13T10:36:08.306Z"
 }
