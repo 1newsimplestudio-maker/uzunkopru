@@ -1,22 +1,6 @@
 {
   "items": [
     {
-      "key": "6d69a11e4288c0ab",
-      "pageName": "Trakya Üniversitesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "REKTÖR PROF. DR. MUSTAFA HATİPLER’DEN EDİRNE BAROSU BAŞKANI AV. ÖZGÜR YILDIRIM’A HAYIRLI OLSUN ZİYAR",
-      "checkedAt": "2026-12-09T13:36:04.238Z"
-    },
-    {
-      "key": "07785b3c34d415ef",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "AK Parti'den Selimiye İmam Hatip Ortaokulu'nda Dayanışma Buluşması https://www.edirneninsesi.com.tr/",
-      "checkedAt": "2026-12-09T13:36:08.535Z"
-    },
-    {
       "key": "2b35785a784580da",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2532,7 +2516,25 @@
       "skipReason": "duplicate",
       "snippet": "Edirne’de yılbaşı öncesinde zehir tacirlerine ağır darbe! 🚨 Edirne İl Emniyet Müdürlüğü ve Kapıkule",
       "checkedAt": "2026-12-13T12:05:49.403Z"
+    },
+    {
+      "key": "8f0cb9ebe9e2989b",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE YERLİ ÜRETİM VE MESLEKİ EĞİTİM BULUŞMASI",
+      "snippet": "UZUNKÖPRÜ’DE YERLİ ÜRETİM VE MESLEKİ EĞİTİM BULUŞMASI Uzunköprü Kaymakamlığı ve İlçe Millî Eğitim Müdürlüğü tarafından C",
+      "checkedAt": "2026-12-13T12:36:15.752Z"
+    },
+    {
+      "key": "74342d8df8043e6f",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ ÖĞRENCİLERİNDEN REHABİLİTASYONA DESTEK",
+      "snippet": "Trakya Üniversitesi Fizyoterapi Programı öğrencilerinin tasarlayıp ürettikleri terapi materyalleri Ergoterapi Salonu'nda",
+      "checkedAt": "2026-12-13T12:36:44.856Z"
     }
   ],
-  "lastUpdated": "2026-12-13T12:05:49.403Z"
+  "lastUpdated": "2026-12-13T12:36:44.857Z"
 }
