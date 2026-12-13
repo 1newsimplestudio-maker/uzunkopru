@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "0d3ae7fd750ac8f2",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "commercial_advertisement",
-      "snippet": "Sevdiklerinize yeni yıl heyecanını hissettirecek en tatlı hediye seçenekleri bir arada! Yılbaşı kupa",
-      "checkedAt": "2026-12-09T10:35:55.093Z"
-    },
-    {
       "key": "3a8801ab6d39e05d",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2530,7 +2522,15 @@
       "skipReason": "condolence_notice",
       "snippet": "Kıbrıs Gazimiz Sadık Serbest’in vefatını derin bir üzüntüyle öğrenmiş bulunuyoruz. Vatanımız için ve",
       "checkedAt": "2026-12-12T22:05:56.054Z"
+    },
+    {
+      "key": "515e66d0627454a4",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "UZUNKÖPRÜ’DE “SÜT KARDEŞLER” SAHNELENDİ Uzunköprü Belediyesi tarafından düzenlenen kültür ve sanat e",
+      "checkedAt": "2026-12-13T06:53:58.072Z"
     }
   ],
-  "lastUpdated": "2026-12-12T22:05:56.054Z"
+  "lastUpdated": "2026-12-13T06:53:58.072Z"
 }
