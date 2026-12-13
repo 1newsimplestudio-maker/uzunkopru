@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/gundem/baskan-gencan-dan-regaip-kandili-mesaji-227408",
-      "title": "Başkan Gencan’dan Regaip Kandili Mesajı",
-      "cardTitle": "BAŞKAN GENCAN'DAN REGAİP KANDİLİ MESAJI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-09T10:16:16.434Z"
-    },
-    {
       "link": "https://hudutgazetesi.com/guncel/yalniz-yasadigi-barakada-olu-bulundu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yalniz-yasadigi-barakada-olu-bulundu",
       "title": "Yalnız yaşadığı barakada ölü bulundu",
       "cardTitle": "SKIPPED",
@@ -573,7 +565,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-13T13:47:30.055Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/havsa-ilce-stadyumu-nun-zemini-yenilendi-228290",
+      "title": "‎Havsa İlçe Stadyumu'nun Zemini Yenilendi",
+      "cardTitle": "HAVSA İLÇE STADYUMU'NUN ZEMİNİ YENİLENDİ",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-13T14:15:59.756Z"
     }
   ],
-  "lastUpdated": "2026-12-13T13:47:30.055Z"
+  "lastUpdated": "2026-12-13T14:15:59.756Z"
 }
