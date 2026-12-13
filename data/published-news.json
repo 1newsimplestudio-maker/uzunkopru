@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/uzmani-anlatti-soguk-hava-kalp-sagligini-nasil-etkiliyor-227375",
-      "title": "Uzmanı Anlattı: Soğuk Hava Kalp Sağlığını Nasıl Etkiliyor?",
-      "cardTitle": "SOĞUK HAVALAR KALP SAĞLIĞINI NASIL ETKİLİYOR?",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-09T09:16:07.460Z"
-    },
-    {
       "link": "https://www.batiekspres.com/gundem/tarihi-sokollu-mehmet-pasa-koprusu-arac-trafigine-kapatildi-227411",
       "title": "Tarihi Sokollu Mehmet Paşa Köprüsü Araç Trafiğine Kapatıldı",
       "cardTitle": "SKIPPED",
@@ -571,7 +563,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-13T12:16:05.405Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/kirkpinar-spor-lisesi-ne-289-bin-liralik-onarim-228275",
+      "title": "Kırkpınar Spor Lisesi’ne 289 Bin Liralık Onarım",
+      "cardTitle": "KIRKPINAR SPOR LİSESİ'NE 289 BİN LİRALIK ONARIM",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-13T13:16:20.638Z"
     }
   ],
-  "lastUpdated": "2026-12-13T12:16:05.405Z"
+  "lastUpdated": "2026-12-13T13:16:20.638Z"
 }
