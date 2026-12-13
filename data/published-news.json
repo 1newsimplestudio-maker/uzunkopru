@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/gundem/edirne-de-bugun-hangi-eczaneler-nobetci-227324",
-      "title": "Edirne’de Bugün Hangi Eczaneler Nöbetçi?",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-09T07:16:10.375Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/altin-piyasasinda-son-durum-227363",
       "title": "Altın Piyasasında Son Durum",
       "cardTitle": "EDİRNE'DE KUYUMCULARDAN ALTIN PİYASASI DEĞERLENDİRMESİ",
@@ -569,7 +563,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-13T10:16:05.497Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/guncel/filiz-okullarinda-flzmun-ve-flzjmun-konferanslari/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=filiz-okullarinda-flzmun-ve-flzjmun-konferanslari",
+      "title": "Filiz Okulları'nda FLZMUN ve FLZJMUN konferansları",
+      "cardTitle": "FİLİZ OKULLARI'NDA FLZMUN BAŞLADI",
+      "visualMode": "original_photo",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-13T11:16:02.026Z"
     }
   ],
-  "lastUpdated": "2026-12-13T10:16:05.497Z"
+  "lastUpdated": "2026-12-13T11:16:02.026Z"
 }
