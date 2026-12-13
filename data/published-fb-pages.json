@@ -1,22 +1,6 @@
 {
   "items": [
     {
-      "key": "1525583412d12afa",
-      "pageName": "Uzunköprü Uygulamalı Bilimler Yüksekokulu",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Muhasebe Mesleğinin Geleceği Uzunköprü’de Konuşuldu Trakya Üniversitesi Uzunköprü Uygulamalı Bilimle",
-      "checkedAt": "2026-12-09T16:05:44.914Z"
-    },
-    {
-      "key": "13f17e8f012fca80",
-      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "İlçemizin ekonomik ve kurumsal geleceğine yön verecek 2027–2030 Stratejik Planımıza son şeklini veri",
-      "checkedAt": "2026-12-09T16:05:48.292Z"
-    },
-    {
       "key": "4f754f7aa4387b0f",
       "pageName": "Trakya Üniversitesi",
       "status": "SKIPPED",
@@ -2535,7 +2519,24 @@
       "skipReason": "duplicate",
       "snippet": "ROZET TAKARAK, ADAY OKUTUP GÜNDEM DEĞİŞTİREREK, ÜZERİNİ ÖRTEREK Mİ SÖNDÜRECEKSİNİZ MEMLEKETTEKİ YANG",
       "checkedAt": "2026-12-13T14:35:58.952Z"
+    },
+    {
+      "key": "e34b6b03c1eb25d9",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "obituary",
+      "snippet": "Hamitli Köyümüzün kıymetli ismi, Kıbrıs Gazimiz Sadık SERBEST’i son yolculuğuna uğurladık.🇹🇷 Vatan",
+      "checkedAt": "2026-12-13T18:05:58.221Z"
+    },
+    {
+      "key": "0f988743791771cf",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "GİZEM ÖRGE'NİN KATILACAĞI PROGRAM ERTELENDİ",
+      "snippet": "📢 ETKİNLİK ERTELEME DUYURUSU Trakya Üniversitesinin ev sahipliğinde, Etisan Holding’in “Var Bi’ Hayalimiz” Projesi kaps",
+      "checkedAt": "2026-12-13T18:06:19.666Z"
     }
   ],
-  "lastUpdated": "2026-12-13T14:35:58.953Z"
+  "lastUpdated": "2026-12-13T18:06:19.668Z"
 }
