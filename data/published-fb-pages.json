@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "e0b9e3591dd4e391",
-      "pageName": "Edirne Postası",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "LALAPAŞA BELEDİYE BAŞKANI ZAFER SEZGİN GELDİ’DEN YENİ PARTİ KARARI! CHP’den ayrıldıktan sonra bağıms",
-      "checkedAt": "2026-12-09T16:05:57.662Z"
-    },
-    {
       "key": "05d97ef700c40b42",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2537,7 +2529,15 @@
       "cardTitle": "ENDER BİLAR 36. KİTABIYLA OKURLARIYLA BULUŞTU",
       "snippet": "Ender Bilar 36. Kitabıyla Okurlarıyla Buluştu… Araştırmacı yazar Ender Bilar, 36. eseri olan \"Tarih, Kültür, Sanat Kenti",
       "checkedAt": "2026-12-13T19:06:11.880Z"
+    },
+    {
+      "key": "9318c8db93331a17",
+      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Anahtar Parti’ ye üye ol, çözümün ortağı ol. Tüm halkımızı bekliyoruz.",
+      "checkedAt": "2026-12-13T20:05:53.949Z"
     }
   ],
-  "lastUpdated": "2026-12-13T19:06:11.886Z"
+  "lastUpdated": "2026-12-13T20:05:53.949Z"
 }
