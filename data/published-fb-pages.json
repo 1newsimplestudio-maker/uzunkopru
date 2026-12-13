@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "4f754f7aa4387b0f",
-      "pageName": "Trakya Üniversitesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "MERİÇ KAYMAKAMI FEYZA NUR ODABAŞI’NDAN REKTÖR PROF. DR. MUSTAFA HATİPLER’E ZİYARET Meriç Kaymakamı F",
-      "checkedAt": "2026-12-09T16:05:51.154Z"
-    },
-    {
       "key": "e0b9e3591dd4e391",
       "pageName": "Edirne Postası",
       "status": "SKIPPED",
@@ -2536,7 +2528,16 @@
       "cardTitle": "GİZEM ÖRGE'NİN KATILACAĞI PROGRAM ERTELENDİ",
       "snippet": "📢 ETKİNLİK ERTELEME DUYURUSU Trakya Üniversitesinin ev sahipliğinde, Etisan Holding’in “Var Bi’ Hayalimiz” Projesi kaps",
       "checkedAt": "2026-12-13T18:06:19.666Z"
+    },
+    {
+      "key": "da8b1e65ee50cc2a",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ENDER BİLAR 36. KİTABIYLA OKURLARIYLA BULUŞTU",
+      "snippet": "Ender Bilar 36. Kitabıyla Okurlarıyla Buluştu… Araştırmacı yazar Ender Bilar, 36. eseri olan \"Tarih, Kültür, Sanat Kenti",
+      "checkedAt": "2026-12-13T19:06:11.880Z"
     }
   ],
-  "lastUpdated": "2026-12-13T18:06:19.668Z"
+  "lastUpdated": "2026-12-13T19:06:11.886Z"
 }
