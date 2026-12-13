@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/gundem/tarihi-sokollu-mehmet-pasa-koprusu-arac-trafigine-kapatildi-227411",
-      "title": "Tarihi Sokollu Mehmet Paşa Köprüsü Araç Trafiğine Kapatıldı",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-09T10:15:48.523Z"
-    },
-    {
       "link": "https://www.batiekspres.com/gundem/baskan-gencan-dan-regaip-kandili-mesaji-227408",
       "title": "Başkan Gencan’dan Regaip Kandili Mesajı",
       "cardTitle": "BAŞKAN GENCAN'DAN REGAİP KANDİLİ MESAJI",
@@ -571,7 +565,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-13T13:16:20.638Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-emniyet-kemeri-denetimi-228272",
+      "title": "Edirne’de Emniyet Kemeri Denetimi",
+      "cardTitle": "EDİRNE'DE TRAFİKTE EMNİYET KEMERİ DENETİMİ",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-13T13:47:30.055Z"
     }
   ],
-  "lastUpdated": "2026-12-13T13:16:20.638Z"
+  "lastUpdated": "2026-12-13T13:47:30.055Z"
 }
