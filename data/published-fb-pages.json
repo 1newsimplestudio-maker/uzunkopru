@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "a24d0309f6e5c2a1",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "UZMANDAN SOĞUK HAVA UYARISI: KALP KRİZİ RİSKİNİ ARTIRIYOR Trakya Üniversitesi Tıp Fakültesi Kardiyol",
-      "checkedAt": "2026-12-09T12:06:12.138Z"
-    },
-    {
       "key": "24e1fcd6586ff64a",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2529,7 +2521,16 @@
       "skipReason": "duplicate",
       "snippet": "Rozet takarak,aday okutup gündem değiştirerek üzerini örterek mi söndüreceksiniz memleketteki yangın",
       "checkedAt": "2026-12-13T09:35:58.963Z"
+    },
+    {
+      "key": "b1143221806885b1",
+      "pageName": "Edirne Medya",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "ENEZ'DE BANKA ÖNÜNDE ŞAŞIRTAN MANZARA",
+      "snippet": "Enez merkezde Ziraat Bankası önünde görüntülenen iki büyükbaş hayvan, \"Çiftçinin sesini doğrudan bankaya duyurmaya gelmi",
+      "checkedAt": "2026-12-13T10:05:56.298Z"
     }
   ],
-  "lastUpdated": "2026-12-13T09:35:58.963Z"
+  "lastUpdated": "2026-12-13T10:05:56.300Z"
 }
