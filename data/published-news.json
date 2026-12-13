@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://hudutgazetesi.com/guncel/yalniz-yasadigi-barakada-olu-bulundu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yalniz-yasadigi-barakada-olu-bulundu",
-      "title": "Yalnız yaşadığı barakada ölü bulundu",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-09T11:15:43.979Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-hat-dosendi-yol-bozuk-kaldi-227426",
       "title": "‎Edirne'de Hat Döşendi, Yol Bozuk Kaldı",
       "cardTitle": "EDİRNE'DE ALTYAPI ÇALIŞMASI KALDIRIMLARI BOZUK BIRAKTI",
@@ -573,7 +567,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-13T14:15:59.756Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-miniklere-yilbasi-agaci-susleri-yapimi-atolyesi-228299",
+      "title": "‎Edirne’de Miniklere Yılbaşı Ağacı Süsleri Yapımı Atölyesi",
+      "cardTitle": "EDİRNE'DE MİNİKLER İÇİN YILBAŞI SÜSLEME ATÖLYESİ",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-13T15:16:16.299Z"
     }
   ],
-  "lastUpdated": "2026-12-13T14:15:59.756Z"
+  "lastUpdated": "2026-12-13T15:16:16.299Z"
 }
