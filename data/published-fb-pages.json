@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "05d97ef700c40b42",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/lalapasa-belediye-baskani-yeni-parti-ye-katildi/51997/",
-      "checkedAt": "2026-12-09T16:06:30.732Z"
-    },
-    {
       "key": "627ccf3549206d3d",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2537,7 +2529,16 @@
       "skipReason": "incomplete_5n1k_low_quality",
       "snippet": "Anahtar Parti’ ye üye ol, çözümün ortağı ol. Tüm halkımızı bekliyoruz.",
       "checkedAt": "2026-12-13T20:05:53.949Z"
+    },
+    {
+      "key": "322729af92d7c927",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "SUBAŞI'NDA FECİ KAZA: 1 KİŞİ HAYATINI KAYBETTİ",
+      "snippet": "SUBAŞI’NDA FECİ KAZA Edirne’nin Subaşı Beldesi çıkışında, arıtma tesisi yakınlarında meydana gelen trafik kazasında 1940",
+      "checkedAt": "2026-12-13T20:36:15.721Z"
     }
   ],
-  "lastUpdated": "2026-12-13T20:05:53.949Z"
+  "lastUpdated": "2026-12-13T20:36:15.726Z"
 }
