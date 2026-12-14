@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/edpark-kulubesi-chpnin-kapisina-dayandi/201906",
-      "title": "EDPark kulübesi CHP’nin kapısına dayandı",
-      "cardTitle": "EDPARK KULÜBESİ CHP İL BİNASININ ÖNÜNE TAŞINDI",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-10T14:16:10.400Z"
-    },
-    {
       "link": "https://www.batiekspres.com/gundem/edirne-de-sehit-ayhan-bucuk-un-ailesine-regaip-kandili-ziyareti-227684",
       "title": "Edirne'de Şehit Ayhan Bücük'ün Ailesine Regaip Kandili Ziyareti",
       "cardTitle": "SKIPPED",
@@ -575,7 +567,15 @@
       "visualMode": "original_photo",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-14T14:16:09.306Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-barosu-ndan-cezaevine-23-01-de-gece-cikarmasi-228515",
+      "title": "Edirne Barosu’ndan Cezaevine 23.01’de Gece Çıkarması",
+      "cardTitle": "EDİRNE BAROSU'NDAN CEZAEVİNE GECE ÇIKARMASI TEPKİSİ",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-14T15:16:15.286Z"
     }
   ],
-  "lastUpdated": "2026-12-14T14:16:09.306Z"
+  "lastUpdated": "2026-12-14T15:16:15.287Z"
 }
