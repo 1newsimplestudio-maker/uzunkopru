@@ -1,63 +1,6 @@
 {
   "items": [
     {
-      "key": "8dfd99a36bf743fe",
-      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "status": "SKIPPED",
-      "skipReason": "empty_greeting_or_holiday_message",
-      "snippet": "Mübarek üç ayların müjdecisi Regaip Kandilimiz mübarek olsun.🌙 T.C. Millî Eğitim Bakanlığı T.C. Edi",
-      "checkedAt": "2026-12-10T11:35:47.127Z"
-    },
-    {
-      "key": "dbb6cc8aa5d179fd",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Taşımalı Eğitimde Denetim Seferberliği https://www.edirneninsesi.com.tr/tasimali-egitimde-denetim-se",
-      "checkedAt": "2026-12-10T11:35:51.689Z"
-    },
-    {
-      "key": "03cde6439b2895a9",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Müzik Topluluğu Öğrencileri Meslek Yüksekokulu'nda Sahne Aldı https://www.edirneninsesi.com.tr/muzik",
-      "checkedAt": "2026-12-10T11:35:57.812Z"
-    },
-    {
-      "key": "1d3fef8bf53024de",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "CANLI HAYVAN TİCARETİ YAPANLARA ZORUNLU EĞİTİM",
-      "snippet": "Hayvan Ticareti Yapanlara Kritik Duyuru https://www.edirneninsesi.com.tr/hayvan-ticareti-yapanlara-kritik-duyuru/45788/",
-      "checkedAt": "2026-12-10T11:36:27.783Z"
-    },
-    {
-      "key": "aee1a59e017f5021",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne'de İnsan Hakları İçin Farkındalık Standı Açıldı https://www.edirneninsesi.com.tr/edirne-de-in",
-      "checkedAt": "2026-12-10T11:36:31.523Z"
-    },
-    {
-      "key": "b7180f19409e9208",
-      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Kaymakamımız Sayın Muammer Köken’in Cumhuriyet Halk Partisi Uzunköprü İlçe Başkanlığımıza gerçekleşt",
-      "checkedAt": "2026-12-10T12:05:53.698Z"
-    },
-    {
-      "key": "1857013126443197",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "UZUNKÖPRÜ ANKETİNDE MARTİN’E YÜZDE 52,2 DESTEK Haberin detayı: https://uzunkopruhurgazete.com/uzunko",
-      "checkedAt": "2026-12-10T12:36:11.454Z"
-    },
-    {
       "key": "c320dfba5854e729",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2539,7 +2482,65 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "KASABALI YAZDI:ben sadece aracıyım garip bir postacıyım Haberin detayı: https://uzunkopruhurgazete.c",
       "checkedAt": "2026-12-14T11:38:20.953Z"
+    },
+    {
+      "key": "a70924346992e638",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ÇAĞDAŞ KADINLAR KOOPERATİFİ YENİ MENÜSÜNÜ DUYURDU",
+      "snippet": "ÇAĞDAŞ KADINLAR KOOPERATİFİ MENÜSÜNÜ DUYURDU Uzunköprü Belediyesi ve Uzunköprü Çağdaş Kadınlar İşletme Kooperatifi logol",
+      "checkedAt": "2026-12-14T12:06:10.483Z"
+    },
+    {
+      "key": "0e63a481b6737c48",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "SARAÇLAR CADDESİ'NDE MOTOSİKLET DENETİMİ",
+      "snippet": "Saraçlar'da Yaya Güvenliği İçin Denetim Mesaisi https://www.edirneninsesi.com.tr/saraclar-da-yaya-guvenligi-icin-denetim",
+      "checkedAt": "2026-12-14T12:06:41.832Z"
+    },
+    {
+      "key": "89c3bb448e8b5acc",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/trafik-kazasinda-olen-4-kisiden-3-unun-cenazesi-topraga-verildi/52",
+      "checkedAt": "2026-12-14T12:06:50.625Z"
+    },
+    {
+      "key": "e4b8e52ac4509c83",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Uzmanından Kış Ayları İçin Beslenme Rehberi https://www.edirneninsesi.com.tr/uzmanindan-kis-aylari-i",
+      "checkedAt": "2026-12-14T12:07:07.331Z"
+    },
+    {
+      "key": "10af5c808364fa62",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/egitim-is-ten-butce-tepkisi/52055/",
+      "checkedAt": "2026-12-14T12:07:18.411Z"
+    },
+    {
+      "key": "a85daf1640efaa84",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "obituary_or_condolence",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-deki-kazada-olen-cebeci-ye-son-veda/52054/",
+      "checkedAt": "2026-12-14T12:07:27.582Z"
+    },
+    {
+      "key": "2b1060ee947c1f80",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-agaclandirma-calismasi/52053/",
+      "checkedAt": "2026-12-14T12:07:39.083Z"
     }
   ],
-  "lastUpdated": "2026-12-14T11:38:20.953Z"
+  "lastUpdated": "2026-12-14T12:07:39.083Z"
 }
