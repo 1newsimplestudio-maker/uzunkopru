@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-otomobil-bahceye-dustu-2-yarali-227702",
-      "title": "Edirne’de Otomobil Bahçeye Düştü: 2 Yaralı",
-      "cardTitle": "EDİRNE'DE OTOMOBİL BAHÇEYE UÇTU: 2 YARALI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-10T19:16:11.864Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/selimiye-ile-cihannuma-kasri-150-yil-sonra-ayni-kadrajda/201925",
       "title": "Selimiye ile Cihannüma Kasrı 150 yıl sonra aynı kadrajda",
       "cardTitle": "SKIPPED",
@@ -579,7 +571,13 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-14T21:16:06.476Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-18/202813",
+      "title": "Edirne'den kısa kısa",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-14T22:16:00.257Z"
     }
   ],
-  "lastUpdated": "2026-12-14T21:16:06.476Z"
+  "lastUpdated": "2026-12-14T22:16:00.275Z"
 }
