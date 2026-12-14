@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "d8f1c01fac07d108",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne’de otomobil 3 metre yükseklikten site bahçesine düştü: Anne ve kızı hastaneye kaldırıldı Edir",
-      "checkedAt": "2026-12-10T20:06:41.383Z"
-    },
-    {
       "key": "cdb0b275664eea79",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2543,7 +2535,15 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Anahtar Parti Kırklareli Olağan İl Kongresi’nde teşkilatımızın heyecanına ve birlik ruhuna ortak old",
       "checkedAt": "2026-12-14T19:06:03.111Z"
+    },
+    {
+      "key": "edad74a1a96063dd",
+      "pageName": "Edirne SYDV",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "SODAM Merkezimizde bir araya gelen kadın koromuzun Rumeli ezgileriyle yükselen sesi basına yansıdı. ",
+      "checkedAt": "2026-12-14T20:36:15.116Z"
     }
   ],
-  "lastUpdated": "2026-12-14T19:06:03.111Z"
+  "lastUpdated": "2026-12-14T20:36:15.116Z"
 }
