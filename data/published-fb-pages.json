@@ -1,69 +1,6 @@
 {
   "items": [
     {
-      "key": "5f204a193fa84c66",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ŞEHİT AİLESİNE KANDİL ZİYARETİ",
-      "snippet": "Kaymakam Emre Can ELMAS, İl Müdürümüz Harun TOHUMCU ve İl Müdür yardımcımız, 10.12.2001 tarihinde Muş’ta Şehit olan Ayha",
-      "checkedAt": "2026-12-10T13:37:55.329Z"
-    },
-    {
-      "key": "0979a7e447586235",
-      "pageName": "Hür Gazete",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜ BELEDİYESİ'NDEN KANDİL SİMİDİ İKRAMI",
-      "snippet": "UZUNKÖPRÜ BELEDİYESİ’NDEN KANDİL SİMİDİ İKRAMI Uzunköprü Belediyesi, üç ayların başlangıcını müjdeleyen Regaip Kandili d",
-      "checkedAt": "2026-12-10T14:06:17.966Z"
-    },
-    {
-      "key": "db6a38d82af25714",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ŞEHİT AİLESİNE KANDİL ZİYARETİ",
-      "snippet": "Kaymakam Emre Can ELMAS, İl Müdürümüz Harun TOHUMCU ve İl Müdür yardımcımız, 22.05.1995 tarihinde Kırklareli’de görevi b",
-      "checkedAt": "2026-12-10T14:07:01.484Z"
-    },
-    {
-      "key": "55b3fce32a28e387",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "FOTOĞRAFLARLA EDİRNE SERGİSİ AÇILDI",
-      "snippet": "Şengül, Edirne'nin Güzelliklerini Sanatla Buluşturdu https://www.edirneninsesi.com.tr/sengul-edirne-nin-guzelliklerini-s",
-      "checkedAt": "2026-12-10T14:07:45.361Z"
-    },
-    {
-      "key": "69418f768e5f1b25",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Kore Gazisi Arif Bacı'ya Anlamlı Vefa Ziyareti",
-      "snippet": "Kaymakam Sayın Emre Can ELMAS, İl Müdürümüz Sayın Harun TOHUMCU ve İl Müdür Yardımcımız, Kore Gazisi Arif BACI ve kıymet",
-      "checkedAt": "2026-12-10T14:08:18.341Z"
-    },
-    {
-      "key": "d8b2fb8eb374230e",
-      "pageName": "Hür Gazete",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Bülent Kanlılar'dan Hür Gazete'ye Anlamlı Ziyaret",
-      "snippet": "Uzunköprü İNŞAAT SANATKARLARI ve İNŞAAT MALZ. YAP. OD. BŞK. Bülent Kanlılar gazetemizi ziyaret etti.Kendisine nazik ziya",
-      "checkedAt": "2026-12-10T14:33:50.807Z"
-    },
-    {
-      "key": "823e7dfaee27bebf",
-      "pageName": "Keşan Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KEŞAN'DA KİTAP KAFE'DE ÖĞRENCİ BULUŞMASI",
-      "snippet": "📚 KİTAP KAFE’DE KİTAP BULUŞMASI! Trakya Üniversitesi öğrencileri tarafından düzenlenen Kitap Buluşması etkinliğinde öğr",
-      "checkedAt": "2026-12-10T15:06:49.833Z"
-    },
-    {
       "key": "89f8e2bf26b3eb76",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2547,7 +2484,66 @@
       "skipReason": "other_province_main_subject",
       "snippet": "https://www.edirnegazetesi.com.tr/kazaya-karisan-otomobil-dere-yatagina-dustu/52058/",
       "checkedAt": "2026-12-14T13:36:51.390Z"
+    },
+    {
+      "key": "508fb48311a212c7",
+      "pageName": "Keşan Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "AK Parti Edirne İl Genel Meclisi Üyesi Taner Altın ve Keşan İlçe Özel İdare eski Müdürü Bülent Sorut",
+      "checkedAt": "2026-12-14T14:06:10.191Z"
+    },
+    {
+      "key": "28df91e0728b066d",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/ailelere-yonelik-farkindalik-egitimi/52061/",
+      "checkedAt": "2026-12-14T14:06:17.758Z"
+    },
+    {
+      "key": "038f43104576237f",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Öğrenci Ulaşım Desteği 3 Bin Liraya Yükseliyor",
+      "snippet": "Bakan Göktaş açıkladı: Öğrenci ulaşım desteği artırılıyor https://www.edirneninsesi.com.tr/bakan-goktas-acikladi-ogrenci",
+      "checkedAt": "2026-12-14T14:06:47.332Z"
+    },
+    {
+      "key": "6c8285a436f6954f",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/kibris-gazisine-son-veda/52060/",
+      "checkedAt": "2026-12-14T14:06:54.505Z"
+    },
+    {
+      "key": "f65ea870a8f97c40",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Kadınlar Şiddetle Mücadele Konusunda Bilgilendirildi https://www.edirneninsesi.com.tr/kadinlar-sidde",
+      "checkedAt": "2026-12-14T14:07:11.722Z"
+    },
+    {
+      "key": "80c6ae2aad91c5ab",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Kızılay Edirne Şubesi Ankara'daki Kurultaya Katıldı",
+      "snippet": "Gözde Emel Baytar Ankara'da Şube kurultayı'nda https://www.edirneninsesi.com.tr/gozde-emel-baytar-ankara-da-sube-kurulta",
+      "checkedAt": "2026-12-14T14:07:36.257Z"
+    },
+    {
+      "key": "90879da33919473b",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNELİ GENÇ JUDOCULARDAN BÜYÜK BAŞARI",
+      "snippet": "Edirne'nin Genç Judocularından 7 Final Bileti https://www.edirneninsesi.com.tr/edirne-nin-genc-judocularindan-7-final-bi",
+      "checkedAt": "2026-12-14T14:08:10.543Z"
     }
   ],
-  "lastUpdated": "2026-12-14T13:36:51.390Z"
+  "lastUpdated": "2026-12-14T14:08:10.544Z"
 }
