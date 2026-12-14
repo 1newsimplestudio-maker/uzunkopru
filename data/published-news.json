@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-ogretmenler-ebru-sanatinin-inceliklerini-ogrendi-227462",
-      "title": "Edirne’de Öğretmenler Ebru Sanatının İnceliklerini Öğrendi",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-09T17:16:44.308Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-gunesli-hava-halk-pazarina-yaradi-227456",
       "title": "Edirne’de Güneşli Hava Halk Pazarına Yaradı",
       "cardTitle": "SKIPPED",
@@ -575,7 +569,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-14T07:16:01.860Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-park-halindeki-araca-carpip-kacan-surucu-araniyor-228356",
+      "title": "Edirne’de Park Halindeki Araca Çarpıp Kaçan Sürücü Aranıyor",
+      "cardTitle": "EDİRNE'DE PARK HALİNDEKİ ARACA ÇARPIP KAÇAN SÜRÜCÜ ARANIYOR",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-14T08:16:13.567Z"
     }
   ],
-  "lastUpdated": "2026-12-14T07:16:01.860Z"
+  "lastUpdated": "2026-12-14T08:16:13.567Z"
 }
