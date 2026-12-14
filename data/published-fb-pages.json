@@ -1,31 +1,6 @@
 {
   "items": [
     {
-      "key": "7ff6ed18452951ab",
-      "pageName": "Edirne Valiliği",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Üç ayların müjdecisi Regaip Kandili dolayısıyla Valimiz Ahmet Karakaya ve eşi Özlem Karakaya Hanımef",
-      "checkedAt": "2026-12-10T19:36:01.441Z"
-    },
-    {
-      "key": "e177912fee45529c",
-      "pageName": "Keşan Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Keşan'da Gençlerle Söyleşi Buluşması",
-      "snippet": "AK Parti Keşan Gençlik Kolları tarafından düzenlenen “Söz Gençlikte” programında gençlerimizin konuğu olduk. Gençlerimiz",
-      "checkedAt": "2026-12-10T19:36:26.000Z"
-    },
-    {
-      "key": "d7c1faa9a658cd9d",
-      "pageName": "Edirne Postası",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "TRAKYA ÜNİVERSİTESİ VE İSTANBUL ÜNİVERSİTESİ “PAYİTAHTLAR BULUŞUYOR” TEMASIYLA ORTAK SENATO TOPLANTI",
-      "checkedAt": "2026-12-10T19:36:37.209Z"
-    },
-    {
       "key": "fc4875a5cce703fc",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2543,7 +2518,33 @@
       "skipReason": "duplicate",
       "snippet": "📌 Batı Trakya Türklerinin unutulmaz lideri merhum Dr. Sadık Ahmet’in eşi Işık Sadık Ahmet, oğlu Lev",
       "checkedAt": "2026-12-14T18:06:38.695Z"
+    },
+    {
+      "key": "9d325fdeb8cd7ff3",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "YILDIZ PARKI'NDA ÇALIŞMALAR SÜRÜYOR",
+      "snippet": "YILDIZ PARKINDAKİ ÇALIŞMALARDA SONA DOĞRU… Vatandaşların dinlenmek, çocuklarıyla vakit geçirmek ve doğayla iç içe zaman ",
+      "checkedAt": "2026-12-14T18:36:11.122Z"
+    },
+    {
+      "key": "3ce89e11dcc2b9fe",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Saraçlar'da Kadın Eli 80 Üreticiye Stant",
+      "snippet": "KADIN EL EMEKLERİ SARAÇLARDA… Edirne Belediyesi tarafından yeni yıl dolayısıyla Saraçlar Caddesi’nde kurulan Kadın El Em",
+      "checkedAt": "2026-12-14T18:36:39.243Z"
+    },
+    {
+      "key": "45343abffef119d8",
+      "pageName": "Edirne Postası",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "EDOSK, ISTRANCALARDA KIŞ YÜRÜYÜŞÜNDE… 20 doğasever, karla kaplanan Istrancalar’da zorlu ama unutulma",
+      "checkedAt": "2026-12-14T18:36:50.244Z"
     }
   ],
-  "lastUpdated": "2026-12-14T18:06:38.695Z"
+  "lastUpdated": "2026-12-14T18:36:50.244Z"
 }
