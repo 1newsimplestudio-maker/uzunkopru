@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-genc-yuzuculer-il-birinciligi-icin-kulac-atti-227444",
-      "title": "Edirne’de Genç Yüzücüler İl Birinciliği İçin Kulaç Attı",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-09T15:18:35.231Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-ogretmenler-ebru-sanatinin-inceliklerini-ogrendi-227462",
       "title": "Edirne’de Öğretmenler Ebru Sanatının İnceliklerini Öğrendi",
       "cardTitle": "SKIPPED",
@@ -573,7 +567,15 @@
       "title": "Kırklareli'nde Sıcaklık 7 Dereceye Yükselecek",
       "cardTitle": "SKIPPED",
       "publishedAt": "2026-12-14T06:16:43.584Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/asayis/edirne-ve-kirklareli-nde-21-duzensiz-gocmen-yakalandi-228338",
+      "title": "Edirne ve Kırklareli'nde 21 Düzensiz Göçmen Yakalandı",
+      "cardTitle": "EDİRNE GENELİNDE 21 DÜZENSİZ GÖÇMEN YAKALANDI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-14T07:16:01.860Z"
     }
   ],
-  "lastUpdated": "2026-12-14T06:16:43.623Z"
+  "lastUpdated": "2026-12-14T07:16:01.860Z"
 }
