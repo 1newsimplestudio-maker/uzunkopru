@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "9b33c492dbf9392f",
-      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "🇹🇷 YENİ PARTİLİ BELEDİYE BAŞKANLARI 1. DEĞERLENDİRME TOPLANTISI’NDAYIZ! Genel Başkanımız Sayın Özg",
-      "checkedAt": "2026-12-10T17:06:15.000Z"
-    },
-    {
-      "key": "12c9ca2ccc35cd27",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Çocuk Evlerinde Regaip Kandili Programı Düzenlendi",
-      "snippet": "İl Müdürlüğümüze bağlı Melahat Hulusi Datenin Çocuk Evleri Sitesi Müdürlüğünde Regaip Kandili vesilesiyle kandil program",
-      "checkedAt": "2026-12-10T17:36:22.832Z"
-    },
-    {
       "key": "d30787154b4fb82b",
       "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
       "status": "SKIPPED",
@@ -2541,7 +2524,24 @@
       "skipReason": "incomplete_5n1k_low_quality",
       "snippet": "KOZAN: KONUYU ADALET BAKANLIĞI’NA İLETECEĞİZ Edirne Barosu Genel Sekreteri Avukat Adem Eray Kozan da",
       "checkedAt": "2026-12-14T15:06:27.062Z"
+    },
+    {
+      "key": "21aeed6b43568979",
+      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "İŞ BANKASI MÜDÜRÜNDEN UTSO BAŞKANI AKALIN'A ZİYARET",
+      "snippet": "İş Bankası Uzunköprü Şube Müdürü Çağatay Çobanoğlu ve Şube Yetkilisi Evrim Yıldırım, Yönetim Kurulu Başkanımız İsmail Ak",
+      "checkedAt": "2026-12-14T16:06:22.231Z"
+    },
+    {
+      "key": "b5ca5093b7477c41",
+      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Uzunköprü’müzde kapılarını açan Ebruli 90’lar Cafe’nin değerli kadın girişimcisi Ebru Hanım’a, İlçe ",
+      "checkedAt": "2026-12-14T16:06:28.567Z"
     }
   ],
-  "lastUpdated": "2026-12-14T15:06:27.062Z"
+  "lastUpdated": "2026-12-14T16:06:28.568Z"
 }
