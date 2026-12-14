@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://hudutgazetesi.com/spor/voleybolda-muhtesem-final/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=voleybolda-muhtesem-final",
-      "title": "Voleybolda muhteşem final!",
-      "cardTitle": "EDİRNE'DE VOLEYBOL FİNALİ NEFES KESTİ",
-      "visualMode": "original_photo",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-10T18:16:13.563Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-otomobil-bahceye-dustu-2-yarali-227702",
       "title": "Edirne’de Otomobil Bahçeye Düştü: 2 Yaralı",
       "cardTitle": "EDİRNE'DE OTOMOBİL BAHÇEYE UÇTU: 2 YARALI",
@@ -579,7 +571,15 @@
       "visualMode": "original_photo",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-14T20:16:04.276Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/efod-dan-hayattan-kesitler-sergisi-228521",
+      "title": "EFOD’dan “Hayattan Kesitler” Sergisi",
+      "cardTitle": "EFOD'DAN \"HAYATTAN KESİTLER\" FOTOĞRAF SERGİSİ AÇILDI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-14T21:16:06.476Z"
     }
   ],
-  "lastUpdated": "2026-12-14T20:16:04.276Z"
+  "lastUpdated": "2026-12-14T21:16:06.476Z"
 }
