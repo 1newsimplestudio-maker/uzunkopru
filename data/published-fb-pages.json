@@ -1,105 +1,6 @@
 {
   "items": [
     {
-      "key": "c320dfba5854e729",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-dunya-insan-haklari-gunu-etkinligi-duzenlendi/52010/",
-      "checkedAt": "2026-12-10T12:36:16.674Z"
-    },
-    {
-      "key": "2822fb08d3c2670c",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "SELİM BEKAR YAZDI:HALKIN İÇİNDE BİR BAŞKAN Haberin detayı: https://uzunkopruhurgazete.com/selim-beka",
-      "checkedAt": "2026-12-10T12:36:30.675Z"
-    },
-    {
-      "key": "bf30e6ba90b5d2e8",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ESNAFTAN BAĞ-KUR VE BORÇ FAİZİ ÇAĞRISI",
-      "snippet": "https://www.edirnegazetesi.com.tr/esnaftan-cagri-bag-kur-7-bin-200-gune-dusurulsun-borc-faizleri-silinsin/52009/",
-      "checkedAt": "2026-12-10T12:36:52.202Z"
-    },
-    {
-      "key": "bfa97a04cf5dfb21",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "KASABALI YAZDI:inşallah birisi çıkmaz can sıkmaz moral bozmaz Haberin detayı: https://uzunkopruhurga",
-      "checkedAt": "2026-12-10T12:37:06.206Z"
-    },
-    {
-      "key": "1834beb059097c41",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "EDİRNE’DE CANLI HAYVAN TİCARETİ YAPANLARA EĞİTİM Edirne İl Tarım ve Orman Müdürlüğü tarafından canlı",
-      "checkedAt": "2026-12-10T12:37:09.065Z"
-    },
-    {
-      "key": "478b017f238020d6",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "party",
-      "snippet": "ORHAN KALYONCU YAZDI:BİR İSTİFANIN ARDINDAN Haberin detayı: https://uzunkopruhurgazete.com/orhan-kal",
-      "checkedAt": "2026-12-10T12:37:26.369Z"
-    },
-    {
-      "key": "463b81f3c54378f3",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "MÜFİT DEMİRKOL YAZDI: PALAVRA Haberin detayı: https://uzunkopruhurgazete.com/mufit-demirkol-yazdi-pa",
-      "checkedAt": "2026-12-10T12:37:40.369Z"
-    },
-    {
-      "key": "d5af6c4df1db2de3",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "commercial_advertisement",
-      "snippet": "2027 yılı takvim siparişlerimizi teslim ediyoruz.Bizden fiyat almadan sipariş vermeyiniz.Esnaf ve mu",
-      "checkedAt": "2026-12-10T13:05:54.736Z"
-    },
-    {
-      "key": "91b69562173edc61",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Brezilya'nın Rio de Janeiro kentinde düzenlenen Dünya Liseler Şampiyonası'nda (ISF Gymnasiade 2026) ",
-      "checkedAt": "2026-12-10T13:05:57.995Z"
-    },
-    {
-      "key": "453950ef28191741",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "KİMSESİZ VATANDAŞA MAHALLELİ SAHİP ÇIKTI",
-      "snippet": "Cenazesinde de Kimsesizliği Ortaya Çıktı Geçtiğimiz günlerde kaldığı barakada 72 yaşında hayatını kaybeden Mehmet Celepg",
-      "checkedAt": "2026-12-10T13:06:25.052Z"
-    },
-    {
-      "key": "cb1ec93501617b89",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Kapitan Andreevo'da Modernizasyon: Şerit Sayısı Artırılıyor https://www.edirneninsesi.com.tr/kapitan",
-      "checkedAt": "2026-12-10T13:06:29.038Z"
-    },
-    {
-      "key": "a84d47891a7667c2",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "DÜNYA ŞAMPİYONU EYLÜL'E OKULUNDA COŞKULU KARŞILAMA",
-      "snippet": "https://www.edirnegazetesi.com.tr/dunya-sampiyonu-eylul-e-okulunda-coskulu-karsilama/52011/",
-      "checkedAt": "2026-12-10T13:06:55.689Z"
-    },
-    {
       "key": "178529a5dfb2cc38",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2540,7 +2441,112 @@
       "skipReason": "duplicate",
       "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-agaclandirma-calismasi/52053/",
       "checkedAt": "2026-12-14T12:07:39.083Z"
+    },
+    {
+      "key": "02b1ca3ee542703d",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE YERLİ ÜRETİM VE MESLEKİ EĞİTİM ETKİNLİĞİ DÜZENLENDİ",
+      "snippet": "🇹🇷 Türkiye Yüzyılı vizyonuyla; Üreten Okul, Güçlü Türkiye! 🏭🌱 Tutum, Yatırım ve Türk Malları Haftası kapsamında, yer",
+      "checkedAt": "2026-12-14T12:36:21.352Z"
+    },
+    {
+      "key": "941d0fc6d066b767",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜLÜ GENÇLERDEN BÜYÜK SPOR BAŞARISI",
+      "snippet": "🥇 GENÇ SPORCULARIMIZDAN BÜYÜK BAŞARI! 🏆 Mimar Muslihiddin Mesleki ve Teknik Anadolu Lisesi öğrencilerimiz, Okul Sporla",
+      "checkedAt": "2026-12-14T12:36:47.480Z"
+    },
+    {
+      "key": "94bbf08250a926f0",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "Mimar Muslihiddin Mesleki ve Teknik Anadolu Lisesi'nde, Cumhuriyetimizin kazanımlarını yerli üretim ",
+      "checkedAt": "2026-12-14T12:36:47.482Z"
+    },
+    {
+      "key": "56908e4767610a43",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "UZUNKÖPRÜ’DE MESLEKİ EĞİTİMİN GÜCÜ SERGİLENDİ Tutum, Yatırım ve Türk Malları Haftası kapsamında Uzun",
+      "checkedAt": "2026-12-14T12:36:47.482Z"
+    },
+    {
+      "key": "69b8338f63dc9f91",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "AİLE EĞİTİMİ VE ŞİDDETLE MÜCADELE BİLİNÇLENDİRME ÇALIŞMALARI",
+      "snippet": "📍Edirne Aile ve Sosyal Hizmetler İl Müdürlüğüne bağlı Sosyal Hizmet Merkezinde görevli meslek elemanımız tarafından, Aç",
+      "checkedAt": "2026-12-14T12:37:16.181Z"
+    },
+    {
+      "key": "f86994d1be3ecf9e",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE ÜNİDES PROJE YAZMA EĞİTİMİ DÜZENLENDİ",
+      "snippet": "TRAKYA ÜNİVERSİTESİNDE ÖĞRENCİ KULÜPLERİNE YÖNELİK ÜNİDES PROJE YAZMA EĞİTİMİ DÜZENLENDİ Trakya Üniversitesi, öğrenci ku",
+      "checkedAt": "2026-12-14T12:37:41.945Z"
+    },
+    {
+      "key": "2286d684c0a81379",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN TSO BAŞKANI ŞAPÇI'DAN ZİYARET",
+      "snippet": "Keşan Ticaret ve Sanayi Odası Yönetim Kurulu Başkanı İsmail Şapçı, Başkan Yardımcısı Aylin Alabak ve Genel Sekreter Erde",
+      "checkedAt": "2026-12-14T12:38:07.748Z"
+    },
+    {
+      "key": "5613c32bffec93d1",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Trakya Gücü'nden Madalya Yağmuru",
+      "snippet": "https://www.edirnegazetesi.com.tr/trakya-gucu-nden-uluslararasi-turnuvada-madalya-yagmuru/52057/",
+      "checkedAt": "2026-12-14T12:38:33.502Z"
+    },
+    {
+      "key": "086396cbff4316fa",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNELİ TENİSÇİDEN TÜRKİYE BEŞİNCİLİĞİ",
+      "snippet": "Geleceğin Şampiyonu Edirne'den Yetişiyor https://www.edirneninsesi.com.tr/gelecegin-sampiyonu-edirne-den-yetisiyor/45855",
+      "checkedAt": "2026-12-14T12:39:03.223Z"
+    },
+    {
+      "key": "eb2e7095127fe1a8",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "TRAKYA GÜCÜ SK’DAN ULUSLARARASI TURNUVADA MADALYA YAĞMURU Zonguldak’ta 6 ülkeden 1.400 sporcunun kat",
+      "checkedAt": "2026-12-14T12:39:03.225Z"
+    },
+    {
+      "key": "f80442df0fafa3ac",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ŞEHİT AİLESİNE ANLAMLI ZİYARET",
+      "snippet": "1995 tarihinde Şehit olan Jandarma Er Ahmet BİNGÖL’ün kıymetli ailesi, şehidimizin şehadetinin yıl dönümü nedeniyle İl M",
+      "checkedAt": "2026-12-14T12:39:27.762Z"
+    },
+    {
+      "key": "f912adf2a9231d3a",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Kıbrıs Gazisi Sadık Serbest Son Yolculuğuna Uğurlandı",
+      "snippet": "30.12.1953 doğumlu Kıbrıs Gazisi Sadık SERBEST, Edirne ili Uzunköprü ilçesinde düzenlenen askerî törenin ardından son yo",
+      "checkedAt": "2026-12-14T12:40:03.177Z"
     }
   ],
-  "lastUpdated": "2026-12-14T12:07:39.083Z"
+  "lastUpdated": "2026-12-14T12:40:03.178Z"
 }
