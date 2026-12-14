@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "919d0b110126f4e0",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "EDİRNE'DE İNSAN HAKLARI İÇİN FARKINDALIK STANDI AÇILDI",
-      "snippet": "Edirne’de 10 Aralık Dünya İnsan Hakları Günü dolayısıyla Edirne Valiliği İnsan Hakları Kurulu tarafından Saraçlar Caddes",
-      "checkedAt": "2026-12-10T09:36:24.191Z"
-    },
-    {
       "key": "6954e8a49f9054c8",
       "pageName": "Uzunköprü Belediyesi",
       "status": "PUBLISHED",
@@ -2542,7 +2533,16 @@
       "skipReason": "external_link_unreachable_stub",
       "snippet": "UZUNKÖPRÜSPOR’DA FATİH ANLAR DÖNEMİ Haberin detayı: https://uzunkopruhurgazete.com/uzunkopruasporda-",
       "checkedAt": "2026-12-14T10:08:28.467Z"
+    },
+    {
+      "key": "bb6150620aca35d6",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE DERMOKOZMETİK ZİRVESİ",
+      "snippet": "TRAKYA ÜNİVERSİTESİNDE “DERMOKOZMETİK ZİRVESİ 2026” GERÇEKLEŞTİRİLDİ Trakya Üniversitesi Eczacılık Öğrencileri Birliği T",
+      "checkedAt": "2026-12-14T10:36:30.340Z"
     }
   ],
-  "lastUpdated": "2026-12-14T10:08:28.467Z"
+  "lastUpdated": "2026-12-14T10:36:30.342Z"
 }
