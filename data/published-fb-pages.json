@@ -1,32 +1,6 @@
 {
   "items": [
     {
-      "key": "6954e8a49f9054c8",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "GO2RECYCLING PROJESİ KAPANIŞ TOPLANTISI GERÇEKLEŞTİRİLDİ",
-      "snippet": "🇹🇷🇪🇺 Belediyemizin paydaşlarıyla birlikte yürüttüğü, Avrupa Birliği destekli Interreg NEXT Karadeniz Havzası Program",
-      "checkedAt": "2026-12-10T10:06:05.742Z"
-    },
-    {
-      "key": "8e320604a993ad77",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "Gazetemizin 10 Aralık 2026 Perşembe Sayısı https://uzunkopruhurgazete.com/",
-      "checkedAt": "2026-12-10T10:06:34.747Z"
-    },
-    {
-      "key": "0192e8613cd0a63a",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TEKNOFEST VE TÜBİTAK AR-GE KAMPINA BAŞVURULAR BAŞLADI",
-      "snippet": "Bir teknoloji yarışmasında kendi fikrinle yer almak ister misin? 🚀 Seni Millî Teknoloji Atölyelerinde düzenleyeceğimiz ",
-      "checkedAt": "2026-12-10T10:06:59.273Z"
-    },
-    {
       "key": "fb5aa42ed22e6acb",
       "pageName": "T.C. Edirne Belediye Başkanlığı",
       "status": "PUBLISHED",
@@ -2542,7 +2516,33 @@
       "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE DERMOKOZMETİK ZİRVESİ",
       "snippet": "TRAKYA ÜNİVERSİTESİNDE “DERMOKOZMETİK ZİRVESİ 2026” GERÇEKLEŞTİRİLDİ Trakya Üniversitesi Eczacılık Öğrencileri Birliği T",
       "checkedAt": "2026-12-14T10:36:30.340Z"
+    },
+    {
+      "key": "e06612f627bc6f0a",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "UZUNKÖPRÜ’DE İKİ ÇEVRE PROJESİNİN SONUÇLARI DEĞERLENDİRİLDİ Haberin detayı: https://uzunkopruhurgaze",
+      "checkedAt": "2026-12-14T10:50:18.408Z"
+    },
+    {
+      "key": "d30959dc3587fb87",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ŞEHİTLİK PARKI YENİLENİYOR",
+      "snippet": "https://www.edirnegazetesi.com.tr/kesan-da-sehitlik-parki-yenileniyor/52050/",
+      "checkedAt": "2026-12-14T10:50:39.201Z"
+    },
+    {
+      "key": "5bf4a7e2ebbf2d6c",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Müzede Çocuklar İçin Drama Atölyesi Düzenlendi",
+      "snippet": "https://www.edirnegazetesi.com.tr/muzede-cocuklar-icin-drama-atolyesi-duzenlendi/52049/",
+      "checkedAt": "2026-12-14T10:51:05.669Z"
     }
   ],
-  "lastUpdated": "2026-12-14T10:36:30.342Z"
+  "lastUpdated": "2026-12-14T10:51:05.670Z"
 }
