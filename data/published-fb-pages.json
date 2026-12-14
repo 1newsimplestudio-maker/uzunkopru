@@ -1,64 +1,6 @@
 {
   "items": [
     {
-      "key": "4f90867e66ab1f47",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "KORKUTAN YANGIN: ÇOCUKLAR DA TAHLİYE EDİLDİ -Binada yaşayan yaklaşık 50 kişi, itfaiye ve jandarma ek",
-      "checkedAt": "2026-12-10T08:07:16.391Z"
-    },
-    {
-      "key": "7c592b714d7f9bea",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "GREEN URBAN RESİLİENCE PROJESİ SONUÇLARINI UZUNKÖPRÜ'DE KAMUOYUYLA PAYLAŞTI Uzunköprü Belediyesi'nin",
-      "checkedAt": "2026-12-10T08:07:18.684Z"
-    },
-    {
-      "key": "f107d79eb5ed927a",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Uzunköprü'de Kadın Muhasebecilerin Başarı Hikayeleri Paylaşıldı",
-      "snippet": "UZUNKÖPRÜ'DE KADIN MUHASEBECİLERİN BAŞARI HİKAYELERİ KONUŞULDU Uzunköprü Uygulamalı Bilimler Yüksekokulu tarafından düze",
-      "checkedAt": "2026-12-10T08:07:40.315Z"
-    },
-    {
-      "key": "9b8e30826b634804",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "BAĞIMLILIĞA KARŞI BİLİNÇLİ TOPLUM KONFERANSI",
-      "snippet": "AK PARTİ UZUNKÖPRÜ'DEN BAĞIMLILIĞA KARŞI FARKINDALIK HAMLESİ Uzunköprü'de \"Bağımlılığa Karşı Bilinçli Toplum, Sağlıklı G",
-      "checkedAt": "2026-12-10T08:08:08.355Z"
-    },
-    {
-      "key": "4f68e601b9d5064a",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "SKIPPED",
-      "skipReason": "holiday_greeting_or_empty_celebration",
-      "snippet": "Her insanın eşit, özgür ve onurlu bir yaşam sürmesi en temel haktır.🕊️ İnsan haklarına saygı göster",
-      "checkedAt": "2026-12-10T08:36:01.227Z"
-    },
-    {
-      "key": "a22e1ca1310e2878",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Gazetemizin YouTube kanalına ücretsiz şekilde abone olarak bize destek olabilirsiniz.",
-      "checkedAt": "2026-12-10T08:36:04.536Z"
-    },
-    {
-      "key": "80c2ae3382ca5322",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "İlahi Ve Kasideleriyle 8 Ülkede Gönüllere Dokundu https://www.edirneninsesi.com.tr/ilahi-ve-kasidele",
-      "checkedAt": "2026-12-10T09:36:07.627Z"
-    },
-    {
       "key": "919d0b110126f4e0",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2542,7 +2484,65 @@
       "cardTitle": "İmam Hatip Spor Oyunları Futsal İl Finali Yapıldı",
       "snippet": "https://www.edirnegazetesi.com.tr/imam-hatip-spor-oyunlari-futsal-il-finali-yapildi/52048/",
       "checkedAt": "2026-12-14T09:36:09.878Z"
+    },
+    {
+      "key": "158a7b2c7c221cf9",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "https://www.youtube.com/@uzunkopruhurgazete",
+      "checkedAt": "2026-12-14T10:05:59.343Z"
+    },
+    {
+      "key": "5ea89783b7a2c2b0",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "EDİRNE'DE KADINLARIN YENİ TERAPİSİ MÜZİK OLDU",
+      "snippet": "Edirne’de kadınlar, Rumeli ezgileri ve Balkan türküleri eşliğinde hem geçmişin izlerini yaşatıyor hem de müziğin birleşt",
+      "checkedAt": "2026-12-14T10:06:24.214Z"
+    },
+    {
+      "key": "90b348af2c1763b4",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "UZUNKÖPRÜ’DE “VEDA HUTBESİ BAĞLAMINDA İNSAN HAKLARI” KONFERANSI DÜZENLENDİ Haberin detayı: https://u",
+      "checkedAt": "2026-12-14T10:06:53.218Z"
+    },
+    {
+      "key": "891b4a7e51e0de9b",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "Kadınların Yeni Terapisi Müzik Oldu https://www.edirneninsesi.com.tr/kadinlarin-yeni-terapisi-muzik-",
+      "checkedAt": "2026-12-14T10:06:53.218Z"
+    },
+    {
+      "key": "29e824b37d26158e",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "ULTRASLAN UZUNKÖPRÜ'DEN KANDİL İKRAMI",
+      "snippet": "ULTRASLAN UZUNKÖPRÜ’DEN KANDİL İKRAMI Haberin detayı: https://uzunkopruhurgazete.com/ultraslan-uzunkopruden-kandil-ikram",
+      "checkedAt": "2026-12-14T10:07:49.973Z"
+    },
+    {
+      "key": "b7ed4c1e5ef8a43f",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "KAYMAKAM KÖKEN’DEN CHP İLÇE BAŞKANLIĞINA ZİYARET Haberin detayı: https://uzunkopruhurgazete.com/kaym",
+      "checkedAt": "2026-12-14T10:08:19.773Z"
+    },
+    {
+      "key": "d4bd4611f9062f71",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "UZUNKÖPRÜSPOR’DA FATİH ANLAR DÖNEMİ Haberin detayı: https://uzunkopruhurgazete.com/uzunkopruasporda-",
+      "checkedAt": "2026-12-14T10:08:28.467Z"
     }
   ],
-  "lastUpdated": "2026-12-14T09:36:09.880Z"
+  "lastUpdated": "2026-12-14T10:08:28.467Z"
 }
