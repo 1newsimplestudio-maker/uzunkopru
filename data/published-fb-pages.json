@@ -1,73 +1,6 @@
 {
   "items": [
     {
-      "key": "e6268602ba339eec",
-      "pageName": "Edirne Postası",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EMEKLİLERDEN MAAŞ TALEBİ: 'ASGARİ ÜCRET ARTIRILSIN'",
-      "snippet": "EMEKLİLER ZAMLAR İÇİN TALEPTE BULUNDU… Emekli Dernekleri Federasyonu (EMDERF) ile Edirne Emekliler Derneği (EED), 2027 y",
-      "checkedAt": "2026-12-10T06:06:10.298Z"
-    },
-    {
-      "key": "cdd74bebe4bafae0",
-      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Dün gece Uzunköprü İlçe Müftülüğümüz tarafından düzenlenen, Prof. Dr. İhsan Çapcıoğlu’nun konuşmacı ",
-      "checkedAt": "2026-12-10T06:35:45.366Z"
-    },
-    {
-      "key": "75a68cc53d22c639",
-      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
-      "status": "SKIPPED",
-      "skipReason": "empty_greeting_or_condolence",
-      "snippet": "Regaip Kandilimizin ülkemize ve tüm İslam alemine sağlık, huzur ve barış getirmesi dileğiyle. Kandil",
-      "checkedAt": "2026-12-10T06:35:47.791Z"
-    },
-    {
-      "key": "819584d0bc552546",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "SKIPPED",
-      "skipReason": "empty_greeting",
-      "snippet": "Regaip Kandilimizin ülkemize ve tüm İslam alemine sağlık, huzur ve barış getirmesi dileğiyle. Kandil",
-      "checkedAt": "2026-12-10T06:35:50.428Z"
-    },
-    {
-      "key": "89e153f5817b6de2",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Trakya Üniversitesinden TÜBİTAK 1002-A Proje Başarısı",
-      "snippet": "TRAKYA ÜNİVERSİTESİNDEN TÜBİTAK 1002-A PROGRAMI KAPSAMINDA BİR PROJE BAŞARISI DAHA Trakya Üniversitesi, bilimsel araştır",
-      "checkedAt": "2026-12-10T06:36:13.844Z"
-    },
-    {
-      "key": "79530c8ef372b640",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE VALİSİ KARAKAYA'DAN İNSAN HAKLARI GÜNÜ MESAJI",
-      "snippet": "Edirne Valisi Ahmet Karakaya’nın 10 Aralık Dünya İnsan Hakları Günü Mesajı İnsan hakları; insanın doğuştan sahip olduğu,",
-      "checkedAt": "2026-12-10T06:36:41.545Z"
-    },
-    {
-      "key": "41b8a1148c8aae02",
-      "pageName": "Havsa Belediyesi",
-      "status": "SKIPPED",
-      "skipReason": "empty_greeting",
-      "snippet": "Üç Ayların müjdecisi Regaip Kandili’nin birlik ve beraberliğimizi pekiştirmesini, ilçemize ve ülkemi",
-      "checkedAt": "2026-12-10T06:36:44.566Z"
-    },
-    {
-      "key": "59507c635378802e",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/yil-bitmeden-yaptirana-22-bin-591-tl-tasarruf/52000/",
-      "checkedAt": "2026-12-10T06:36:49.326Z"
-    },
-    {
       "key": "0603dc0d47a95d40",
       "pageName": "CHP Uzunköprü İlçe Başkanlığı",
       "status": "SKIPPED",
@@ -2543,7 +2476,73 @@
       "skipReason": "duplicate",
       "snippet": "https://www.edirnegazetesi.com.tr/cocuk-gelisim-merkezi-nde-etkinlikler-devam-ediyor/52039/",
       "checkedAt": "2026-12-14T07:37:55.815Z"
+    },
+    {
+      "key": "77f68988dc4fd375",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "İYİ Parti, Yeni Parti'nin Rozet Takma Görüntülerine Tepki Gösterdi: \"BELEDİYE BAŞKANLIĞI HERKESİN MA",
+      "checkedAt": "2026-12-14T08:06:03.746Z"
+    },
+    {
+      "key": "da16d6a35f646043",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "YILDIZ PARKI'NDA YENİLEME ÇALIŞMASI",
+      "snippet": "🌿 Yıldız Parkı’nda bakım ve çevre düzenleme çalışmalarımız devam ediyor. Park ve Bahçeler Müdürlüğü ekiplerimiz, mahall",
+      "checkedAt": "2026-12-14T08:06:28.720Z"
+    },
+    {
+      "key": "9ee26568425a1fd6",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "snippet": "https://www.edirnegazetesi.com.tr/onur-istik-tan-hat-trick-yeniimaret-ten-90-9-da-gelen-zafer/52037/",
+      "checkedAt": "2026-12-14T08:06:34.337Z"
+    },
+    {
+      "key": "52b60bd02084c44e",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Meriç'te Feci Kaza: 86 Yaşındaki Yaya Hayatını Kaybetti",
+      "snippet": "MERİÇ'TE OTOMOBİLİN ÇARPTIĞI 86 YAŞINDAKİ YAYA HAYATINI KAYBETTİ Edirne'nin Meriç ilçesinde otomobilin çarptığı yaya yaş",
+      "checkedAt": "2026-12-14T08:06:55.936Z"
+    },
+    {
+      "key": "1091247e61dfb054",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Uzunköprü'nün Tarihi Dokusu Raylarla Buluştu\" TCDD'DEN TRAKYA TURUNA DAVET: \"RAYLARDA MEMLEKET PANOR",
+      "checkedAt": "2026-12-14T08:07:00.511Z"
+    },
+    {
+      "key": "e44900e4df395761",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "TRAKYA ÜNİVERSİTESİ ÖĞRENCİLERİNDEN TERAPİ MATERYALİ ÜRETİMİ Trakya Üniversitesi Fizyoterapi Program",
+      "checkedAt": "2026-12-14T08:07:06.406Z"
+    },
+    {
+      "key": "7007e4695f2ea5d7",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "BAKANLIK SORUNA EL ATTI: EDİRNE KÖYLERİNDE İMAR VE RUHSAT SORUNUNA \"KÖKTEN ÇÖZÜM\" GÜNDEMDE Edirne kö",
+      "checkedAt": "2026-12-14T08:07:10.714Z"
+    },
+    {
+      "key": "ddb074363805935d",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "PTT'DE 2 MEMUR FARKLI KURUMLARA YERLEŞTİRİLDİ Uzunköprü PTT Müdürlüğü'nde 399 sayılı Kanun Hükmünde ",
+      "checkedAt": "2026-12-14T08:07:16.062Z"
     }
   ],
-  "lastUpdated": "2026-12-14T07:37:55.815Z"
+  "lastUpdated": "2026-12-14T08:07:16.062Z"
 }
