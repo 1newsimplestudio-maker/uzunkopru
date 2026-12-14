@@ -1,18 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/trakyanin-gayri-safi-yurt-ici-hasilasi-verileri-aciklandi/201723",
-      "title": "Trakya'nın Gayri Safi Yurt İçi Hasılası verileri açıklandı",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-09T15:16:47.531Z"
-    },
-    {
-      "link": "https://hudutgazetesi.com/guncel/oz-surec-hassasiyetle-yurutulmeli/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=oz-surec-hassasiyetle-yurutulmeli",
-      "title": "Öz: Süreç hassasiyetle yürütülmeli",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-09T15:17:18.285Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-genc-yuzuculer-il-birinciligi-icin-kulac-atti-227444",
       "title": "Edirne’de Genç Yüzücüler İl Birinciliği İçin Kulaç Attı",
       "cardTitle": "SKIPPED",
@@ -573,7 +561,19 @@
       "title": "PGL'de ev sahiplerinin galibiyet haftası",
       "cardTitle": "SKIPPED",
       "publishedAt": "2026-12-14T03:15:47.023Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/asayis/otomobilin-carptigi-86-yasindaki-adam-hayatini-kaybetti-228323",
+      "title": "Otomobilin Çarptığı 86 Yaşındaki Adam Hayatını Kaybetti",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-14T06:16:40.275Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/kirklareli-nde-sicaklik-7-dereceye-yukselecek-228314",
+      "title": "Kırklareli'nde Sıcaklık 7 Dereceye Yükselecek",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-14T06:16:43.584Z"
     }
   ],
-  "lastUpdated": "2026-12-14T03:15:47.027Z"
+  "lastUpdated": "2026-12-14T06:16:43.623Z"
 }
