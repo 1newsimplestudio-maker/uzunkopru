@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "a67fe1bf1e042301",
-      "pageName": "Trakya Üniversitesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "TRAKYA ÜNİVERSİTESİ VE İSTANBUL ÜNİVERSİTESİ “PAYİTAHTLAR BULUŞUYOR” TEMASIYLA ORTAK SENATO TOPLANTI",
-      "checkedAt": "2026-12-10T19:06:28.501Z"
-    },
-    {
       "key": "7ff6ed18452951ab",
       "pageName": "Edirne Valiliği",
       "status": "SKIPPED",
@@ -2543,7 +2535,15 @@
       "cardTitle": "KENT MÜZESİ'NDE DRAMA İLE TARİH",
       "snippet": "EDİRNE KENT MÜZESİ’NDE TARİHİ DRAMA İLE YENİDEN CANLANDIRDILAR Nesneler konuştu, geçmiş canlandı! Çağdaş Drama Derneği E",
       "checkedAt": "2026-12-14T17:37:35.775Z"
+    },
+    {
+      "key": "80124e3bbcc67e4b",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "📌 Batı Trakya Türklerinin unutulmaz lideri merhum Dr. Sadık Ahmet’in eşi Işık Sadık Ahmet, oğlu Lev",
+      "checkedAt": "2026-12-14T18:06:38.695Z"
     }
   ],
-  "lastUpdated": "2026-12-14T17:37:35.776Z"
+  "lastUpdated": "2026-12-14T18:06:38.695Z"
 }
