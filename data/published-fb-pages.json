@@ -1,78 +1,6 @@
 {
   "items": [
     {
-      "key": "d8017248c5a42d0e",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "CÜCE’DEN ÖĞRETMENLERİN SÜT İZNİ İÇİN ÇAĞRI Eğitim-Bir-Sen Edirne 1 No’lu Şube Başkanı ve Memur-Sen E",
-      "checkedAt": "2026-12-09T17:07:38.702Z"
-    },
-    {
-      "key": "14741c7ca672b733",
-      "pageName": "Edirne Valiliği",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Valimiz Ahmet Karakaya’ya Bugün; 📌 Edirne Garnizon Komutanı Tuğgeneral Mahmut Sert, 9. Hudut Tugay ",
-      "checkedAt": "2026-12-09T17:08:36.086Z"
-    },
-    {
-      "key": "c9a55570ba4d4f8b",
-      "pageName": "Edirne Valiliği",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "📍 Sarayiçi Kırkpınar Er Meydanı Valimiz Ahmet Karakaya, şehrimizin önemli simgelerinden ve 665 yıld",
-      "checkedAt": "2026-12-09T17:35:49.766Z"
-    },
-    {
-      "key": "599aae4505e4fdfd",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne’nin asırlardır yaşattığı köklü spor ve kültür mirası Kırkpınar Yağlı Güreşleri için yeni bir ",
-      "checkedAt": "2026-12-09T19:36:02.223Z"
-    },
-    {
-      "key": "1ff8db3ec96c8190",
-      "pageName": "Edirne Postası",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "LALAPAŞA BELEDİYE BAŞKANI SEZGİN GELDİ YENİ PARTİYE GEÇTİ… Lalapaşa Belediye Başkanı Zafer Sezgin Ge",
-      "checkedAt": "2026-12-09T19:36:14.433Z"
-    },
-    {
-      "key": "ccde80c0c4d674a6",
-      "pageName": "Edirne Postası",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "DOĞALGAZ FATURALARINA İNDİRİM Mİ GELİYOR… AK Parti Edirne Milletvekili Fatma Aksal, Trakya bölgesind",
-      "checkedAt": "2026-12-09T20:06:00.944Z"
-    },
-    {
-      "key": "6a3563beb541c873",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "MERİÇ NEHRİ'NDE MAHSUR KALAN KÖPEK KURTARILDI VE SAĞLIĞINA KAVUŞTU Edirne'de düştüğü Meriç Nehri'nde",
-      "checkedAt": "2026-12-09T23:06:10.039Z"
-    },
-    {
-      "key": "1922073116a0b410",
-      "pageName": "Edirne Postası",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "ÖNCE TEBRİK ETTİLER SONRADA İCRA TAKİBİ BAŞLATTILAR… Edirne’de 112 çalışanları, kullandıkları ambula",
-      "checkedAt": "2026-12-10T03:05:55.064Z"
-    },
-    {
-      "key": "de0b39d21cd889d8",
-      "pageName": "Trakya Üniversitesi",
-      "status": "SKIPPED",
-      "skipReason": "empty_greeting",
-      "snippet": "Rahmet, bereket ve manevi huzurun müjdecisi olan üç ayların başlangıcını simgeleyen Regaip Kandili’n",
-      "checkedAt": "2026-12-10T04:05:56.786Z"
-    },
-    {
       "key": "e6268602ba339eec",
       "pageName": "Edirne Postası",
       "status": "PUBLISHED",
@@ -2539,7 +2467,83 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "Meriç'te Feci Kaza: 86 Yaşındaki Yaya Hayatını Kaybetti",
       "checkedAt": "2026-12-14T07:06:54.872Z"
+    },
+    {
+      "key": "ea2a84099da5db9b",
+      "pageName": "Havsa Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "HAVSA'DA PLANLI ELEKTRİK KESİNTİSİ",
+      "snippet": "PLANLI ELEKTRİK KESİNTİSİ DUYURUSU TREDAŞ tarafından yapılan bildirime göre; 15.12.2026 Salı günü(Yarın) 09:30 - 17:30 s",
+      "checkedAt": "2026-12-14T07:36:01.131Z"
+    },
+    {
+      "key": "06c5f744c9fd5a2c",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Engelli Bakım Merkezleri İçin Denetim Çağrısı Yapıldı",
+      "snippet": "https://www.edirnegazetesi.com.tr/tekin-den-engelli-bakim-merkezleri-icin-denetim-cagrisi/52043/",
+      "checkedAt": "2026-12-14T07:36:24.629Z"
+    },
+    {
+      "key": "21e8f85b9d330039",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "MOTOSİKLETİN ÇARPTIĞI YAYA İLE SÜRÜCÜ YARALANDI Tekirdağ'ın Çorlu ilçesinde motosikletin yayaya çarp",
+      "checkedAt": "2026-12-14T07:36:35.849Z"
+    },
+    {
+      "key": "804db2ab8822fd52",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Edirne’nin Nişancıpaşa Mahallesi Çokalca Camii Sokak’ta su isale hattında patlak meydana geldi. Arız",
+      "checkedAt": "2026-12-14T07:36:40.812Z"
+    },
+    {
+      "key": "4972fe8bbc3603f3",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE YILBAŞI BİLETLERİNE YOĞUN İLGİ VAR",
+      "snippet": "https://www.edirnegazetesi.com.tr/komsunun-gozu-piyangoda/52042/",
+      "checkedAt": "2026-12-14T07:37:03.667Z"
+    },
+    {
+      "key": "e3bec9a2e6e522e8",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "KAPIKULE'DE 175 KİLO UYUŞTURUCU VE 190 BİN HAP ELE GEÇİRİLDİ Edirne'de iki tırda 175 kilo 848 gram u",
+      "checkedAt": "2026-12-14T07:37:12.453Z"
+    },
+    {
+      "key": "3a4916eda9d74f00",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "EDİRNE EMLAK PİYASASINDA DURGUNLUK DÖNEMİ",
+      "snippet": "https://www.edirnegazetesi.com.tr/alan-yok-satan-cok/52041/",
+      "checkedAt": "2026-12-14T07:37:39.726Z"
+    },
+    {
+      "key": "b1b3fae7ca98e0d8",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/is-insani-abdullah-kigili-hayatini-kaybetti/52040/",
+      "checkedAt": "2026-12-14T07:37:48.672Z"
+    },
+    {
+      "key": "03721fa72b70c405",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/cocuk-gelisim-merkezi-nde-etkinlikler-devam-ediyor/52039/",
+      "checkedAt": "2026-12-14T07:37:55.815Z"
     }
   ],
-  "lastUpdated": "2026-12-14T07:06:54.872Z"
+  "lastUpdated": "2026-12-14T07:37:55.815Z"
 }
