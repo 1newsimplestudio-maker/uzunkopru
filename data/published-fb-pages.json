@@ -1,57 +1,6 @@
 {
   "items": [
     {
-      "key": "617dd2964b232001",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "UZUNKÖPRÜ'DE YEŞİL KENT DİRENCİ PROJESİ TAMAMLANDI",
-      "snippet": "https://www.edirnegazetesi.com.tr/uzunkopru-de-yesil-kent-direnci-projesi-tamamlandi/52003/",
-      "checkedAt": "2026-12-10T07:06:05.813Z"
-    },
-    {
-      "key": "f4c6aaafe4316aee",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/apartmanda-yangin-panigi-50-kisi-tahliye-edildi/52002/",
-      "checkedAt": "2026-12-10T07:06:09.504Z"
-    },
-    {
-      "key": "ecfedebda7cab2f7",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/karakaya-dan-dunya-insan-haklari-gunu-mesaji/52001/",
-      "checkedAt": "2026-12-10T07:06:12.438Z"
-    },
-    {
-      "key": "eb455f924eb2e514",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Trakya Üniversitesinden Geçmişten Bugüne Anlamlı Yolculuk",
-      "snippet": "Aynı yer, başka zamanlar… 🎞️ Üniversite Hastanemizde şifaya dönüşen umutlar, Devlet Konservatuvarımızdan yükselen melod",
-      "checkedAt": "2026-12-10T07:36:26.117Z"
-    },
-    {
-      "key": "7e26ced31cd7b6ff",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜ'DE BİTKİSEL YAĞ TESİSİNE KAPASİTE ARTIŞI",
-      "snippet": "UZUNKÖPRÜ’DE BİTKİSEL HAM YAĞ TESİSİNE KAPASİTE ARTIŞI ÇED süreci başlatıldı: Üretim kapasitesi yaklaşık 2,5 kat artacak",
-      "checkedAt": "2026-12-10T08:06:19.898Z"
-    },
-    {
-      "key": "a7860b360813b63a",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "KORKUTAN YANGIN: 50 KİŞİ TAHLİYE EDİLDİ https://www.edirneninsesi.com.tr/korkutan-yangin-50-kisi-tah",
-      "checkedAt": "2026-12-10T08:06:23.919Z"
-    },
-    {
       "key": "7674cb506f554e9a",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2542,7 +2491,59 @@
       "skipReason": "duplicate",
       "snippet": "https://www.edirnegazetesi.com.tr/yildiz-parki-nda-bakim-ve-duzenleme-calismalari-suruyor/52044/",
       "checkedAt": "2026-12-14T08:37:04.639Z"
+    },
+    {
+      "key": "3f512536fef70ebf",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Değerli okur ve takipçilerimiz youtube kanalımıza abone olarak bize ÜCRETSİZ bir şekilde destek olab",
+      "checkedAt": "2026-12-14T09:06:33.889Z"
+    },
+    {
+      "key": "c9d745ae590e70df",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Trakya Üniversitesinden Pickleball Seçmeleri",
+      "snippet": "🏓 Trakya Üniversitesi Pickleball Takımı Seçmeleri Başlıyor! Üniversitemizi sportif organizasyonlarda temsil etmek ve Pi",
+      "checkedAt": "2026-12-14T09:06:53.794Z"
+    },
+    {
+      "key": "e01fe41d53df8ad6",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "CAMBAZIN CENAZESİ OYUNU KEŞAN'DA SAHNE ALACAK",
+      "snippet": "🎭 TİYATROYA GEL, İYİLİĞE ORTAK OL! 📅 18 Aralık Cuma 🕗 20.00 📍 Keşan Belediyesi Selim Sesler Tiyatro ve Konferans Sal",
+      "checkedAt": "2026-12-14T09:07:16.726Z"
+    },
+    {
+      "key": "cac8b5d93af0c535",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNELİ 7 JUDOCU TÜRKİYE FİNALİNDE",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirneli-7-judocu-turkiye-finalinde/52047/",
+      "checkedAt": "2026-12-14T09:08:03.372Z"
+    },
+    {
+      "key": "7784bc7bbf338ae9",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "24 Yaşındaki Girişimci Kardeşiyle Dev Süt Çiftliği Kurdu https://www.edirneninsesi.com.tr/24-yasinda",
+      "checkedAt": "2026-12-14T09:08:33.052Z"
+    },
+    {
+      "key": "add718ac1d99ce33",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "LALAPAŞA'DA FİDAN DİKİM ETKİNLİĞİ",
+      "snippet": "https://www.edirnegazetesi.com.tr/lalapasa-nin-vaysal-koyunde-fidan-dikim-etkinligi-duzenlendi/52046/",
+      "checkedAt": "2026-12-14T09:09:03.226Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:37:04.639Z"
+  "lastUpdated": "2026-12-14T09:09:03.228Z"
 }
