@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/cilingirler-caddesinde-bekleyis-suruyor/201898",
-      "title": "Çilingirler Caddesi’nde bekleyiş sürüyor",
-      "cardTitle": "ÇİLİNGİRLER CADDESİ'NDE YENİRLEME ÇALIŞMALARI BEKLENİYOR",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-10T15:16:12.849Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/yeni-parti-rozetlerini-ozgur-ozel-takti-227699",
       "title": "YENİ Parti Rozetlerini Özgür Özel Taktı",
       "cardTitle": "SKIPPED",
@@ -577,7 +569,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-14T16:16:06.947Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/et-donerde-tespit-edildi-tavuk-doner-satislarini-da-dusurdu-228494",
+      "title": "Et Dönerde Tespit Edildi, Tavuk Döner Satışlarını da Düşürdü",
+      "cardTitle": "EDİRNE'DE DÖNER SEKTÖRÜNDE TAŞŞİŞ ENDİŞESİ",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-14T17:16:10.316Z"
     }
   ],
-  "lastUpdated": "2026-12-14T16:16:06.947Z"
+  "lastUpdated": "2026-12-14T17:16:10.316Z"
 }
