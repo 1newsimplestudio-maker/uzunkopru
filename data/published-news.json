@@ -1,20 +1,6 @@
 {
   "published": [
     {
-      "link": "https://hudutgazetesi.com/guncel/yesevi-hareketinden-bati-trakya-tepkisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yesevi-hareketinden-bati-trakya-tepkisi",
-      "title": "Yesevi Hareketi’nden Batı Trakya tepkisi",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-10T05:15:47.189Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/edirne-sarayi-nda-ihya-calismalari-incelendi-227501",
-      "title": "Edirne Sarayı’nda İhya Çalışmaları İncelendi",
-      "cardTitle": "EDİRNE SARAYI'NDA İHYA ÇALIŞMALARI İNCELENDİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-10T06:16:17.764Z"
-    },
-    {
       "link": "https://www.batiekspres.com/asayis/edirne-de-yurt-disina-kacma-hazirligindaki-4-supheli-yakalandi-227540",
       "title": "Edirne'de Yurt Dışına Kaçma Hazırlığındaki 4 Şüpheli Yakalandı",
       "cardTitle": "SKIPPED",
@@ -579,7 +565,21 @@
       "visualMode": "original_photo",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-14T09:16:27.058Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/edirne-de-agaclandirma-calismalari-suruyor-228443",
+      "title": "Edirne’de Ağaçlandırma Çalışmaları Sürüyor",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-14T11:15:50.470Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-yilbasi-pazari-kurulacak-228425",
+      "title": "Edirne’de Yılbaşı Pazarı Kurulacak",
+      "cardTitle": "SARAÇLAR CADDESİ'NDE YILBAŞI PAZARI KURULUYOR",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-14T11:16:05.941Z"
     }
   ],
-  "lastUpdated": "2026-12-14T09:16:27.058Z"
+  "lastUpdated": "2026-12-14T11:16:05.941Z"
 }
