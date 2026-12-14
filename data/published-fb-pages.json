@@ -1,22 +1,6 @@
 {
   "items": [
     {
-      "key": "d30787154b4fb82b",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "İl Müdürlüğümüze bağlı Edirne Huzurevinde Regaip Kandili vesilesiyle kandil programı düzenlendi. Oku",
-      "checkedAt": "2026-12-10T17:36:22.839Z"
-    },
-    {
-      "key": "e48e6679ffc0e24f",
-      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Regaip Kandili vesilesiyle Muradiye Camii’nde ilçe örgütümüzle birlikte hemşehrilerimizle bir araya ",
-      "checkedAt": "2026-12-10T18:06:06.573Z"
-    },
-    {
       "key": "dd0692ab246d2c5b",
       "pageName": "Edirne Valiliği",
       "status": "PUBLISHED",
@@ -2541,7 +2525,25 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "Uzunköprü’müzde kapılarını açan Ebruli 90’lar Cafe’nin değerli kadın girişimcisi Ebru Hanım’a, İlçe ",
       "checkedAt": "2026-12-14T16:06:28.567Z"
+    },
+    {
+      "key": "2fadfe2c29d14a5a",
+      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ÖZEL EĞİTİM OKULUNDAN UTSO BAŞKANI AKALIN'A ZİYARET",
+      "snippet": "Uzunköprü Özel Eğitim Uygulama Okulu Müdürü Miray Aydın, Müdür Yardımcısı Aysan Terlikçi, Özel Eğitim Öğretmeni Gülşen Ö",
+      "checkedAt": "2026-12-14T16:36:00.775Z"
+    },
+    {
+      "key": "246262bf500a482e",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE KAPSAMLI ALTYAPI VE SAHA ÇALIŞMASI",
+      "snippet": "İşimiz Gücümüz Uzunköprü. 🚧 📌 Şehrimiz genelinde yol ve kaldırım tamir çalışmaları yapıldı. 📌 Şehrimiz genelinde kana",
+      "checkedAt": "2026-12-14T16:36:37.320Z"
     }
   ],
-  "lastUpdated": "2026-12-14T16:06:28.568Z"
+  "lastUpdated": "2026-12-14T16:36:37.321Z"
 }
