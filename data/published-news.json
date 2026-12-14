@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-valisi-karakaya-dan-dunya-insan-haklari-gunu-mesaji-227468",
-      "title": "Edirne Valisi Karakaya'dan Dünya İnsan Hakları Günü Mesajı",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-09T15:16:19.568Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/trakyanin-gayri-safi-yurt-ici-hasilasi-verileri-aciklandi/201723",
       "title": "Trakya'nın Gayri Safi Yurt İçi Hasılası verileri açıklandı",
       "cardTitle": "SKIPPED",
@@ -573,7 +567,13 @@
       "title": "Çöp",
       "cardTitle": "SKIPPED",
       "publishedAt": "2026-12-13T21:15:47.382Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/spor/pglde-ev-sahiplerinin-galibiyet-haftasi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pglde-ev-sahiplerinin-galibiyet-haftasi",
+      "title": "PGL'de ev sahiplerinin galibiyet haftası",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-14T03:15:47.023Z"
     }
   ],
-  "lastUpdated": "2026-12-13T21:15:47.398Z"
+  "lastUpdated": "2026-12-14T03:15:47.027Z"
 }
