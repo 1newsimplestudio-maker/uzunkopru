@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "key": "56d7ac76466eaefc",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "UZUNKÖPRÜ’DE İKİ ÇEVRE PROJESİNİN SONUÇLARI DEĞERLENDİRİLDİ Uzunköprü Belediyesi, Avrupa Birliği des",
-      "checkedAt": "2026-12-10T13:35:49.081Z"
-    },
-    {
-      "key": "90ec347e594cf835",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "HUZUREVİNDE MANEVİ ANLAR REGAİP KANDİLİ'NDE MEVLİT PROGRAMI",
-      "snippet": "İl Müdürlüğümüze bağlı Süleybe Şefik Öztürk Huzurevi Yaşlı Bakım ve Rehabilitasyon Merkezi Müdürlüğümüzde, Regaip Kandil",
-      "checkedAt": "2026-12-10T13:36:18.005Z"
-    },
-    {
-      "key": "b1d04ffc1c8164b7",
-      "pageName": "Keşan Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KEŞAN BELEDİYESİ'NDEN ATIK TOPLAMA ÇAĞRISI",
-      "snippet": "GERİ DÖNÜŞÜM İÇİN ATIKLARINIZI KAPINIZDAN TESLİM ALIYORUZ! Keşan Belediyesi İklim Değişikliği ve Sıfır Atık Müdürlüğü ek",
-      "checkedAt": "2026-12-10T13:37:02.169Z"
-    },
-    {
-      "key": "10278d740e8e3b4e",
-      "pageName": "Hür Gazete",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Gökçen Seven Kızılay Anaokulu Dayanışma Kahvaltısı Düzenliyor",
-      "snippet": "Gökçen Seven Kızılay Anaokulundan dayanışma kahvaltısı Edirne’nin Uzunköprü ilçesindeki Gökçen Seven Kızılay Anaokulu Ok",
-      "checkedAt": "2026-12-10T13:37:24.722Z"
-    },
-    {
       "key": "5f204a193fa84c66",
       "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
       "status": "PUBLISHED",
@@ -2548,7 +2513,41 @@
       "cardTitle": "MARGİ AVM'DE GARAJ İNDİRİM GÜNLERİ",
       "snippet": "MARGİ AVM’DE GARAJ İNDİRİM GÜNLERİ DEVAM EDİYOR Edirne’de alışverişin önemli adreslerinden Margi Outlet AVM’de Garaj İnd",
       "checkedAt": "2026-12-14T13:06:39.107Z"
+    },
+    {
+      "key": "b0385168239dc545",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Yeni yıl takvimlerimizi bastık.Dileyen takipçilerimiz gazetemizden talep edebilirler.",
+      "checkedAt": "2026-12-14T13:35:48.107Z"
+    },
+    {
+      "key": "e3c50511d16b29ea",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "VALİ KARAKAYA'DAN GÖÇ İDARESİ'NE ZİYARET",
+      "snippet": "📍 Edirne İl Göç İdaresi Müdürlüğü Valimiz Ahmet Karakaya, Edirne İl Göç İdaresi Müdürlüğü’nü ziyaret etti. İl Göç İdare",
+      "checkedAt": "2026-12-14T13:36:15.379Z"
+    },
+    {
+      "key": "f0eb6ab0883412a6",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KORUYUCU AİLE SEMİNERİ",
+      "snippet": "Bir Çocuğa Yuva Olun, Geleceğine Umut Olun! ❤️ Trakya Üniversitesi Mimarlık Fakültesi ve Edirne Aile ve Sosyal Hizmetler",
+      "checkedAt": "2026-12-14T13:36:42.031Z"
+    },
+    {
+      "key": "dd1e8f521210babf",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/kazaya-karisan-otomobil-dere-yatagina-dustu/52058/",
+      "checkedAt": "2026-12-14T13:36:51.390Z"
     }
   ],
-  "lastUpdated": "2026-12-14T13:06:39.108Z"
+  "lastUpdated": "2026-12-14T13:36:51.390Z"
 }
