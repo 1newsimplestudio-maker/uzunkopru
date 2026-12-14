@@ -1,24 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-gunesli-hava-halk-pazarina-yaradi-227456",
-      "title": "Edirne’de Güneşli Hava Halk Pazarına Yaradı",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-09T17:16:48.827Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/muradiye-mevlevihanesi-nde-tasavvuf-nedir-soylesisi-227477",
-      "title": "Muradiye Mevlevihanesi’nde “Tasavvuf Nedir?” Söyleşisi",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-09T20:15:48.278Z"
-    },
-    {
-      "link": "https://hudutgazetesi.com/guncel/edirnekari-atolyesinin-aci-kaybi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnekari-atolyesinin-aci-kaybi",
-      "title": "Edirnekari Atölyesinin Acı Kaybı",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-10T05:15:45.501Z"
-    },
-    {
       "link": "https://hudutgazetesi.com/guncel/yesevi-hareketinden-bati-trakya-tepkisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yesevi-hareketinden-bati-trakya-tepkisi",
       "title": "Yesevi Hareketi’nden Batı Trakya tepkisi",
       "cardTitle": "SKIPPED",
@@ -577,7 +559,27 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-14T08:16:13.567Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/baytar-kurultaya-katildi-228386",
+      "title": "Baytar Kurultaya Katıldı",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-14T09:15:58.890Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/lalapasa-da-fidan-dikildi-228383",
+      "title": "Lalapaşa'da Fidan Dikildi",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-14T09:16:02.613Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/guncel/175-kiloluk-uyusturucuda-2-tutuklama/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=175-kiloluk-uyusturucuda-2-tutuklama",
+      "title": "175 kiloluk uyuşturucuda 2 tutuklama",
+      "cardTitle": "KAPIKULE'DE 150 MİLYONLUK UYUŞTURUCU OPERASYONU: 2 TUTUKLAMA",
+      "visualMode": "original_photo",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-14T09:16:27.058Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:16:13.567Z"
+  "lastUpdated": "2026-12-14T09:16:27.058Z"
 }
