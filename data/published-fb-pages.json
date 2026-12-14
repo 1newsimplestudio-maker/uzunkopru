@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "key": "dd0692ab246d2c5b",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Vali Karakaya'ya Kurumlarca Anlamlı Ziyaret",
-      "snippet": "Valimiz Ahmet Karakaya’ya bugün; 📌 İstanbul Üniversitesi Rektörü Prof. Dr. Osman Bülent Zülfikar, Trakya Üniversitesi R",
-      "checkedAt": "2026-12-10T18:36:15.397Z"
-    },
-    {
-      "key": "0960e538cabf723a",
-      "pageName": "Edirne Postası",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE BELEDİYESİ'NDEN KANDİL SİMİDİ İKRAMI",
-      "snippet": "EDİRNE BELEDİYESİ REGAİP KANDİLİ’NDE KANDİL SİMİDİ İKRAM ETTİ… Edirne Belediyesi, Regaip Kandili dolayısıyla vatandaşlar",
-      "checkedAt": "2026-12-10T18:36:46.557Z"
-    },
-    {
-      "key": "fe034ce4f1199084",
-      "pageName": "Edirne Postası",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "LALAPAŞA BELEDİYE BAŞKANI GELDİ‘NİN YENİ PARTİ ROZETİNİ ÖZGÜR ÖZEL TAKTI.. YENİ Parti tarafından Ank",
-      "checkedAt": "2026-12-10T18:36:50.788Z"
-    },
-    {
-      "key": "3d52aaca27087bd1",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Trakya ve İstanbul Üniversitesi Ortak Senatoda Buluştu",
-      "snippet": "Valimiz Ahmet Karakaya, Trakya Üniversitesi ile İstanbul Üniversitesi arasında “Payitahtlar Buluşuyor” temasıyla gerçekl",
-      "checkedAt": "2026-12-10T19:06:28.494Z"
-    },
-    {
       "key": "a67fe1bf1e042301",
       "pageName": "Trakya Üniversitesi",
       "status": "SKIPPED",
@@ -2543,7 +2508,42 @@
       "cardTitle": "UZUNKÖPRÜ'DE KAPSAMLI ALTYAPI VE SAHA ÇALIŞMASI",
       "snippet": "İşimiz Gücümüz Uzunköprü. 🚧 📌 Şehrimiz genelinde yol ve kaldırım tamir çalışmaları yapıldı. 📌 Şehrimiz genelinde kana",
       "checkedAt": "2026-12-14T16:36:37.320Z"
+    },
+    {
+      "key": "996f33b0921e308e",
+      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Yönetim Kurulu Başkanımız İsmail Akalın, Yunanistan Edirne Konsolosu Sethelos Isidoros Balios’u ziya",
+      "checkedAt": "2026-12-14T17:36:04.813Z"
+    },
+    {
+      "key": "6cbce2e4a58649b5",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "VALİ KARAKAYA'YA KURUM VE DERNEKLERDEN HAYIRLI OLSUN ZİYARETİ",
+      "snippet": "📌 Edirne Milletvekili Ahmet Baran Yazgan, 📌Uluslararası Tır Şoförleri Derneği Yönetim Kurulu Başkanı Sedat Kaplan ve Y",
+      "checkedAt": "2026-12-14T17:36:46.174Z"
+    },
+    {
+      "key": "368c907c176ae920",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MEMUR-SEN'DEN İL MÜDÜRÜ SARI'YA ZİYARET",
+      "snippet": "EDİRNE MEMUR-SEN’DEN ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ İL MÜDÜRÜ AYŞE SARI’YA ZİYARET Edirne Memur-Sen İl Temsilcis",
+      "checkedAt": "2026-12-14T17:37:11.693Z"
+    },
+    {
+      "key": "66cc765eea060556",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KENT MÜZESİ'NDE DRAMA İLE TARİH",
+      "snippet": "EDİRNE KENT MÜZESİ’NDE TARİHİ DRAMA İLE YENİDEN CANLANDIRDILAR Nesneler konuştu, geçmiş canlandı! Çağdaş Drama Derneği E",
+      "checkedAt": "2026-12-14T17:37:35.775Z"
     }
   ],
-  "lastUpdated": "2026-12-14T16:36:37.321Z"
+  "lastUpdated": "2026-12-14T17:37:35.776Z"
 }
