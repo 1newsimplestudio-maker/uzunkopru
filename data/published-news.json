@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/yeni-parti-rozetlerini-ozgur-ozel-takti-227699",
-      "title": "YENİ Parti Rozetlerini Özgür Özel Taktı",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-10T17:15:51.393Z"
-    },
-    {
       "link": "https://hudutgazetesi.com/spor/voleybolda-muhtesem-final/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=voleybolda-muhtesem-final",
       "title": "Voleybolda muhteşem final!",
       "cardTitle": "EDİRNE'DE VOLEYBOL FİNALİ NEFES KESTİ",
@@ -577,7 +571,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-14T17:16:10.316Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/edirnede-aile-ve-sosyal-hizmetler-il-mudurlugunden-farkindalik-egitimi/202816",
+      "title": "Edirne'de Aile ve Sosyal Hizmetler İl Müdürlüğünden farkındalık eğitimi",
+      "cardTitle": "EDİRNE'DE EBEVEYNLİK VE ŞİDDETLE MÜCADELE EĞİTİMLERİ SÜRÜYOR",
+      "visualMode": "original_photo",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-14T20:16:04.276Z"
     }
   ],
-  "lastUpdated": "2026-12-14T17:16:10.316Z"
+  "lastUpdated": "2026-12-14T20:16:04.276Z"
 }
