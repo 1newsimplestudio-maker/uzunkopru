@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "fc4875a5cce703fc",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "AK Parti Edirne Teşkilatı Üç Camide Buluştu",
-      "snippet": "AK Parti Edirne teşkilatı, Regaip Kandili dolayısıyla kentin üç farklı camisinde vatandaşlarla bir araya gelerek kandil ",
-      "checkedAt": "2026-12-10T20:06:32.104Z"
-    },
-    {
       "key": "d8f1c01fac07d108",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2544,7 +2535,15 @@
       "skipReason": "other_province_main_subject",
       "snippet": "EDOSK, ISTRANCALARDA KIŞ YÜRÜYÜŞÜNDE… 20 doğasever, karla kaplanan Istrancalar’da zorlu ama unutulma",
       "checkedAt": "2026-12-14T18:36:50.244Z"
+    },
+    {
+      "key": "edc9fc3262a20ced",
+      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Anahtar Parti Kırklareli Olağan İl Kongresi’nde teşkilatımızın heyecanına ve birlik ruhuna ortak old",
+      "checkedAt": "2026-12-14T19:06:03.111Z"
     }
   ],
-  "lastUpdated": "2026-12-14T18:36:50.244Z"
+  "lastUpdated": "2026-12-14T19:06:03.111Z"
 }
