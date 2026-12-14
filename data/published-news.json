@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/selimiye-ile-cihannuma-kasri-150-yil-sonra-ayni-kadrajda/201925",
-      "title": "Selimiye ile Cihannüma Kasrı 150 yıl sonra aynı kadrajda",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-10T20:15:52.439Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-26-bin-884-litre-kacak-alkol-ele-gecirildi-227690",
       "title": "Edirne'de 26 Bin 884 Litre Kaçak Alkol Ele Geçirildi",
       "cardTitle": "SKIPPED",
@@ -577,7 +571,15 @@
       "title": "Edirne'den kısa kısa",
       "cardTitle": "SKIPPED",
       "publishedAt": "2026-12-14T22:16:00.257Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-yilbasi-sepetleri-2027-ye-hazir-228488",
+      "title": "Edirne’de Yılbaşı Sepetleri 2027’ye Hazır",
+      "cardTitle": "EDİRNE'DE YILBAŞI SEPETLERİ RAFLARDAKİ YERİNİ ALDI: FİYATLAR 1.799 TL'DEN BAŞLIYOR",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-14T23:15:12.084Z"
     }
   ],
-  "lastUpdated": "2026-12-14T22:16:00.275Z"
+  "lastUpdated": "2026-12-14T23:15:12.084Z"
 }
