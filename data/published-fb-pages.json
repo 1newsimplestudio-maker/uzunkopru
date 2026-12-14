@@ -1,30 +1,6 @@
 {
   "items": [
     {
-      "key": "178529a5dfb2cc38",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "Dönmez, Dünya Şampiyonluğuyla Karşılandı https://www.edirneninsesi.com.tr/donmez-dunya-sampiyonluguy",
-      "checkedAt": "2026-12-10T13:06:55.691Z"
-    },
-    {
-      "key": "f72e10ed672c7790",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Kandil Lokmaları Keşanlılara İkram Edildi https://www.edirneninsesi.com.tr/kandil-lokmalari-kesanlil",
-      "checkedAt": "2026-12-10T13:06:59.836Z"
-    },
-    {
-      "key": "98b0bb96d3fa7656",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Yardımlaşma ve Dayanışma İçin Bir Araya Geldiler https://www.edirneninsesi.com.tr/yardimlasma-ve-day",
-      "checkedAt": "2026-12-10T13:07:02.891Z"
-    },
-    {
       "key": "56d7ac76466eaefc",
       "pageName": "Hür Gazete",
       "status": "SKIPPED",
@@ -2546,7 +2522,33 @@
       "cardTitle": "Kıbrıs Gazisi Sadık Serbest Son Yolculuğuna Uğurlandı",
       "snippet": "30.12.1953 doğumlu Kıbrıs Gazisi Sadık SERBEST, Edirne ili Uzunköprü ilçesinde düzenlenen askerî törenin ardından son yo",
       "checkedAt": "2026-12-14T12:40:03.177Z"
+    },
+    {
+      "key": "9722e06e6f18a6e7",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "KIBRIS GAZİSİ SADIK SERBEST SON YOLCULUĞUNA UĞURLANDI Uzunköprü’de vefat eden 72 yaşındaki Kıbrıs Ga",
+      "checkedAt": "2026-12-14T13:05:52.136Z"
+    },
+    {
+      "key": "974f45c57f9eb426",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN İÇİN İSTİŞARE BİR ARAYA GELDİLER",
+      "snippet": "MHP Edirne İl Başkan Yardımcısı Aydın İstek ve Keşan Ticaret ve Sanayi Odası Yönetim Kurulu Başkanı İsmail Şapçı ve Başk",
+      "checkedAt": "2026-12-14T13:06:13.736Z"
+    },
+    {
+      "key": "03035111c49848f2",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MARGİ AVM'DE GARAJ İNDİRİM GÜNLERİ",
+      "snippet": "MARGİ AVM’DE GARAJ İNDİRİM GÜNLERİ DEVAM EDİYOR Edirne’de alışverişin önemli adreslerinden Margi Outlet AVM’de Garaj İnd",
+      "checkedAt": "2026-12-14T13:06:39.107Z"
     }
   ],
-  "lastUpdated": "2026-12-14T12:40:03.178Z"
+  "lastUpdated": "2026-12-14T13:06:39.108Z"
 }
