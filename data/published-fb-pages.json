@@ -1,64 +1,6 @@
 {
   "items": [
     {
-      "key": "fb5aa42ed22e6acb",
-      "pageName": "T.C. Edirne Belediye Başkanlığı",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Edirne Belediye Meclisi Yarın Toplanıyor",
-      "snippet": "Edirne Belediye Meclisi Aralık Ayı Olağan Toplantısı II. Birleşimi, Belediye Başkanımız Filiz Gencan’ın başkanlığında 11",
-      "checkedAt": "2026-12-10T10:07:23.794Z"
-    },
-    {
-      "key": "c323036cba972acd",
-      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "empty_greeting",
-      "snippet": "Kandiller; gönüllerin birleştiği, duaların umutla buluştuğu müstesna gecelerdir. Bu mübarek gecenin ",
-      "checkedAt": "2026-12-10T10:07:26.291Z"
-    },
-    {
-      "key": "1aae899e85c1e6fb",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Kırklareli'nde \"yanık sesli müezzin\" olarak tanınan 48 yaşındaki Necmettin Ötün, kendine özgü yorumu",
-      "checkedAt": "2026-12-10T10:07:29.081Z"
-    },
-    {
-      "key": "8064abc08c216870",
-      "pageName": "Edirne Valiliği",
-      "status": "SKIPPED",
-      "skipReason": "empty_greeting_or_condolence",
-      "snippet": "Mübarek üç ayların ilk kandil gecesi ve Ramazan ayının müjdecisi olan Regaip Kandili’nin; ilimize, ü",
-      "checkedAt": "2026-12-10T10:36:09.323Z"
-    },
-    {
-      "key": "f697425171d42bfb",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/balkanli-esitligin-olmadigi-yerde-insan-haklarindan-soz-edilemez/5",
-      "checkedAt": "2026-12-10T10:36:14.560Z"
-    },
-    {
-      "key": "f438fe733d3e5fbf",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "EDİRNE BELEDİYESİ'NDEN KANDİL SİMİDİ İKRAMI",
-      "snippet": "Belediyeden Vatandaşa Kandil Simidi İkramı Edirne Belediye Başkanlığı tarafından geleneksel hale getirilen Kandil Simidi",
-      "checkedAt": "2026-12-10T10:36:31.589Z"
-    },
-    {
-      "key": "e2fc65bb18cc62d4",
-      "pageName": "T.C. Edirne Belediye Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Regaip Kandili dolayısıyla Edirne Belediyesi olarak Saraçlar Caddesi ve Eski Cami önünde hemşehriler",
-      "checkedAt": "2026-12-10T11:05:49.413Z"
-    },
-    {
       "key": "b850ecae17a7ef8f",
       "pageName": "Keşan Belediyesi",
       "status": "PUBLISHED",
@@ -2542,7 +2484,64 @@
       "cardTitle": "Müzede Çocuklar İçin Drama Atölyesi Düzenlendi",
       "snippet": "https://www.edirnegazetesi.com.tr/muzede-cocuklar-icin-drama-atolyesi-duzenlendi/52049/",
       "checkedAt": "2026-12-14T10:51:05.669Z"
+    },
+    {
+      "key": "712287060c8dd4a6",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "MÜFİT DEMİRKOL YAZDI:MADENCİLİK Haberin detayı: https://uzunkopruhurgazete.com/mufit-demirkol-yazdim",
+      "checkedAt": "2026-12-14T11:06:17.481Z"
+    },
+    {
+      "key": "0f5663de68ab6e37",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE YEŞİL ALANLAR YENİ FİDANLARLA BÜYÜYOR",
+      "snippet": "🌿 Yeşil Edirne vizyonumuz doğrultusunda ağaçlandırma çalışmalarımızı sürdürüyoruz. Park ve Bahçeler Müdürlüğü ekiplerim",
+      "checkedAt": "2026-12-14T11:06:41.156Z"
+    },
+    {
+      "key": "ada0d97bceef04b5",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/bogazici-mezunu-girisimci-devlet-destegiyle-ciftlik-kurdu/52051/",
+      "checkedAt": "2026-12-14T11:06:49.416Z"
+    },
+    {
+      "key": "c5e95c435b9e6ee4",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "TUNCER IŞIK YAZDI:MİLLETİN AĞZI TORBA DEĞİL Kİ ! Haberin detayı: https://uzunkopruhurgazete.com/tunc",
+      "checkedAt": "2026-12-14T11:07:03.417Z"
+    },
+    {
+      "key": "8d02736342265767",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "AYDIN:ONURLU BİR YAŞAM HEPİMİZİN HAKKI Haberin detayı: https://uzunkopruhurgazete.com/aydinonurlu-bi",
+      "checkedAt": "2026-12-14T11:07:17.417Z"
+    },
+    {
+      "key": "612478b5d4a99bcb",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "MUHASEBE MESLEĞİNİN GELECEĞİ UZUNKÖPRÜ’DE KONUŞULDU Haberin detayı: https://uzunkopruhurgazete.com/m",
+      "checkedAt": "2026-12-14T11:07:31.417Z"
+    },
+    {
+      "key": "c4fd8aa72ddac371",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "UZUNKÖPRÜ’DE ESNAFA AKARYAKIT VE ELEKTRİK DESTEĞİ Haberin detayı: https://uzunkopruhurgazete.com/uzu",
+      "checkedAt": "2026-12-14T11:07:45.418Z"
     }
   ],
-  "lastUpdated": "2026-12-14T10:51:05.670Z"
+  "lastUpdated": "2026-12-14T11:07:45.418Z"
 }
