@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "key": "7674cb506f554e9a",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "1 Ocak 2017 Öncesi GSS Borçları Siliniyor",
-      "snippet": "GSS PRİM BORÇLARI SİLİNECEK Genel Sağlık Sigortası (GSS) kapsamında 1 Ocak 2017 öncesine ait ödenmemiş prim borçları, Re",
-      "checkedAt": "2026-12-10T08:06:48.156Z"
-    },
-    {
-      "key": "54c0c5ed077d22bf",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Lalapaşa Belediye Başkanı Zafer Sezgin Geldi YENİ Parti'ye Katıldı",
-      "snippet": "LALAPAŞA BELEDİYE BAŞKANI ZAFER SEZGİN GELDİ YENİ PARTİ’YE KATILDI Edirne siyasetinde hareketli günler yaşanıyor. Lalapa",
-      "checkedAt": "2026-12-10T08:07:13.911Z"
-    },
-    {
       "key": "4f90867e66ab1f47",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2543,7 +2525,24 @@
       "cardTitle": "LALAPAŞA'DA FİDAN DİKİM ETKİNLİĞİ",
       "snippet": "https://www.edirnegazetesi.com.tr/lalapasa-nin-vaysal-koyunde-fidan-dikim-etkinligi-duzenlendi/52046/",
       "checkedAt": "2026-12-14T09:09:03.226Z"
+    },
+    {
+      "key": "22131c136b3b0b74",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Boğaziçi Üniversitesi Matematik Bölümünden mezun 24 yaşındaki Ahmet Yusuf Kaya, kız kardeşi Elif Kay",
+      "checkedAt": "2026-12-14T09:35:53.215Z"
+    },
+    {
+      "key": "c1e743924f5e7960",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "İmam Hatip Spor Oyunları Futsal İl Finali Yapıldı",
+      "snippet": "https://www.edirnegazetesi.com.tr/imam-hatip-spor-oyunlari-futsal-il-finali-yapildi/52048/",
+      "checkedAt": "2026-12-14T09:36:09.878Z"
     }
   ],
-  "lastUpdated": "2026-12-14T09:09:03.228Z"
+  "lastUpdated": "2026-12-14T09:36:09.880Z"
 }
