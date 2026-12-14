@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/gundem/edirne-de-sehit-ayhan-bucuk-un-ailesine-regaip-kandili-ziyareti-227684",
-      "title": "Edirne'de Şehit Ayhan Bücük'ün Ailesine Regaip Kandili Ziyareti",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-10T15:15:56.172Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/cilingirler-caddesinde-bekleyis-suruyor/201898",
       "title": "Çilingirler Caddesi’nde bekleyiş sürüyor",
       "cardTitle": "ÇİLİNGİRLER CADDESİ'NDE YENİRLEME ÇALIŞMALARI BEKLENİYOR",
@@ -575,7 +569,15 @@
       "visualMode": "custom_card",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-14T15:16:15.286Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-kavsaklardaki-sus-havuzlarinin-suyu-kesildi-228509",
+      "title": "Edirne’de Kavşaklardaki Süs Havuzlarının Suyu Kesildi",
+      "cardTitle": "EDİRNE'DE KAVŞAKLARDAKİ SÜS HAVUZLARININ SUYU KESİLDİ",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-14T16:16:06.947Z"
     }
   ],
-  "lastUpdated": "2026-12-14T15:16:15.287Z"
+  "lastUpdated": "2026-12-14T16:16:06.947Z"
 }
