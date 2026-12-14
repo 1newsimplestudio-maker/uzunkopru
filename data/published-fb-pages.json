@@ -1,67 +1,6 @@
 {
   "items": [
     {
-      "key": "b850ecae17a7ef8f",
-      "pageName": "Keşan Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KEŞAN BELEDİYESİ'NDEN KANDİL LOKMASI İKRAMI",
-      "snippet": "Regaib Kandili’nin bereketini ve manevi huzurunu hemşehrilerimizle paylaştık. Regaib Kandili dolayısıyla hemşehrilerimiz",
-      "checkedAt": "2026-12-10T11:06:22.051Z"
-    },
-    {
-      "key": "c2871cab655f0302",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "MERİÇ VE TUNCA'DA BAKIM VE TEMİZLİK",
-      "snippet": "DSİ 11. Bölge Müdürlüğünden Meriç ve Tunca'da Temizlik Çalışması https://www.edirneninsesi.com.tr/dsi-11-bolge-mudurlugu",
-      "checkedAt": "2026-12-10T11:06:48.712Z"
-    },
-    {
-      "key": "f4a16aa2a2c161e5",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "commercial_advertisement",
-      "snippet": "Edirne’de yılbaşı alışverişinin en keyifli adresi hazır! Çam ağacı çeşitleri, yeni yıl dekorasyon ür",
-      "checkedAt": "2026-12-10T11:07:16.369Z"
-    },
-    {
-      "key": "fd27b6f4f3115015",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "AGD EDİRNE ŞUBE BAŞKANI İRİŞ: 'FİLİSTİN'DE YAŞANANLAR İNSAN HAKLARINA AYKIRI'",
-      "snippet": "Dünya İnsan Hakları Günü'nde Filistin Vurgusu https://www.edirneninsesi.com.tr/dunya-insan-haklari-gunu-nde-filistin-vur",
-      "checkedAt": "2026-12-10T11:07:42.117Z"
-    },
-    {
-      "key": "79ee6b1f3b0ed41a",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/tredas-tan-is-guvenligine-muzikli-farkindalik/52008/",
-      "checkedAt": "2026-12-10T11:07:46.134Z"
-    },
-    {
-      "key": "055c1503faf95206",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "İPSALA'DA UZUN TIR KUYRUĞU",
-      "snippet": "https://www.edirnegazetesi.com.tr/ipsala-da-tir-kuyrugu/52006/",
-      "checkedAt": "2026-12-10T11:08:06.382Z"
-    },
-    {
-      "key": "ed625dada11fbab1",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "HAVSA'DA TAŞIMALI EĞİTİM SERVİSLERİ DENETLENDİ",
-      "snippet": "https://www.edirnegazetesi.com.tr/havsa-da-tasimali-egitim-servisleri-denetlendi/52005/",
-      "checkedAt": "2026-12-10T11:08:26.211Z"
-    },
-    {
       "key": "8dfd99a36bf743fe",
       "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
       "status": "SKIPPED",
@@ -2541,7 +2480,66 @@
       "skipReason": "external_link_unreachable_stub",
       "snippet": "UZUNKÖPRÜ’DE ESNAFA AKARYAKIT VE ELEKTRİK DESTEĞİ Haberin detayı: https://uzunkopruhurgazete.com/uzu",
       "checkedAt": "2026-12-14T11:07:45.418Z"
+    },
+    {
+      "key": "6875aece0963e2a9",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "ZİRAAT ODASI’NDA GENÇLİK VE TECRÜBE BİRLEŞİYOR Haberin detayı: https://uzunkopruhurgazete.com/ziraat",
+      "checkedAt": "2026-12-14T11:36:17.033Z"
+    },
+    {
+      "key": "c5feb59e8ed1a3db",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Çiftçilere 922 Milyon Liralık Destek Müjdesi",
+      "snippet": "Bakan Yumaklı'dan çiftçilere 922 Milyon Liralık Destek Müjdesi https://www.edirneninsesi.com.tr/bakan-yumakli-dan-ciftci",
+      "checkedAt": "2026-12-14T11:36:35.791Z"
+    },
+    {
+      "key": "0458f59f3eed1872",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "PAZARTESİ PAZARI'NDA FİYATLAR DİKKAT ÇEKTİ",
+      "snippet": "https://www.edirnegazetesi.com.tr/mantar-150-mandalina-25-tl/52052/",
+      "checkedAt": "2026-12-14T11:36:55.308Z"
+    },
+    {
+      "key": "bfbc0bc07e8d0630",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "SELİM BEKAR YAZDI:BURAYA NE KATARIM? Haberin detayı: https://uzunkopruhurgazete.com/selim-bekar-yazd",
+      "checkedAt": "2026-12-14T11:37:22.889Z"
+    },
+    {
+      "key": "f59e861de0e04a31",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Fırsatçılığa Karşı 81 İlde Denetim",
+      "snippet": "Market ve Dijital Satışlara Yakın Takip https://www.edirneninsesi.com.tr/market-ve-dijital-satislara-yakin-takip/45850/",
+      "checkedAt": "2026-12-14T11:37:50.289Z"
+    },
+    {
+      "key": "df08421f85acf480",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "AKALIN: DEVLET YÖNETİMİNDE ESAS OLAN HUKUK VE LİYAKATTİR İYİ Parti Edirne Milletvekili Mehmet Akalın",
+      "checkedAt": "2026-12-14T11:37:54.853Z"
+    },
+    {
+      "key": "1b31cbe0af19e1b6",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "KASABALI YAZDI:ben sadece aracıyım garip bir postacıyım Haberin detayı: https://uzunkopruhurgazete.c",
+      "checkedAt": "2026-12-14T11:38:20.953Z"
     }
   ],
-  "lastUpdated": "2026-12-14T11:07:45.418Z"
+  "lastUpdated": "2026-12-14T11:38:20.953Z"
 }
