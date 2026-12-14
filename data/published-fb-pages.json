@@ -1,31 +1,6 @@
 {
   "items": [
     {
-      "key": "0603dc0d47a95d40",
-      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "10 ARALIK DÜNYA İNSAN HAKLARI GÜNÜ İnsan hakları; dili, dini, kimliği, düşüncesi ve yaşam biçimi ne ",
-      "checkedAt": "2026-12-10T06:36:49.326Z"
-    },
-    {
-      "key": "3186bd86171637b6",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE, HEKİM SAYISINDA TÜRKİYE İKİNCİSİ OLDU",
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-hekim-sayisinda-turkiye-ikincisi/51999/",
-      "checkedAt": "2026-12-10T06:37:16.911Z"
-    },
-    {
-      "key": "9782caa368164984",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/karakaya-kirkpinar-er-meydani-ni-inceledi/51998/",
-      "checkedAt": "2026-12-10T06:37:20.159Z"
-    },
-    {
       "key": "617dd2964b232001",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2542,7 +2517,32 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "PTT'DE 2 MEMUR FARKLI KURUMLARA YERLEŞTİRİLDİ Uzunköprü PTT Müdürlüğü'nde 399 sayılı Kanun Hükmünde ",
       "checkedAt": "2026-12-14T08:07:16.062Z"
+    },
+    {
+      "key": "cb2759032cf3d6ce",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ARICILIKTA KIŞLATMA DÖNEMİ BAŞLADI",
+      "snippet": "Arılar Kışı Nasıl Geçiriyor? https://www.edirneninsesi.com.tr/arilar-kisi-nasil-geciriyor/45847/",
+      "checkedAt": "2026-12-14T08:36:36.924Z"
+    },
+    {
+      "key": "8d66727c5341abe5",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/bulgaristan-da-oturum-izninde-yeni-donem/52045/",
+      "checkedAt": "2026-12-14T08:36:52.914Z"
+    },
+    {
+      "key": "ade0ffc92af6375a",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/yildiz-parki-nda-bakim-ve-duzenleme-calismalari-suruyor/52044/",
+      "checkedAt": "2026-12-14T08:37:04.639Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:07:16.062Z"
+  "lastUpdated": "2026-12-14T08:37:04.639Z"
 }
