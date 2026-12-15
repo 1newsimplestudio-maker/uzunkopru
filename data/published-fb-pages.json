@@ -1,68 +1,6 @@
 {
   "items": [
     {
-      "key": "b5849372fca75907",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "Değerli takipçilerimiz gazetemizin youtube kanalına abone olarak bize ücretsiz şekilde destek olabil",
-      "checkedAt": "2026-12-11T08:06:09.189Z"
-    },
-    {
-      "key": "0f733bf6836d4373",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE BELEDİYE BAŞKANI ANKARA'DAKİ TOPLANTIYA KATILDI",
-      "snippet": "https://www.edirnegazetesi.com.tr/yeni-parti-nin-belediye-baskanlari-ankara-da-bulustu/52017/",
-      "checkedAt": "2026-12-11T08:06:31.275Z"
-    },
-    {
-      "key": "5fc427f67355b78d",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KAPIKULE'DE DEV OPERASYON: 163 KİLO ESRAR ELE GEÇİRİLDİ",
-      "snippet": "Gümrük Muhafaza Ekiplerinden Zehir Tacirlerine Darbe https://www.edirneninsesi.com.tr/gumruk-muhafaza-ekiplerinden-zehir",
-      "checkedAt": "2026-12-11T08:06:55.502Z"
-    },
-    {
-      "key": "efb935e6aa657f22",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE'DE OTOMOBİL SİTE BAHÇESİNE UÇTU: 2 YARALI",
-      "snippet": "ARAÇ SİTE BAHÇESİNE DÜŞTÜ: SÜRÜCÜ VE YOLCU YARALANDI Edirne'de site bahçesine düşen hafif ticari araçtaki 2 kişi yaralan",
-      "checkedAt": "2026-12-11T08:07:22.067Z"
-    },
-    {
-      "key": "0737b9343e2f9a14",
-      "pageName": "Edirne Postası",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Serhattaki Payitaht: Edirne Sergisi Açıldı",
-      "snippet": "ENVER ŞENGÜL’ÜN “SERHATTAKİ PAYİTAHT: EDİRNE” ADLI FOTOĞRAF SERGİSİNE YOĞUN İLGİ… T.Ü. Rektör Danışmanı, Sağlık Müzesi S",
-      "checkedAt": "2026-12-11T08:07:49.964Z"
-    },
-    {
-      "key": "c1e63df1acf59288",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Edirne Sağlıkta Türkiye İkincisi Oldu",
-      "snippet": "EDİRNE KİŞİYE DÜŞEN TOPLAM HEKİM SAYISINDA TÜRKİYE İKİNCİSİ OLDU Sağlık Bakanlığı tarafından yayımlanan Sağlık İstatisti",
-      "checkedAt": "2026-12-11T08:08:11.280Z"
-    },
-    {
-      "key": "043d8de8cb37b387",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE SÜPER AMATÖR'DE ZİRVE HEYECANI",
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-super-amator-de-zirve-sinavi/52016/",
-      "checkedAt": "2026-12-11T08:08:42.661Z"
-    },
-    {
       "key": "833904aa84b63944",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2544,7 +2482,66 @@
       "cardTitle": "EDİRNE'DE TARIM VE GIDA ÇALIŞTAYI DÜZENlenecek",
       "snippet": "EDİRNE’DE TARIM VE GIDANIN GELECEĞİ MASAYA YATIRILACAK Edirne Belediyesi ev sahipliğinde, Edirne Ticaret ve Sanayi Odası",
       "checkedAt": "2026-12-15T07:07:21.166Z"
+    },
+    {
+      "key": "810f9b11556ce348",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE BİR DEVRİN SONU BEYAZ SARAY YIKILIYOR",
+      "snippet": "UZUNKÖPRÜ’NÜN MAZİSİNE HÜZÜNLÜ VEDA Sevgililerin adresi, vatandaşların buluşma noktası cafe beyaz saray biriktirdiği anı",
+      "checkedAt": "2026-12-15T07:36:21.739Z"
+    },
+    {
+      "key": "607faad28aaf5966",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "5 ARACA ÇARPTI, KAÇTI Edirne’de Kıyık semtinde meydana gelen trafik kazasında park halindeki 5 araç ",
+      "checkedAt": "2026-12-15T07:36:26.681Z"
+    },
+    {
+      "key": "aeff45b547cd5551",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "YENİ PARTİ'DEN AKIN'A SERT ROZET YANITI",
+      "snippet": "AYDIN’DAN AKIN’A SERT YANIT: “MEMLEKET YANGIN YERİ, SEN NEYLE UĞRAŞIYORSUN?” İYİ Parti Uzunköprü İlçe Başkanı Bülent Akı",
+      "checkedAt": "2026-12-15T07:36:50.186Z"
+    },
+    {
+      "key": "ad88413d9e9f0ea8",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Edirne L Tipi'nde Görüş Saatleri Uzatıldı",
+      "snippet": "https://www.edirnegazetesi.com.tr/avukatlarin-gorus-saati-kisitlamasi-kaldirildi/52068/",
+      "checkedAt": "2026-12-15T07:37:18.838Z"
+    },
+    {
+      "key": "6fc8839497572a66",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "GENÇ SPORCULARIMIZDAN BÜYÜK BAŞARI! Mimar Muslihiddin Mesleki ve Teknik Anadolu Lisesi öğrencileri, ",
+      "checkedAt": "2026-12-15T07:37:23.649Z"
+    },
+    {
+      "key": "c09f34c9361d7112",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "FIRTINADA ÇATISI UÇAN YÜZME HAVUZU İÇİN İHALE SÜRECİ BAŞLADI Uzunköprü'de 13 Kasım tarihinde etkili ",
+      "checkedAt": "2026-12-15T07:37:29.835Z"
+    },
+    {
+      "key": "ef07f442cdb0726a",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "UZUNKÖPRÜ'DE KADIN EMEĞİ SOFRALARA TAŞINIYOR Uzunköprü Belediyesi Uzunköprü Çağdaş Kadınlar İşletme ",
+      "checkedAt": "2026-12-15T07:37:34.751Z"
     }
   ],
-  "lastUpdated": "2026-12-15T07:07:21.167Z"
+  "lastUpdated": "2026-12-15T07:37:34.751Z"
 }
