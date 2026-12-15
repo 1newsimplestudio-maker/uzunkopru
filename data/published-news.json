@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-26-bin-884-litre-kacak-alkol-ele-gecirildi-227690",
-      "title": "Edirne'de 26 Bin 884 Litre Kaçak Alkol Ele Geçirildi",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-10T20:15:56.182Z"
-    },
-    {
       "link": "https://hudutgazetesi.com/guncel/ciftcimizin-emegi-sogukta-borcu-kapida-bekletilemez/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ciftcimizin-emegi-sogukta-borcu-kapida-bekletilemez",
       "title": "‘Çiftçimizin emeği soğukta, borcu kapıda bekletilemez’",
       "cardTitle": "ŞADAN ŞİMŞEK'TEN TMO KAPSAMINDAKİ ÇİFTÇİLERE ZİYARET VE ÇAĞRI",
@@ -579,7 +573,13 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-14T23:15:12.084Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/spor/ipsalada-gulen-taraf-yeniimaretspor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ipsalada-gulen-taraf-yeniimaretspor",
+      "title": "İpsala’da gülen taraf Yeniimaretspor",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-15T03:15:48.214Z"
     }
   ],
-  "lastUpdated": "2026-12-14T23:15:12.084Z"
+  "lastUpdated": "2026-12-15T03:15:48.230Z"
 }
