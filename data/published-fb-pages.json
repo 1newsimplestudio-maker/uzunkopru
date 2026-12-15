@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "3780c931179c0fe0",
-      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "condolence_or_greeting",
-      "snippet": "MİLLETİMİZİN BAŞI SAĞ OLSUN! Erzurum’da meydana gelen elim trafik kazasında şehit olan Jandarma Uzma",
-      "checkedAt": "2026-12-11T11:06:42.600Z"
-    },
-    {
-      "key": "4ac73cc5883cc280",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "UYKU SAĞLIĞI İÇİN İDEAL SICAKLIK",
-      "snippet": "Kış aylarında soğuk havanın etkisiyle evlerin fazla ısıtılması uyku kalitesini olumsuz etkileyebilirken, uzmanlar yatak ",
-      "checkedAt": "2026-12-11T11:07:12.485Z"
-    },
-    {
       "key": "c4dfe4607900c320",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2541,7 +2524,25 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Türkiye Tarımsal Hasılada Avrupa'nın Zirvesinde https://www.edirneninsesi.com.tr/turkiye-tarimsal-ha",
       "checkedAt": "2026-12-15T10:36:33.922Z"
+    },
+    {
+      "key": "43b5f0f031ec0ab9",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "GAZİ TURHAN BEY ORTAOKULU'NDA YERLİ MİLLİ TEKNOLOJİ SERGİSİ",
+      "snippet": "🇹🇷 Yerli ve milli teknolojilerimiz gençlerimizin vizyonuyla buluşuyor! Tutum, Yatırım ve Türk Malları Haftası kapsamın",
+      "checkedAt": "2026-12-15T11:06:14.542Z"
+    },
+    {
+      "key": "58a42180269e5e0c",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "U19 FUTSAL MİLLİ TAKIMI SAĞLIK MÜZESİ'Nİ GEZDİ",
+      "snippet": "U19 FUTSAL MİLLİ TAKIMIMIZDAN SAĞLIK MÜZESİNE ZİYARET Yunanistan ile oynayacağı hazırlık karşılaşmaları dolayısıyla Edir",
+      "checkedAt": "2026-12-15T11:06:55.530Z"
     }
   ],
-  "lastUpdated": "2026-12-15T10:36:33.922Z"
+  "lastUpdated": "2026-12-15T11:06:55.532Z"
 }
