@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "696a1fe6aaeed320",
-      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Mescit Mahallemizde Yurdagül ablamızın evine konuk olduk. Bizleri büyük bir sıcaklık ve samimiyetle ",
-      "checkedAt": "2026-12-11T19:36:44.919Z"
-    },
-    {
       "key": "893fd290d7b6128e",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2540,7 +2532,15 @@
       "skipReason": "duplicate",
       "snippet": "🏭 UZUNKÖPRÜ ATATÜRK ORGANİZE SANAYİ BÖLGESİ’NDE GELECEĞE YÖNELİK ÇALIŞMALAR DEĞERLENDİRİLDİ Uzunköp",
       "checkedAt": "2026-12-15T19:35:49.709Z"
+    },
+    {
+      "key": "29851a22244d68df",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Türkiye U19 Futsal Milli Takımı, Yunanistan ile oynayacağı iki özel karşılaşma öncesinde Edirne’de h",
+      "checkedAt": "2026-12-15T20:05:52.505Z"
     }
   ],
-  "lastUpdated": "2026-12-15T19:35:49.709Z"
+  "lastUpdated": "2026-12-15T20:05:52.506Z"
 }
