@@ -1,32 +1,6 @@
 {
   "items": [
     {
-      "key": "1941433e76bddcef",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "EDİRNE'NİN TURİZMİ TRABZON'DA TANITILIYOR",
-      "snippet": "Lokum Turizm tarafından Trabzon’da düzenlenen organizasyonla Edirne’nin turizm potansiyeli Karadeniz bölgesine tanıtılıy",
-      "checkedAt": "2026-12-11T14:07:03.894Z"
-    },
-    {
-      "key": "016c87a3194379b5",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Trabzon'dan Edirne'ye Turizm Köprüsü",
-      "snippet": "Karadeniz'den Edirne'ye Turizm Köprüsü https://www.edirneninsesi.com.tr/karadeniz-den-edirne-ye-turizm-koprusu/45816/",
-      "checkedAt": "2026-12-11T14:07:35.512Z"
-    },
-    {
-      "key": "9e011765003d2b07",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "handled_by_dedicated_module",
-      "snippet": "Fırtına Yarın Öğle Saatlerinde Başlayacak https://www.edirneninsesi.com.tr/firtina-yarin-ogle-saatle",
-      "checkedAt": "2026-12-11T14:07:48.705Z"
-    },
-    {
       "key": "75244009ee597679",
       "pageName": "Trakya Üniversitesi",
       "status": "PUBLISHED",
@@ -2541,7 +2515,33 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-genclere-yonelik-teknoloji-projeleri-degerlendirildi/520",
       "checkedAt": "2026-12-15T14:07:16.351Z"
+    },
+    {
+      "key": "18bfb5d789b0698c",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Aheste Ayşekadın Tesisleri Hizmetinizde",
+      "snippet": "☕ AHESTE’DE BULUŞALIM! Bir fincan kahve, keyifli bir mola, dostlarla güzel sohbetler… Trakya Üniversitesi Aheste Ayşekad",
+      "checkedAt": "2026-12-15T14:36:25.021Z"
+    },
+    {
+      "key": "2ad10a0252f88035",
+      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "HENDEK OPERASYONLARININ 11. YILI Bir devletin egemenliği tartışmaya açılamaz, bir milletin güvenliği",
+      "checkedAt": "2026-12-15T14:36:50.533Z"
+    },
+    {
+      "key": "8d5c3b3b14d66302",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE İLK YARDIM EĞİTİMLERİ DEVAM EDİYOR",
+      "snippet": "TRAKYA ÜNİVERSİTESİNDE İLK YARDIM EĞİTİMLERİ DEVAM EDİYOR Trakya Üniversitesinde akademik ve idari personelin ilk yardım",
+      "checkedAt": "2026-12-15T14:37:23.568Z"
     }
   ],
-  "lastUpdated": "2026-12-15T14:07:16.351Z"
+  "lastUpdated": "2026-12-15T14:37:23.569Z"
 }
