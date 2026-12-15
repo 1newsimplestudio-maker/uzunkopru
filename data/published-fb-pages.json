@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "2e5b5dfa74b0fa27",
-      "pageName": "Trakya Üniversitesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "🏛️ İstanbul Üniversitesi Senato Üyelerinden Sağlık Müzesine Ziyaret “Payitahtlar Buluşuyor” etkinli",
-      "checkedAt": "2026-12-11T09:05:55.343Z"
-    },
-    {
       "key": "1fc8dd3b382a873c",
       "pageName": "İlkhaber Gazetesi",
       "status": "SKIPPED",
@@ -2542,7 +2534,15 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Lüleburgaz'da korkutan kaza! Otomobil ters döndü https://www.edirneninsesi.com.tr/luleburgaz-da-kork",
       "checkedAt": "2026-12-15T08:37:40.502Z"
+    },
+    {
+      "key": "270537b0a9ddae6d",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/otomobil-devrildi-1-yarali/52073/",
+      "checkedAt": "2026-12-15T08:44:05.923Z"
     }
   ],
-  "lastUpdated": "2026-12-15T08:37:40.502Z"
+  "lastUpdated": "2026-12-15T08:44:05.923Z"
 }
