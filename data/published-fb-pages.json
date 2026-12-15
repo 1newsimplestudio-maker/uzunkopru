@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "6318678db94c458b",
-      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "UZUNKÖPRÜ'DE HALK BULUŞMASI: MESCİT MAHALLESİ'NDE BİR ARAYA GELİNDİ",
-      "snippet": "🇹🇷 MESCİT MAHALLEMİZDE HALKIMIZLA OMUZ OMUZA, AYNI İNANÇLA! 🤝 Mescit Mahallemizde hemşehrilerimizle bir araya gelerek",
-      "checkedAt": "2026-12-11T19:06:22.278Z"
-    },
-    {
       "key": "696a1fe6aaeed320",
       "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
       "status": "SKIPPED",
@@ -2541,7 +2532,15 @@
       "cardTitle": "OLİN KAVŞAĞI'NDA 9 GÖÇMEN YAKALANDI",
       "snippet": "Edirne’de yasa dışı yollarla sınırı geçmeye hazırlandıkları belirlenen 9 düzensiz göçmen, polis ekiplerinin gerçekleştir",
       "checkedAt": "2026-12-15T18:37:15.446Z"
+    },
+    {
+      "key": "4eac5cfd3ef6752f",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "🏭 UZUNKÖPRÜ ATATÜRK ORGANİZE SANAYİ BÖLGESİ’NDE GELECEĞE YÖNELİK ÇALIŞMALAR DEĞERLENDİRİLDİ Uzunköp",
+      "checkedAt": "2026-12-15T19:35:49.709Z"
     }
   ],
-  "lastUpdated": "2026-12-15T18:37:15.447Z"
+  "lastUpdated": "2026-12-15T19:35:49.709Z"
 }
