@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "83d1a61d73276359",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Kaza, Atatürk Mahallesi Prof. Dr. Tayyip Gökbilgin Sokak üzerinde bulunan bir sitenin bahçesinde mey",
-      "checkedAt": "2026-12-10T20:06:54.853Z"
-    },
-    {
       "key": "c71a1c38fe3496e7",
       "pageName": "Trakya Üniversitesi",
       "status": "SKIPPED",
@@ -2544,7 +2536,15 @@
       "cardTitle": "DÜNYA TÜRK DİLİ AİLESİ GÜNÜ KUTLU OLSUN",
       "snippet": "Bir dil, yalnızca kelimelerden ibaret değildir; bir milletin hafızası, kültürü ve geleceğe bıraktığı en kıymetli mirasıd",
       "checkedAt": "2026-12-15T05:06:32.359Z"
+    },
+    {
+      "key": "edc2b11a29e7e3bc",
+      "pageName": "İYİ Parti Uzunköprü İlçe Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "12–18 Aralık Tutum, Yatırım ve Yerli Malı Haftası kapsamında Cumhuriyetin kazanımlarını yerli üretim",
+      "checkedAt": "2026-12-15T06:05:53.432Z"
     }
   ],
-  "lastUpdated": "2026-12-15T05:06:32.361Z"
+  "lastUpdated": "2026-12-15T06:05:53.433Z"
 }
