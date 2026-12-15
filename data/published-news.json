@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/trakya-universitesi-ile-sisecam-arasinda-is-birligi/201955",
-      "title": "Trakya Üniversitesi ile Şişecam arasında iş birliği",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-11T10:15:57.865Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/gundem/uzunkopru-de-sut-kardesler-tiyatro-oyunu-sahnelenecek-227837",
-      "title": "Uzunköprü’de “Süt Kardeşler” Tiyatro Oyunu Sahnelenecek",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-11T11:15:49.243Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/asayis/edirne-de-uyusturucu-operasyonunda-6-supheli-gozaltina-alindi-227843",
-      "title": "Edirne'de Uyuşturucu Operasyonunda 6 Şüpheli Gözaltına Alındı",
-      "cardTitle": "KEŞAN'DA UYUŞTURUCU OPERASYONU: 6 ŞÜPHELİ YAKALANDI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-11T11:16:05.293Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/losemiye-yenik-dustu-genc-veterinere-son-gorev-227867",
       "title": "Lösemiye Yenik Düştü; Genç Veterinere Son Görev",
       "cardTitle": "GENÇ VETERİNER HEKİM SENAY TATLIOĞLU BARLAS SON YOLCULUĞUNA UĞURLANDI",
@@ -579,7 +559,27 @@
       "visualMode": "original_photo",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-15T11:15:59.729Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/guncel/egitim-isten-cumhuriyetci-egitim-kurultayi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=egitim-isten-cumhuriyetci-egitim-kurultayi",
+      "title": "Eğitim-İş'ten Cumhuriyetçi Eğitim Kurultayı'",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-15T12:15:50.622Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/u19-futsal-milli-takimi-saglik-muzesi-ni-ziyaret-etti-228704",
+      "title": "U19 Futsal Milli Takımı, Sağlık Müzesi'ni Ziyaret Etti",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-15T12:15:55.022Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/saglik/kesanda-organ-bagisi-egitimi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kesanda-organ-bagisi-egitimi",
+      "title": "Keşan'da organ bağışı eğitimi",
+      "cardTitle": "KEŞAN'DA ORGAN BAĞIŞI HALK EĞİTİMİ DÜZENLENECEK",
+      "visualMode": "original_photo",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-15T12:16:10.117Z"
     }
   ],
-  "lastUpdated": "2026-12-15T11:15:59.729Z"
+  "lastUpdated": "2026-12-15T12:16:10.117Z"
 }
