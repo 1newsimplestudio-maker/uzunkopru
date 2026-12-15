@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "c7d29e6c2113920b",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Hamzabeyli'de Gümrük Çalışmaları, Dombay'da Köy Talepleri Ele Alındı https://www.edirneninsesi.com.t",
-      "checkedAt": "2026-12-11T12:36:47.551Z"
-    },
-    {
-      "key": "cab8c15a585ae21f",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Margi AVM'de Garaj İndirim Günleri Başladı",
-      "snippet": "Margi AVM’de Garaj İndirim Günleri tüm hızıyla sürüyor Margi AVM’de başlayan U.S. Polo Assn. ve Pierre Cardin Garaj İndi",
-      "checkedAt": "2026-12-11T12:37:13.230Z"
-    },
-    {
       "key": "6194268edaf4697c",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2541,7 +2524,25 @@
       "skipReason": "duplicate",
       "snippet": "EDİRNE BELEDİYESİNDEN ATIK YAĞ ÇAĞRISI Edirne Belediyesi, çevrenin ve su kaynaklarının korunması ama",
       "checkedAt": "2026-12-15T12:36:35.443Z"
+    },
+    {
+      "key": "b1171da830a95cfd",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ÇİÇEKÇİLERDEN ZABITAYA DENETİM ÇAĞRISI",
+      "snippet": "Çiçekçilerden Zabıtaya Denetim Çağrısı https://www.edirneninsesi.com.tr/cicekcilerden-zabitaya-denetim-cagrisi/45890/",
+      "checkedAt": "2026-12-15T13:06:31.447Z"
+    },
+    {
+      "key": "130280fbde18d19b",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Yıldırım Beyazıt Lisesi'nden Kızılay'a Anlamlı Destek",
+      "snippet": "Öğrenciler, Öğretmenler ve Veliler İhtiyaç Sahipleri İçin Birleşti https://www.edirneninsesi.com.tr/ogrenciler-ogretmenl",
+      "checkedAt": "2026-12-15T13:07:01.968Z"
     }
   ],
-  "lastUpdated": "2026-12-15T12:36:35.443Z"
+  "lastUpdated": "2026-12-15T13:07:01.969Z"
 }
