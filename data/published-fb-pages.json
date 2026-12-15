@@ -1,66 +1,6 @@
 {
   "items": [
     {
-      "key": "833904aa84b63944",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "Edirne Kapıkule Gümrük Kapısı’nda gerçekleştirilen başarılı operasyonda, bir tırda bulunan 74 plasti",
-      "checkedAt": "2026-12-11T08:08:42.663Z"
-    },
-    {
-      "key": "69f0614697ea4163",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "JANDARMADAN KAÇAK ALKOL OPERASYONU: 26 BİN LİTRE ELE GEÇİRİLDİ Edirne'de jandarma ekiplerince düzenl",
-      "checkedAt": "2026-12-11T08:08:42.663Z"
-    },
-    {
-      "key": "1acb97eee0e3cd0e",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Kimya Öğrencilerinden Laboratuvar Eğitimi",
-      "snippet": "KİMYA BÖLÜMÜ ÖĞRENCİLERİNDEN LABORATUVARDA UYGULAMALI EĞİTİM Uzunköprü Mimar Muslihiddin Mesleki ve Teknik Anadolu Lises",
-      "checkedAt": "2026-12-11T08:09:09.421Z"
-    },
-    {
-      "key": "39c6713ec7ada1cd",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "MİLLÎ EĞİTİM BAKAN MÜŞAVİRİ AYBİRDİ EĞİTİM YATIRIMLARI YERİNDE İNCELENDİ Millî Eğitim Bakanlığı Baka",
-      "checkedAt": "2026-12-11T08:09:15.430Z"
-    },
-    {
-      "key": "fc30538727c5b4b4",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "UTSO'da Stratejik Plan Hazırlıklarında Son Aşama",
-      "snippet": "UTSO'DA STRATEJİK PLAN HAZIRLIKLARINDA SON AŞAMAYA GELİNDİ Uzunköprü Ticaret ve Sanayi Odası'nın (UTSO) ilçenin ekonomik",
-      "checkedAt": "2026-12-11T08:09:42.725Z"
-    },
-    {
-      "key": "8efbe8a05d4108b2",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "SÜT KARDEŞLER OYUNU UZUNKÖPRÜ'DE SAHNELENECEK",
-      "snippet": "🎭 Tiyatro Severleri “Süt Kardeşler” Oyununa Bekliyoruz! Çanakkale Belediye Tiyatrosu tarafından sahnelenen, İsmail Gali",
-      "checkedAt": "2026-12-11T08:36:08.251Z"
-    },
-    {
-      "key": "22fcfb4dc195898d",
-      "pageName": "Hür Gazete",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ULTRASLAN UZUNKÖPRÜ'DEN KANDİL İKRAMI",
-      "snippet": "ULTRASLAN UZUNKÖPRÜ’DEN KANDİL İKRAMI ultrAslan Uzunköprü Temsilciliği, mübarek üç ayların başlangıcı ve Regaip Kandili ",
-      "checkedAt": "2026-12-11T08:36:39.133Z"
-    },
-    {
       "key": "1de263bb9794b43b",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2541,7 +2481,66 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "UZUNKÖPRÜ'DE KADIN EMEĞİ SOFRALARA TAŞINIYOR Uzunköprü Belediyesi Uzunköprü Çağdaş Kadınlar İşletme ",
       "checkedAt": "2026-12-15T07:37:34.751Z"
+    },
+    {
+      "key": "16181d9680059f46",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Küçük Çocuk Hastanelik Oldu https://www.edirneninsesi.com.tr/kucuk-cocuk-hastanelik-oldu/45872/",
+      "checkedAt": "2026-12-15T08:05:53.474Z"
+    },
+    {
+      "key": "c86718c152e6f25a",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "snippet": "https://www.edirnegazetesi.com.tr/pgl-de-hafta-ici-mesaisi/52071/",
+      "checkedAt": "2026-12-15T08:06:00.514Z"
+    },
+    {
+      "key": "dbf2ee5a7cbf481c",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "YEMEK SİPARİŞİNDEKİ UYARI KART VURGUNUNU ORTAYA ÇIKARDI",
+      "snippet": "Yemek Siparişindeki Uyarı, Kart Vurgununu Ortaya Çıkardı https://www.edirneninsesi.com.tr/yemek-siparisindeki-uyari-kart",
+      "checkedAt": "2026-12-15T08:06:26.272Z"
+    },
+    {
+      "key": "ce3237416ebada6c",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNELİ TENİSÇİ TÜRKİYE BEŞİNCİSİ OLDU",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirneli-tenisci-turkiye-besincisi-oldu/52070/",
+      "checkedAt": "2026-12-15T08:06:54.531Z"
+    },
+    {
+      "key": "f3bf0538cb2924b9",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "SOSYAL MEDYA HESAPLARINA SIZIP DOLANDIRDILAR",
+      "snippet": "Dijital Hesaplarına Sızıp Dolandırdılar https://www.edirneninsesi.com.tr/dijital-hesaplarina-sizip-dolandirdilar/45870/",
+      "checkedAt": "2026-12-15T08:07:21.389Z"
+    },
+    {
+      "key": "24c1934c3071a12f",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Korkutarak Parasını Aldılar https://www.edirneninsesi.com.tr/korkutarak-parasini-aldilar/45869/",
+      "checkedAt": "2026-12-15T08:07:30.803Z"
+    },
+    {
+      "key": "543c62dcdfd28121",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Dombay Köyü Camisinde Yangın Sonrası İnceleme https://www.edirneninsesi.com.tr/dombay-koyu-camisinde",
+      "checkedAt": "2026-12-15T08:07:44.167Z"
     }
   ],
-  "lastUpdated": "2026-12-15T07:37:34.751Z"
+  "lastUpdated": "2026-12-15T08:07:44.167Z"
 }
