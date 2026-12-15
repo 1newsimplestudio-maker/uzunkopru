@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/trakya-universitesinin-goz-klinigi-akredite-edildi/202016",
-      "title": "Trakya Üniversitesi'nin göz kliniği akredite edildi",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-11T13:15:52.179Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-deki-o-projeye-halk-sagligi-ve-icme-suyunun-korunmasi-icin-iptal-227876",
       "title": "Edirne’deki O Projeye Halk Sağlığı ve İçme Suyunun Korunması İçin İptal",
       "cardTitle": "LALAPAŞA'DA KAKLER OCAĞI PROJESİNE ÇED İPTALİ",
@@ -579,7 +573,15 @@
       "visualMode": "original_photo",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-15T13:16:12.730Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/eybaldan-ihtiyac-sahiplerine-el-emegi-destek/203026",
+      "title": "EYBAL’dan ihtiyaç sahiplerine el emeği destek",
+      "cardTitle": "YILDIRIM BEYAZIT ANADOLU LİSESİ'NDEN KIZILAY'A ANLAMLI DESTEK",
+      "visualMode": "original_photo",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-15T14:16:23.614Z"
     }
   ],
-  "lastUpdated": "2026-12-15T13:16:12.730Z"
+  "lastUpdated": "2026-12-15T14:16:23.614Z"
 }
