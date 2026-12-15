@@ -1,32 +1,6 @@
 {
   "items": [
     {
-      "key": "153e74b9d7769225",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne'de 16 Milyon Liralık Zam Yükü Önlendi https://www.edirneninsesi.com.tr/edirne-de-16-milyon-li",
-      "checkedAt": "2026-12-11T15:07:48.009Z"
-    },
-    {
-      "key": "96e3dd6ba6c48f35",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Balkanlarda Alevilik Ve Bektaşilik Sempozyumu Bildiriler Kitabı Yayımlandı",
-      "snippet": "TRAKYA ÜNİVERSİTESİNİN EV SAHİPLİĞİNDE DÜZENLENEN ULUSLARARASI BALKANLARDA ALEVİLİK VE BEKTAŞİLİK SEMPOZYUMUNUN BİLDİRİL",
-      "checkedAt": "2026-12-11T15:35:58.881Z"
-    },
-    {
-      "key": "56eb89ae8f898b48",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "VALİ KARAKAYA'YA KOMUTANLARDAN ZİYARET",
-      "snippet": "Valimiz Ahmet Karakaya’ya bugün; 📌 5’inci Kolordu Komutanı Gazi Tümgeneral Davut Ala 📌 Jandarma Genel Komutanlığı Tayi",
-      "checkedAt": "2026-12-11T16:38:04.403Z"
-    },
-    {
       "key": "03d499f3bef6c408",
       "pageName": "Uzunköprü Belediyesi",
       "status": "PUBLISHED",
@@ -2541,7 +2515,33 @@
       "cardTitle": "BAŞKAN GENCAN'DAN FUTSALCILARA ZİYARET",
       "snippet": "Başkan Gencan'dan Oyunculara Başarı Dileği Yunanistan ile Türkiye arasında oynanacak futsal karşılaşması öncesinde Edirn",
       "checkedAt": "2026-12-15T16:37:07.021Z"
+    },
+    {
+      "key": "a7d3f92976e0f140",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Vali Karakaya'ya Kurum Ziyareti",
+      "snippet": "Valimiz Ahmet Karakaya’ya; 📌4’üncü Mekanize Piyade Tugay Komutanı Tuğgenaral Gürcan Sezengöz, 📌İpsala Belediye Başkanı",
+      "checkedAt": "2026-12-15T18:06:17.958Z"
+    },
+    {
+      "key": "0b0e6dd0fcbb8405",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "UZUNKÖPRÜ ATATÜRK OSB TOPLANTISI GERÇEKLEŞTİRİLDİ",
+      "snippet": "Uzunköprü Atatürk Organize Sanayi Bölgesi (OSB) Müteşebbis Heyet Toplantısı, Valimiz Ahmet Karakaya Başkanlığında yapıld",
+      "checkedAt": "2026-12-15T18:07:04.369Z"
+    },
+    {
+      "key": "8e2edd77e7917d3a",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "Edirne Organize Sanayi Bölgesi (OSB) Müteşebbis Heyet Toplantısı, Valimiz Ahmet Karakaya Başkanlığın",
+      "checkedAt": "2026-12-15T18:07:04.370Z"
     }
   ],
-  "lastUpdated": "2026-12-15T16:37:07.022Z"
+  "lastUpdated": "2026-12-15T18:07:04.370Z"
 }
