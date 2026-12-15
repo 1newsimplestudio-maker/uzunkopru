@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "060088311c2f57a8",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Edirne Sarayı İçin Porselen Müjdesi",
-      "snippet": "Osmanlı'nın Porselen Hazineleri Edirne Sarayı'nda Sergilenecek https://www.edirneninsesi.com.tr/osmanli-nin-porselen-haz",
-      "checkedAt": "2026-12-11T09:36:50.700Z"
-    },
-    {
       "key": "288a969f442a629b",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2541,7 +2532,16 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Kırklareli'nin Lüleburgaz ilçesinde devrilen otomobilin sürücüsü yaralandı. Alınan bilgiye göre, C.K",
       "checkedAt": "2026-12-15T09:06:07.294Z"
+    },
+    {
+      "key": "21c40ec53115571a",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "ÇAVUŞBEY'DE PİS SU İSYANI",
+      "snippet": "Edirne’nin Çavuşbey Mahallesi’nde yaşanan pis su sorunu mahalle sakinlerini mağdur ediyor. Mescit Sokak’ta ortaya çıkan ",
+      "checkedAt": "2026-12-15T09:36:09.170Z"
     }
   ],
-  "lastUpdated": "2026-12-15T09:06:07.294Z"
+  "lastUpdated": "2026-12-15T09:36:09.172Z"
 }
