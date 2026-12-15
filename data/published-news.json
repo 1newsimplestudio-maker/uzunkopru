@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://hudutgazetesi.com/guncel/ciftcimizin-emegi-sogukta-borcu-kapida-bekletilemez/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ciftcimizin-emegi-sogukta-borcu-kapida-bekletilemez",
-      "title": "‘Çiftçimizin emeği soğukta, borcu kapıda bekletilemez’",
-      "cardTitle": "ŞADAN ŞİMŞEK'TEN TMO KAPSAMINDAKİ ÇİFTÇİLERE ZİYARET VE ÇAĞRI",
-      "visualMode": "original_photo",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-11T03:16:08.944Z"
-    },
-    {
       "link": "https://hudutgazetesi.com/guncel/kadinlara-sanatla-farkindalik/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kadinlara-sanatla-farkindalik",
       "title": "Kadınlara ‘sanatla’ farkındalık",
       "cardTitle": "EDİRNE'DE KADINLARA SANATLA FARKINDALIK ETKİNLİĞİ DÜZENLENDİ",
@@ -579,7 +571,15 @@
       "title": "İpsala’da gülen taraf Yeniimaretspor",
       "cardTitle": "SKIPPED",
       "publishedAt": "2026-12-15T03:15:48.214Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/siyaset/edirnenin-vekillerinin-meclis-karnesi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnenin-vekillerinin-meclis-karnesi",
+      "title": "Edirne’nin vekillerinin Meclis karnesi",
+      "cardTitle": "EDİRNE MİLLETVEKİLLERİNİN MECLİS KARNESİ",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-15T04:16:15.509Z"
     }
   ],
-  "lastUpdated": "2026-12-15T03:15:48.230Z"
+  "lastUpdated": "2026-12-15T04:16:15.509Z"
 }
