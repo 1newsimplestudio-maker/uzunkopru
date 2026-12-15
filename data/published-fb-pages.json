@@ -1,47 +1,6 @@
 {
   "items": [
     {
-      "key": "1de263bb9794b43b",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/profillerin-icinden-uyusturucu-cikti/52021/",
-      "checkedAt": "2026-12-11T08:36:52.477Z"
-    },
-    {
-      "key": "689b0ed09a55a086",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-nin-ihracat-rotasi-bulgaristan/52020/",
-      "checkedAt": "2026-12-11T08:37:00.055Z"
-    },
-    {
-      "key": "5f4f89ce8d9ecefa",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "commercial_ad",
-      "snippet": "Evinizde o sıcak yeni yıl atmosferini kurma vakti geldi! Işıl ışıl çam ağaçlarından her tarza uygun ",
-      "checkedAt": "2026-12-11T08:37:07.700Z"
-    },
-    {
-      "key": "22ed5b4e5f42b393",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "BULGARİSTAN'DAN KAPIDA VİZE ADIMI",
-      "snippet": "Bulgaristan, Türk turist sayısını artırmak amacıyla Türkiye ile kapıda vize uygulamasını hayata geçirmek için çalışma ba",
-      "checkedAt": "2026-12-11T08:37:37.108Z"
-    },
-    {
-      "key": "5bdd1b56682b5a70",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "ultrAslan Uzunköprü’den Kandil Gecesinde Anlamlı Buluşma... ​Sarı-kırmızılı taraftar grubu ultrAslan",
-      "checkedAt": "2026-12-11T09:05:49.602Z"
-    },
-    {
       "key": "2e5b5dfa74b0fa27",
       "pageName": "Trakya Üniversitesi",
       "status": "SKIPPED",
@@ -2540,7 +2499,50 @@
       "skipReason": "duplicate",
       "snippet": "Dombay Köyü Camisinde Yangın Sonrası İnceleme https://www.edirneninsesi.com.tr/dombay-koyu-camisinde",
       "checkedAt": "2026-12-15T08:07:44.167Z"
+    },
+    {
+      "key": "21b4c5e50e215eda",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MERİÇ'TE KAZA: YAŞLI VATANDAŞ YARALANDI",
+      "snippet": "Meriç'te Geri Manevra Kazası: Yaşlı Vatandaş Yaralandı https://www.edirneninsesi.com.tr/meric-te-geri-manevra-kazasi-yas",
+      "checkedAt": "2026-12-15T08:36:31.614Z"
+    },
+    {
+      "key": "c76de7b534b34c55",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE REKOR ALKOLLÜ SÜRÜCÜ YAKALANDI",
+      "snippet": "3,38 Promil Alkolle Direksiyon Başında Yakalandı https://www.edirneninsesi.com.tr/3-38-promil-alkolle-direksiyon-basinda",
+      "checkedAt": "2026-12-15T08:36:58.093Z"
+    },
+    {
+      "key": "26a54482ec3eef1c",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Caddede Seyir Halindeyken Bir Anda Yere Düştüler",
+      "checkedAt": "2026-12-15T08:37:04.591Z"
+    },
+    {
+      "key": "77f4e305bd74fd5d",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN'DA 3.5 MİLYONLUK DOLANDIRICILIK ŞOKU",
+      "snippet": "Milyonluk Mağduriyet Polise Taşındı https://www.edirneninsesi.com.tr/milyonluk-magduriyet-polise-tasindi/45876/",
+      "checkedAt": "2026-12-15T08:37:28.895Z"
+    },
+    {
+      "key": "9e25f840281488ec",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Lüleburgaz'da korkutan kaza! Otomobil ters döndü https://www.edirneninsesi.com.tr/luleburgaz-da-kork",
+      "checkedAt": "2026-12-15T08:37:40.502Z"
     }
   ],
-  "lastUpdated": "2026-12-15T08:07:44.167Z"
+  "lastUpdated": "2026-12-15T08:37:40.502Z"
 }
