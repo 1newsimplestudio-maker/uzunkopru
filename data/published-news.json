@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://hudutgazetesi.com/guncel/kadinlara-sanatla-farkindalik/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kadinlara-sanatla-farkindalik",
-      "title": "Kadınlara ‘sanatla’ farkındalık",
-      "cardTitle": "EDİRNE'DE KADINLARA SANATLA FARKINDALIK ETKİNLİĞİ DÜZENLENDİ",
-      "visualMode": "original_photo",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-11T04:16:02.225Z"
-    },
-    {
       "link": "https://hudutgazetesi.com/guncel/isci-anketinden-stres-siddet-ve-mobing-cikti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=isci-anketinden-stres-siddet-ve-mobing-cikti",
       "title": "İşçi anketinden stres, şiddet ve mobing çıktı!",
       "cardTitle": "SKIPPED",
@@ -579,7 +571,15 @@
       "visualMode": "custom_card",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-15T04:16:15.509Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/uzunkoprulu-ogrenciler-okul-sporlarinda-il-birincisi-oldu-228563",
+      "title": "Uzunköprülü Öğrenciler Okul Sporlarında İl Birincisi Oldu",
+      "cardTitle": "UZUNKÖPRÜLÜ ÖĞRENCİLERDEN SPORDA BÜYÜK BAŞARI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-15T07:16:03.485Z"
     }
   ],
-  "lastUpdated": "2026-12-15T04:16:15.509Z"
+  "lastUpdated": "2026-12-15T07:16:03.485Z"
 }
