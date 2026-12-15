@@ -1,116 +1,6 @@
 {
   "items": [
     {
-      "key": "a8687afc334cb170",
-      "pageName": "Keşan Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Şehitlik Parkı'nda Çalışmalar Sürüyor",
-      "snippet": "Şehitlik Parkı’nda bakım, onarım ve düzenleme çalışmalarımızı sürdürüyoruz. Şehitlerimizin aziz hatırasını yaşatan bu an",
-      "checkedAt": "2026-12-11T11:36:08.036Z"
-    },
-    {
-      "key": "199aaa13adcf6c9f",
-      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Partimizin Kurucular Kurulu Üyesi ve Kurucu Teşkilat Başkanımız Sayın Ayhan EREL, Parti Sözcülüğü gö",
-      "checkedAt": "2026-12-11T11:36:14.512Z"
-    },
-    {
-      "key": "183a59e7c94cd6bb",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "6 Bin 676 Adet Tıbbi Ürün Ele Geçirildi https://www.edirneninsesi.com.tr/6-bin-676-adet-tibbi-urun-e",
-      "checkedAt": "2026-12-11T11:36:22.265Z"
-    },
-    {
-      "key": "6344d2e71e427fdb",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "BAŞKAN GENCAN ESNAFLA BULUŞTU",
-      "snippet": "https://www.edirnegazetesi.com.tr/gencan-esnafla-bulustu/52026/",
-      "checkedAt": "2026-12-11T11:36:47.459Z"
-    },
-    {
-      "key": "b1d026dc376f14ff",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "obituary_or_condolence",
-      "snippet": "Veteriner Hekim Barlas'a Gözyaşlarıyla Veda https://www.edirneninsesi.com.tr/veteriner-hekim-barlas-",
-      "checkedAt": "2026-12-11T11:37:05.689Z"
-    },
-    {
-      "key": "22b302e50e58deda",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "condolence_notice",
-      "snippet": "https://www.edirnegazetesi.com.tr/genc-kadinin-aci-vedasi/52025/",
-      "checkedAt": "2026-12-11T11:37:12.334Z"
-    },
-    {
-      "key": "c92c961834654f93",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Balkanlar'da Kandil Gecesi Dualarla Yaşandı https://www.edirneninsesi.com.tr/balkanlar-da-kandil-gec",
-      "checkedAt": "2026-12-11T11:37:30.616Z"
-    },
-    {
-      "key": "545957c4759ed7af",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "BULGARİSTAN'DAN VİZE KOLAYLIĞI ADIMI",
-      "snippet": "Bulgaristan'dan Türkiye'ye Turizm Hamlesi https://www.edirneninsesi.com.tr/bulgaristan-dan-turkiye-ye-turizm-hamlesi/458",
-      "checkedAt": "2026-12-11T11:37:57.608Z"
-    },
-    {
-      "key": "4da665f6945489ea",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Halkalı-Çerkezköy-Uzunköprü Bölgesel Treni Seferde",
-      "snippet": "Raylarda Trakya Manzarası, Hedef Edirne https://www.edirneninsesi.com.tr/raylarda-trakya-manzarasi-hedef-edirne/45806/",
-      "checkedAt": "2026-12-11T11:38:32.367Z"
-    },
-    {
-      "key": "1c9e17f9a2aba834",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "VALİ KARAKAYA'DAN DOMBAY KÖYÜ ZİYARETİ",
-      "snippet": "📍Lalapaşa / Dombay Köyü Valimiz Ahmet Karakaya, Lalapaşa İlçemize bağlı Dombay köyümüzü ziyaret ederek vatandaşlarımızl",
-      "checkedAt": "2026-12-11T12:06:28.862Z"
-    },
-    {
-      "key": "5338acd47851996d",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "KIŞ AYLARINDA YATAK ODASI SICAKLIĞI UYKU KALİTESİNİ ETKİLİYOR Kış aylarında soğuk havanın etkisiyle ",
-      "checkedAt": "2026-12-11T12:06:35.618Z"
-    },
-    {
-      "key": "1cc2a9e562985940",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "NEHİRDEN KURTARILAN KÖPEK MERİÇ KAYIP",
-      "snippet": "https://www.edirnegazetesi.com.tr/nehirden-kurtuldu-simdi-kayip/52028/",
-      "checkedAt": "2026-12-11T12:06:57.804Z"
-    },
-    {
-      "key": "f2a31c42bb84de23",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "İstanbul ile Trakya arasındaki demir yolu ulaşımında öne çıkan Halkalı–Çerkezköy–Uzunköprü hattı, Ed",
-      "checkedAt": "2026-12-11T12:07:04.013Z"
-    },
-    {
       "key": "9952b1cc7ecbdcb4",
       "pageName": "Edirne Valiliği",
       "status": "PUBLISHED",
@@ -2543,7 +2433,116 @@
       "skipReason": "other_province_main_subject",
       "snippet": "https://www.edirnegazetesi.com.tr/turklere-5-yillik-schengen-vizesi-firsati/52075/",
       "checkedAt": "2026-12-15T11:36:06.260Z"
+    },
+    {
+      "key": "3cee799df1c39ba6",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Saraçlar Caddesi'nde Yeni Yıl Stantları Açıldı",
+      "snippet": "🎄 Yeni yılın renkleri, kadın emeğiyle Saraçlar Caddesi’nde! Kadın üreticilerimizin özenle hazırladığı el emeği, göz nur",
+      "checkedAt": "2026-12-15T12:06:03.755Z"
+    },
+    {
+      "key": "d964da5ffb93cecd",
+      "pageName": "Keşan Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Keşan Belediyesi Aralık Ayı Olağanüstü Meclis Toplantısı",
+      "checkedAt": "2026-12-15T12:06:08.867Z"
+    },
+    {
+      "key": "837396a80fc61544",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KADIN ÜRETİCİLERİN EL EMEĞİ SARAÇLAR'DA GÖRÜCÜYE ÇIKTI",
+      "snippet": "https://www.edirnegazetesi.com.tr/kadinlarin-el-emegi-saraclar-da-gorucuye-cikti/52079/",
+      "checkedAt": "2026-12-15T12:06:29.456Z"
+    },
+    {
+      "key": "3b67f41c2116bb27",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Edirne Şampiyonu Makak, Türkiye Şampiyonası'nda",
+      "snippet": "Edirne Şampiyonu Yarkın Cevat Makak, Türkiye Şampiyonası'nda Ringe Çıkacak https://www.edirneninsesi.com.tr/edirne-sampi",
+      "checkedAt": "2026-12-15T12:06:50.589Z"
+    },
+    {
+      "key": "91ff5343dccff9f8",
+      "pageName": "Edirne Postası",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "EDİRNE’NİN TARIMDA GELECEĞİ MASAYA YATIRILIYOR… Edirne Belediyesi, tarımın geleceği, gıda güvenliği ",
+      "checkedAt": "2026-12-15T12:07:03.016Z"
+    },
+    {
+      "key": "712a9f44752956e5",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Bulgaristan’ın Kapitan Andreevo Sınır Kapısı’nda Türkiye’den Almanya’ya yük taşıyan Türk plakalı tır",
+      "checkedAt": "2026-12-15T12:07:07.782Z"
+    },
+    {
+      "key": "289c2c73275710a8",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Sahadan Tarihe: U19 Millilerin Edirne Turu https://www.edirneninsesi.com.tr/sahadan-tarihe-u19-milli",
+      "checkedAt": "2026-12-15T12:07:21.833Z"
+    },
+    {
+      "key": "8e526e1c1e191e6e",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EMEKLİLER DERNEĞİ'NDEN TÜRK-İŞ'E ÇAĞRI",
+      "snippet": "EDİRNE EMEKLİLER DERNEĞİ’NDEN TÜRK-İŞ’E ÇAĞRI… Edirne Emekliler Derneği (EED), Asgari Ücret Tespit Komisyonu’nun Türk-İş",
+      "checkedAt": "2026-12-15T12:07:43.071Z"
+    },
+    {
+      "key": "2882b336b4275c8b",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/bir-inekle-basladi-100-buyukbaslik-ciftlik-kurdu/52078/",
+      "checkedAt": "2026-12-15T12:07:49.001Z"
+    },
+    {
+      "key": "ba1afbdcf62f236f",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Edirne’ye komşu Bulgaristan’ın Kapitan Andreevo Gümrük Kapısı’nda gerçekleştirilen kontrollerde, taş",
+      "checkedAt": "2026-12-15T12:07:53.375Z"
+    },
+    {
+      "key": "fa7b331fdf368221",
+      "pageName": "Edirne Postası",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "PROF.DR.LEVENT ÖZTÜRK’E BÜYÜK ÖDÜL… Trakya Üniversitesi, akademik alanda önemli bir başarıya daha im",
+      "checkedAt": "2026-12-15T12:08:05.491Z"
+    },
+    {
+      "key": "3c5fb2f0732d7e95",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Taş Yükünün Altından Kaçak Sigara Çıktı https://www.edirneninsesi.com.tr/tas-yukunun-altindan-kacak-",
+      "checkedAt": "2026-12-15T12:08:16.719Z"
+    },
+    {
+      "key": "6c82b2b2953bc71c",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "HÜKÜMET CADDESİ'NDE SU ÇİLESİ",
+      "snippet": "Hükümet Caddesi'nde Su Çilesi: Vatandaşlar Dört Gündür Susuz https://www.edirneninsesi.com.tr/hukumet-caddesi-nde-su-cil",
+      "checkedAt": "2026-12-15T12:08:39.404Z"
     }
   ],
-  "lastUpdated": "2026-12-15T11:36:06.260Z"
+  "lastUpdated": "2026-12-15T12:08:39.405Z"
 }
