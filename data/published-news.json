@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-valiligi-nden-kuvvetli-yagis-ve-firtina-uyarisi-227888",
-      "title": "Edirne Valiliği’nden Kuvvetli Yağış ve Fırtına Uyarısı",
-      "cardTitle": "EDİRNE VALİLİĞİNDEN KUVVETLİ YAĞIŞ VE FIRTINA UYARISI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-11T15:16:33.030Z"
-    },
-    {
       "link": "https://www.batiekspres.com/gundem/hsk-1-daire-uyesi-hakan-yuksel-edirne-adliyesini-ziyaret-etti-227885",
       "title": "HSK 1. Daire Üyesi Hakan Yüksel, Edirne Adliyesini Ziyaret Etti",
       "cardTitle": "SKIPPED",
@@ -581,7 +573,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-15T16:16:13.809Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/tu-54-tarim-arazisini-kiraya-veriyor-228743",
+      "title": "TÜ 54 Tarım Arazisini Kiraya Veriyor",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDEN 54 TARIM ARAZİSİ İÇİN KİRALAMA İHALESİ",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-15T18:16:10.932Z"
     }
   ],
-  "lastUpdated": "2026-12-15T16:16:13.809Z"
+  "lastUpdated": "2026-12-15T18:16:10.932Z"
 }
