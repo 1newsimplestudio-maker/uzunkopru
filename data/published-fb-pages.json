@@ -1,22 +1,6 @@
 {
   "items": [
     {
-      "key": "c4dfe4607900c320",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "https://www.edirnegazetesi.com.tr/tekin-den-edirne-gazeteciler-dernegi-ne-ziyaret/52024/",
-      "checkedAt": "2026-12-11T11:07:20.859Z"
-    },
-    {
-      "key": "66caf6bfff90eb3f",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "https://www.edirnegazetesi.com.tr/mgf-baskani-ergun-den-edirne-gazeteciler-dernegi-ne-ziyaret/52023/",
-      "checkedAt": "2026-12-11T11:07:26.902Z"
-    },
-    {
       "key": "a8687afc334cb170",
       "pageName": "Keşan Belediyesi",
       "status": "PUBLISHED",
@@ -2542,7 +2526,24 @@
       "cardTitle": "U19 FUTSAL MİLLİ TAKIMI SAĞLIK MÜZESİ'Nİ GEZDİ",
       "snippet": "U19 FUTSAL MİLLİ TAKIMIMIZDAN SAĞLIK MÜZESİNE ZİYARET Yunanistan ile oynayacağı hazırlık karşılaşmaları dolayısıyla Edir",
       "checkedAt": "2026-12-15T11:06:55.530Z"
+    },
+    {
+      "key": "268dccb77bad6bd5",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "YILBAŞI ÇEREZİNİN TADI KAÇTI",
+      "snippet": "https://www.edirnegazetesi.com.tr/yilbasi-cerezinin-tadi-kacti/52076/",
+      "checkedAt": "2026-12-15T11:35:58.465Z"
+    },
+    {
+      "key": "ea6292a4b74b93d2",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/turklere-5-yillik-schengen-vizesi-firsati/52075/",
+      "checkedAt": "2026-12-15T11:36:06.260Z"
     }
   ],
-  "lastUpdated": "2026-12-15T11:06:55.532Z"
+  "lastUpdated": "2026-12-15T11:36:06.260Z"
 }
