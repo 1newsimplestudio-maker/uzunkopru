@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "ed9e4499cfc6efed",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "VALİ KARAKAYA'DAN LALAPAŞA ZİYARETİ",
-      "snippet": "📍Lalapaşa ▪️ Valimiz Ahmet Karakaya, Lalapaşa Kaymakam V. Furkan Recep Nalbant’ı ziyaret ederek, yeni görevinde başarıl",
-      "checkedAt": "2026-12-11T15:06:53.693Z"
-    },
-    {
       "key": "f859a3cde0c4dfb7",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2540,7 +2531,16 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "EDİRNE GAZETECİLER DERNEĞİ KURUCU BAŞKANI MEHMET KARAGÖZ’Ü KABRİ BAŞINDA ANACAK Edirne Gazeteciler D",
       "checkedAt": "2026-12-15T15:36:40.582Z"
+    },
+    {
+      "key": "35a5c4cbddf64094",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜLÜ SPORCUDAN ÇİFTE ALTIN MADALYA",
+      "snippet": "🥇 𝗛𝗘𝗠 𝗦𝗔𝗚̆ 𝗛𝗘𝗠 𝗦𝗢𝗟 𝗘𝗟𝗗𝗘 𝗜̇𝗟 𝗕𝗜̇𝗥𝗜̇𝗡𝗖𝗜̇𝗦𝗜̇! 💪 🇹🇷 Edirne Okul Sporları Bilek Güreşi Turnuva",
+      "checkedAt": "2026-12-15T16:06:39.804Z"
     }
   ],
-  "lastUpdated": "2026-12-15T15:36:40.582Z"
+  "lastUpdated": "2026-12-15T16:06:39.806Z"
 }
