@@ -6,14 +6,6 @@
       "status": "SKIPPED",
       "skipReason": "duplicate",
       "snippet": "Edirne Emniyet Müdürlüğü’ne bağlı gönüllü polis memurları tarafından ‘Yarınlara geç kalmadan’ adlı t",
-      "checkedAt": "2026-12-11T21:35:58.479Z"
-    },
-    {
-      "key": "893fd290d7b6128e",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne Emniyet Müdürlüğü’ne bağlı gönüllü polis memurları tarafından ‘Yarınlara geç kalmadan’ adlı t",
       "checkedAt": "2026-12-11T21:36:10.084Z"
     },
     {
@@ -2540,7 +2532,15 @@
       "skipReason": "duplicate",
       "snippet": "Türkiye U19 Futsal Milli Takımı, Yunanistan ile oynayacağı iki özel karşılaşma öncesinde Edirne’de h",
       "checkedAt": "2026-12-15T20:05:52.505Z"
+    },
+    {
+      "key": "51ae05f97ff4c816",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "🏭 UZUNKÖPRÜ ATATÜRK ORGANİZE SANAYİ BÖLGESİ’NDE GELECEĞE YÖNELİK ÇALIŞMALAR DEĞERLENDİRİLDİ Uzunköp",
+      "checkedAt": "2026-12-15T22:05:55.891Z"
     }
   ],
-  "lastUpdated": "2026-12-15T20:05:52.506Z"
+  "lastUpdated": "2026-12-15T22:05:55.892Z"
 }
