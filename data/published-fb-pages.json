@@ -1,40 +1,6 @@
 {
   "items": [
     {
-      "key": "6194268edaf4697c",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Sürdürülebilir Balıkçılık İçin Kontrolörler Bilgilerini Tazeledi",
-      "checkedAt": "2026-12-11T12:37:30.501Z"
-    },
-    {
-      "key": "9107fdfed52f39dd",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Halep’ten İstanbul’a Bir Ritim ve Nefes: Gaziantep’te İbrahim Müslimani ve Muvaşşah https://www.edir",
-      "checkedAt": "2026-12-11T12:37:46.152Z"
-    },
-    {
-      "key": "db8f7904d84ce15d",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDEN AKREDİTASYON BAŞARISI",
-      "snippet": "TRAKYA ÜNİVERSİTESİ TIP FAKÜLTESİ GÖZ HASTALIKLARI ANABİLİM DALININ AKREDİTASYON BAŞARISI Trakya Üniversitesi Tıp Fakült",
-      "checkedAt": "2026-12-11T13:06:09.489Z"
-    },
-    {
-      "key": "ffca41bc46b0e504",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EVSEL KATI ATIK TARİFESİNE 3'ÜNCÜ KEZ RET",
-      "snippet": "2027 yılı evsel katı atık tarifesi, olağanüstü meclis toplantısında üçüncü kez gündeme geldi. YENİ Parti kabul, Cumhur İ",
-      "checkedAt": "2026-12-11T13:06:34.551Z"
-    },
-    {
       "key": "daae84ddc9a6305e",
       "pageName": "Trakya Üniversitesi",
       "status": "PUBLISHED",
@@ -2542,7 +2508,42 @@
       "cardTitle": "Yıldırım Beyazıt Lisesi'nden Kızılay'a Anlamlı Destek",
       "snippet": "Öğrenciler, Öğretmenler ve Veliler İhtiyaç Sahipleri İçin Birleşti https://www.edirneninsesi.com.tr/ogrenciler-ogretmenl",
       "checkedAt": "2026-12-15T13:07:01.968Z"
+    },
+    {
+      "key": "7834cf97e0c707a5",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Kocasinan Mahallesi'nde Asfalt Çalışması",
+      "snippet": "📍 Kocasinan Mahallesi Fen İşleri Müdürlüğü ekiplerimiz, TREDAŞ’ın altyapı kazıları sonrasında bozulan yol yüzeylerinde ",
+      "checkedAt": "2026-12-15T13:36:19.529Z"
+    },
+    {
+      "key": "0d3ae7fd750ac8f2",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "commercial_promo",
+      "snippet": "Sevdiklerinize yeni yıl heyecanını hissettirecek en tatlı hediye seçenekleri bir arada! Yılbaşı kupa",
+      "checkedAt": "2026-12-15T13:36:34.716Z"
+    },
+    {
+      "key": "2ebb11d165ea09e1",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Miniklerden Örnek Davranış Kuşlarla Paylaştılar",
+      "snippet": "Minik Ellerden Büyük Merhamet Örneği https://www.edirneninsesi.com.tr/minik-ellerden-buyuk-merhamet-ornegi/45891/",
+      "checkedAt": "2026-12-15T13:37:01.803Z"
+    },
+    {
+      "key": "07c240a65dacc789",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "MEHMET AKALIN'DAN ASGARİ ÜCRET VE EMEKLİ MAAŞI ÇIKIŞI",
+      "snippet": "https://www.edirnegazetesi.com.tr/akalin-asgari-ucret-42-bin-500-tl-olmali/52082/",
+      "checkedAt": "2026-12-15T13:37:40.808Z"
     }
   ],
-  "lastUpdated": "2026-12-15T13:07:01.969Z"
+  "lastUpdated": "2026-12-15T13:37:40.809Z"
 }
