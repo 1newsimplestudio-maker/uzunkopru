@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "key": "3feb8468a5ce87e9",
-      "pageName": "Keşan Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Keşan Belediyesi'nden Personeline İndirim Desteği",
-      "snippet": "Belediye personelimizin alışverişlerinde yararlanabilmesi amacıyla Süvari Giyim Mağazası ile indirim protokolü imzaladık",
-      "checkedAt": "2026-12-11T10:36:57.959Z"
-    },
-    {
-      "key": "1248c97560792828",
-      "pageName": "T.C. Edirne Belediye Başkanlığı",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Edirne Belediyesi Kent Rehberini Yeniledi",
-      "snippet": "📍 Kent Rehberimizi Yeniledik! Edirne’yi keşfetmek ve kentimize ilişkin bilgilere ulaşmak artık çok daha hızlı ve kolay!",
-      "checkedAt": "2026-12-11T11:06:25.797Z"
-    },
-    {
       "key": "3780c931179c0fe0",
       "pageName": "Anahtar Parti Edirne İl Başkanlığı",
       "status": "SKIPPED",
@@ -2542,7 +2524,24 @@
       "skipReason": "other_province_main_subject",
       "snippet": "KONTROLDEN ÇIKAN OTOMOBİL ARACA ÇARPIP, DERE YATAĞINA DÜŞTÜ Tekirdağ'ın Kapaklı ilçesinde bir otomob",
       "checkedAt": "2026-12-15T10:07:59.064Z"
+    },
+    {
+      "key": "7c6d9b0170c2a311",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ARALIK AYI BİTKİSEL ATIK YAĞ AYI",
+      "snippet": "♻️ Çevre, Şehircilik ve İklim Değişikliği Bakanlığının 2026 yılı Sıfır Atık Tema Planı kapsamında Aralık ayı, “Bitkisel ",
+      "checkedAt": "2026-12-15T10:36:22.722Z"
+    },
+    {
+      "key": "fb406a43edc1bb57",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Türkiye Tarımsal Hasılada Avrupa'nın Zirvesinde https://www.edirneninsesi.com.tr/turkiye-tarimsal-ha",
+      "checkedAt": "2026-12-15T10:36:33.922Z"
     }
   ],
-  "lastUpdated": "2026-12-15T10:07:59.064Z"
+  "lastUpdated": "2026-12-15T10:36:33.922Z"
 }
