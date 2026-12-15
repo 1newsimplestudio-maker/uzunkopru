@@ -1,40 +1,6 @@
 {
   "items": [
     {
-      "key": "9952b1cc7ecbdcb4",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "VALİ KARAKAYA'DAN HAMZABEYLİ GÜMRÜK KAPISI'NA ZİYARET",
-      "snippet": "📍 Hamzabeyli Gümrük Kapısı Valimiz Ahmet Karakaya, Hamzabeyli Gümrük Kapısı’nı ziyaret etti. Ziyaretin ilk kısmında Ham",
-      "checkedAt": "2026-12-11T12:07:34.029Z"
-    },
-    {
-      "key": "58367ea8b4dce9de",
-      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Saadet Partisi'nden CHP'ye Nazik Ziyaret",
-      "snippet": "Saadet Partisi Uzunköprü İlçe Başkanı Sayın Ahmet Ergen ve İlçe Yöneticisi Sayın Hamit Tanır’a nazik ziyaretleri ve sami",
-      "checkedAt": "2026-12-11T12:36:18.531Z"
-    },
-    {
-      "key": "98acd84f77d6b31d",
-      "pageName": "Edirne Valiliği",
-      "status": "SKIPPED",
-      "skipReason": "handled_by_dedicated_module",
-      "snippet": "Meteorolojik Uyarı ‼️🌧️🌪️ 🌧️ İlimizde Kuvvetli Yağış Bekleniyor! Yapılan son değerlendirmelere gö",
-      "checkedAt": "2026-12-11T12:36:25.737Z"
-    },
-    {
-      "key": "02332276d6bc9f73",
-      "pageName": "T.C. Edirne Belediye Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Aralık Ayı Olağan Toplantısı II. Birleşimi",
-      "checkedAt": "2026-12-11T12:36:38.538Z"
-    },
-    {
       "key": "c7d29e6c2113920b",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2542,7 +2508,40 @@
       "cardTitle": "HÜKÜMET CADDESİ'NDE SU ÇİLESİ",
       "snippet": "Hükümet Caddesi'nde Su Çilesi: Vatandaşlar Dört Gündür Susuz https://www.edirneninsesi.com.tr/hukumet-caddesi-nde-su-cil",
       "checkedAt": "2026-12-15T12:08:39.404Z"
+    },
+    {
+      "key": "bc37e4769f3da07b",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "🇹🇷 Millî Teknoloji, Geleceğin Nesilleri! Tutum, Yatırım ve Türk Malları Haftası kapsamında Gazi Tu",
+      "checkedAt": "2026-12-15T12:35:55.362Z"
+    },
+    {
+      "key": "9e7bd08ae2ab1073",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ENEZ DENİZ HUDUT KAPISI'NDA GERİ SAYIM BAŞLADI",
+      "snippet": "https://www.edirnegazetesi.com.tr/enez-i-avrupa-ya-baglayacak-projede-geri-sayim/52081/",
+      "checkedAt": "2026-12-15T12:36:22.035Z"
+    },
+    {
+      "key": "ad0a1a4e70008925",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/19-futsal-milli-takimi-saglik-muzesi-ni-ziyaret-etti/52080/",
+      "checkedAt": "2026-12-15T12:36:29.704Z"
+    },
+    {
+      "key": "b89eec5e151276e7",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "EDİRNE BELEDİYESİNDEN ATIK YAĞ ÇAĞRISI Edirne Belediyesi, çevrenin ve su kaynaklarının korunması ama",
+      "checkedAt": "2026-12-15T12:36:35.443Z"
     }
   ],
-  "lastUpdated": "2026-12-15T12:08:39.405Z"
+  "lastUpdated": "2026-12-15T12:36:35.443Z"
 }
