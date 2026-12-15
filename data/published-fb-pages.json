@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "f859a3cde0c4dfb7",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Keşan'da Botla Kaçış Operasyonu: 34 Göçmen Yakalandı",
-      "snippet": "Keşan'da Botla Yurt Dışına Çıkmaya Çalışan 34 Düzensiz Göçmen Yakalandı https://www.edirneninsesi.com.tr/kesan-da-botla-",
-      "checkedAt": "2026-12-11T15:07:19.149Z"
-    },
-    {
-      "key": "f0f3c934f690e666",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "CUMHUR İTTİFAKI VE CHP’DEN EVET, YENİ PARTİ’DEN ŞERH Edirne Belediye Meclisi’nde 2027 yılı evsel kat",
-      "checkedAt": "2026-12-11T15:07:25.810Z"
-    },
-    {
       "key": "153e74b9d7769225",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2540,7 +2523,25 @@
       "cardTitle": "UZUNKÖPRÜLÜ SPORCUDAN ÇİFTE ALTIN MADALYA",
       "snippet": "🥇 𝗛𝗘𝗠 𝗦𝗔𝗚̆ 𝗛𝗘𝗠 𝗦𝗢𝗟 𝗘𝗟𝗗𝗘 𝗜̇𝗟 𝗕𝗜̇𝗥𝗜̇𝗡𝗖𝗜̇𝗦𝗜̇! 💪 🇹🇷 Edirne Okul Sporları Bilek Güreşi Turnuva",
       "checkedAt": "2026-12-15T16:06:39.804Z"
+    },
+    {
+      "key": "844a5519ae669113",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Saraçlar'da Kadın Emeği Stantları Açıldı",
+      "snippet": "🎄 Yeni yılın en güzel hediyeleri, kadınlarımızın el emeğinden! Kadın üreticilerimizin özenle hazırladığı birbirinden gü",
+      "checkedAt": "2026-12-15T16:36:25.725Z"
+    },
+    {
+      "key": "1809545ceb4d08d5",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "BAŞKAN GENCAN'DAN FUTSALCILARA ZİYARET",
+      "snippet": "Başkan Gencan'dan Oyunculara Başarı Dileği Yunanistan ile Türkiye arasında oynanacak futsal karşılaşması öncesinde Edirn",
+      "checkedAt": "2026-12-15T16:37:07.021Z"
     }
   ],
-  "lastUpdated": "2026-12-15T16:06:39.806Z"
+  "lastUpdated": "2026-12-15T16:37:07.022Z"
 }
