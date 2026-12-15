@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "1fc8dd3b382a873c",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "KAPIKULE'DE PLASTİK PROFİLLERE GİZLENMİŞ 163 KİLO ESRAR ELE GEÇİRİLDİ Kapıkule Sınır Kapısı'nda bir ",
-      "checkedAt": "2026-12-11T09:06:03.802Z"
-    },
-    {
-      "key": "c9e49338446b88f9",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ İLE ŞİŞECAM ARASINDA MESLEKİ EĞİTİM İŞ BİRLİĞİ",
-      "snippet": "TRAKYA ÜNİVERSİTESİ İLE ŞİŞECAM ARASINDA MESLEKİ EĞİTİM İŞ BİRLİĞİ PROTOKOLÜ İMZALANDI Trakya Üniversitesi Meslek Yüksek",
-      "checkedAt": "2026-12-11T09:36:17.211Z"
-    },
-    {
       "key": "060088311c2f57a8",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2542,7 +2525,23 @@
       "skipReason": "other_province_main_subject",
       "snippet": "https://www.edirnegazetesi.com.tr/otomobil-devrildi-1-yarali/52073/",
       "checkedAt": "2026-12-15T08:44:05.923Z"
+    },
+    {
+      "key": "d7d0b161c5eadb75",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Milyonların Beklediği Asgari Ücret Toplantıları Sürüyor",
+      "checkedAt": "2026-12-15T09:06:00.100Z"
+    },
+    {
+      "key": "414c85cc72ab781b",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Kırklareli'nin Lüleburgaz ilçesinde devrilen otomobilin sürücüsü yaralandı. Alınan bilgiye göre, C.K",
+      "checkedAt": "2026-12-15T09:06:07.294Z"
     }
   ],
-  "lastUpdated": "2026-12-15T08:44:05.923Z"
+  "lastUpdated": "2026-12-15T09:06:07.294Z"
 }
