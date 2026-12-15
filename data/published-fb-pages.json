@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "key": "d962d5e0dc515890",
-      "pageName": "T.C. Edirne Belediye Başkanlığı",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Kocasinan Mahallesi'nde Yol Çalışmaları",
-      "snippet": "Kocasinan Mahallemizde yol bakım ve onarım çalışmalarımız devam ediyor. Fen İşleri Müdürlüğü ekiplerimiz, TREDAŞ tarafın",
-      "checkedAt": "2026-12-11T14:36:40.655Z"
-    },
-    {
-      "key": "10cecebddf54a15b",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "G02RECYCLING PROJESİ KAPANIŞ TOPLANTISI",
-      "snippet": "🇹🇷🇪🇺 Avrupa Birliği Başkanlığın Ulusal Otorite görevini yürüttüğü Interreg NEXT Karadeniz Havzasında Sınır Ötesi İşb",
-      "checkedAt": "2026-12-11T15:06:10.958Z"
-    },
-    {
       "key": "ed9e4499cfc6efed",
       "pageName": "Edirne Valiliği",
       "status": "PUBLISHED",
@@ -2541,7 +2523,24 @@
       "cardTitle": "UZUNKÖPRÜ'DEN ŞAMPİYON ÇIKTI BİLEK GÜREŞİNDE ÇİTE ZAFER",
       "snippet": "🥇 HEM SAĞ HEM SOL ELDE İL BİRİNCİSİ! 🇹🇷 Edirne Okul Sporları Bilek Güreşi Turnuvası’nda, Kemal Unakıtan Anadolu İmam ",
       "checkedAt": "2026-12-15T15:06:09.751Z"
+    },
+    {
+      "key": "1c0b169515c4c52a",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MÜZE KEŞAN'DA YENİ YIL HEYECANI",
+      "snippet": "🎄✨ Müze Keşan’da Yeni Yıl Heyecanı! Müze Keşan’da çocuklarımızla birlikte gerçekleştirdiğimiz Yılbaşı Süsü Atölyesi’nde",
+      "checkedAt": "2026-12-15T15:36:33.744Z"
+    },
+    {
+      "key": "9b27490d13954169",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "EDİRNE GAZETECİLER DERNEĞİ KURUCU BAŞKANI MEHMET KARAGÖZ’Ü KABRİ BAŞINDA ANACAK Edirne Gazeteciler D",
+      "checkedAt": "2026-12-15T15:36:40.582Z"
     }
   ],
-  "lastUpdated": "2026-12-15T15:06:09.753Z"
+  "lastUpdated": "2026-12-15T15:36:40.582Z"
 }
