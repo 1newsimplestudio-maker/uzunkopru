@@ -1,51 +1,6 @@
 {
   "items": [
     {
-      "key": "fbf8c3fdfcbc427e",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "CİHANNÜMA KASRI İLE SELİMİYE 150 YIL SONRA AYNI KADRAJDA",
-      "snippet": "Selimiye ile Cihannüma Kasrı 150 yıl sonra aynı kadrajda Milli Saraylar Başkanlığınca yürütülen ihya çalışmalarıyla yeni",
-      "checkedAt": "2026-12-11T06:36:24.906Z"
-    },
-    {
-      "key": "406ce7aa85bc8efe",
-      "pageName": "Keşan Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KEŞAN KENT MÜZESİ'NDE DRAMA ATÖLYESİ",
-      "snippet": "🎭✨ KAHKAHALAR,OYUNLAR VE BOLCA EĞLENCE! Çocuklarla gerçekleştirdiğimiz drama atölyesinde hayal gücümüzü özgür bıraktık,",
-      "checkedAt": "2026-12-11T07:06:13.396Z"
-    },
-    {
-      "key": "f33f316c86986c4a",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "İSTANBUL ÜNİVERSİTESİ SENatosu SAĞLIK MÜZESİ'Nİ ZİYARET ETTİ",
-      "snippet": "İSTANBUL ÜNİVERSİTESİ SENATO ÜYELERİ TRAKYA ÜNİVERSİTESİ SULTAN II. BAYEZİD KÜLLİYESİ SAĞLIK MÜZESİNİ ZİYARET ETTİ Traky",
-      "checkedAt": "2026-12-11T07:36:34.945Z"
-    },
-    {
-      "key": "c3c0884096cfbc96",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "EMNİYETTEN EMEKLİLERE VEDA PROGRAMI",
-      "snippet": "https://www.edirnegazetesi.com.tr/emniyetten-emeklilere-veda-programi/52015/",
-      "checkedAt": "2026-12-11T07:37:04.977Z"
-    },
-    {
-      "key": "7b3e24d1f2fa7c68",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜ ZİRAAT ODASI'NDA YENİ DÖNEM BAŞKAN ADAYI BELLİ OLDU",
-      "snippet": "ZİRAAT ODASINDA GENÇLİK VE TECRÜBE EL ELE VERDİ DELEGELER BAŞKANLIK İÇİN HASAN TOYGAR İSMİNDE BİRLEŞTİ 2027-2031 yılları",
-      "checkedAt": "2026-12-11T08:06:09.186Z"
-    },
-    {
       "key": "b5849372fca75907",
       "pageName": "Hür Gazete",
       "status": "SKIPPED",
@@ -2546,7 +2501,50 @@
       "cardTitle": "MÜFTÜ ÇAKIR'DAN YANGIN BÖLGESİNE ZİYARET",
       "snippet": "https://www.edirnegazetesi.com.tr/muftu-cakir-yanginda-zarar-goren-camiyi-inceledi/52062/",
       "checkedAt": "2026-12-15T06:36:54.239Z"
+    },
+    {
+      "key": "718e173783f711ce",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Günaydın Uzunköprü! Tüm vatandaşlarımıza iyi günler, esnafımıza hayırlı işler diliyoruz.",
+      "checkedAt": "2026-12-15T07:05:59.895Z"
+    },
+    {
+      "key": "6091352ba0f35713",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KAMYONCULARIN BEKLEDİĞİ PROJE HAYATA GEÇİYOR",
+      "snippet": "https://www.edirnegazetesi.com.tr/kamyoncularin-bekledigi-proje-hayata-geciyor/52067/",
+      "checkedAt": "2026-12-15T07:06:20.291Z"
+    },
+    {
+      "key": "11ce7f54963584b0",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "UZUNKÖPRÜ'DE KÖPÜK OYUNCAĞI HASTANELİK ETTİ",
+      "snippet": "https://www.edirnegazetesi.com.tr/uzunkopru-de-oyuncakla-oynayan-cocuk-hastanelik-oldu/52066/",
+      "checkedAt": "2026-12-15T07:06:47.804Z"
+    },
+    {
+      "key": "aab944ba10fb2b6f",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "https://www.edirnegazetesi.com.tr/kesan-da-3-5-milyon-liralik-dolandiricilik/52064/",
+      "checkedAt": "2026-12-15T07:06:58.512Z"
+    },
+    {
+      "key": "2d2f4da219cb65d4",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE TARIM VE GIDA ÇALIŞTAYI DÜZENlenecek",
+      "snippet": "EDİRNE’DE TARIM VE GIDANIN GELECEĞİ MASAYA YATIRILACAK Edirne Belediyesi ev sahipliğinde, Edirne Ticaret ve Sanayi Odası",
+      "checkedAt": "2026-12-15T07:07:21.166Z"
     }
   ],
-  "lastUpdated": "2026-12-15T06:36:54.240Z"
+  "lastUpdated": "2026-12-15T07:07:21.167Z"
 }
