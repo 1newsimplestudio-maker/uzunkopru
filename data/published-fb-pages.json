@@ -1,39 +1,6 @@
 {
   "items": [
     {
-      "key": "c71a1c38fe3496e7",
-      "pageName": "Trakya Üniversitesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "🏛️ TRAKYA ÜNİVERSİTESİ VE İSTANBUL ÜNİVERSİTESİ “PAYİTAHTLAR BULUŞUYOR” TEMASIYLA BİR ARAYA GELDİ T",
-      "checkedAt": "2026-12-10T20:35:57.109Z"
-    },
-    {
-      "key": "bd9cdac1497e2fa4",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Serhattaki Payitaht Edirne Fotoğraf Sergisi Açıldı",
-      "snippet": "ENVER ŞENGÜL’ÜN “SERHATTAKİ PAYİTAHT: EDİRNE” ADLI FOTOĞRAF SERGİSİ AÇILDI Üniversitemiz Rektör Danışmanı, Sağlık Müzesi",
-      "checkedAt": "2026-12-10T20:36:25.843Z"
-    },
-    {
-      "key": "6e71b09167d0a4ed",
-      "pageName": "Trakya Üniversitesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "📸 Serhattaki Payitaht: Edirne Trakya Üniversitesi ve İstanbul Üniversitesinin “Payitahtlar Buluşuyo",
-      "checkedAt": "2026-12-10T21:05:59.439Z"
-    },
-    {
-      "key": "718e173783f711ce",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Günaydın Uzunköprü! Tüm vatandaşlarımıza iyi günler, esnafımıza hayırlı işler diliyoruz.",
-      "checkedAt": "2026-12-11T06:36:05.785Z"
-    },
-    {
       "key": "fbf8c3fdfcbc427e",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2544,7 +2511,42 @@
       "skipReason": "duplicate",
       "snippet": "12–18 Aralık Tutum, Yatırım ve Yerli Malı Haftası kapsamında Cumhuriyetin kazanımlarını yerli üretim",
       "checkedAt": "2026-12-15T06:05:53.432Z"
+    },
+    {
+      "key": "12a8d008063c0dd1",
+      "pageName": "İYİ Parti Uzunköprü İlçe Başkanlığı",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "536 ADET TIR 13bin100 TON 8 km KONVOY",
+      "checkedAt": "2026-12-15T06:35:51.981Z"
+    },
+    {
+      "key": "aaa4a3988a7e4dd6",
+      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "UTSO BİNASI KİRALAMA VE LOKAL İŞLETMECİLİĞİ BAŞVURU SÜRESİ UZATILDI",
+      "snippet": "📢LOKAL İŞLETMESİ VE ESKİ HİZMET BİNAMIZDA YER ALAN 3 AYRI KATIN KİRALANMASI İÇİN SON BAŞVURU TARİHİ 21 ARALIK'A KADAR U",
+      "checkedAt": "2026-12-15T06:36:10.684Z"
+    },
+    {
+      "key": "11346a148a1c9655",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "GENCAN YILDIRIM MAHALLESİ'NDE",
+      "snippet": "https://www.edirnegazetesi.com.tr/baskan-gencan-yildirim-mahallesi-nde-vatandaslarla-bulustu/52063/",
+      "checkedAt": "2026-12-15T06:36:31.046Z"
+    },
+    {
+      "key": "6ce159dfb34b2f69",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MÜFTÜ ÇAKIR'DAN YANGIN BÖLGESİNE ZİYARET",
+      "snippet": "https://www.edirnegazetesi.com.tr/muftu-cakir-yanginda-zarar-goren-camiyi-inceledi/52062/",
+      "checkedAt": "2026-12-15T06:36:54.239Z"
     }
   ],
-  "lastUpdated": "2026-12-15T06:05:53.433Z"
+  "lastUpdated": "2026-12-15T06:36:54.240Z"
 }
