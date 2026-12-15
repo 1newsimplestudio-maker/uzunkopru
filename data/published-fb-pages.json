@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "key": "03d499f3bef6c408",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜ'DE BELEDİYE ÇALIŞMALARI SÜRÜYOR",
-      "snippet": "🟡 UZUNKÖPRÜ BELEDİYESİ'NDE BU HAFTA! Şehrimizin dört bir yanında çalışmalarımız aralıksız devam ediyor. Daha modern, da",
-      "checkedAt": "2026-12-11T17:06:04.274Z"
-    },
-    {
-      "key": "5943b127968818d4",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Vali Karakaya'dan Bağımlılıkla Mücadele Tiyatrosu",
-      "snippet": "Valimiz Ahmet Karakaya, eşi Özlem Karakaya Hanımefendi ile birlikte İl Emniyet Müdürlüğümüz tarafından “Emniyetli Yarınl",
-      "checkedAt": "2026-12-11T17:36:15.282Z"
-    },
-    {
       "key": "6318678db94c458b",
       "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
       "status": "PUBLISHED",
@@ -2541,7 +2523,25 @@
       "skipReason": "duplicate_in_same_run",
       "snippet": "Edirne Organize Sanayi Bölgesi (OSB) Müteşebbis Heyet Toplantısı, Valimiz Ahmet Karakaya Başkanlığın",
       "checkedAt": "2026-12-15T18:07:04.370Z"
+    },
+    {
+      "key": "a6efa04461c4bb88",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "VALİ KARAKAYA'YA KURUM ZİYARETLERİ",
+      "snippet": "📌 Türkiye Muharip Gaziler Derneği Edirne Şube Başkanı Ahmet İsmailoğlu ve Kıymetli Dernek Üyeleri, 📌 Edirne Ticaret Bo",
+      "checkedAt": "2026-12-15T18:36:43.257Z"
+    },
+    {
+      "key": "6ba137b38927870f",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "OLİN KAVŞAĞI'NDA 9 GÖÇMEN YAKALANDI",
+      "snippet": "Edirne’de yasa dışı yollarla sınırı geçmeye hazırlandıkları belirlenen 9 düzensiz göçmen, polis ekiplerinin gerçekleştir",
+      "checkedAt": "2026-12-15T18:37:15.446Z"
     }
   ],
-  "lastUpdated": "2026-12-15T18:07:04.370Z"
+  "lastUpdated": "2026-12-15T18:37:15.447Z"
 }
