@@ -1,33 +1,6 @@
 {
   "items": [
     {
-      "key": "daae84ddc9a6305e",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ DİLMER ÖSYM ÇALIŞTAYINDA",
-      "snippet": "TRAKYA ÜNİVERSİTESİ DİLMER, ÖSYM TARAFINDAN DÜZENLENEN D-AOBM EĞİTİM ÇALIŞTAYINA KATILDI Trakya Üniversitesi Dil Eğitimi",
-      "checkedAt": "2026-12-11T13:36:17.486Z"
-    },
-    {
-      "key": "7b2ee2e5cef746b8",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "HSK Üyesi Hakan Yüksel Edirne Adliyesi'nde",
-      "snippet": "Hsk Üyesi Hakan Yüksel Edirne'de Yargı Mensuplarıyla Buluştu https://www.edirneninsesi.com.tr/hsk-uyesi-hakan-yuksel-edi",
-      "checkedAt": "2026-12-11T13:37:03.969Z"
-    },
-    {
-      "key": "1c78addea4e2b276",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Dinle Neyden Seminerinde Mevlevîlik Konuşulacak",
-      "snippet": "DİNLE NEYDEN | SEMİNER PROGRAMI \"MEVLEVÎLİK TERİMLERİ VE ŞİİRLERDE MEVLEVÎLİK\" T.C. Kültür ve Turizm Bakanlığı, Edirne V",
-      "checkedAt": "2026-12-11T14:06:34.207Z"
-    },
-    {
       "key": "1941433e76bddcef",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2543,7 +2516,32 @@
       "cardTitle": "MEHMET AKALIN'DAN ASGARİ ÜCRET VE EMEKLİ MAAŞI ÇIKIŞI",
       "snippet": "https://www.edirnegazetesi.com.tr/akalin-asgari-ucret-42-bin-500-tl-olmali/52082/",
       "checkedAt": "2026-12-15T13:37:40.808Z"
+    },
+    {
+      "key": "81ef79622f3a3bfe",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-asfaltlama-calismalari-suruyor/52086/",
+      "checkedAt": "2026-12-15T14:06:14.697Z"
+    },
+    {
+      "key": "f555e2789f964f31",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE SARAYI'NDA RESTORASYON ÇALIŞMALARI",
+      "snippet": "Asırların Mirası Edirne Sarayı Geleceğe Hazırlanıyor https://www.edirneninsesi.com.tr/asirlarin-mirasi-edirne-sarayi-gel",
+      "checkedAt": "2026-12-15T14:06:46.500Z"
+    },
+    {
+      "key": "1b3df36782de3490",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-genclere-yonelik-teknoloji-projeleri-degerlendirildi/520",
+      "checkedAt": "2026-12-15T14:07:16.351Z"
     }
   ],
-  "lastUpdated": "2026-12-15T13:37:40.809Z"
+  "lastUpdated": "2026-12-15T14:07:16.351Z"
 }
