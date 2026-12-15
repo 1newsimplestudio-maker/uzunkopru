@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-dahil-tum-madenler-bu-harita-ile-listeleniyor-227810",
-      "title": "Edirne Dahil Tüm Madenler Bu Harita ile Listeleniyor",
-      "cardTitle": "EDİRNE'DEKİ MADEN RUHSATLARI HARİTALANDI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-11T09:16:10.960Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/trakya-universitesi-ile-sisecam-arasinda-is-birligi/201955",
       "title": "Trakya Üniversitesi ile Şişecam arasında iş birliği",
       "cardTitle": "SKIPPED",
@@ -579,7 +571,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-15T10:16:22.048Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/yoresel-urun-pazarina-konteyner-tepkisi/202980",
+      "title": "Yöresel Ürün Pazarı’na konteyner tepkisi",
+      "cardTitle": "İPSALA'DA YÖRESEL ÜRÜN PAZARI PROJESİNE KONTEYNER TEPKİSİ",
+      "visualMode": "original_photo",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-15T11:15:59.729Z"
     }
   ],
-  "lastUpdated": "2026-12-15T10:16:22.048Z"
+  "lastUpdated": "2026-12-15T11:15:59.729Z"
 }
