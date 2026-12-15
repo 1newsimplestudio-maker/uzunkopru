@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "cdb0b275664eea79",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne’de Regaip Kandili dolayısıyla başta Mimar Sinan’ın ustalık eseri Selimiye Camii olmak üzere k",
-      "checkedAt": "2026-12-10T20:06:48.647Z"
-    },
-    {
       "key": "83d1a61d73276359",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2543,7 +2535,16 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "SODAM Merkezimizde bir araya gelen kadın koromuzun Rumeli ezgileriyle yükselen sesi basına yansıdı. ",
       "checkedAt": "2026-12-14T20:36:15.116Z"
+    },
+    {
+      "key": "edb33efd570aed28",
+      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "DÜNYA TÜRK DİLİ AİLESİ GÜNÜ KUTLU OLSUN",
+      "snippet": "Bir dil, yalnızca kelimelerden ibaret değildir; bir milletin hafızası, kültürü ve geleceğe bıraktığı en kıymetli mirasıd",
+      "checkedAt": "2026-12-15T05:06:32.359Z"
     }
   ],
-  "lastUpdated": "2026-12-14T20:36:15.116Z"
+  "lastUpdated": "2026-12-15T05:06:32.361Z"
 }
