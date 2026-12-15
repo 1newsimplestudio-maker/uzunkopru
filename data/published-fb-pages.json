@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "75244009ee597679",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "FİZYOTERAPİ ÖĞRENCİLERİNDEN ERGOTERAPİ SALONUNA DESTEK",
-      "snippet": "TRAKYA ÜNİVERSİTESİ FİZYOTERAPİ PROGRAMI ÖĞRENCİLERİNİN GELİŞTİRDİĞİ TERAPİ MATERYALLERİ TIP FAKÜLTESİ ERGOTERAPİ SALONU",
-      "checkedAt": "2026-12-11T14:36:14.492Z"
-    },
-    {
       "key": "d962d5e0dc515890",
       "pageName": "T.C. Edirne Belediye Başkanlığı",
       "status": "PUBLISHED",
@@ -2541,7 +2532,16 @@
       "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE İLK YARDIM EĞİTİMLERİ DEVAM EDİYOR",
       "snippet": "TRAKYA ÜNİVERSİTESİNDE İLK YARDIM EĞİTİMLERİ DEVAM EDİYOR Trakya Üniversitesinde akademik ve idari personelin ilk yardım",
       "checkedAt": "2026-12-15T14:37:23.568Z"
+    },
+    {
+      "key": "09fe4992cda5e3f2",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DEN ŞAMPİYON ÇIKTI BİLEK GÜREŞİNDE ÇİTE ZAFER",
+      "snippet": "🥇 HEM SAĞ HEM SOL ELDE İL BİRİNCİSİ! 🇹🇷 Edirne Okul Sporları Bilek Güreşi Turnuvası’nda, Kemal Unakıtan Anadolu İmam ",
+      "checkedAt": "2026-12-15T15:06:09.751Z"
     }
   ],
-  "lastUpdated": "2026-12-15T14:37:23.569Z"
+  "lastUpdated": "2026-12-15T15:06:09.753Z"
 }
