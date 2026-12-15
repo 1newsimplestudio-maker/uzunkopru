@@ -1,65 +1,6 @@
 {
   "items": [
     {
-      "key": "288a969f442a629b",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "https://www.edirnegazetesi.com.tr/uykunun-sirri-20-derece/52022/",
-      "checkedAt": "2026-12-11T09:36:56.456Z"
-    },
-    {
-      "key": "63762995e55f32fc",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Kaliteli Uyku İçin İdeal Sıcaklık 19-20 Derece https://www.edirneninsesi.com.tr/kaliteli-uyku-icin-i",
-      "checkedAt": "2026-12-11T09:37:06.609Z"
-    },
-    {
-      "key": "fa48eb316810fda4",
-      "pageName": "Uzunköprüspor Kulübü 1970",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜSPOR'DA YENİ DÖNEM BAŞLADI",
-      "snippet": "YENİ TEKNİK DİREKTÖRÜMÜZ: FATİH ANLAR Kulübümüzün teknik direktörlük görevine Fatih Anlar getirilmiştir. Yeni dönemle bi",
-      "checkedAt": "2026-12-11T10:06:02.215Z"
-    },
-    {
-      "key": "cb22dfe8be26159f",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Avrupa ve İstanbul'a yakınlığının yanı sıra deniz, demir yolu ve kara yolu gibi lojistik imkanlarıyl",
-      "checkedAt": "2026-12-11T10:06:07.667Z"
-    },
-    {
-      "key": "b46a5adff32d10ad",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Trakya'da İhracat Hedefi 2,7 Milyar Dolar",
-      "snippet": "Trakya'nın 2,7 Milyar Dolarlık Dış Satım Beklentisi https://www.edirneninsesi.com.tr/trakya-nin-2-7-milyar-dolarlik-dis-",
-      "checkedAt": "2026-12-11T10:06:36.176Z"
-    },
-    {
-      "key": "22fef70e3bcd7493",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "handled_by_dedicated_module",
-      "snippet": "UZUNKÖPRÜSPOR’DA FATİH ANLAR DÖNEMİ Uzunköprüspor Kulübü 1970, teknik direktörlük görevine Fatih Anl",
-      "checkedAt": "2026-12-11T10:36:15.097Z"
-    },
-    {
-      "key": "ddcc4d56f764b976",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİNDEN KADIN ÇALIŞANLARA EĞİTİM DESTEĞİ",
-      "snippet": "TRAKYA ÜNİVERSİTESİNDEN LİMAK ÇİMENTO ÇALIŞANLARINA YÖNELİK SOSYAL FARKINDALIK EĞİTİMİ Trakya Üniversitesi Kadın ve Aile",
-      "checkedAt": "2026-12-11T10:36:36.900Z"
-    },
-    {
       "key": "3feb8468a5ce87e9",
       "pageName": "Keşan Belediyesi",
       "status": "PUBLISHED",
@@ -2541,7 +2482,67 @@
       "cardTitle": "ÇAVUŞBEY'DE PİS SU İSYANI",
       "snippet": "Edirne’nin Çavuşbey Mahallesi’nde yaşanan pis su sorunu mahalle sakinlerini mağdur ediyor. Mescit Sokak’ta ortaya çıkan ",
       "checkedAt": "2026-12-15T09:36:09.170Z"
+    },
+    {
+      "key": "01e5e7809932ac71",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE YERLİ MALI HAFTASI KUTLANDI",
+      "snippet": "🇹🇷 Üreten Okul, Güçlü Türkiye! Tutum, Yatırım ve Türk Malları Haftası kapsamında, ilçemizdeki mesleki ve teknik eğitim",
+      "checkedAt": "2026-12-15T10:05:57.109Z"
+    },
+    {
+      "key": "2d4bc9fdd05c13c5",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NE BÜYÜK ÖDÜL",
+      "snippet": "TRAKYA ÜNİVERSİTESİ ÖĞRETİM ÜYESİ PROF. DR. LEVENT ÖZTÜRK’E İBN-İ SİNA YAŞAM BOYU BAŞARI ÖDÜLÜ Trakya Üniversitesi Tıp F",
+      "checkedAt": "2026-12-15T10:06:28.240Z"
+    },
+    {
+      "key": "ebbedf291efefdce",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EBRİLEPSİ HASTALARI İÇİN AKILLI BİLEKLİK GELİŞTİRİLDİ",
+      "snippet": "Nöbet Geçiren Hastanın Konumu Yakınlarına SMS'le Ulaşacak https://www.edirneninsesi.com.tr/nobet-geciren-hastanin-konumu",
+      "checkedAt": "2026-12-15T10:07:08.166Z"
+    },
+    {
+      "key": "f1ee870a7c0253b5",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EPRİLEPSİ HASTALARI İÇİN AKILLI BİLEKLİK GELİŞTİRİLDİ",
+      "snippet": "https://www.edirnegazetesi.com.tr/epilepsi-hastalarina-akilli-destek/52074/",
+      "checkedAt": "2026-12-15T10:07:33.686Z"
+    },
+    {
+      "key": "baac9c6719d57ab8",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "EDİRNE BAYIRI MEVKİSİNDE OTOMOBİL YOLDAN ÇIKIP DEVRİLDİ Kırklareli'nin Lüleburgaz ilçesinde devrilen",
+      "checkedAt": "2026-12-15T10:07:42.004Z"
+    },
+    {
+      "key": "898f8095253d15a1",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "BİR İNEKLE BAŞLADI, 100 BÜYÜKBAŞLIK ÇİFTLİK KURDU İstanbul'un yoğun temposundan uzaklaşmak için Kırk",
+      "checkedAt": "2026-12-15T10:07:48.880Z"
+    },
+    {
+      "key": "653ad45323f56c7e",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "KONTROLDEN ÇIKAN OTOMOBİL ARACA ÇARPIP, DERE YATAĞINA DÜŞTÜ Tekirdağ'ın Kapaklı ilçesinde bir otomob",
+      "checkedAt": "2026-12-15T10:07:59.064Z"
     }
   ],
-  "lastUpdated": "2026-12-15T09:36:09.172Z"
+  "lastUpdated": "2026-12-15T10:07:59.064Z"
 }
