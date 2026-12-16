@@ -1,82 +1,6 @@
 {
   "items": [
     {
-      "key": "d87c782b3084b5f0",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "UZUNKÖPRÜ’DE ALKOLLÜ SÜRÜCÜ KAZAYA KARIŞTI: 4 YARALI Uzunköprü’de Alay Kavşağı Shell akaryakıt istas",
-      "checkedAt": "2026-12-12T08:07:07.347Z"
-    },
-    {
-      "key": "81ed334445caa58b",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ÜRETİCİLERE TARIMSAL DESTEK VE PLANLAMA ANLATILDI",
-      "snippet": "Üreticilere tarımsal destek ve üretim planlaması bilgilendirmesi Edirne İl Tarım ve Orman Müdürlüğünce, merkez ve ilçele",
-      "checkedAt": "2026-12-12T08:07:28.722Z"
-    },
-    {
-      "key": "554f6d1eda8fb217",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "TCDD TAŞIMACILIK’TAN UZUNKÖPRÜ TREN HATTINA TANITIM TCDD Taşımacılık, “Raylarda Memleket Panoraması”",
-      "checkedAt": "2026-12-12T08:35:48.011Z"
-    },
-    {
-      "key": "5a62ff1448c2f5e2",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "İPSALA'DA HUBUBAT ÇEŞİTLERİ DEMONSTRASYONU BAŞLATILDI",
-      "snippet": "İpsala'nın İklimine Uygun Hububat Çeşitleri Belirlenecek https://www.edirneninsesi.com.tr/ipsala-nin-iklimine-uygun-hubu",
-      "checkedAt": "2026-12-12T08:36:11.005Z"
-    },
-    {
-      "key": "c1bde7e039a62ed4",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ÖĞRENCİLER SELİMİYE'DE SABAH NAMAZINDA BULUŞTU",
-      "snippet": "Öğrenciler Selimiye Camisi'nde sabah namazında buluştu Edirne'de imam hatip ortaokulu ve lisesi öğrencileri, öğretmenler",
-      "checkedAt": "2026-12-12T08:36:30.511Z"
-    },
-    {
-      "key": "91c87d25efca223e",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Akaryakıt İstasyonu Önünde İki Araç Çarpıştı: 4 Yaralı https://www.edirneninsesi.com.tr/akaryakit-is",
-      "checkedAt": "2026-12-12T08:36:41.019Z"
-    },
-    {
-      "key": "1c7a8a8c7647ea38",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Tevfikiye'de Buğday, Arpa ve Yulaf Çeşitleri İçin Deneme Ekimi Yapıldı İpsala’ya bağlı Tevfikiye köy",
-      "checkedAt": "2026-12-12T08:36:48.870Z"
-    },
-    {
-      "key": "908966435cc44006",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "Sabah Namazı Programı Selimiye'de Düzenlendi https://www.edirneninsesi.com.tr/sabah-namazi-programi-",
-      "checkedAt": "2026-12-12T08:36:48.870Z"
-    },
-    {
-      "key": "7c0ebd59e202dcb5",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KIZILAY'DAN DARÜLHADİS CAMİİ'NDE HELVA İKRAMI",
-      "snippet": "Kızılay'dan Darülhadis Camii'nde Helva İkramı https://www.edirneninsesi.com.tr/kizilay-dan-darulhadis-camii-nde-helva-ik",
-      "checkedAt": "2026-12-12T08:37:16.183Z"
-    },
-    {
       "key": "66d5f84d15d40b0d",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2543,7 +2467,83 @@
       "cardTitle": "UTSO KİRALAMA İLAN TARİHİNİ UZATTI",
       "snippet": "UTSO HİZMET BİNASI KİRALAMA İLAN TARİHİNİ UZATTI Uzunköprü Ticaret ve Sanayi Odası (UTSO), mülkiyeti odaya ait eski hizm",
       "checkedAt": "2026-12-16T07:38:44.285Z"
+    },
+    {
+      "key": "8c8ac4390bf3efe7",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "EDİRNE'DE KIŞ DÖNEMİ İLAÇLAMA ÇALIŞMALARI",
+      "snippet": "Haşerelerle mücadelemiz kış aylarında da devam ediyor! Veteriner İşleri Müdürlüğü ekiplerimiz, sivrisinek, hamam böceği ",
+      "checkedAt": "2026-12-16T08:06:11.847Z"
+    },
+    {
+      "key": "b7db3a93828c787e",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "POLİSTEN KAÇAN ŞÜPHELİ TAVUK KÜMESİNDE SAKLANIRKEN YAKALANDI Tekirdağ'da polis ekiplerinin takibinde",
+      "checkedAt": "2026-12-16T08:06:19.979Z"
+    },
+    {
+      "key": "135ad43d09fd0f2c",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "BAŞKAN GENCAN'DAN GÖLET KAFE ZİYARETİ",
+      "snippet": "https://www.edirnegazetesi.com.tr/gencan-golet-kafe-de-belediye-personeli-ve-vatandaslarla-bulustu/52099/",
+      "checkedAt": "2026-12-16T08:06:48.319Z"
+    },
+    {
+      "key": "d7d6777200f483af",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Milli Takım Kaptanından Edirnelilere Çağrı: Bizi Yalnız Bırakmayın Türkiye U19 Futsal Milli Takımı, ",
+      "checkedAt": "2026-12-16T08:07:07.150Z"
+    },
+    {
+      "key": "070443471a7a79f0",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "TRAKYA ÜNİVERSİTESİ ÖĞRENCİLERİNDEN EPİLEPSİ HASTALARINA AKILLI BİLEKLİK Trakya Üniversitesi Edirne ",
+      "checkedAt": "2026-12-16T08:07:17.189Z"
+    },
+    {
+      "key": "6a98c52d11c20dbc",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE KIŞ DÖNEMİ İLAÇLAMA ÇALIŞMALARI",
+      "snippet": "https://www.edirnegazetesi.com.tr/haserelerle-kis-mucadelesi-suruyor/52098/",
+      "checkedAt": "2026-12-16T08:07:42.179Z"
+    },
+    {
+      "key": "461ea90feb6a9ba0",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "MİLLİ KİCK BOKSÇU FURKAN ARDA DÜNYA ŞAMPİYONLUĞUNU HEDEFLİYOR Avrupa ve Türkiye'deki organizasyonlar",
+      "checkedAt": "2026-12-16T08:07:49.923Z"
+    },
+    {
+      "key": "85cabf20f916f090",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ÖĞRENCİLERE GIDA GÜVENİLİRLİĞİ VE HİJYEN EĞİTİMİ",
+      "snippet": "https://www.edirnegazetesi.com.tr/510-ogrenciye-gida-guvenilirligi-egitimi-verildi/52097/",
+      "checkedAt": "2026-12-16T08:08:15.328Z"
+    },
+    {
+      "key": "68ced766c370355a",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "YASA DIŞI BAHİS ÖRGÜTÜNE DARBE: 79 ŞÜPHELİ CEZAEVİNDE Tekirdağ merkezli 3 ilde yasa dışı bahis faali",
+      "checkedAt": "2026-12-16T08:08:23.810Z"
     }
   ],
-  "lastUpdated": "2026-12-16T07:38:44.286Z"
+  "lastUpdated": "2026-12-16T08:08:23.810Z"
 }
