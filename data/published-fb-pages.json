@@ -1,47 +1,6 @@
 {
   "items": [
     {
-      "key": "4fb57e2a17b7e9de",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "KAVŞAKTA TIR-OTOMOBİL ÇARPIŞMASI: 3 YARALI Edirne'de tırla otomobilin çarpıştığı kazada 3 kişi yaral",
-      "checkedAt": "2026-12-12T12:36:44.511Z"
-    },
-    {
-      "key": "6540de75f8492b93",
-      "pageName": "T.C. Edirne Belediye Başkanlığı",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Belediye Başkan Yardımcısı FLZMUN Konferansına Katıldı",
-      "snippet": "Belediye Başkan Yardımcımız Gökce Onur Öktem, Filiz Okulları tarafından bu yıl ikincisi düzenlenen FLZMUN ve FLZJMUN kon",
-      "checkedAt": "2026-12-12T13:06:26.906Z"
-    },
-    {
-      "key": "56c556ddd88bff17",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "handled_by_dedicated_module",
-      "snippet": "Yeni Haftada Geceler Donduracak",
-      "checkedAt": "2026-12-12T13:06:28.785Z"
-    },
-    {
-      "key": "da39a389da124650",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "EGD BAŞKANI TUZLADAN'DAN GAZETECİLERE YEŞİL PASAPORT VE DİJİTAL MEDYA ÇAĞRISI “Gazetecilik sosyal me",
-      "checkedAt": "2026-12-12T13:06:32.885Z"
-    },
-    {
-      "key": "b653a5ae7eb6718d",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Tekirdağ'da 1. Lig'de mücadele eden Çorlu İşitme Engelliler Trakya Spor Kulübü futbol takımı, antren",
-      "checkedAt": "2026-12-12T13:06:37.981Z"
-    },
-    {
       "key": "c611b7b5e54760a4",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2541,7 +2500,52 @@
       "skipReason": "handled_by_dedicated_module",
       "snippet": "Uzunköprü Spor - Edirne Spor müsabakası başladı.",
       "checkedAt": "2026-12-16T11:35:51.436Z"
+    },
+    {
+      "key": "12a48efa508d0330",
+      "pageName": "Havsa Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Edirne Tarım Çalıştayı Başlıyor",
+      "snippet": "Edirne Belediyesi ev sahipliğinde; Edirne Ticaret ve Sanayi Odası, Edirne Ticaret Borsası, Tarımsal Bilgi Platformu ve T",
+      "checkedAt": "2026-12-16T12:06:15.921Z"
+    },
+    {
+      "key": "f810943b5e0cc1f9",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN'DA ÇEVRE YOLU İÇİN KONTEYNERLER YERLEŞTİRİLDİ",
+      "snippet": "Keşan’ımızın ulaşımını rahatlatacak ve ilçemizin geleceğine katkı sunacak çevre yolu projesi kapsamında, güzergâh üzerin",
+      "checkedAt": "2026-12-16T12:06:45.967Z"
+    },
+    {
+      "key": "f060e711ba8ad1a9",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "BAŞKAN GENCAN'DAN ASKF'YE ZİYARET",
+      "snippet": "https://www.edirnegazetesi.com.tr/gencan-dan-edirne-askf-ye-ziyaret/52111/",
+      "checkedAt": "2026-12-16T12:07:18.638Z"
+    },
+    {
+      "key": "611bdd2d7a4bb6b9",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "HAVSA'DA YETİŞTİRİCİLERE MERA EĞİTİMİ VERİLDİ",
+      "snippet": "https://www.edirnegazetesi.com.tr/havsa-da-yetistiricilere-mera-egitimi/52110/",
+      "checkedAt": "2026-12-16T12:07:53.585Z"
+    },
+    {
+      "key": "dbe1eb919d8ccd8f",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN'DA CANLI HAYVAN PAZARINA DENETİM",
+      "snippet": "https://www.edirnegazetesi.com.tr/kesan-da-canli-hayvan-pazarina-denetim/52109/",
+      "checkedAt": "2026-12-16T12:08:24.826Z"
     }
   ],
-  "lastUpdated": "2026-12-16T11:35:51.436Z"
+  "lastUpdated": "2026-12-16T12:08:24.828Z"
 }
