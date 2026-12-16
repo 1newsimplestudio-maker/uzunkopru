@@ -1,28 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-belediyesi-nden-icleri-isitan-corba-ikrami-228014",
-      "title": "Edirne Belediyesi’nden İçleri Isıtan Çorba İkramı",
-      "cardTitle": "EDİRNE BELEDİYESİ'NDEN PAZAR YERİNDE SICAK ÇORBA İKRAMI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-12T09:16:06.111Z"
-    },
-    {
-      "link": "https://edirnesonhaber.com/edirne-valisi-karakaya-lalapasada-ziyaretlerde-bulundu/202204",
-      "title": "Edirne Valisi Karakaya, Lalapaşa'da ziyaretlerde bulundu",
-      "cardTitle": "EDİRNE VALİSİ KARAKAYA'DAN LALAPAŞA ZİYARETİ",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-12T10:16:27.726Z"
-    },
-    {
-      "link": "https://edirnesonhaber.com/cerkezkoy-edirne-hattinda-15-aralik-iptali/202227",
-      "title": "Çerkezköy-Edirne hattında 15 Aralık iptali",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-12T11:15:49.387Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-beklenen-yagmur-basladi-228050",
       "title": "Edirne’de Beklenen Yağmur Başladı",
       "cardTitle": "EDİRNE'DE BEKLENEN YAĞMUR BAŞLADI",
@@ -581,7 +559,27 @@
       "visualMode": "original_photo",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-16T10:16:22.963Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/guncel/belediyenin-hasereyle-mucadelesi-kis-aylarinda-da-suruyor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=belediyenin-hasereyle-mucadelesi-kis-aylarinda-da-suruyor",
+      "title": "Belediyenin haşereyle mücadelesi kış aylarında da sürüyor",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-16T11:15:56.301Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/buyukelci-yoruk-ten-vali-masatli-ya-hayirli-olsun-ziyareti-228941",
+      "title": "Büyükelçi Yörük’ten Vali Masatlı’ya Hayırlı Olsun Ziyareti",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-16T11:16:02.963Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/tcdd-edirneye-kpss-sartsiz-3-surekli-isci-alacak/203272",
+      "title": "TCDD Edirne’ye KPSS şartsız 3 sürekli işçi alacak",
+      "cardTitle": "TCDD EDİRNE'YE KPSS ŞARTSIZ 3 SÜREKLİ İŞÇİ ALACAK",
+      "visualMode": "original_photo",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-16T11:16:19.489Z"
     }
   ],
-  "lastUpdated": "2026-12-16T10:16:22.963Z"
+  "lastUpdated": "2026-12-16T11:16:19.489Z"
 }
