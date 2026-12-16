@@ -1,38 +1,6 @@
 {
   "items": [
     {
-      "key": "f6f32243b38cecd6",
-      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "condolence_notice",
-      "snippet": "Kıbrıs Gazimiz Sadık Serbest’in vefatını derin bir üzüntüyle öğrenmiş bulunuyoruz. Vatanımız için ve",
-      "checkedAt": "2026-12-12T22:05:56.054Z"
-    },
-    {
-      "key": "515e66d0627454a4",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "UZUNKÖPRÜ’DE “SÜT KARDEŞLER” SAHNELENDİ Uzunköprü Belediyesi tarafından düzenlenen kültür ve sanat e",
-      "checkedAt": "2026-12-13T06:53:58.072Z"
-    },
-    {
-      "key": "a2078ebe40a8acb6",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Kırklareli'nde Dereköy Sınır Kapısı'nda trafik yoğunluğu yaşanıyor KIRKLARELİ (AA) - Kırklareli'nde ",
-      "checkedAt": "2026-12-13T08:05:54.560Z"
-    },
-    {
-      "key": "d7413642f5ed4cfc",
-      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "12 Eylül darbe rejiminin karanlığında darağacına gönderilen Erdal Eren’i, idam edilişinin 46. yılınd",
-      "checkedAt": "2026-12-13T08:36:03.235Z"
-    },
-    {
       "key": "83ce91e4c60b9d6b",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2547,7 +2515,41 @@
       "cardTitle": "EDİRNE'DE ESNAFIN İŞLERİ KESAT",
       "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-esnafin-isleri-kesat/52116/",
       "checkedAt": "2026-12-16T14:06:45.151Z"
+    },
+    {
+      "key": "1a196222e92b97d7",
+      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TOBB KADIN GİRİŞİMCİLER UZUNKÖPRÜ'DE BULUŞUYOR",
+      "snippet": "TOBB Edirne Kadın Girişimciler Kurulu İcra Komitesi Aralık Ayı Toplantısı, Kurul Başkanı Elmas Aslan, Başkan Yardımcısı ",
+      "checkedAt": "2026-12-16T14:36:33.853Z"
+    },
+    {
+      "key": "847b2ccabcdcf594",
+      "pageName": "Trakya Üniversitesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "TRAKYA ÜNİVERSİTESİ İLE NEW YORK TİRAN ÜNİVERSİTESİ ARASINDA ERASMUS+ VE AKADEMİK İŞ BİRLİĞİ GÖRÜŞME",
+      "checkedAt": "2026-12-16T14:37:17.763Z"
+    },
+    {
+      "key": "06c2d53f8984c51f",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KARAAĞAÇ'TA ASFALT ONARIM ÇALIŞMASI",
+      "snippet": "📍 Karaağaç Mahallesi Fen İşleri Müdürlüğü ekiplerimiz, Karaağaç Mezarlığı’na ulaşım sağlayan yolda bozulan asfalt yüzey",
+      "checkedAt": "2026-12-16T14:37:55.227Z"
+    },
+    {
+      "key": "24f98446deb7b481",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "KIŞ ORTASINDA SUSUZLUK: VATANDAŞTAN TANKER ÇAĞRISI https://www.edirneninsesi.com.tr/kis-ortasinda-su",
+      "checkedAt": "2026-12-16T14:38:53.406Z"
     }
   ],
-  "lastUpdated": "2026-12-16T14:06:45.153Z"
+  "lastUpdated": "2026-12-16T14:39:52.357Z"
 }
