@@ -1,40 +1,6 @@
 {
   "items": [
     {
-      "key": "0a682178d2186e32",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "GENÇLER DİPLOMASİ KONFERANSINDA BULUŞTU Belediye Başkan Yardımcısı Gökce Onur Öktem, Filiz Okulları ",
-      "checkedAt": "2026-12-13T08:36:31.955Z"
-    },
-    {
-      "key": "8abc693a8e2fd822",
-      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "MESLEKİ EĞİTİMDE YENİ BULUŞMA",
-      "snippet": "🇹🇷 Türkiye Yüzyılı Vizyonuyla Geleceğe Üretiyoruz! ⚙️🌱 Cumhuriyetimizin kazanımlarını, yerli üretim ve mesleki eğitim",
-      "checkedAt": "2026-12-13T09:06:20.895Z"
-    },
-    {
-      "key": "09056beb74fb2b13",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "DÜNYANIN TİCARET YOLLARI EDİRNE'DE BULUŞACAK",
-      "snippet": "AKSAL: DÜNYANIN TİCARET YOLLARI EDİRNE’DE BULUŞACAK AK Parti Edirne Milletvekili Fatma Aksal, Türkiye’nin uluslararası u",
-      "checkedAt": "2026-12-13T09:06:42.371Z"
-    },
-    {
-      "key": "05fa2b80d83874af",
-      "pageName": "İYİ Parti Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Rozet takarak,aday okutup gündem değiştirerek üzerini örterek mi söndüreceksiniz memleketteki yangın",
-      "checkedAt": "2026-12-13T09:35:58.963Z"
-    },
-    {
       "key": "b1143221806885b1",
       "pageName": "Edirne Medya",
       "status": "PUBLISHED",
@@ -2550,7 +2516,42 @@
       "cardTitle": "BABADEMİRTAŞ'TA 6 GÜNLÜK SU KESİNTİSİ",
       "snippet": "Edirne’nin Babademirtaş Mahallesi İsmail Ağa Sokak’ta günlerdir devam eden su kesintisi, mahalle sakinlerinin günlük yaş",
       "checkedAt": "2026-12-16T15:30:35.590Z"
+    },
+    {
+      "key": "d4cc5ea04abec69f",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "UZUNKÖPRÜ'DE ALTYAPI VE YOL ÇALIŞMALARI SÜRÜYOR",
+      "snippet": "İşimiz Gücümüz Uzunköprü. 🚧 📌 Şehrimiz genelinde yol ve kaldırım tamir çalışmaları yapıldı. 📌 Şehrimiz genelinde kana",
+      "checkedAt": "2026-12-16T16:06:19.788Z"
+    },
+    {
+      "key": "cee7c35566a48e44",
+      "pageName": "Trakya Üniversitesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "🌍 TRAKYA ÜNİVERSİTESİNDE GÖÇÜN FARKLI BOYUTLARI ELE ALINDI 🤝 Trakya Üniversitesi İktisadi ve İdari",
+      "checkedAt": "2026-12-16T16:06:26.348Z"
+    },
+    {
+      "key": "c9a15ab313e417e8",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MİLLİ TARAFTAR SALONU DOLDURDU",
+      "snippet": "Edirneli Salonu Doldurdu, Milli Takıma Sahip Çıktı Edirne'de ilk kez oynanan U19 Futsal Milli Takım karşılaşması, Edirne",
+      "checkedAt": "2026-12-16T16:06:56.328Z"
+    },
+    {
+      "key": "937d901588178d8b",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "BAŞKAN EDİZ MARTİN'DEN MENDERES İLKOKULU'NA ZİYARET",
+      "snippet": "Menderes İlkokulumuzu ziyaret ederek değerli öğretmenlerimiz ve okul yönetimimizle bir araya geldik. Eğitim üzerine sohb",
+      "checkedAt": "2026-12-16T16:07:39.542Z"
     }
   ],
-  "lastUpdated": "2026-12-16T15:30:35.598Z"
+  "lastUpdated": "2026-12-16T16:07:39.544Z"
 }
