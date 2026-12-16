@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/komsunun-noel-alisverisi-edirne-den-227879",
-      "title": "Komşunun Noel Alışverişi Edirne’den",
-      "cardTitle": "BALKAN PAZARI'NDA NOEL YOĞUNLUĞU",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-11T15:43:16.940Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/edirnede-polisler-ve-ailelerinden-bagimliliga-karsi-tiyatroyla-farkindalik-mesaji/202089",
       "title": "Edirne'de polisler ve ailelerinden bağımlılığa karşı tiyatroyla farkındalık mesajı",
       "cardTitle": "SKIPPED",
@@ -583,7 +575,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-15T19:16:06.150Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/orlak-gunluk-26-bin-ziyaretci-agirliyoruz-228689",
+      "title": "‎Orlak: “Günlük 26 Bin Ziyaretçi Ağırlıyoruz”",
+      "cardTitle": "EDİRNE'DE KAPALI AVM'LERDE YOĞUNLUK ARTTI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-16T01:16:10.296Z"
     }
   ],
-  "lastUpdated": "2026-12-15T19:16:06.150Z"
+  "lastUpdated": "2026-12-16T01:16:10.296Z"
 }
