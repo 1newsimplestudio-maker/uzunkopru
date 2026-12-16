@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-buzlanmaya-dikkat-228074",
-      "title": "Edirne'de Buzlanmaya Dikkat!",
-      "cardTitle": "EDİRNE'DE KAR YAĞIŞI VE BUZLANMA UYARISI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-12T12:16:01.627Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/tezgahlarda-istavrit-bereketi-400-liradan-100-liraya-dustu/202295",
       "title": "Tezgahlarda istavrit bereketi: 400 liradan 100 liraya düştü",
       "cardTitle": "EDİRNE BALIK PAZARI'NDA İSTAVRİT FİYATI DÜŞTÜ",
@@ -579,7 +571,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-16T12:16:13.636Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-buyuk-sinagogu-nun-komsusu-konak-yukseliyor-228980",
+      "title": "Edirne Büyük Sinagogu’nun Komşusu Konak Yükseliyor",
+      "cardTitle": "EDİRNE KALEİÇİ'NDE TARİHİ KONAK YENİDEN YÜKSELİYOR",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-16T13:16:17.587Z"
     }
   ],
-  "lastUpdated": "2026-12-16T12:16:13.636Z"
+  "lastUpdated": "2026-12-16T13:16:17.587Z"
 }
