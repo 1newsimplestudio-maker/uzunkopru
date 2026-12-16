@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "e99c980e8d37c20f",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "https://www.edirnegazetesi.com.tr/becan-milyonlarca-lira-edirnelinin-cebinde-kaldi/52032/",
-      "checkedAt": "2026-12-12T12:36:37.113Z"
-    },
-    {
       "key": "4fb57e2a17b7e9de",
       "pageName": "İlkhaber Gazetesi",
       "status": "SKIPPED",
@@ -2541,7 +2533,15 @@
       "cardTitle": "EDİRNE'DE YILBAŞI BİLETİ HAREKETLİLİĞİ",
       "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-umutlar-ceyrek-bilete-baglandi/52106/",
       "checkedAt": "2026-12-16T11:06:59.543Z"
+    },
+    {
+      "key": "9bd835ea23a8e05e",
+      "pageName": "Uzunköprüspor Kulübü 1970",
+      "status": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "snippet": "Uzunköprü Spor - Edirne Spor müsabakası başladı.",
+      "checkedAt": "2026-12-16T11:35:51.436Z"
     }
   ],
-  "lastUpdated": "2026-12-16T11:06:59.544Z"
+  "lastUpdated": "2026-12-16T11:35:51.436Z"
 }
