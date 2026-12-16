@@ -1,66 +1,6 @@
 {
   "items": [
     {
-      "key": "2c0afcea1d8fc5d0",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Yeni Plaka Düzenlemesi 2027'de Uygulanacak",
-      "checkedAt": "2026-12-12T14:06:16.708Z"
-    },
-    {
-      "key": "bc1bf559c798e955",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE SİBER GÜVENLİK KONFERANSI",
-      "snippet": "TRAKYA ÜNİVERSİTESİNDE “CYBER’TRAK SİBER GÜVENLİK KONFERANSI” DÜZENLENDİ Trakya Üniversitesi Mühendislik Fakültesinde, y",
-      "checkedAt": "2026-12-12T14:36:36.733Z"
-    },
-    {
-      "key": "02bcc327a59aa77a",
-      "pageName": "Edirne Postası",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "KIRKLARELİ VALİSİ ÖZKAN DEREKÖY GÜMRÜK KAPISINDA İNCELEMEDE BULUNDU… Kırklareli Valisi Mehmet Ali Öz",
-      "checkedAt": "2026-12-12T14:36:43.341Z"
-    },
-    {
-      "key": "476537c37bf3a4a4",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE SERVİSLER KALDIRILDI",
-      "snippet": "Trakya Üniversitesinde servisler kaldırıldı, trafik ve otopark sorunu büyüdü Genç Sağlık Sendikası Edirne Şube Başkanı S",
-      "checkedAt": "2026-12-12T14:37:05.785Z"
-    },
-    {
-      "key": "982a20a6cfa91ac8",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "EDİRNE’DE DÜNYANIN GENÇ SESLERİ FİLİZ OKULLARINDA BULUŞTU: FLZMUN VE FLZJMUN KONFERANSLARI BAŞLADI! ",
-      "checkedAt": "2026-12-12T14:37:14.927Z"
-    },
-    {
-      "key": "663c39fd7be4c315",
-      "pageName": "Hür Gazete",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "OSMAN AYDIN'DAN BÜLENT AKIN'A SERT YANIT",
-      "snippet": "AYDIN’DAN AKIN’A SERT YANIT: “MEMLEKET YANGIN YERİ, SEN NEYLE UĞRAŞIYORSUN?” İYİ Parti Uzunköprü İlçe Başkanı Bülent Akı",
-      "checkedAt": "2026-12-12T15:06:15.355Z"
-    },
-    {
-      "key": "64243a8fc7f939dd",
-      "pageName": "Uzunköprüspor Futbol Akademisi 1970",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜSPOR U17'DEN FARKLI GALİBİYET",
-      "snippet": "🟡🟢U17 MAÇ SONUCU⚽ UZUNKÖPRÜSPOR 5 - 2 EDİRNE ÇARŞI SPOR 📢 Kendi sahamızda yüksek mücadele yaşanan maçta ilk hafta ald",
-      "checkedAt": "2026-12-12T16:06:23.806Z"
-    },
-    {
       "key": "23ad5ea4d3898384",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2545,7 +2485,67 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "Gıda Güvenliği İçin Eğitim Zili Çaldı",
       "checkedAt": "2026-12-16T12:36:41.688Z"
+    },
+    {
+      "key": "ed12822a09af26e6",
+      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "GAZİLER DERNEĞİ'NE ANLAMLI ZİYARET",
+      "snippet": "Edirne Aile ve Sosyal Hizmetler İl Müdürü Vekili Sebahattin BİLGİÇ, Edirne Muharip Gaziler Derneğini ziyaret etti.",
+      "checkedAt": "2026-12-16T13:06:12.907Z"
+    },
+    {
+      "key": "9b579b214de762e1",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Trakya Üniversitesi'nden Uluslararası Katılım",
+      "snippet": "TRAKYA ÜNİVERSİTESİ TİRAN’DA DÜZENLENEN UNESCO DÜNYA TÜRK DİLİ AİLESİ GÜNÜ ETKİNLİĞİNE KATILDI Trakya Üniversitesi Dış İ",
+      "checkedAt": "2026-12-16T13:06:47.280Z"
+    },
+    {
+      "key": "94ba454077e38167",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "\"Grip Sandığınız Hastalık Covıd Olabilir\"",
+      "checkedAt": "2026-12-16T13:07:20.158Z"
+    },
+    {
+      "key": "ef1f5e5e6d90674c",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/hasat-edilen-zeytinler-tescilli-lezzete-donusuyor/52113/",
+      "checkedAt": "2026-12-16T13:07:34.738Z"
+    },
+    {
+      "key": "c0cc7dd5e167dc04",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "FİLİSTİN YARARINA KERMES DÜZENLENDİ",
+      "snippet": "Edirne'de Gönüller Filistin İçin Birleşti https://www.edirneninsesi.com.tr/edirne-de-gonuller-filistin-icin-birlesti/459",
+      "checkedAt": "2026-12-16T13:08:20.826Z"
+    },
+    {
+      "key": "93aced62a4eba812",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE KESTANE FİYATLARI DİKKAT ÇEKİYOR",
+      "snippet": "https://www.edirnegazetesi.com.tr/kestane-kebap-yemesi-azap/52112/",
+      "checkedAt": "2026-12-16T13:08:48.183Z"
+    },
+    {
+      "key": "3a3abcf133a8e1af",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne'de yeniden inşa edilen Muradiye Mevlevihanesi'nde Hazreti Mevlana'nın 753. vuslat yıl dönümü ",
+      "checkedAt": "2026-12-16T13:08:53.119Z"
     }
   ],
-  "lastUpdated": "2026-12-16T12:36:41.689Z"
+  "lastUpdated": "2026-12-16T13:08:53.119Z"
 }
