@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "b1143221806885b1",
-      "pageName": "Edirne Medya",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "ENEZ'DE BANKA ÖNÜNDE ŞAŞIRTAN MANZARA",
-      "snippet": "Enez merkezde Ziraat Bankası önünde görüntülenen iki büyükbaş hayvan, \"Çiftçinin sesini doğrudan bankaya duyurmaya gelmi",
-      "checkedAt": "2026-12-13T10:05:56.298Z"
-    },
-    {
       "key": "b4b998ad19b9d23a",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2551,7 +2542,16 @@
       "cardTitle": "BAŞKAN EDİZ MARTİN'DEN MENDERES İLKOKULU'NA ZİYARET",
       "snippet": "Menderes İlkokulumuzu ziyaret ederek değerli öğretmenlerimiz ve okul yönetimimizle bir araya geldik. Eğitim üzerine sohb",
       "checkedAt": "2026-12-16T16:07:39.542Z"
+    },
+    {
+      "key": "bbbea075f43c2473",
+      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "BAŞKAN EDİZ MARTİN TEMİZLİK PERSONELİYLE BULUŞTU",
+      "snippet": "Güne, sabahın ilk ışıklarıyla birlikte şehrimizin temizliği ve güzelliği için emek veren Temizlik İşleri Müdürlüğümüzün ",
+      "checkedAt": "2026-12-16T16:36:28.916Z"
     }
   ],
-  "lastUpdated": "2026-12-16T16:07:39.544Z"
+  "lastUpdated": "2026-12-16T16:36:28.917Z"
 }
