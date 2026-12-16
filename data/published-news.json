@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-yeni-yilin-simgesi-kokina-cicegine-ilgi-basladi-227873",
-      "title": "Edirne’de Yeni Yılın Simgesi Kokina Çiçeğine İlgi Başladı",
-      "cardTitle": "EDİRNE'DE YENİ YILIN SİMGESİ KOKİNA ÇİÇEĞİ SATIŞA ÇIKTI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-11T18:16:21.136Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-aday-futbol-hakemi-kursu-basladi-227924",
       "title": "Edirne’de Aday Futbol Hakemi Kursu Başladı",
       "cardTitle": "EDİRNE'DE ADAY FUTBOL HAKEMİ KURSU BAŞLATILDI",
@@ -583,7 +575,13 @@
       "title": "Aramızdan ayrılanlar",
       "cardTitle": "SKIPPED",
       "publishedAt": "2026-12-16T04:15:57.583Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/uzunkopru-ataturk-osb-de-2027-yili-projeleri-ele-alindi-228779",
+      "title": "Uzunköprü Atatürk OSB’de 2027 Yılı Projeleri Ele Alındı",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-16T06:16:08.780Z"
     }
   ],
-  "lastUpdated": "2026-12-16T04:15:57.615Z"
+  "lastUpdated": "2026-12-16T06:16:08.819Z"
 }
