@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-12-dev-adam-basketbol-okullari-taramasi-228116",
-      "title": "Edirne’de “12 Dev Adam Basketbol Okulları” Taraması",
-      "cardTitle": "EDİRNE'DE 12 DEV ADAM BASKETBOL OKULLARI TARAMASI GERÇEKLEŞTİRİLDİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-12T16:16:11.966Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/arac-plakalarinda-yeni-donem-soforler-odasi-ne-diyor-228098",
       "title": "Araç Plakalarında Yeni Dönem: Şoförler Odası Ne Diyor?",
       "cardTitle": "ARAÇ PLAKALARINDA YENİ DÖNEM 1 OCAK 2027'DE BAŞLIYOR",
@@ -577,7 +569,15 @@
       "visualMode": "original_photo",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-16T16:16:12.126Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/avrupa-dan-cevre-odulu-trakya-nin-kuslari-icin-uluslararasi-basari-228974",
+      "title": "Avrupa'dan Çevre Ödülü: Trakya'nın Kuşları İçin Uluslararası Başarı",
+      "cardTitle": "TRAKYA'NIN KUŞLARI İÇİN AVRUPA'DAN ÇEVRE ÖDÜLÜ",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-16T18:16:22.015Z"
     }
   ],
-  "lastUpdated": "2026-12-16T16:16:12.126Z"
+  "lastUpdated": "2026-12-16T18:16:22.015Z"
 }
