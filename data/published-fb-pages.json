@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "7702b0e319bebddd",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE'DE DEV UYUŞTURUCU OPERASYONU",
-      "snippet": "https://www.edirnegazetesi.com.tr/kapikule-de-dev-uyusturucu-operasyonu/52036/",
-      "checkedAt": "2026-12-13T11:36:06.944Z"
-    },
-    {
-      "key": "cbd9f0da69354153",
-      "pageName": "Edirne Medya",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne’de yılbaşı öncesinde zehir tacirlerine ağır darbe! 🚨 Edirne İl Emniyet Müdürlüğü ve Kapıkule",
-      "checkedAt": "2026-12-13T12:05:49.403Z"
-    },
-    {
       "key": "8f0cb9ebe9e2989b",
       "pageName": "Hür Gazete",
       "status": "PUBLISHED",
@@ -2552,7 +2535,24 @@
       "skipReason": "duplicate",
       "snippet": "Edirne’de ilk kez oynanan U19 Futsal Milli Takım karşılaşmasında Türkiye, Yunanistan’ı 7-1 mağlup et",
       "checkedAt": "2026-12-16T17:07:45.347Z"
+    },
+    {
+      "key": "27da750c20b0ce1b",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Vali Karakaya'ya Kurumsal Ziyaretler",
+      "snippet": "Valimiz Ahmet Karakaya’ya; 📌 Adalet ve Kalkınma Partisi (AK Parti) Edirne İl Başkanı Belgin İba ve İl Başkan Vekili Ayd",
+      "checkedAt": "2026-12-16T17:36:28.218Z"
+    },
+    {
+      "key": "924a510389a9a5c8",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Valimiz Ahmet Karakaya, 📌 Edirne Cumhuriyet Başsavcısı Tuğan Sarıca, 📌 Adli Yargı Adalet Komisyonu",
+      "checkedAt": "2026-12-16T17:36:39.425Z"
     }
   ],
-  "lastUpdated": "2026-12-16T17:07:45.347Z"
+  "lastUpdated": "2026-12-16T17:36:39.425Z"
 }
