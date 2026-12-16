@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "add03398045ccc6e",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "SÜT KARDEŞLER TİYATROSU UZUNKÖPRÜ'DE SAHNELENDİ",
-      "snippet": "Atatürk Kültür Merkezi Konferans Salonumuzda, Çanakkale Belediye Tiyatrosu tarafından sahnelenen “Süt Kardeşler” adlı ti",
-      "checkedAt": "2026-12-12T20:06:20.052Z"
-    },
-    {
       "key": "f6f32243b38cecd6",
       "pageName": "CHP Uzunköprü İlçe Başkanlığı",
       "status": "SKIPPED",
@@ -2547,7 +2538,16 @@
       "skipReason": "handled_by_dedicated_module",
       "snippet": "https://www.edirnegazetesi.com.tr/derbi-edirnespor-un/52115/",
       "checkedAt": "2026-12-16T13:36:48.651Z"
+    },
+    {
+      "key": "d2e28c49e244ca97",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE ESNAFIN İŞLERİ KESAT",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-esnafin-isleri-kesat/52116/",
+      "checkedAt": "2026-12-16T14:06:45.151Z"
     }
   ],
-  "lastUpdated": "2026-12-16T13:36:48.651Z"
+  "lastUpdated": "2026-12-16T14:06:45.153Z"
 }
