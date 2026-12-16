@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/edirnede-ogrenciler-selimiyede-sabah-namazinda-bulustu/202160",
-      "title": "Edirne'de öğrenciler Selimiye'de sabah namazında buluştu",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-12T09:15:48.490Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-belediyesi-nden-icleri-isitan-corba-ikrami-228014",
       "title": "Edirne Belediyesi’nden İçleri Isıtan Çorba İkramı",
       "cardTitle": "EDİRNE BELEDİYESİ'NDEN PAZAR YERİNDE SICAK ÇORBA İKRAMI",
@@ -579,7 +573,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-16T09:16:03.575Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/edirne-dahil-54-ilde-2-milyar-tllik-dolandiricilik-operasyonu/203290",
+      "title": "Edirne dahil 54 ilde 2 milyar TL'lik dolandırıcılık operasyonu",
+      "cardTitle": "EDIRNE DAHIL 54 ILDE DEV DOLANDIRICILIK OPERASYONU: 185 YAKALAMA",
+      "visualMode": "original_photo",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-16T10:16:22.963Z"
     }
   ],
-  "lastUpdated": "2026-12-16T09:16:03.575Z"
+  "lastUpdated": "2026-12-16T10:16:22.963Z"
 }
