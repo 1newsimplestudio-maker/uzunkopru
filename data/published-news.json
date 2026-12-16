@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirneli-sporcu-gures-turnuvasinda-sampiyon-oldu-227984",
-      "title": "Edirneli Sporcu Güreş Turnuvasında Şampiyon Oldu",
-      "cardTitle": "EDİRNELİ SPORCU ŞAMPİYONLUKLA DÖNDÜ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-12T08:16:00.542Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/selimiye-yazma-eser-kutuphanesi-nin-450-yillik-zengin-mirasi-30-yazma-eserle-ziyaretcilerle-bulusuyor-227996",
       "title": "Selimiye Yazma Eser Kütüphanesi'nin 450 Yıllık Zengin Mirası 30 Yazma Eserle Ziyaretçilerle Buluşuyor",
       "cardTitle": "SELİMİYE YAZMA ESER KÜTÜPHANESİ İLK SERGİSİNİ AÇTI",
@@ -579,7 +571,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-16T08:09:25.664Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/guncel/edirnede-elektrik-kesintisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnede-elektrik-kesintisi",
+      "title": "Edirne’de elektrik kesintisi",
+      "cardTitle": "EDİRNE MERKEZ VE SÜLOĞLU'NDA ELEKTRİK KESİNTİSİ",
+      "visualMode": "original_photo",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-16T08:16:15.586Z"
     }
   ],
-  "lastUpdated": "2026-12-16T08:09:25.664Z"
+  "lastUpdated": "2026-12-16T08:16:15.586Z"
 }
