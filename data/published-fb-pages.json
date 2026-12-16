@@ -1,40 +1,6 @@
 {
   "items": [
     {
-      "key": "8a9b1e9c8e7dcba9",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "LALAPAŞA'DA KAR YAĞIŞI",
-      "snippet": "Edirne’de hava sıcaklıklarının düşmesiyle birlikte sınır köylerinde kar yağışı etkisini göstermeye başladı. Lalapaşa ilç",
-      "checkedAt": "2026-12-12T11:06:09.729Z"
-    },
-    {
-      "key": "aac00e125e033969",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜ'DE İKİ KÖYDE 17 GÖÇMEN YAKALANDI",
-      "snippet": "Hudut Ekiplerinden İki Ayrı Operasyon https://www.edirneninsesi.com.tr/hudut-ekiplerinden-iki-ayri-operasyon/45831/",
-      "checkedAt": "2026-12-12T11:06:39.556Z"
-    },
-    {
-      "key": "fba4ff89adadecd5",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "handled_by_dedicated_module",
-      "snippet": "Yağış Başladı, Sokaklar Boş Kaldı https://www.edirneninsesi.com.tr/yagis-basladi-sokaklar-bos-kaldi/",
-      "checkedAt": "2026-12-12T11:06:59.171Z"
-    },
-    {
-      "key": "f63cc0eba4aef543",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Minderde Rakiplerini Geride Bıraktı, Şampiyon Oldu",
-      "checkedAt": "2026-12-12T11:07:05.774Z"
-    },
-    {
       "key": "15bbd1b4c0a377d4",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2539,7 +2505,40 @@
       "skipReason": "other_province_main_subject",
       "snippet": "İki Dünya Şampiyonluğu Kazandı, Gözünü Yeni Zirvelere Dikti https://www.edirneninsesi.com.tr/iki-dun",
       "checkedAt": "2026-12-16T09:37:27.915Z"
+    },
+    {
+      "key": "47e2469c13c67d31",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "İçişleri Bakanlığı, Edirne’nin de aralarında bulunduğu 54 ilde nitelikli dolandırıcılık suçlarına yö",
+      "checkedAt": "2026-12-16T10:05:55.670Z"
+    },
+    {
+      "key": "cd1633b89355b436",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Edirne'nin De Aralarında Olduğu 54 İlde Dev Operasyon https://www.edirneninsesi.com.tr/edirne-nin-de",
+      "checkedAt": "2026-12-16T10:06:18.709Z"
+    },
+    {
+      "key": "e8383a63fba1445d",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Genç Mühislerden Günlük Yaşama Dokunan Tasarımlar https://www.edirneninsesi.com.tr/genc-muhislerden-",
+      "checkedAt": "2026-12-16T10:06:34.632Z"
+    },
+    {
+      "key": "b09c386599bafc1e",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "EDİRNE'DE PLANLI ELEKTRİK KESİNTİSİ",
+      "snippet": "Şükrüpaşa ve Sabuni'de Elektrikler Kesilecek https://www.edirneninsesi.com.tr/sukrupasa-ve-sabuni-de-elektrikler-kesilec",
+      "checkedAt": "2026-12-16T10:06:59.825Z"
     }
   ],
-  "lastUpdated": "2026-12-16T09:37:27.915Z"
+  "lastUpdated": "2026-12-16T10:06:59.827Z"
 }
