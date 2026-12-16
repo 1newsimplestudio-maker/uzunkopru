@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "83ce91e4c60b9d6b",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KOCASİNAN MAHALLESİ'NDE YOL ONARIM ÇALIŞMASI",
-      "snippet": "KOCASİNAN MAHALLESİ’NDE YOLLAR ONARILIYOR Edirne Belediyesi, Kocasinan Mahallesi’nde yol bakım ve onarım çalışmalarını s",
-      "checkedAt": "2026-12-13T08:36:21.375Z"
-    },
-    {
       "key": "626a021ff9e37b20",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2549,7 +2540,16 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "KIŞ ORTASINDA SUSUZLUK: VATANDAŞTAN TANKER ÇAĞRISI https://www.edirneninsesi.com.tr/kis-ortasinda-su",
       "checkedAt": "2026-12-16T14:38:53.406Z"
+    },
+    {
+      "key": "2b84e66bc50be354",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE GÖÇÜ ANLAMAK PROGRAMI",
+      "snippet": "TRAKYA ÜNİVERSİTESİNDE “GÖÇÜ ANLAMAK: HUKUK, TOPLUM VE İNSAN HİKÂYELERİ” PROGRAMI GERÇEKLEŞTİRİLDİ Trakya Üniversitesi İ",
+      "checkedAt": "2026-12-16T15:09:46.716Z"
     }
   ],
-  "lastUpdated": "2026-12-16T14:39:52.357Z"
+  "lastUpdated": "2026-12-16T15:10:51.467Z"
 }
