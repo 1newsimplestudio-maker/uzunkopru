@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/komsunun-bugun-edirne-de-tercihi-avm-oldu-228095",
-      "title": "Komşunun Bugün Edirne’de Tercihi AVM Oldu",
-      "cardTitle": "YAĞIŞLI HAVA TURİSTLERİ AVM'LERE YÖNLENDİRDİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-12T15:16:13.961Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-12-dev-adam-basketbol-okullari-taramasi-228116",
       "title": "Edirne’de “12 Dev Adam Basketbol Okulları” Taraması",
       "cardTitle": "EDİRNE'DE 12 DEV ADAM BASKETBOL OKULLARI TARAMASI GERÇEKLEŞTİRİLDİ",
@@ -577,7 +569,15 @@
       "title": "5 gollü derbide Edirnespor güldü!",
       "cardTitle": "SKIPPED",
       "publishedAt": "2026-12-16T15:16:36.499Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/ters-lale-kalp-ve-kirkpinar-figuruyle-yeni-edirne-yazisi/203307",
+      "title": "Ters lale, kalp ve Kırkpınar figürüyle yeni Edirne yazısı",
+      "cardTitle": "SELİMİYE MEYDANI'NDAKİ ŞEHİR YAZISI YENİLENDİ",
+      "visualMode": "original_photo",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-16T16:16:12.126Z"
     }
   ],
-  "lastUpdated": "2026-12-16T15:16:46.799Z"
+  "lastUpdated": "2026-12-16T16:16:12.126Z"
 }
