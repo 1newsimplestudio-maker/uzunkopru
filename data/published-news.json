@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/tezgahlarda-istavrit-bereketi-400-liradan-100-liraya-dustu/202295",
-      "title": "Tezgahlarda istavrit bereketi: 400 liradan 100 liraya düştü",
-      "cardTitle": "EDİRNE BALIK PAZARI'NDA İSTAVRİT FİYATI DÜŞTÜ",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-12T13:16:03.997Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-panelvan-ile-otomobilin-carpistigi-kazada-4-kisi-yaralandi-228107",
       "title": "Edirne'de Panelvan ile Otomobilin Çarpıştığı Kazada 4 Kişi Yaralandı",
       "cardTitle": "UZUNKÖPRÜ'DE KAZA: 4 KİŞİ YARALANDI",
@@ -579,7 +571,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-16T13:16:17.587Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-ucuz-balik-tezgahina-yogun-ilgi-228986",
+      "title": "Edirne’de Ucuz Balık Tezgahına Yoğun İlgi",
+      "cardTitle": "EDİRNE'DE İSTAVRİT 50 TL'DEN SATIŞA ÇIKTI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-16T14:16:16.479Z"
     }
   ],
-  "lastUpdated": "2026-12-16T13:16:17.587Z"
+  "lastUpdated": "2026-12-16T14:16:16.479Z"
 }
