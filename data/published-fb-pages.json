@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "8f0cb9ebe9e2989b",
-      "pageName": "Hür Gazete",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜ'DE YERLİ ÜRETİM VE MESLEKİ EĞİTİM BULUŞMASI",
-      "snippet": "UZUNKÖPRÜ’DE YERLİ ÜRETİM VE MESLEKİ EĞİTİM BULUŞMASI Uzunköprü Kaymakamlığı ve İlçe Millî Eğitim Müdürlüğü tarafından C",
-      "checkedAt": "2026-12-13T12:36:15.752Z"
-    },
-    {
       "key": "74342d8df8043e6f",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2552,7 +2543,15 @@
       "skipReason": "incomplete_5n1k_low_quality",
       "snippet": "Valimiz Ahmet Karakaya, 📌 Edirne Cumhuriyet Başsavcısı Tuğan Sarıca, 📌 Adli Yargı Adalet Komisyonu",
       "checkedAt": "2026-12-16T17:36:39.425Z"
+    },
+    {
+      "key": "d1d334d07ff1b80b",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Terkos Gölü’nde günlerdir umutla beklenen arama çalışmalarından acı haber geldi. Kırkpınar Yağlı Gür",
+      "checkedAt": "2026-12-16T18:35:53.690Z"
     }
   ],
-  "lastUpdated": "2026-12-16T17:36:39.425Z"
+  "lastUpdated": "2026-12-16T18:35:53.690Z"
 }
