@@ -1,32 +1,6 @@
 {
   "items": [
     {
-      "key": "c611b7b5e54760a4",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Yazar Ender Bilar'dan 36. Kitap İçin İmza Günü",
-      "snippet": "Edirneli yazar Ender Bilar, çıkardığı 36. kitapla kentin edebi hayatına katkı sağlıyor Edirneli yazar Ender Bilar, çıkar",
-      "checkedAt": "2026-12-12T13:36:08.904Z"
-    },
-    {
-      "key": "def43ea9eea1219b",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Okullarda Enfeksiyon Riskine Karşı Ailelere Uyarı https://www.edirneninsesi.com.tr/okullarda-enfeksi",
-      "checkedAt": "2026-12-12T13:36:15.900Z"
-    },
-    {
-      "key": "abe1a54cf2bda07a",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE'DE İLK YARDIM EĞİTİMİ TAMAMLANDI",
-      "snippet": "Doğru Müdahale İçin İlk Yardım Eğitimi Aldılar https://www.edirneninsesi.com.tr/dogru-mudahale-icin-ilk-yardim-egitimi-a",
-      "checkedAt": "2026-12-12T14:06:14.778Z"
-    },
-    {
       "key": "2c0afcea1d8fc5d0",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2545,7 +2519,33 @@
       "cardTitle": "KEŞAN'DA CANLI HAYVAN PAZARINA DENETİM",
       "snippet": "https://www.edirnegazetesi.com.tr/kesan-da-canli-hayvan-pazarina-denetim/52109/",
       "checkedAt": "2026-12-16T12:08:24.826Z"
+    },
+    {
+      "key": "456eeeec939d1079",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "II. Murat İlkokulu'nda Tarihe Yolculuk Etkinliği",
+      "snippet": "II. Murat İlkokulu’nda Tarihe Yolculuk! 📜✨ “İsmiyle Müsemma Okullar” projesi kapsamında, okulumuzun adını aldığı II. Mu",
+      "checkedAt": "2026-12-16T12:36:13.124Z"
+    },
+    {
+      "key": "ac916f6f889587a0",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Kıyık'ta Yola Dökülen Yağ Trafikte Tehlike Yarattı",
+      "snippet": "Yola Dökülen Yağ Trafiği Tehlikeye Attı https://www.edirneninsesi.com.tr/yola-dokulen-yag-trafigi-tehlikeye-atti/45910/",
+      "checkedAt": "2026-12-16T12:36:38.670Z"
+    },
+    {
+      "key": "b6a6dcb7f7cf0fc9",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Gıda Güvenliği İçin Eğitim Zili Çaldı",
+      "checkedAt": "2026-12-16T12:36:41.688Z"
     }
   ],
-  "lastUpdated": "2026-12-16T12:08:24.828Z"
+  "lastUpdated": "2026-12-16T12:36:41.689Z"
 }
