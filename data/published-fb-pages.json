@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "key": "27aefbccce0725f1",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EĞİTİMİN SORUNLARI MECLİS GÜNDEMİNDE",
-      "snippet": "AKALIN, EĞİTİMİN SORUNLARINI MECLİS GÜNDEMİNE TAŞIDI İYİ Parti Edirne Milletvekili Mehmet Akalın, TBMM Genel Kurulunda M",
-      "checkedAt": "2026-12-13T13:36:04.377Z"
-    },
-    {
-      "key": "e26cdc14e07e678f",
-      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
-      "status": "SKIPPED",
-      "skipReason": "condolence_obituary",
-      "snippet": "Manisa Şehzadeler Belediye Başkanımız Gülşah Durbay’ı aramızdan ayrılışının yıl dönümünde saygı ve r",
-      "checkedAt": "2026-12-13T14:35:51.626Z"
-    },
-    {
-      "key": "584588d11cd1991e",
-      "pageName": "İYİ Parti Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "ROZET TAKARAK, ADAY OKUTUP GÜNDEM DEĞİŞTİREREK, ÜZERİNİ ÖRTEREK Mİ SÖNDÜRECEKSİNİZ MEMLEKETTEKİ YANG",
-      "checkedAt": "2026-12-13T14:35:58.952Z"
-    },
-    {
-      "key": "e34b6b03c1eb25d9",
-      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "obituary",
-      "snippet": "Hamitli Köyümüzün kıymetli ismi, Kıbrıs Gazimiz Sadık SERBEST’i son yolculuğuna uğurladık.🇹🇷 Vatan",
-      "checkedAt": "2026-12-13T18:05:58.221Z"
-    },
-    {
-      "key": "0f988743791771cf",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "GİZEM ÖRGE'NİN KATILACAĞI PROGRAM ERTELENDİ",
-      "snippet": "📢 ETKİNLİK ERTELEME DUYURUSU Trakya Üniversitesinin ev sahipliğinde, Etisan Holding’in “Var Bi’ Hayalimiz” Projesi kaps",
-      "checkedAt": "2026-12-13T18:06:19.666Z"
-    },
-    {
       "key": "da8b1e65ee50cc2a",
       "pageName": "Edirne Postası",
       "status": "PUBLISHED",
@@ -2551,7 +2509,49 @@
       "skipReason": "duplicate",
       "snippet": "Kış Tedbirleri Koordinasyon Toplantısı, Edirne Valisi Ahmet Karakaya başkanlığında gerçekleştirildi.",
       "checkedAt": "2026-12-16T19:06:43.844Z"
+    },
+    {
+      "key": "743d828fee6d4ea3",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Adalet ve Kalkınma Partisi (AK Parti) Edirne İl Başkanı Belgin İba ve İl Başkan Vekili Aydoğan Akınc",
+      "checkedAt": "2026-12-16T19:37:01.063Z"
+    },
+    {
+      "key": "036af302bc92deb4",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "BAŞKAN GENCAN'DAN ENİZ MERT'E GEÇMİŞ OLSUN ZİYARETİ",
+      "snippet": "BAŞKAN GENCAN’DAN KÜÇÜK ENİZ MERT’E GEÇMİŞ OLSUN ZİYERETİ… Edirne Belediye Başkanı Filiz Gencan, kulağından ikinci kez a",
+      "checkedAt": "2026-12-16T19:37:21.952Z"
+    },
+    {
+      "key": "c52225ac42062226",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Edirne’de Hazreti Mevlana’nın 753. vuslat yıl dönümü dolayısıyla gerçekleştirilen Şebiarus etkinlikl",
+      "checkedAt": "2026-12-16T19:37:32.401Z"
+    },
+    {
+      "key": "cfa6e6ca345119a2",
+      "pageName": "Edirne Postası",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "MARTİN’DEN, TEMİZLİK İŞLERİ MÜDÜRLÜĞÜNE TEŞEKKÜR KAHVALTISI… Uzunköprü Belediye Başkanı Ediz Martin,",
+      "checkedAt": "2026-12-16T19:37:39.716Z"
+    },
+    {
+      "key": "47cb3af07f6a90de",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "ERGENE NEHRİ'NDE KİRLİLİK SÜRÜYOR",
+      "snippet": "ERGENE NEHRİNİN KURTARILMASI İÇİN 8 MİLYAR LİRA HARCANDI… Trakya’nın can damarı Ergene Nehri’ni kurtarmak için bugüne ka",
+      "checkedAt": "2026-12-16T19:38:13.824Z"
     }
   ],
-  "lastUpdated": "2026-12-16T19:06:43.845Z"
+  "lastUpdated": "2026-12-16T19:38:13.825Z"
 }
