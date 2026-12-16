@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "626a021ff9e37b20",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Kontrolden Çıkan Otomobil Tarlaya Savruldu Edirne'de devrilen otomobildeki 3 kişi yaralandı. G.G. yö",
-      "checkedAt": "2026-12-13T08:36:26.346Z"
-    },
-    {
       "key": "0a682178d2186e32",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2549,7 +2541,16 @@
       "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE GÖÇÜ ANLAMAK PROGRAMI",
       "snippet": "TRAKYA ÜNİVERSİTESİNDE “GÖÇÜ ANLAMAK: HUKUK, TOPLUM VE İNSAN HİKÂYELERİ” PROGRAMI GERÇEKLEŞTİRİLDİ Trakya Üniversitesi İ",
       "checkedAt": "2026-12-16T15:09:46.716Z"
+    },
+    {
+      "key": "39efc2ae23a26620",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "BABADEMİRTAŞ'TA 6 GÜNLÜK SU KESİNTİSİ",
+      "snippet": "Edirne’nin Babademirtaş Mahallesi İsmail Ağa Sokak’ta günlerdir devam eden su kesintisi, mahalle sakinlerinin günlük yaş",
+      "checkedAt": "2026-12-16T15:30:35.590Z"
     }
   ],
-  "lastUpdated": "2026-12-16T15:10:51.467Z"
+  "lastUpdated": "2026-12-16T15:30:35.598Z"
 }
