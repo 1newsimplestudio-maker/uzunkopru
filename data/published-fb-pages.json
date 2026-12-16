@@ -1,31 +1,6 @@
 {
   "items": [
     {
-      "key": "74342d8df8043e6f",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ ÖĞRENCİLERİNDEN REHABİLİTASYONA DESTEK",
-      "snippet": "Trakya Üniversitesi Fizyoterapi Programı öğrencilerinin tasarlayıp ürettikleri terapi materyalleri Ergoterapi Salonu'nda",
-      "checkedAt": "2026-12-13T12:36:44.856Z"
-    },
-    {
-      "key": "b54746ac098308ea",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "FİLİZ GENCAN’DAN GÜLŞAH DURBAY’A ANMA MESAJI Edirne Belediye Başkanı Filiz Gencan, hayatını kaybeden",
-      "checkedAt": "2026-12-13T13:06:00.967Z"
-    },
-    {
-      "key": "e9c2c345550569d7",
-      "pageName": "Edirne Valiliği",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Uyuşturucu ile mücadelemiz kararlılıkla devam edecektir ❗ İlimiz Kapıkule ve Hamzabeyli Kara Sınır G",
-      "checkedAt": "2026-12-13T13:35:44.966Z"
-    },
-    {
       "key": "27aefbccce0725f1",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2551,7 +2526,32 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Terkos Gölü’nde günlerdir umutla beklenen arama çalışmalarından acı haber geldi. Kırkpınar Yağlı Gür",
       "checkedAt": "2026-12-16T18:35:53.690Z"
+    },
+    {
+      "key": "f772136f611b69a5",
+      "pageName": "Edirne Postası",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Öğrencilere Gıda ve Hijyen Eğitimi Verildi",
+      "snippet": "ÖĞRENCİLER GIDA EĞİTİMİ ALDI… Edirne İl Tarım ve Orman Müdürlüğü, okullarda gıda güvenilirliği, hijyen ve israfın önlenm",
+      "checkedAt": "2026-12-16T19:06:29.269Z"
+    },
+    {
+      "key": "64de05f3c013d036",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Edirne Belediye Başkanı Filiz Gencan,Babademirtaş Mahalle Muhtarı Çetin Yalınkılıç ile birlikte İsta",
+      "checkedAt": "2026-12-16T19:06:34.015Z"
+    },
+    {
+      "key": "daa12a3a3ca950b2",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Kış Tedbirleri Koordinasyon Toplantısı, Edirne Valisi Ahmet Karakaya başkanlığında gerçekleştirildi.",
+      "checkedAt": "2026-12-16T19:06:43.844Z"
     }
   ],
-  "lastUpdated": "2026-12-16T18:35:53.690Z"
+  "lastUpdated": "2026-12-16T19:06:43.845Z"
 }
