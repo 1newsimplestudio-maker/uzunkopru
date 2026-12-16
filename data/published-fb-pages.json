@@ -1,57 +1,6 @@
 {
   "items": [
     {
-      "key": "7a3462491f38613e",
-      "pageName": "Edirne Postası",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "16 MİLYON LİRA EDİRNELİLERİN CEBİNDE KALACAK!”.. Edirne Belediye Meclisi’nin Aralık ayı ikinci birle",
-      "checkedAt": "2026-12-12T09:37:22.367Z"
-    },
-    {
-      "key": "0faad4ee1c489e5c",
-      "pageName": "İYİ Parti Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "party_propaganda_or_subjective_political_debate",
-      "snippet": "Belediye başkanı mı ? İlçe Başkanı mı ?",
-      "checkedAt": "2026-12-12T10:35:53.906Z"
-    },
-    {
-      "key": "a0d23f4f735c0ec0",
-      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜ'DE ÜÇ AYLARIN BEREKETİ ÖĞRENCİLERLE PAYLAŞILDI",
-      "snippet": "ÜÇ AYLARIN BEREKETİ ÖĞRENCİLERİMİZLE PAYLAŞILDI 🌙 Mübarek Üç Ayların başlangıcı vesilesiyle, İlçe Millî Eğitim Müdürümü",
-      "checkedAt": "2026-12-12T10:36:12.129Z"
-    },
-    {
-      "key": "6752c14d20d5fa55",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "GÖKÇEN SEVEN ANAOKULU'NDA KAHVALTI BULUŞMASI",
-      "snippet": "Gökçen Seven Kızılay Anaokulu tarafından düzenlenen kahvaltı etkinliğinde değerli öğretmenlerimiz, kıymetli velilerimiz ",
-      "checkedAt": "2026-12-12T10:36:35.423Z"
-    },
-    {
-      "key": "6fc94c6280fd35cf",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KAPIKULE YOLUNDA KAZA: 3 YARALI",
-      "snippet": "Tırla otomobilin çarpışması sonucu 3 kişi yaralandı Edirne'de tırla otomobilin çarpıştığı kazada 3 kişi yaralandı. Z.Ö'n",
-      "checkedAt": "2026-12-12T10:36:55.481Z"
-    },
-    {
-      "key": "1b6a7273f84c3f54",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/emekliler-asgari-ucretin-bile-altinda-yasamaya-mahkum-edildi/52031",
-      "checkedAt": "2026-12-12T10:37:12.212Z"
-    },
-    {
       "key": "8a9b1e9c8e7dcba9",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2541,7 +2490,56 @@
       "skipReason": "duplicate",
       "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-minikler-tasarrufu-ogreniyor/52101/",
       "checkedAt": "2026-12-16T09:06:21.563Z"
+    },
+    {
+      "key": "ea40e2f0880b723a",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KARAAĞAÇ KAVŞAĞI'NDA KIŞ TEMİZLİĞİ",
+      "snippet": "📍 Karaağaç Kavşağı Hava sıcaklıklarının düşmesiyle birlikte, don nedeniyle oluşabilecek hasarları önlemek amacıyla süs ",
+      "checkedAt": "2026-12-16T09:36:25.011Z"
+    },
+    {
+      "key": "0032dc6c68722165",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Tekirdağ'ın Hayrabolu ilçesindeki organize sanayi bölgesinde (OSB) bulunan buzdolabı fabrikasında 5 ",
+      "checkedAt": "2026-12-16T09:36:33.410Z"
+    },
+    {
+      "key": "311e2f5076c04cc9",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Suç örgütü Operasyonunda Kaçamadı! Kırklareli'nde Yakalandı",
+      "checkedAt": "2026-12-16T09:36:41.650Z"
+    },
+    {
+      "key": "5fd53ba58de662d0",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Kırklareli'nde dünya şampiyonu yüzücü Yahya Vural Kaya, başarılarına yenilerini eklemek için çalışıy",
+      "checkedAt": "2026-12-16T09:36:54.624Z"
+    },
+    {
+      "key": "b8406a777f6cd1bb",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Elif Usta'dan Örnek Mücadele: Sanayide Kadın Gücü https://www.edirneninsesi.com.tr/elif-usta-dan-orn",
+      "checkedAt": "2026-12-16T09:37:12.550Z"
+    },
+    {
+      "key": "11f734732ba08cc3",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "İki Dünya Şampiyonluğu Kazandı, Gözünü Yeni Zirvelere Dikti https://www.edirneninsesi.com.tr/iki-dun",
+      "checkedAt": "2026-12-16T09:37:27.915Z"
     }
   ],
-  "lastUpdated": "2026-12-16T09:06:21.564Z"
+  "lastUpdated": "2026-12-16T09:37:27.915Z"
 }
