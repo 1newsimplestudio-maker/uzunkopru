@@ -1,30 +1,6 @@
 {
   "items": [
     {
-      "key": "23ad5ea4d3898384",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "condolence_announcement",
-      "snippet": "AK Parti Edirne İl Başkanı Belgin İba, İl Teşkilat Başkanı Rasim Özgün’ün annesi Ayşe Özgün’ün hayat",
-      "checkedAt": "2026-12-12T17:35:50.735Z"
-    },
-    {
-      "key": "96e98886cbbf12b5",
-      "pageName": "Edirne Postası",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Okullarda tatil takvimi belirlendi… Milli Eğitim Bakanlığı,2026-2027 Eğitim öğretim yılı,tatil takvi",
-      "checkedAt": "2026-12-12T17:35:56.744Z"
-    },
-    {
-      "key": "f22469f967e41fd1",
-      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "private_event_social_post",
-      "snippet": "Meltem kardeşimizin biricik torunu Umay’ın 6 ay kınası mutluluğuna İl Yöneticimiz Yeşim Demir ile bi",
-      "checkedAt": "2026-12-12T19:37:29.151Z"
-    },
-    {
       "key": "add03398045ccc6e",
       "pageName": "Uzunköprü Belediyesi",
       "status": "PUBLISHED",
@@ -2545,7 +2521,33 @@
       "skipReason": "duplicate",
       "snippet": "Edirne'de yeniden inşa edilen Muradiye Mevlevihanesi'nde Hazreti Mevlana'nın 753. vuslat yıl dönümü ",
       "checkedAt": "2026-12-16T13:08:53.119Z"
+    },
+    {
+      "key": "18d524c1c53c9722",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE KARİYER BULUŞMASI",
+      "snippet": "🚀 Kariyer Yolculuğunda İlk Adım: İş Hayatına Geçiş! Üniversiteden profesyonel iş hayatına geçiş sürecinde seni neler be",
+      "checkedAt": "2026-12-16T13:36:09.430Z"
+    },
+    {
+      "key": "af3e332f66e04953",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN'DA ORGAN BAĞIŞI FARKINDALIK EĞİTİMİ",
+      "snippet": "ORGAN BAĞIŞINDA FARKINDALIK İÇİN BİR ARAYA GELDİK Yaşama umut olmak için organ bağışını konuştuk Keşan Kent Konseyi ile ",
+      "checkedAt": "2026-12-16T13:36:40.171Z"
+    },
+    {
+      "key": "322a493edf4d441e",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "snippet": "https://www.edirnegazetesi.com.tr/derbi-edirnespor-un/52115/",
+      "checkedAt": "2026-12-16T13:36:48.651Z"
     }
   ],
-  "lastUpdated": "2026-12-16T13:08:53.119Z"
+  "lastUpdated": "2026-12-16T13:36:48.651Z"
 }
