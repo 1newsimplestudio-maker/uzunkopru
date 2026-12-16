@@ -1,42 +1,6 @@
 {
   "items": [
     {
-      "key": "b11d73ff0766ebd8",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Çerkezköy-Edirne Tren Seferleri İptal Edildi",
-      "snippet": "Çerkezköy-Edirne tren seferleri iptal edildi Türkiye Cumhuriyeti Devlet Demiryolları (TCDD), 15 Aralık 2026 Salı günü Çe",
-      "checkedAt": "2026-12-12T09:06:31.317Z"
-    },
-    {
-      "key": "5260eff5345871e2",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Şehit Asım İlkokulu'nda Afet Bilinci Eğitimi",
-      "snippet": "Şehit Asım İlkokulu Öğrencilerine Afet Eğitimi Verildi https://www.edirneninsesi.com.tr/sehit-asim-ilkokulu-ogrencilerin",
-      "checkedAt": "2026-12-12T09:07:03.563Z"
-    },
-    {
-      "key": "d514fcfeaf0b81a8",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Bağımlılıkla Mücadele İçin Sahneye Çıktılar",
-      "snippet": "Edirne'de Duygulandıran Oyun: \"Çocuklarınızı İhmal Etmeyin\" https://www.edirneninsesi.com.tr/edirne-de-duygulandiran-oyu",
-      "checkedAt": "2026-12-12T09:36:41.424Z"
-    },
-    {
-      "key": "763ab154e7a8a71c",
-      "pageName": "Edirne Postası",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KATI ATIK ÜCRETİNE YÜZDE 15 ZAM",
-      "snippet": "Becan; “ Edirnelilerin ekonomik çıkarlarını korumaya devam”… Edirne Belediye Meclisi’nde görüşülen katı atık bertaraf üc",
-      "checkedAt": "2026-12-12T09:37:08.202Z"
-    },
-    {
       "key": "7a3462491f38613e",
       "pageName": "Edirne Postası",
       "status": "SKIPPED",
@@ -2545,7 +2509,39 @@
       "cardTitle": "Trakya Üniversitesinde İlk Yardım Eğitimleri Sürüyor",
       "snippet": "https://www.edirnegazetesi.com.tr/trakya-universitesinde-ilk-yardim-egitimleri-devam-ediyor/52100/",
       "checkedAt": "2026-12-16T08:37:06.888Z"
+    },
+    {
+      "key": "01d22a511a0f43b5",
+      "pageName": "Havsa Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "obituary",
+      "snippet": "VEFAT Cumhuriyet mahallesi sakinlerinden Yayla Nalburiye Yusuf, İbrahim, Cevat ve Şaduman YAYLA'nın ",
+      "checkedAt": "2026-12-16T09:05:57.224Z"
+    },
+    {
+      "key": "b2c70b528d052274",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/dunya-sampiyonu-yuzucunun-hedefi-yeni-basarilara-imza-atmak/52103/",
+      "checkedAt": "2026-12-16T09:06:04.156Z"
+    },
+    {
+      "key": "36033be53401ceed",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/kadin-kaynakci-azmiyle-on-yargilari-yikiyor/52102/",
+      "checkedAt": "2026-12-16T09:06:12.596Z"
+    },
+    {
+      "key": "f18d9b861c37190a",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-minikler-tasarrufu-ogreniyor/52101/",
+      "checkedAt": "2026-12-16T09:06:21.563Z"
     }
   ],
-  "lastUpdated": "2026-12-16T08:37:06.889Z"
+  "lastUpdated": "2026-12-16T09:06:21.564Z"
 }
