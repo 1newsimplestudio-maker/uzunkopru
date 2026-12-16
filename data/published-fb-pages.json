@@ -1,56 +1,6 @@
 {
   "items": [
     {
-      "key": "15bbd1b4c0a377d4",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Kapıkule Kavşağında Kaza! 3 Kişi Yaralandı",
-      "checkedAt": "2026-12-12T11:07:13.137Z"
-    },
-    {
-      "key": "8de8dd2de16000d0",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Bina ve iş yeri önlerine duba koyanlara hapis uyarısı Boş alanların kilitli duba, demir bariyer ve z",
-      "checkedAt": "2026-12-12T11:36:13.997Z"
-    },
-    {
-      "key": "47417c9b78f024d1",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Kar Sınır Köyleri Beyaza Bürüdü https://www.edirneninsesi.com.tr/kar-sinir-koyleri-beyaza-burudu/458",
-      "checkedAt": "2026-12-12T11:36:20.554Z"
-    },
-    {
-      "key": "535dd1c64229957b",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "İşitme engelli futbolcuların hedefi Süper Lig Tekirdağ'da 1. Lig'de mücadele eden Çorlu İşitme Engel",
-      "checkedAt": "2026-12-12T11:36:25.896Z"
-    },
-    {
-      "key": "a6c4445141193dd8",
-      "pageName": "Hür Gazete",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "İYİ PARTİ'DEN BAŞKAN MARTİN'E ROZET ELEŞTİRİSİ",
-      "snippet": "AKIN: BELEDİYE BAŞKANLIĞI PARTİ ROZETİYLE DEĞİL, TARAFSIZLIKLA TEMSİL EDİLİR! İYİ Parti Uzunköprü İlçe Başkanı Bülent Ak",
-      "checkedAt": "2026-12-12T12:05:59.150Z"
-    },
-    {
-      "key": "25f259ec783c2b0b",
-      "pageName": "Uzunköprüspor Futbol Akademisi 1970",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜSPOR U14 DEPLASMANDAN GALİBİYETLE DÖNDÜ",
-      "snippet": "🟡🟢U14 LİGİ MAÇ SONUCU SUBAŞI SPOR 1 - 2 UZUNKÖPRÜSPOR 📢Deplasmanda şidddetli yağış altında oynanan maçta rakibini mağ",
-      "checkedAt": "2026-12-12T12:35:58.788Z"
-    },
-    {
       "key": "a0b58af31c8bf3fb",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2538,7 +2488,58 @@
       "cardTitle": "EDİRNE'DE PLANLI ELEKTRİK KESİNTİSİ",
       "snippet": "Şükrüpaşa ve Sabuni'de Elektrikler Kesilecek https://www.edirneninsesi.com.tr/sukrupasa-ve-sabuni-de-elektrikler-kesilec",
       "checkedAt": "2026-12-16T10:06:59.825Z"
+    },
+    {
+      "key": "1406e0be40d6cd5d",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN'DA KIŞ SEZONUNDA İLAÇLAMA ÇALIŞMALARI ARALIKSIZ SÜRÜYOR",
+      "snippet": "📍Veteriner İşleri Müdürlüğü ekiplerimiz tarafından tedbirimizi almaya ; Keşan’ın tüm mahallelerinde, cadde ve sokaklard",
+      "checkedAt": "2026-12-16T10:36:28.468Z"
+    },
+    {
+      "key": "844ecb3861d9d395",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "BAŞKAN GENCAN'DAN ENİZ MERT'E ZİYARET",
+      "snippet": "https://www.edirnegazetesi.com.tr/baskan-gencan-minik-eniz-mert-i-unutmadi/52104/",
+      "checkedAt": "2026-12-16T10:36:55.812Z"
+    },
+    {
+      "key": "af32d566431b7249",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN'DA İÇME SUYU DENETİMLERİ SÜRÜYOR",
+      "snippet": "Halk Sağlığı İçin Su Denetimleri Devam Ediyor https://www.edirneninsesi.com.tr/halk-sagligi-icin-su-denetimleri-devam-ed",
+      "checkedAt": "2026-12-16T10:37:29.177Z"
+    },
+    {
+      "key": "5b8f6adb216ca900",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Ticaret Borsası Heyeti Vali Karakaya'nın Konuğu Oldu https://www.edirneninsesi.com.tr/ticaret-borsas",
+      "checkedAt": "2026-12-16T10:37:40.019Z"
+    },
+    {
+      "key": "56fa8ef9744df502",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Avukat Olduklarını Söyleyip Vatandaşı Dolandırdılar https://www.edirneninsesi.com.tr/avukat-olduklar",
+      "checkedAt": "2026-12-16T10:37:48.319Z"
+    },
+    {
+      "key": "7e5017271c1f515f",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Muayene Randevusu Almak İsterken 42 Bin 380 Lirasından Oldu",
+      "checkedAt": "2026-12-16T10:38:04.517Z"
     }
   ],
-  "lastUpdated": "2026-12-16T10:06:59.827Z"
+  "lastUpdated": "2026-12-16T10:38:04.517Z"
 }
