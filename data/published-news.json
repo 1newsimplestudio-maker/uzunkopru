@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-beklenen-yagmur-basladi-228050",
-      "title": "Edirne’de Beklenen Yağmur Başladı",
-      "cardTitle": "EDİRNE'DE BEKLENEN YAĞMUR BAŞLADI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-12T11:16:06.717Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-buzlanmaya-dikkat-228074",
       "title": "Edirne'de Buzlanmaya Dikkat!",
       "cardTitle": "EDİRNE'DE KAR YAĞIŞI VE BUZLANMA UYARISI",
@@ -579,7 +571,15 @@
       "visualMode": "original_photo",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-16T11:16:19.489Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-286-bilirkisi-yemin-etti-228968",
+      "title": "Edirne'de 286 Bilirkişi Yemin Etti",
+      "cardTitle": "EDİRNE GENELİNDE 286 BİLİRKİŞİ YEMİN EDEREK BAŞLADI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-16T12:16:13.636Z"
     }
   ],
-  "lastUpdated": "2026-12-16T11:16:19.489Z"
+  "lastUpdated": "2026-12-16T12:16:13.636Z"
 }
