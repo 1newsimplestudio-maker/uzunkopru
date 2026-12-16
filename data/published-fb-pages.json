@@ -1,31 +1,6 @@
 {
   "items": [
     {
-      "key": "b4b998ad19b9d23a",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "MOTORLU BİSİKLETLERE ZORUNLU SİGORTA GELİYOR",
-      "snippet": "https://www.edirnegazetesi.com.tr/motorlu-bisikletlere-zorunlu-trafik-sigortasi-geliyor/52035/",
-      "checkedAt": "2026-12-13T10:36:08.300Z"
-    },
-    {
-      "key": "193efa469d54e3f1",
-      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
-      "status": "SKIPPED",
-      "skipReason": "memorial_or_generic_commemoration",
-      "snippet": "13 Aralık 1980’de aramızdan koparılan Erdal Eren’i, aramızdan ayrılışının yıl dönümünde saygı ve rah",
-      "checkedAt": "2026-12-13T11:35:41.870Z"
-    },
-    {
-      "key": "85936bf75252681c",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Yeni Yıl Öncesi Zehir Sevkiyatına Darbe: 2 Operasyon, 2 Gözaltı Edirne’de uyuşturucu madde ticaretin",
-      "checkedAt": "2026-12-13T11:35:47.292Z"
-    },
-    {
       "key": "7702b0e319bebddd",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2551,7 +2526,33 @@
       "cardTitle": "BAŞKAN EDİZ MARTİN TEMİZLİK PERSONELİYLE BULUŞTU",
       "snippet": "Güne, sabahın ilk ışıklarıyla birlikte şehrimizin temizliği ve güzelliği için emek veren Temizlik İşleri Müdürlüğümüzün ",
       "checkedAt": "2026-12-16T16:36:28.916Z"
+    },
+    {
+      "key": "ca86a3357d9741e1",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE KIŞ TEDBİRLERİ KOORDİNASYON TOPLANTISI",
+      "snippet": "Kış Tedbirleri Koordinasyon Toplantısı, Valimiz Ahmet Karakaya başkanlığında gerçekleştirildi. Valimiz Ahmet Karakaya; t",
+      "checkedAt": "2026-12-16T17:06:55.610Z"
+    },
+    {
+      "key": "805d093570289184",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE ASIRLIK GELENEK YENİDEN YAŞatILDI",
+      "snippet": "Edirne’de Osmanlı döneminden günümüze kadar ulaşan ve 500 yılı aşkın geçmişiyle kentin kültürel mirasları arasında yer a",
+      "checkedAt": "2026-12-16T17:07:28.909Z"
+    },
+    {
+      "key": "ab20f2c7eff4adaa",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne’de ilk kez oynanan U19 Futsal Milli Takım karşılaşmasında Türkiye, Yunanistan’ı 7-1 mağlup et",
+      "checkedAt": "2026-12-16T17:07:45.347Z"
     }
   ],
-  "lastUpdated": "2026-12-16T16:36:28.917Z"
+  "lastUpdated": "2026-12-16T17:07:45.347Z"
 }
