@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/arac-plakalarinda-yeni-donem-soforler-odasi-ne-diyor-228098",
-      "title": "Araç Plakalarında Yeni Dönem: Şoförler Odası Ne Diyor?",
-      "cardTitle": "ARAÇ PLAKALARINDA YENİ DÖNEM 1 OCAK 2027'DE BAŞLIYOR",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-12T17:16:04.617Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/livaneli-kendi-sarkisini-edirneli-muzisyenlerden-dinledi-228122",
       "title": "Livaneli Kendi Şarkısını Edirneli Müzisyenlerden Dinledi",
       "cardTitle": "TAKSAV'DA LİVANELİ ŞARKILARI GECESİ",
@@ -577,7 +569,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-16T18:16:22.015Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-gelecegin-sanatcilari-sahnedeydi-229010",
+      "title": "Edirne’de Geleceğin Sanatçıları Sahnedeydi",
+      "cardTitle": "TÜ DEVLET KONSERVATUVARI’NDA YIL SONU KONSERİ COŞKUSU",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-16T20:16:11.545Z"
     }
   ],
-  "lastUpdated": "2026-12-16T18:16:22.015Z"
+  "lastUpdated": "2026-12-16T20:16:11.545Z"
 }
