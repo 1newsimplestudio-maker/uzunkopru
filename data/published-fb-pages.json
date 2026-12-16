@@ -1,73 +1,6 @@
 {
   "items": [
     {
-      "key": "5936b5688421835a",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Çorlu'da Girişimcilik Buluşması: Genç Girişimcilere Destek Mesajı Çorlu'da gerçekleştirilen teknoloj",
-      "checkedAt": "2026-12-12T07:36:52.111Z"
-    },
-    {
-      "key": "297bf49fb81c597b",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜ'DE KAZA: 4 YARALI",
-      "snippet": "ALKOLLÜ SÜRÜCÜ KAZA YAPTI: 4 YARALI Edirne’nin Uzunköprü ilçesinde iki aracın karıştığı trafik kazasında biri 1 yaşında ",
-      "checkedAt": "2026-12-12T07:37:13.714Z"
-    },
-    {
-      "key": "7c41159810e6507c",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "KIZILAY'IN MİNİK GÖNÜLLÜLERİ GELECEĞE UMUT OLUYOR Türk Kızılay Uzunköprü Temsilciliği, toplumda yard",
-      "checkedAt": "2026-12-12T07:37:21.399Z"
-    },
-    {
-      "key": "9e82ca17ac4cc6a6",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Süt Kardeşler Oyunu Bugün Sahneleniyor",
-      "snippet": "ÇANAKKALE BELEDİYE TİYATROSU'NDAN \"SÜT KARDEŞLER\" KOMEDİSİ UZUNKÖPRÜ'DE Uzunköprü Belediyesi'nin davetiyle sahnelenecek ",
-      "checkedAt": "2026-12-12T07:37:43.301Z"
-    },
-    {
-      "key": "c9007d0f25f8ce25",
-      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "🎭 Tiyatro Severleri “Süt Kardeşler” Oyununa Bekliyoruz! Çanakkale Belediye Tiyatrosu tarafından sah",
-      "checkedAt": "2026-12-12T08:05:58.890Z"
-    },
-    {
-      "key": "813b3c5e1feaa6f3",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "SÜT KARDEŞLER UZUNKÖPRÜ’DE TİYATROSEVERLERLE BULUŞACAK Uzunköprü Belediyesi, kültür ve sanat etkinli",
-      "checkedAt": "2026-12-12T08:06:05.475Z"
-    },
-    {
-      "key": "e2d7c84e4da90522",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Yola Duba ve Zincir Koyanlara Hapis Uyarısı https://www.edirneninsesi.com.tr/yola-duba-ve-zincir-koy",
-      "checkedAt": "2026-12-12T08:06:20.468Z"
-    },
-    {
-      "key": "e0b09266938b70ca",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE BELEDİYESİ KENT REHBERİ YENİLENDİ",
-      "snippet": "EDİRNE BELEDİYESİ KENT REHBERİ’Nİ YENİLEDİ Edirne Belediyesi, Kent Rehberi’ni güncel teknolojilerle yenileyerek vatandaş",
-      "checkedAt": "2026-12-12T08:06:57.455Z"
-    },
-    {
       "key": "d87c782b3084b5f0",
       "pageName": "Hür Gazete",
       "status": "SKIPPED",
@@ -2541,7 +2474,76 @@
       "skipReason": "duplicate",
       "snippet": "https://www.edirnegazetesi.com.tr/martin-emekcilerle-kahvaltida-bulustu/52091/",
       "checkedAt": "2026-12-16T07:08:26.981Z"
+    },
+    {
+      "key": "789057fdfdd0b137",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE ÇOCUK RİTİM GRUBU ÇALIŞMALARI BAŞLADI",
+      "snippet": "BAŞKAN EDİZ MARTİN'İN GİRİŞİMLERİYLE UZUNKÖPRÜ'DE RİTİM ÇOCUKLARLA DEVAM EDİYOR •Kadın ritim grubunun ardından çocuk rit",
+      "checkedAt": "2026-12-16T07:36:13.838Z"
+    },
+    {
+      "key": "1a8c2185cafc144d",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Parkinson Hastaları İçin Teknolojik Çözüm",
+      "snippet": "Parkinson Hastalarının Titreme Sorununa Teknolojik Çözüm https://www.edirneninsesi.com.tr/parkinson-hastalarinin-titreme",
+      "checkedAt": "2026-12-16T07:36:43.930Z"
+    },
+    {
+      "key": "b9eb1822a6b56c44",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-sarayi-yeniden-ayaga-kalkiyor/52096/",
+      "checkedAt": "2026-12-16T07:36:52.064Z"
+    },
+    {
+      "key": "f36603964dec74b8",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "ESKİKÖY SINIR KAPISI İÇİN YENİ UMUT DOĞDU Enez'in 40 yıllık hayali gerçeğe dönüşüyor. Edirne'nin Avr",
+      "checkedAt": "2026-12-16T07:37:07.134Z"
+    },
+    {
+      "key": "d800e4741084ff0b",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ALMANYA'DAN KÖYÜNE VEFA: ANNE VE BABASI İÇİN ÇEŞME YAPTIRDI",
+      "snippet": "Anne ve Babası İçin Çeşme Yaptırdı, Memleketine İz Bıraktı https://www.edirneninsesi.com.tr/anne-ve-babasi-icin-cesme-ya",
+      "checkedAt": "2026-12-16T07:37:40.428Z"
+    },
+    {
+      "key": "38036c3c97825d75",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "ÇÖPKÖY'DEN DÜNYA SAHNESİNE: MİLLİ SPORCU FURKAN ARDA'DAN ALTIN HEDEFİ Uzunköprü'nün Çöpköy Mahallesi",
+      "checkedAt": "2026-12-16T07:37:52.139Z"
+    },
+    {
+      "key": "ee052f250a0ff36e",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ÇALIKÖY'DE İÇME SUYU İSALE HATTI YENİLENDİ",
+      "snippet": "Köylere Hizmet Götürme Birliği’nden kırsala yatırım hamlesi: 400 metrelik isale hattı yenilendi Uzunköprü Kaymakamlığı K",
+      "checkedAt": "2026-12-16T07:38:19.100Z"
+    },
+    {
+      "key": "903d1f3afd4c2987",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UTSO KİRALAMA İLAN TARİHİNİ UZATTI",
+      "snippet": "UTSO HİZMET BİNASI KİRALAMA İLAN TARİHİNİ UZATTI Uzunköprü Ticaret ve Sanayi Odası (UTSO), mülkiyeti odaya ait eski hizm",
+      "checkedAt": "2026-12-16T07:38:44.285Z"
     }
   ],
-  "lastUpdated": "2026-12-16T07:08:26.982Z"
+  "lastUpdated": "2026-12-16T07:38:44.286Z"
 }
