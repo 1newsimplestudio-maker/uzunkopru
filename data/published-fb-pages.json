@@ -1,22 +1,6 @@
 {
   "items": [
     {
-      "key": "66d5f84d15d40b0d",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Türkiye'ye Geçişte Beyan Edilmemiş Dövizlere El Konuldu https://www.edirneninsesi.com.tr/turkiye-ye-",
-      "checkedAt": "2026-12-12T08:37:25.735Z"
-    },
-    {
-      "key": "aa557e4c2da141dd",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Mevlana'nın 36 Yıllık Mesnevi Nüshası Edirne'de Sergileniyor https://www.edirneninsesi.com.tr/mevlan",
-      "checkedAt": "2026-12-12T09:06:11.385Z"
-    },
-    {
       "key": "b11d73ff0766ebd8",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2543,7 +2527,25 @@
       "skipReason": "other_province_main_subject",
       "snippet": "YASA DIŞI BAHİS ÖRGÜTÜNE DARBE: 79 ŞÜPHELİ CEZAEVİNDE Tekirdağ merkezli 3 ilde yasa dışı bahis faali",
       "checkedAt": "2026-12-16T08:08:23.810Z"
+    },
+    {
+      "key": "42d0ef2fbd61f26e",
+      "pageName": "T.C. Edirne Belediye Başkanlığı",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Miniklerden Yerli Malı Kutlaması",
+      "snippet": "Çocuk Gelişim Merkezimizde, Tutum, Yatırım ve Türk Malları Haftası kapsamında çocuklarımız kendi tasarruf kumbaralarını ",
+      "checkedAt": "2026-12-16T08:36:32.815Z"
+    },
+    {
+      "key": "d87d946192544b66",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Trakya Üniversitesinde İlk Yardım Eğitimleri Sürüyor",
+      "snippet": "https://www.edirnegazetesi.com.tr/trakya-universitesinde-ilk-yardim-egitimleri-devam-ediyor/52100/",
+      "checkedAt": "2026-12-16T08:37:06.888Z"
     }
   ],
-  "lastUpdated": "2026-12-16T08:08:23.810Z"
+  "lastUpdated": "2026-12-16T08:37:06.889Z"
 }
