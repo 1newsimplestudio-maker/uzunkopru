@@ -1,22 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-emniyet-kemeri-denetimi-228272",
-      "title": "Edirne’de Emniyet Kemeri Denetimi",
-      "cardTitle": "EDİRNE'DE TRAFİKTE EMNİYET KEMERİ DENETİMİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-13T13:47:30.055Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/havsa-ilce-stadyumu-nun-zemini-yenilendi-228290",
-      "title": "‎Havsa İlçe Stadyumu'nun Zemini Yenilendi",
-      "cardTitle": "HAVSA İLÇE STADYUMU'NUN ZEMİNİ YENİLENDİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-13T14:15:59.756Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-miniklere-yilbasi-agaci-susleri-yapimi-atolyesi-228299",
       "title": "‎Edirne’de Miniklere Yılbaşı Ağacı Süsleri Yapımı Atölyesi",
       "cardTitle": "EDİRNE'DE MİNİKLER İÇİN YILBAŞI SÜSLEME ATÖLYESİ",
@@ -571,7 +555,21 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-17T09:16:09.084Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/edirnede-tip-ogrencilerine-yasa-disi-bahis-ve-sanal-kumarla-mucadele-semineri/203464",
+      "title": "Edirne'de tıp öğrencilerine yasa dışı bahis ve sanal kumarla mücadele semineri",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-17T10:15:55.688Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/yeni-yilda-50cc-alti-motorlara-sigorta-zorunlulugu-geliyor-229157",
+      "title": "Yeni Yılda 50cc Altı Motorlara Sigorta Zorunluluğu Geliyor",
+      "cardTitle": "50CC ALTI MOTORLARA SİGORTA ZORUNLULUĞU",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-17T10:16:10.677Z"
     }
   ],
-  "lastUpdated": "2026-12-17T09:16:09.084Z"
+  "lastUpdated": "2026-12-17T10:16:10.677Z"
 }
