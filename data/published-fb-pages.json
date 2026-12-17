@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "key": "4972fe8bbc3603f3",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE'DE YILBAŞI BİLETLERİNE YOĞUN İLGİ VAR",
-      "snippet": "https://www.edirnegazetesi.com.tr/komsunun-gozu-piyangoda/52042/",
-      "checkedAt": "2026-12-14T07:37:03.667Z"
-    },
-    {
-      "key": "e3bec9a2e6e522e8",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "KAPIKULE'DE 175 KİLO UYUŞTURUCU VE 190 BİN HAP ELE GEÇİRİLDİ Edirne'de iki tırda 175 kilo 848 gram u",
-      "checkedAt": "2026-12-14T07:37:12.453Z"
-    },
-    {
-      "key": "3a4916eda9d74f00",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "EDİRNE EMLAK PİYASASINDA DURGUNLUK DÖNEMİ",
-      "snippet": "https://www.edirnegazetesi.com.tr/alan-yok-satan-cok/52041/",
-      "checkedAt": "2026-12-14T07:37:39.726Z"
-    },
-    {
-      "key": "b1b3fae7ca98e0d8",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/is-insani-abdullah-kigili-hayatini-kaybetti/52040/",
-      "checkedAt": "2026-12-14T07:37:48.672Z"
-    },
-    {
-      "key": "03721fa72b70c405",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/cocuk-gelisim-merkezi-nde-etkinlikler-devam-ediyor/52039/",
-      "checkedAt": "2026-12-14T07:37:55.815Z"
-    },
-    {
-      "key": "77f68988dc4fd375",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "İYİ Parti, Yeni Parti'nin Rozet Takma Görüntülerine Tepki Gösterdi: \"BELEDİYE BAŞKANLIĞI HERKESİN MA",
-      "checkedAt": "2026-12-14T08:06:03.746Z"
-    },
-    {
-      "key": "da16d6a35f646043",
-      "pageName": "T.C. Edirne Belediye Başkanlığı",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "YILDIZ PARKI'NDA YENİLEME ÇALIŞMASI",
-      "snippet": "🌿 Yıldız Parkı’nda bakım ve çevre düzenleme çalışmalarımız devam ediyor. Park ve Bahçeler Müdürlüğü ekiplerimiz, mahall",
-      "checkedAt": "2026-12-14T08:06:28.720Z"
-    },
-    {
-      "key": "9ee26568425a1fd6",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "handled_by_dedicated_module",
-      "snippet": "https://www.edirnegazetesi.com.tr/onur-istik-tan-hat-trick-yeniimaret-ten-90-9-da-gelen-zafer/52037/",
-      "checkedAt": "2026-12-14T08:06:34.337Z"
-    },
-    {
-      "key": "52b60bd02084c44e",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "Meriç'te Feci Kaza: 86 Yaşındaki Yaya Hayatını Kaybetti",
-      "snippet": "MERİÇ'TE OTOMOBİLİN ÇARPTIĞI 86 YAŞINDAKİ YAYA HAYATINI KAYBETTİ Edirne'nin Meriç ilçesinde otomobilin çarptığı yaya yaş",
-      "checkedAt": "2026-12-14T08:06:55.936Z"
-    },
-    {
-      "key": "1091247e61dfb054",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Uzunköprü'nün Tarihi Dokusu Raylarla Buluştu\" TCDD'DEN TRAKYA TURUNA DAVET: \"RAYLARDA MEMLEKET PANOR",
-      "checkedAt": "2026-12-14T08:07:00.511Z"
-    },
-    {
-      "key": "e44900e4df395761",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "TRAKYA ÜNİVERSİTESİ ÖĞRENCİLERİNDEN TERAPİ MATERYALİ ÜRETİMİ Trakya Üniversitesi Fizyoterapi Program",
-      "checkedAt": "2026-12-14T08:07:06.406Z"
-    },
-    {
-      "key": "7007e4695f2ea5d7",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "BAKANLIK SORUNA EL ATTI: EDİRNE KÖYLERİNDE İMAR VE RUHSAT SORUNUNA \"KÖKTEN ÇÖZÜM\" GÜNDEMDE Edirne kö",
-      "checkedAt": "2026-12-14T08:07:10.714Z"
-    },
-    {
       "key": "ddb074363805935d",
       "pageName": "Uzunköprü Gazetesi",
       "status": "SKIPPED",
@@ -2550,7 +2450,106 @@
       "cardTitle": "İPSALA'DA SU ÜRÜNLERİ DENETİMLERİ SÜRÜYOR",
       "snippet": "Balık Tezgahlarında Mevzuat Kontrolü https://www.edirneninsesi.com.tr/balik-tezgahlarinda-mevzuat-kontrolu/45923/",
       "checkedAt": "2026-12-17T07:37:12.738Z"
+    },
+    {
+      "key": "4778eb6bd151263f",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Uzunköprü OSB'de Yol Haritası Belirlendi",
+      "snippet": "VALİ KARAKAYA'NIN BAŞKANLIĞINDA UZUNKÖPRÜ OSB’DE YOL HARİTASI BELİRLENDİ Uzunköprü Atatürk Organize Sanayi Bölgesi (OSB)",
+      "checkedAt": "2026-12-17T08:06:20.705Z"
+    },
+    {
+      "key": "0c99fdd9c8bc7ace",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Karaağaç'ta Yol Bakım Çalışmaları Sürüyor",
+      "snippet": "https://www.edirnegazetesi.com.tr/karaagac-ta-yol-bakim-ve-onarim-calismalari-suruyor/52127/",
+      "checkedAt": "2026-12-17T08:07:06.884Z"
+    },
+    {
+      "key": "8e32c9514082d8ef",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MURADİYE MEVLEVİHANESİ'NDE ŞEBIARUS KONSERİ",
+      "snippet": "MEVLANA'NIN 753. VUSLAT YIL DÖNÜMÜ İÇİN TASAVVUF MUSİKİSİ KONSERİ Edirne'de Hazreti Mevlana'nın 753. vuslat yıl dönümü d",
+      "checkedAt": "2026-12-17T08:07:38.356Z"
+    },
+    {
+      "key": "b888180eb1f9e7f1",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "UZUNKÖPRÜ'DEN ÇİFTE ALTIN GURURU Kemal Unakıtan Anadolu İmam Hatip Lisesi öğrencisi Sabri Özdemir, B",
+      "checkedAt": "2026-12-17T08:07:45.810Z"
+    },
+    {
+      "key": "868f6d5e0ee549fc",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/komsuyu-ege-ye-kacirdik/52126/",
+      "checkedAt": "2026-12-17T08:07:53.777Z"
+    },
+    {
+      "key": "d658ca4eb1c10bf5",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "OTOMOBİL AĞAÇLIK ALANA DEVRİLDİ: ARAÇTA SIKIŞANLARI İTFAİYE KURTARDI Kırklareli'nin Vize ilçesinde a",
+      "checkedAt": "2026-12-17T08:08:02.545Z"
+    },
+    {
+      "key": "b88665ca6b8e7ce5",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "UZUNKÖPRÜ BELEDİYE BAŞKANI MARTİN, TEMİZLİK İŞÇİLERİYLE KAHVALTIDA BULUŞTU Uzunköprü Belediye Başkan",
+      "checkedAt": "2026-12-17T08:08:12.394Z"
+    },
+    {
+      "key": "4d7421bdb83b2438",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/gencan-su-arizasina-yonelik-calismalari-yerinde-inceledi/52125/",
+      "checkedAt": "2026-12-17T08:08:27.015Z"
+    },
+    {
+      "key": "fb18a74e09d9a70b",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "EDİRNE'DE KIŞ TEDBİRLERİ KOORDİNASYON TOPLANTISI YAPILDI Edirne'de kış mevsiminde alınacak tedbirler",
+      "checkedAt": "2026-12-17T08:08:38.190Z"
+    },
+    {
+      "key": "78e7800c5793d40c",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "UTSO YÖNETİMİNDEN VALİ KARAKAYA'YA ZİYARET Uzunköprü Ticaret ve Sanayi Odası (TSO) Yönetim Kurulu Ba",
+      "checkedAt": "2026-12-17T08:08:49.351Z"
+    },
+    {
+      "key": "6c77855ffcd147dd",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "SANAYİNİN ELİF USTA'SI ÖN YARGILARI KAYNAK MAKİNESİNİN BAŞINDA AŞIYOR Tekirdağ'ın Hayrabolu ilçesind",
+      "checkedAt": "2026-12-17T08:09:00.498Z"
+    },
+    {
+      "key": "c272a8c0881c6f97",
+      "pageName": "Uzunköprü Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "KAN BAĞIŞI KAMPANYASINA 67 ÜNİTE KAN TOPLANDI Türk Kızılay Uzunköprü Temsilciliği'nin \"Birbirimize C",
+      "checkedAt": "2026-12-17T08:09:12.828Z"
     }
   ],
-  "lastUpdated": "2026-12-17T07:37:12.739Z"
+  "lastUpdated": "2026-12-17T08:09:12.828Z"
 }
