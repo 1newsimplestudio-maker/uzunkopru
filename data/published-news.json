@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/gundem/lalapasa-da-fidan-dikildi-228383",
-      "title": "Lalapaşa'da Fidan Dikildi",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-14T09:16:02.613Z"
-    },
-    {
       "link": "https://hudutgazetesi.com/guncel/175-kiloluk-uyusturucuda-2-tutuklama/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=175-kiloluk-uyusturucuda-2-tutuklama",
       "title": "175 kiloluk uyuşturucuda 2 tutuklama",
       "cardTitle": "KAPIKULE'DE 150 MİLYONLUK UYUŞTURUCU OPERASYONU: 2 TUTUKLAMA",
@@ -571,7 +565,15 @@
       "title": "Trakya Üniversitesinde \"İş Hayatına Geçiş\" konferansı düzenlendi",
       "cardTitle": "SKIPPED",
       "publishedAt": "2026-12-17T16:15:58.842Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/taksicilerin-sigindigi-kulubeye-zarar-verdiler/203543",
+      "title": "Taksicilerin sığındığı kulübeye zarar verdiler",
+      "cardTitle": "EDİRNE'DE TAKSİ DURAĞINA ÇİRKİN SALDIRI",
+      "visualMode": "original_photo",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-17T17:16:05.205Z"
     }
   ],
-  "lastUpdated": "2026-12-17T16:16:05.902Z"
+  "lastUpdated": "2026-12-17T17:16:05.205Z"
 }
