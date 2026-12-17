@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "key": "1b31cbe0af19e1b6",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "KASABALI YAZDI:ben sadece aracıyım garip bir postacıyım Haberin detayı: https://uzunkopruhurgazete.c",
-      "checkedAt": "2026-12-14T11:38:20.953Z"
-    },
-    {
-      "key": "a70924346992e638",
-      "pageName": "Hür Gazete",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ÇAĞDAŞ KADINLAR KOOPERATİFİ YENİ MENÜSÜNÜ DUYURDU",
-      "snippet": "ÇAĞDAŞ KADINLAR KOOPERATİFİ MENÜSÜNÜ DUYURDU Uzunköprü Belediyesi ve Uzunköprü Çağdaş Kadınlar İşletme Kooperatifi logol",
-      "checkedAt": "2026-12-14T12:06:10.483Z"
-    },
-    {
-      "key": "0e63a481b6737c48",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "SARAÇLAR CADDESİ'NDE MOTOSİKLET DENETİMİ",
-      "snippet": "Saraçlar'da Yaya Güvenliği İçin Denetim Mesaisi https://www.edirneninsesi.com.tr/saraclar-da-yaya-guvenligi-icin-denetim",
-      "checkedAt": "2026-12-14T12:06:41.832Z"
-    },
-    {
-      "key": "89c3bb448e8b5acc",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/trafik-kazasinda-olen-4-kisiden-3-unun-cenazesi-topraga-verildi/52",
-      "checkedAt": "2026-12-14T12:06:50.625Z"
-    },
-    {
-      "key": "e4b8e52ac4509c83",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Uzmanından Kış Ayları İçin Beslenme Rehberi https://www.edirneninsesi.com.tr/uzmanindan-kis-aylari-i",
-      "checkedAt": "2026-12-14T12:07:07.331Z"
-    },
-    {
       "key": "10af5c808364fa62",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2549,7 +2507,51 @@
       "cardTitle": "KAPIKULE'DE KAÇAK KUM MİDYESİ OPERASYONU",
       "snippet": "Kum Midyesi Kaçakçılığına 2 Milyon Liralık Ceza https://www.edirneninsesi.com.tr/kum-midyesi-kacakciligina-2-milyon-lira",
       "checkedAt": "2026-12-17T12:08:09.347Z"
+    },
+    {
+      "key": "ef727e89213b99ff",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MENDERES İLKOKULU'NDA EĞİTİM BULUŞMASI",
+      "snippet": "İlçe Millî Eğitim Müdürümüz Sayın Erdem Mısırlı ve Şube Müdürümüz Sayın Asım Emrah Çolak Menderes İlkokulu’nu ziyaret ed",
+      "checkedAt": "2026-12-17T12:36:30.425Z"
+    },
+    {
+      "key": "d411d557eacb94ee",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "BERKİN ELVAN PARKI YENİLENİYOR",
+      "snippet": "BERKİN ELVAN PARKI’NDA YENİLEME ÇALIŞMALARIMIZ DEVAM EDİYOR Keşan Belediyesi Park ve Bahçeler Müdürlüğü ekiplerimiz tara",
+      "checkedAt": "2026-12-17T12:36:50.885Z"
+    },
+    {
+      "key": "7691c90bb54d9481",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "İPSALA SINIRINDA GENİŞLETME ÇALIŞMASI",
+      "snippet": "https://www.edirnegazetesi.com.tr/kipi-gumruk-kapisi-genisletme-calismalari-suruyor/52141/",
+      "checkedAt": "2026-12-17T12:37:11.685Z"
+    },
+    {
+      "key": "a3e145890739d244",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "İpsala'da Muayene Randevusu Tuzağıyla Dolandırıldı",
+      "snippet": "İnternetten Muayene Randevusu Tuzağına Düştü https://www.edirneninsesi.com.tr/internetten-muayene-randevusu-tuzagina-dus",
+      "checkedAt": "2026-12-17T12:37:37.514Z"
+    },
+    {
+      "key": "2dfac86336dafe60",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/havsa-hayvan-pazari-1-hafta-kapatiliyor/52140/",
+      "checkedAt": "2026-12-17T12:37:45.768Z"
     }
   ],
-  "lastUpdated": "2026-12-17T12:08:09.348Z"
+  "lastUpdated": "2026-12-17T12:37:45.769Z"
 }
