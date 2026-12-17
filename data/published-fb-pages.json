@@ -1,90 +1,6 @@
 {
   "items": [
     {
-      "key": "22131c136b3b0b74",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Boğaziçi Üniversitesi Matematik Bölümünden mezun 24 yaşındaki Ahmet Yusuf Kaya, kız kardeşi Elif Kay",
-      "checkedAt": "2026-12-14T09:35:53.215Z"
-    },
-    {
-      "key": "c1e743924f5e7960",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "İmam Hatip Spor Oyunları Futsal İl Finali Yapıldı",
-      "snippet": "https://www.edirnegazetesi.com.tr/imam-hatip-spor-oyunlari-futsal-il-finali-yapildi/52048/",
-      "checkedAt": "2026-12-14T09:36:09.878Z"
-    },
-    {
-      "key": "158a7b2c7c221cf9",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "https://www.youtube.com/@uzunkopruhurgazete",
-      "checkedAt": "2026-12-14T10:05:59.343Z"
-    },
-    {
-      "key": "5ea89783b7a2c2b0",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "EDİRNE'DE KADINLARIN YENİ TERAPİSİ MÜZİK OLDU",
-      "snippet": "Edirne’de kadınlar, Rumeli ezgileri ve Balkan türküleri eşliğinde hem geçmişin izlerini yaşatıyor hem de müziğin birleşt",
-      "checkedAt": "2026-12-14T10:06:24.214Z"
-    },
-    {
-      "key": "90b348af2c1763b4",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "UZUNKÖPRÜ’DE “VEDA HUTBESİ BAĞLAMINDA İNSAN HAKLARI” KONFERANSI DÜZENLENDİ Haberin detayı: https://u",
-      "checkedAt": "2026-12-14T10:06:53.218Z"
-    },
-    {
-      "key": "891b4a7e51e0de9b",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "Kadınların Yeni Terapisi Müzik Oldu https://www.edirneninsesi.com.tr/kadinlarin-yeni-terapisi-muzik-",
-      "checkedAt": "2026-12-14T10:06:53.218Z"
-    },
-    {
-      "key": "29e824b37d26158e",
-      "pageName": "Hür Gazete",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "ULTRASLAN UZUNKÖPRÜ'DEN KANDİL İKRAMI",
-      "snippet": "ULTRASLAN UZUNKÖPRÜ’DEN KANDİL İKRAMI Haberin detayı: https://uzunkopruhurgazete.com/ultraslan-uzunkopruden-kandil-ikram",
-      "checkedAt": "2026-12-14T10:07:49.973Z"
-    },
-    {
-      "key": "b7ed4c1e5ef8a43f",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "KAYMAKAM KÖKEN’DEN CHP İLÇE BAŞKANLIĞINA ZİYARET Haberin detayı: https://uzunkopruhurgazete.com/kaym",
-      "checkedAt": "2026-12-14T10:08:19.773Z"
-    },
-    {
-      "key": "d4bd4611f9062f71",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "UZUNKÖPRÜSPOR’DA FATİH ANLAR DÖNEMİ Haberin detayı: https://uzunkopruhurgazete.com/uzunkopruasporda-",
-      "checkedAt": "2026-12-14T10:08:28.467Z"
-    },
-    {
-      "key": "bb6150620aca35d6",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE DERMOKOZMETİK ZİRVESİ",
-      "snippet": "TRAKYA ÜNİVERSİTESİNDE “DERMOKOZMETİK ZİRVESİ 2026” GERÇEKLEŞTİRİLDİ Trakya Üniversitesi Eczacılık Öğrencileri Birliği T",
-      "checkedAt": "2026-12-14T10:36:30.340Z"
-    },
-    {
       "key": "e06612f627bc6f0a",
       "pageName": "Hür Gazete",
       "status": "SKIPPED",
@@ -2548,7 +2464,89 @@
       "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE İNOVASYON ÇALIŞTAYI",
       "snippet": "TRAKYA ÜNİVERSİTESİNDE AVIAT-STEM İNOVASYON ÇALIŞTAYI TAMAMLANDI Trakya Üniversitesinde, Avrupa Birliği destekli EIT Hig",
       "checkedAt": "2026-12-17T09:36:24.028Z"
+    },
+    {
+      "key": "319312a020a5cc44",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "DURMAZ:BAŞVURULARINIZI SON GÜNE BIRAKMAYIN Haberin detayı: https://uzunkopruhurgazete.com/durmazbasv",
+      "checkedAt": "2026-12-17T11:06:12.775Z"
+    },
+    {
+      "key": "842c5ebd924d178f",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "YÜZ YILLIK HASRET SON BULUYOR",
+      "snippet": "Yüz Yıllık Hasretin Düğün Gecesi: Muradiye'de Yeniden Şeb-i Arus https://www.edirneninsesi.com.tr/yuz-yillik-hasretin-du",
+      "checkedAt": "2026-12-17T11:06:35.442Z"
+    },
+    {
+      "key": "56b8acabafc75b63",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-den-kirklareli-ne-esnaf-dayanismasi/52134/",
+      "checkedAt": "2026-12-17T11:06:41.649Z"
+    },
+    {
+      "key": "3b5f2255482a7a66",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "PLAKALARDA TEK TİP KALIP ZORUNLULUĞU Haberin detayı: https://uzunkopruhurgazete.com/plakalarda-tek-t",
+      "checkedAt": "2026-12-17T11:06:55.650Z"
+    },
+    {
+      "key": "f4798d07059b3247",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Trakya Basın Kulübü Ve AA'dan Mesleki Dayanışma Buluşması",
+      "checkedAt": "2026-12-17T11:07:02.565Z"
+    },
+    {
+      "key": "f35b97c43d60f83b",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "https://www.edirnegazetesi.com.tr/baskan-geldi-pazarda-nabiz-tuttu/52133/",
+      "checkedAt": "2026-12-17T11:07:10.035Z"
+    },
+    {
+      "key": "c9b6c5f1b7a517f4",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "DEPOLARDA 18 BİN 400 TON ÜRÜN EKSİK! Haberin detayı: https://uzunkopruhurgazete.com/depolarda-18-bin",
+      "checkedAt": "2026-12-17T11:07:24.035Z"
+    },
+    {
+      "key": "fe01a555c359df38",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Edirne'den Kırklareli'ne Dostluk ve Dayanışma Ziyareti",
+      "checkedAt": "2026-12-17T11:07:29.437Z"
+    },
+    {
+      "key": "bb14c6c74beec5b6",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Selimiye Meydanı'ndaki Yeni Edirne Yazısı Yenilendi",
+      "snippet": "https://www.edirnegazetesi.com.tr/simdi-daha-guzel/52132/",
+      "checkedAt": "2026-12-17T11:07:57.745Z"
+    },
+    {
+      "key": "89d435f318449eac",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "DERBİDE KAZANAN EDİRNESPOR Haberin detayı: https://uzunkopruhurgazete.com/derbide-kazanan-edirnespor",
+      "checkedAt": "2026-12-17T11:08:11.748Z"
     }
   ],
-  "lastUpdated": "2026-12-17T09:36:24.030Z"
+  "lastUpdated": "2026-12-17T11:08:11.748Z"
 }
