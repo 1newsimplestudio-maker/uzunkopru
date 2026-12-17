@@ -1,20 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/ipsalada-hububat-uretiminde-yeni-cesit-denemeleri/202486",
-      "title": "İpsala'da hububat üretiminde yeni çeşit denemeleri",
-      "cardTitle": "İPSALA'DA HUBUBAT ÜRETİMİNDE YENİ ÇEŞİT DENEMELERİ",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-13T01:16:15.863Z"
-    },
-    {
-      "link": "https://edirnesonhaber.com/trakya-universitesinde-siber-guvenlik-konferansi-duzenlendi/202574",
-      "title": "Trakya Üniversitesinde siber güvenlik konferansı düzenlendi",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-13T07:15:55.426Z"
-    },
-    {
       "link": "https://www.batiekspres.com/gundem/hz-mevlana-camii-nde-kadinlara-yonelik-kandil-programi-duzenlendi-228176",
       "title": "Hz. Mevlana Camii’nde Kadınlara Yönelik Kandil Programı Düzenlendi",
       "cardTitle": "EDİRNE MÜFTÜLÜĞÜ'NDEN KANDİL PROGRAMI",
@@ -575,7 +561,21 @@
       "visualMode": "original_photo",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-17T03:16:15.082Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/guncel/baskan-martin-temizlik-iscileriyle-kahvaltida-bulustu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=baskan-martin-temizlik-iscileriyle-kahvaltida-bulustu",
+      "title": "Başkan Martin, temizlik işçileriyle kahvaltıda buluştu",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-17T04:15:59.893Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/spor/12-dabo-basketbolcu-tarama-programi-edirnede-gerceklestirildi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=12-dabo-basketbolcu-tarama-programi-edirnede-gerceklestirildi",
+      "title": "12 DABO Basketbolcu Tarama Programı Edirne’de gerçekleştirildi",
+      "cardTitle": "EDİRNE'DE 12 DABO BASKETBOLCU TARAMASI GERÇEKLEŞTİRİLDİ",
+      "visualMode": "original_photo",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-17T04:16:17.140Z"
     }
   ],
-  "lastUpdated": "2026-12-17T03:16:15.082Z"
+  "lastUpdated": "2026-12-17T04:16:17.140Z"
 }
