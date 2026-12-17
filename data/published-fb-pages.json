@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "key": "086396cbff4316fa",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNELİ TENİSÇİDEN TÜRKİYE BEŞİNCİLİĞİ",
-      "snippet": "Geleceğin Şampiyonu Edirne'den Yetişiyor https://www.edirneninsesi.com.tr/gelecegin-sampiyonu-edirne-den-yetisiyor/45855",
-      "checkedAt": "2026-12-14T12:39:03.223Z"
-    },
-    {
-      "key": "eb2e7095127fe1a8",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "TRAKYA GÜCÜ SK’DAN ULUSLARARASI TURNUVADA MADALYA YAĞMURU Zonguldak’ta 6 ülkeden 1.400 sporcunun kat",
-      "checkedAt": "2026-12-14T12:39:03.225Z"
-    },
-    {
-      "key": "f80442df0fafa3ac",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ŞEHİT AİLESİNE ANLAMLI ZİYARET",
-      "snippet": "1995 tarihinde Şehit olan Jandarma Er Ahmet BİNGÖL’ün kıymetli ailesi, şehidimizin şehadetinin yıl dönümü nedeniyle İl M",
-      "checkedAt": "2026-12-14T12:39:27.762Z"
-    },
-    {
-      "key": "f912adf2a9231d3a",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Kıbrıs Gazisi Sadık Serbest Son Yolculuğuna Uğurlandı",
-      "snippet": "30.12.1953 doğumlu Kıbrıs Gazisi Sadık SERBEST, Edirne ili Uzunköprü ilçesinde düzenlenen askerî törenin ardından son yo",
-      "checkedAt": "2026-12-14T12:40:03.177Z"
-    },
-    {
       "key": "9722e06e6f18a6e7",
       "pageName": "Hür Gazete",
       "status": "SKIPPED",
@@ -2551,7 +2516,40 @@
       "cardTitle": "EDİRNE KIŞ FESTİVALİ BAŞLIYOR",
       "snippet": "EDİRNE’DE KIŞ FESTİVALİ HEYECANI BAŞLIYOR Edirne Belediyesi, yeni yıl öncesinde kenti kış festivaliyle buluşturmaya hazı",
       "checkedAt": "2026-12-17T13:38:36.746Z"
+    },
+    {
+      "key": "2e85014ac20425d1",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE İŞ HAYATINA GEÇİŞ KONFERANSI",
+      "snippet": "TRAKYA ÜNİVERSİTESİNDE “İŞ HAYATINA GEÇİŞ” KONFERANSI DÜZENLENDİ Trakya Teknopark tarafından öğrencilerin kariyer gelişi",
+      "checkedAt": "2026-12-17T14:06:37.516Z"
+    },
+    {
+      "key": "e99f35d2c31d6549",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Gelirler Müdürlüğüne Seçkin Çetin Atandı Edirne Belediyesi’nde müdürlük kadrolarında değişiklik yaşa",
+      "checkedAt": "2026-12-17T14:06:44.992Z"
+    },
+    {
+      "key": "5423420cd1054340",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "funeral_obituary",
+      "snippet": "https://www.edirnegazetesi.com.tr/selim-e-son-veda/52143/",
+      "checkedAt": "2026-12-17T14:06:56.944Z"
+    },
+    {
+      "key": "50e5073b97a8f7de",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "https://www.edirnegazetesi.com.tr/alicopehlivan-koyu-nden-cikan-basari-hikayesi/52142/",
+      "checkedAt": "2026-12-17T14:07:26.839Z"
     }
   ],
-  "lastUpdated": "2026-12-17T13:38:36.747Z"
+  "lastUpdated": "2026-12-17T14:07:26.839Z"
 }
