@@ -1,24 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/cop-2/202271",
-      "title": "Çöp",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-13T21:15:47.382Z"
-    },
-    {
-      "link": "https://hudutgazetesi.com/spor/pglde-ev-sahiplerinin-galibiyet-haftasi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pglde-ev-sahiplerinin-galibiyet-haftasi",
-      "title": "PGL'de ev sahiplerinin galibiyet haftası",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-14T03:15:47.023Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/asayis/otomobilin-carptigi-86-yasindaki-adam-hayatini-kaybetti-228323",
-      "title": "Otomobilin Çarptığı 86 Yaşındaki Adam Hayatını Kaybetti",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-14T06:16:40.275Z"
-    },
-    {
       "link": "https://www.batiekspres.com/gundem/kirklareli-nde-sicaklik-7-dereceye-yukselecek-228314",
       "title": "Kırklareli'nde Sıcaklık 7 Dereceye Yükselecek",
       "cardTitle": "SKIPPED",
@@ -569,7 +551,27 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-17T11:16:06.555Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/guncel/mehmet-karagoz-vefatinin-24uncu-yilinda-anildi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=mehmet-karagoz-vefatinin-24uncu-yilinda-anildi",
+      "title": "Mehmet Karagöz vefatının 24’üncü yılında anıldı",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-17T12:16:04.357Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-emniyet-muduru-ayhan-dan-basarili-polislere-hediye-229187",
+      "title": "Edirne Emniyet Müdürü Ayhan'dan Başarılı Polislere Hediye",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-17T12:16:10.368Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/baskan-gencan-babademirtasta-evlere-konuk-oldu/203499",
+      "title": "Başkan Gencan, Babademirtaş’ta evlere konuk oldu",
+      "cardTitle": "EDİRNE BELEDİYE BAŞKANI BABADEMİRTAŞ MAHALLESİ'NDE",
+      "visualMode": "original_photo",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-17T12:16:26.543Z"
     }
   ],
-  "lastUpdated": "2026-12-17T11:16:06.555Z"
+  "lastUpdated": "2026-12-17T12:16:26.543Z"
 }
