@@ -1,31 +1,6 @@
 {
   "items": [
     {
-      "key": "28df91e0728b066d",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/ailelere-yonelik-farkindalik-egitimi/52061/",
-      "checkedAt": "2026-12-14T14:06:17.758Z"
-    },
-    {
-      "key": "038f43104576237f",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Öğrenci Ulaşım Desteği 3 Bin Liraya Yükseliyor",
-      "snippet": "Bakan Göktaş açıkladı: Öğrenci ulaşım desteği artırılıyor https://www.edirneninsesi.com.tr/bakan-goktas-acikladi-ogrenci",
-      "checkedAt": "2026-12-14T14:06:47.332Z"
-    },
-    {
-      "key": "6c8285a436f6954f",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/kibris-gazisine-son-veda/52060/",
-      "checkedAt": "2026-12-14T14:06:54.505Z"
-    },
-    {
       "key": "f65ea870a8f97c40",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2551,7 +2526,33 @@
       "cardTitle": "KEŞAN'DA KAN BAĞIŞI REKORU PLAKETLE TAÇLANDI",
       "snippet": "Keşan'ın Kan Bağışı Başarısı Plaketle Taçlandı https://www.edirneninsesi.com.tr/kesan-in-kan-bagisi-basarisi-plaketle-ta",
       "checkedAt": "2026-12-17T15:06:59.577Z"
+    },
+    {
+      "key": "07263d6d3dd9424d",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Vali Karakaya'dan Kurum Ziyaretleri",
+      "snippet": "Valimiz Ahmet Karakaya, 📌 Edirne Garnizon Komutanı Tuğgeneral Mahmut Sert, 📌Edirne Belediye Başkanı Filiz Gencan’a ziy",
+      "checkedAt": "2026-12-17T16:06:52.015Z"
+    },
+    {
+      "key": "e05ebe420beb1a88",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Ahmet Ümit Edirne'de Kitapseverlerle Buluştu",
+      "snippet": "TED Edirne Koleji'nde Kitap Sevgisi Ahmet Ümit'le Taçlandı https://www.edirneninsesi.com.tr/ted-edirne-koleji-nde-kitap-",
+      "checkedAt": "2026-12-17T16:07:44.780Z"
+    },
+    {
+      "key": "a975688b28203328",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate_in_same_run",
+      "snippet": "TED Edirne Koleji’nin 3. Kitap, Kültür ve Sanat Festivali kapsamında ağırladığı usta yazar Ahmet Ümi",
+      "checkedAt": "2026-12-17T16:07:44.781Z"
     }
   ],
-  "lastUpdated": "2026-12-17T15:06:59.579Z"
+  "lastUpdated": "2026-12-17T16:07:44.781Z"
 }
