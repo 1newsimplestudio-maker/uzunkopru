@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-park-halindeki-araca-carpip-kacan-surucu-araniyor-228356",
-      "title": "Edirne’de Park Halindeki Araca Çarpıp Kaçan Sürücü Aranıyor",
-      "cardTitle": "EDİRNE'DE PARK HALİNDEKİ ARACA ÇARPIP KAÇAN SÜRÜCÜ ARANIYOR",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-14T08:16:13.567Z"
-    },
-    {
       "link": "https://www.batiekspres.com/gundem/baytar-kurultaya-katildi-228386",
       "title": "Baytar Kurultaya Katıldı",
       "cardTitle": "SKIPPED",
@@ -571,7 +563,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-17T14:16:13.984Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-tunca-kiyisinda-toprak-kaymasi-ve-cokme-229223",
+      "title": "Edirne’de Tunca Kıyısında Toprak Kayması ve Çökme",
+      "cardTitle": "TUNCA NEHRİ KIYISINDA TOPRAK KAYMASI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-17T15:20:28.072Z"
     }
   ],
-  "lastUpdated": "2026-12-17T14:16:13.984Z"
+  "lastUpdated": "2026-12-17T15:20:28.072Z"
 }
