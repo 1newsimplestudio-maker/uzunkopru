@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "e27964040b4f373b",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "EDİRNE BAROSU’NDAN CEZAEVİNDEKİ AVUKAT GÖRÜŞ KISITLAMASINA TEPKİ Edirne Baro Başkanı Özgür Yıldırım,",
-      "checkedAt": "2026-12-14T14:37:37.354Z"
-    },
-    {
       "key": "677ca7dabd40fb23",
       "pageName": "Trakya Üniversitesi",
       "status": "SKIPPED",
@@ -2550,7 +2542,16 @@
       "cardTitle": "SODAM KURSİYERLERİNDEN AFAD'A ANLAMLI ZİYARET",
       "snippet": "Afetlere Karşı Bilinçleniyor, Geleceğe Güvenle Hazırlanıyoruz! Vakfımıza bağlı SODAM merkezlerimizde Teşvikli Eğitim Pro",
       "checkedAt": "2026-12-17T17:36:02.903Z"
+    },
+    {
+      "key": "b41c03c13d09d721",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE İŞ HAYATINA GEÇİŞ KONFERANSI",
+      "snippet": "🚀 TRAKYA ÜNİVERSİTESİNDE “İŞ HAYATINA GEÇİŞ” KONFERANSI 🎓 Trakya Teknopark tarafından GURU Sistem Yönetim ve Yazılım f",
+      "checkedAt": "2026-12-17T19:36:19.266Z"
     }
   ],
-  "lastUpdated": "2026-12-17T17:36:02.905Z"
+  "lastUpdated": "2026-12-17T19:36:19.268Z"
 }
