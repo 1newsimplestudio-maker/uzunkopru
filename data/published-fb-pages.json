@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "9179ad80845af07f",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KEŞAN'DA BAKIM MERKEZLERİNE HABERSİZ DENETİM",
-      "snippet": "Aile ve Sosyal Hizmetler Bakanımız Sayın Mahinur Özdemir Göktaş’ın yatılı kuruluşlara habersiz denetim talimatının ardın",
-      "checkedAt": "2026-12-14T14:37:30.616Z"
-    },
-    {
       "key": "e27964040b4f373b",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2550,7 +2541,16 @@
       "skipReason": "duplicate",
       "snippet": "AHMET ÜMİT EDİRNE’DE OKURLARIYLA BULUŞTU Türk polisiye edebiyatının usta kalemlerinden Ahmet Ümit, T",
       "checkedAt": "2026-12-17T17:06:14.781Z"
+    },
+    {
+      "key": "610a29dcc2cfc122",
+      "pageName": "Edirne SYDV",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "SODAM KURSİYERLERİNDEN AFAD'A ANLAMLI ZİYARET",
+      "snippet": "Afetlere Karşı Bilinçleniyor, Geleceğe Güvenle Hazırlanıyoruz! Vakfımıza bağlı SODAM merkezlerimizde Teşvikli Eğitim Pro",
+      "checkedAt": "2026-12-17T17:36:02.903Z"
     }
   ],
-  "lastUpdated": "2026-12-17T17:06:14.781Z"
+  "lastUpdated": "2026-12-17T17:36:02.905Z"
 }
