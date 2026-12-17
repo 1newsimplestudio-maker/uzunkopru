@@ -1,58 +1,6 @@
 {
   "items": [
     {
-      "key": "94bbf08250a926f0",
-      "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "Mimar Muslihiddin Mesleki ve Teknik Anadolu Lisesi'nde, Cumhuriyetimizin kazanımlarını yerli üretim ",
-      "checkedAt": "2026-12-14T12:36:47.482Z"
-    },
-    {
-      "key": "56908e4767610a43",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "UZUNKÖPRÜ’DE MESLEKİ EĞİTİMİN GÜCÜ SERGİLENDİ Tutum, Yatırım ve Türk Malları Haftası kapsamında Uzun",
-      "checkedAt": "2026-12-14T12:36:47.482Z"
-    },
-    {
-      "key": "69b8338f63dc9f91",
-      "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "AİLE EĞİTİMİ VE ŞİDDETLE MÜCADELE BİLİNÇLENDİRME ÇALIŞMALARI",
-      "snippet": "📍Edirne Aile ve Sosyal Hizmetler İl Müdürlüğüne bağlı Sosyal Hizmet Merkezinde görevli meslek elemanımız tarafından, Aç",
-      "checkedAt": "2026-12-14T12:37:16.181Z"
-    },
-    {
-      "key": "f86994d1be3ecf9e",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE ÜNİDES PROJE YAZMA EĞİTİMİ DÜZENLENDİ",
-      "snippet": "TRAKYA ÜNİVERSİTESİNDE ÖĞRENCİ KULÜPLERİNE YÖNELİK ÜNİDES PROJE YAZMA EĞİTİMİ DÜZENLENDİ Trakya Üniversitesi, öğrenci ku",
-      "checkedAt": "2026-12-14T12:37:41.945Z"
-    },
-    {
-      "key": "2286d684c0a81379",
-      "pageName": "Keşan Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KEŞAN TSO BAŞKANI ŞAPÇI'DAN ZİYARET",
-      "snippet": "Keşan Ticaret ve Sanayi Odası Yönetim Kurulu Başkanı İsmail Şapçı, Başkan Yardımcısı Aylin Alabak ve Genel Sekreter Erde",
-      "checkedAt": "2026-12-14T12:38:07.748Z"
-    },
-    {
-      "key": "5613c32bffec93d1",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Trakya Gücü'nden Madalya Yağmuru",
-      "snippet": "https://www.edirnegazetesi.com.tr/trakya-gucu-nden-uluslararasi-turnuvada-madalya-yagmuru/52057/",
-      "checkedAt": "2026-12-14T12:38:33.502Z"
-    },
-    {
       "key": "086396cbff4316fa",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2551,7 +2499,59 @@
       "skipReason": "other_province_main_subject",
       "snippet": "Kaçak Deşarjlara Yapay Zeka Engeli: Ergene'ye 5 Akıllı Kamera! https://www.edirneninsesi.com.tr/kaca",
       "checkedAt": "2026-12-17T13:07:59.351Z"
+    },
+    {
+      "key": "25cb2d95d8558118",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜLÜ ÖĞRENCİLERDEN SPORDA ÇİFTE GURUR",
+      "snippet": "🏆 Sporda Çifte Gurur! Hüseyin Çorum Mesleki ve Teknik Anadolu Lisesi öğrencilerimiz, elde ettikleri önemli derecelerle ",
+      "checkedAt": "2026-12-17T13:36:13.236Z"
+    },
+    {
+      "key": "d488740572a2dd5e",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE BALKARLARDA TÜRKSOLOJİ",
+      "snippet": "TRAKYA ÜNİVERSİTESİNDE “BALKANLARDA TÜRKOLOJİ” PANELİ GERÇEKLEŞTİRİLDİ Trakya Üniversitesi Sosyal Bilimler Enstitüsü Bal",
+      "checkedAt": "2026-12-17T13:36:35.406Z"
+    },
+    {
+      "key": "11bca9549a3d6bc0",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KAPIKULE'DE UYUŞTURUCU OPERASYONU: 5 GÖZALTI",
+      "snippet": "Bulgaristan'dan Gelen Trende Uyuşturucu Operasyonu: 5 Gözaltı https://www.edirneninsesi.com.tr/bulgaristan-dan-gelen-tre",
+      "checkedAt": "2026-12-17T13:37:55.125Z"
+    },
+    {
+      "key": "ce8f01534a6ebd76",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "YÜK TRENİNDEN 45 KİLO 600 GRAM UYUŞTURUCU ÇIKTI! Edirne’de Bulgaristan’dan gelen yük treniyle gerçek",
+      "checkedAt": "2026-12-17T13:38:00.642Z"
+    },
+    {
+      "key": "8d90ff758a0cf020",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne'de, Bulgaristan'dan gelen yük treninden ray kenarına atılan 45 kilo 600 gram uyuşturucu ele g",
+      "checkedAt": "2026-12-17T13:38:09.088Z"
+    },
+    {
+      "key": "7937bfcd1a3f82f7",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE KIŞ FESTİVALİ BAŞLIYOR",
+      "snippet": "EDİRNE’DE KIŞ FESTİVALİ HEYECANI BAŞLIYOR Edirne Belediyesi, yeni yıl öncesinde kenti kış festivaliyle buluşturmaya hazı",
+      "checkedAt": "2026-12-17T13:38:36.746Z"
     }
   ],
-  "lastUpdated": "2026-12-17T13:07:59.351Z"
+  "lastUpdated": "2026-12-17T13:38:36.747Z"
 }
