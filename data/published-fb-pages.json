@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "key": "8a6038d47a7da788",
-      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜ'DE YERLİ ÜRETİM VE MESLEKİ EĞİTİM PROGRAMI",
-      "snippet": "Cumhuriyetimizin kazanımlarını, yerli üretimi ve mesleki eğitimin gücünü geleceğe taşıyan bu anlamlı programa, İlçe Eğit",
-      "checkedAt": "2026-12-14T14:36:21.297Z"
-    },
-    {
-      "key": "9c76ca009731d017",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE AVIAT-STEM PROJESİ ÇALIŞTAYI BAŞLADI",
-      "snippet": "TRAKYA ÜNİVERSİTESİNDE AVIAT-STEM PROJESİ KAPSAMINDA İLK GİRİŞİMCİLİK VE İNOVASYON ÇALIŞTAYI BAŞLADI Trakya Üniversitesi",
-      "checkedAt": "2026-12-14T14:36:54.108Z"
-    },
-    {
       "key": "9179ad80845af07f",
       "pageName": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
       "status": "PUBLISHED",
@@ -2551,7 +2533,24 @@
       "skipReason": "duplicate",
       "snippet": "Edirne'de İkinci Maçta da Milli Heyecan Yaşandı https://www.edirneninsesi.com.tr/edirne-de-ikinci-ma",
       "checkedAt": "2026-12-17T16:39:34.498Z"
+    },
+    {
+      "key": "d7a970f87104d47f",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MUZAFFER ATASAY'DAN FİNALDE BÜYÜK BAŞARI",
+      "snippet": "🏆 İL ŞAMPİYONU MUZAFFER ATASAY ANADOLU LİSESİ! 🏐 Okul Sporları kapsamında Keşan’da düzenlenen Genç Erkekler Voleybol M",
+      "checkedAt": "2026-12-17T17:06:06.933Z"
+    },
+    {
+      "key": "b1760589c29cfb59",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "AHMET ÜMİT EDİRNE’DE OKURLARIYLA BULUŞTU Türk polisiye edebiyatının usta kalemlerinden Ahmet Ümit, T",
+      "checkedAt": "2026-12-17T17:06:14.781Z"
     }
   ],
-  "lastUpdated": "2026-12-17T16:39:34.498Z"
+  "lastUpdated": "2026-12-17T17:06:14.781Z"
 }
