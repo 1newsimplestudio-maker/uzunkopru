@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "key": "677ca7dabd40fb23",
-      "pageName": "Trakya Üniversitesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "🚀 TRAKYA ÜNİVERSİTESİNDE YENİLİKÇİ FİKİRLER GİRİŞİME DÖNÜŞÜYOR! 🌐 Avrupa Birliği destekli AVIAT-ST",
-      "checkedAt": "2026-12-14T15:06:08.128Z"
-    },
-    {
       "key": "90c5606b198b28d2",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2551,7 +2543,16 @@
       "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE İŞ HAYATINA GEÇİŞ KONFERANSI",
       "snippet": "🚀 TRAKYA ÜNİVERSİTESİNDE “İŞ HAYATINA GEÇİŞ” KONFERANSI 🎓 Trakya Teknopark tarafından GURU Sistem Yönetim ve Yazılım f",
       "checkedAt": "2026-12-17T19:36:19.266Z"
+    },
+    {
+      "key": "e049340fbd5e4377",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "MURADİYE MEVLEVİHANESİ'NDE VUSLAT GECESİ PROGRAMI",
+      "snippet": "Valimiz Ahmet Karakaya, Hazreti Mevlânâ Celâleddîn-i Rûmî’nin Hakk’a vuslatının 753. yıl dönümü dolayısıyla Edirne Murad",
+      "checkedAt": "2026-12-17T21:06:57.310Z"
     }
   ],
-  "lastUpdated": "2026-12-17T19:36:19.268Z"
+  "lastUpdated": "2026-12-17T21:06:57.313Z"
 }
