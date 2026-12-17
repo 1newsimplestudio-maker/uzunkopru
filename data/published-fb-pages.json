@@ -1,39 +1,6 @@
 {
   "items": [
     {
-      "key": "ddb074363805935d",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "PTT'DE 2 MEMUR FARKLI KURUMLARA YERLEŞTİRİLDİ Uzunköprü PTT Müdürlüğü'nde 399 sayılı Kanun Hükmünde ",
-      "checkedAt": "2026-12-14T08:07:16.062Z"
-    },
-    {
-      "key": "cb2759032cf3d6ce",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ARICILIKTA KIŞLATMA DÖNEMİ BAŞLADI",
-      "snippet": "Arılar Kışı Nasıl Geçiriyor? https://www.edirneninsesi.com.tr/arilar-kisi-nasil-geciriyor/45847/",
-      "checkedAt": "2026-12-14T08:36:36.924Z"
-    },
-    {
-      "key": "8d66727c5341abe5",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/bulgaristan-da-oturum-izninde-yeni-donem/52045/",
-      "checkedAt": "2026-12-14T08:36:52.914Z"
-    },
-    {
-      "key": "ade0ffc92af6375a",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/yildiz-parki-nda-bakim-ve-duzenleme-calismalari-suruyor/52044/",
-      "checkedAt": "2026-12-14T08:37:04.639Z"
-    },
-    {
       "key": "3f512536fef70ebf",
       "pageName": "Hür Gazete",
       "status": "SKIPPED",
@@ -2549,7 +2516,42 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "KAN BAĞIŞI KAMPANYASINA 67 ÜNİTE KAN TOPLANDI Türk Kızılay Uzunköprü Temsilciliği'nin \"Birbirimize C",
       "checkedAt": "2026-12-17T08:09:12.828Z"
+    },
+    {
+      "key": "39aa6284dd706bb7",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "TIP ÖĞRENCİLERİNE SİBER BİLİNÇ SEMİNERİ",
+      "snippet": "TRAKYA ÜNİVERSİTESİ TIP FAKÜLTESİ ÖĞRENCİLERİ YASA DIŞI BAHİS VE SANAL KUMARLA MÜCADELE KONUSUNDA BİLGİLENDİRİLDİ Trakya",
+      "checkedAt": "2026-12-17T08:36:21.228Z"
+    },
+    {
+      "key": "fe8eeb2783d1ebdf",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Zorlu Kış Şartlarında Veterinerlerden Örnek Mücadele https://www.edirneninsesi.com.tr/zorlu-kis-sart",
+      "checkedAt": "2026-12-17T08:36:30.204Z"
+    },
+    {
+      "key": "195d349c5431dcc3",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Edirne'de Toplanan Atık Yağ Miktarı 31 Tonu Aştı",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-toplanan-bitkisel-atik-yag-miktari-31-tonu-asti/52128/",
+      "checkedAt": "2026-12-17T08:37:03.110Z"
+    },
+    {
+      "key": "fec8829d11f4789f",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "DOĞAN SEYFİ ATLI UNUTULMADI",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirnespor-atli-yi-unutmadi/52129/",
+      "checkedAt": "2026-12-17T08:37:29.553Z"
     }
   ],
-  "lastUpdated": "2026-12-17T08:09:12.828Z"
+  "lastUpdated": "2026-12-17T08:37:29.554Z"
 }
