@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/kirkpinar-spor-lisesi-ne-289-bin-liralik-onarim-228275",
-      "title": "Kırkpınar Spor Lisesi’ne 289 Bin Liralık Onarım",
-      "cardTitle": "KIRKPINAR SPOR LİSESİ'NE 289 BİN LİRALIK ONARIM",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-13T13:16:20.638Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-emniyet-kemeri-denetimi-228272",
       "title": "Edirne’de Emniyet Kemeri Denetimi",
       "cardTitle": "EDİRNE'DE TRAFİKTE EMNİYET KEMERİ DENETİMİ",
@@ -571,7 +563,15 @@
       "visualMode": "original_photo",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-17T08:16:10.705Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-garaj-indirim-gunleri-ne-ilgi-suruyor-229151",
+      "title": "‎Edirne’de Garaj İndirim Günleri’ne İlgi Sürüyor",
+      "cardTitle": "EDİRNE'DE GARAJ İNDİRİM GÜNLERİ YOĞUN İLGİ GÖRÜYOR",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-17T09:16:09.084Z"
     }
   ],
-  "lastUpdated": "2026-12-17T08:16:10.705Z"
+  "lastUpdated": "2026-12-17T09:16:09.084Z"
 }
