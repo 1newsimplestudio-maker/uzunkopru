@@ -1,49 +1,6 @@
 {
   "items": [
     {
-      "key": "9722e06e6f18a6e7",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "KIBRIS GAZİSİ SADIK SERBEST SON YOLCULUĞUNA UĞURLANDI Uzunköprü’de vefat eden 72 yaşındaki Kıbrıs Ga",
-      "checkedAt": "2026-12-14T13:05:52.136Z"
-    },
-    {
-      "key": "974f45c57f9eb426",
-      "pageName": "Keşan Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KEŞAN İÇİN İSTİŞARE BİR ARAYA GELDİLER",
-      "snippet": "MHP Edirne İl Başkan Yardımcısı Aydın İstek ve Keşan Ticaret ve Sanayi Odası Yönetim Kurulu Başkanı İsmail Şapçı ve Başk",
-      "checkedAt": "2026-12-14T13:06:13.736Z"
-    },
-    {
-      "key": "03035111c49848f2",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "MARGİ AVM'DE GARAJ İNDİRİM GÜNLERİ",
-      "snippet": "MARGİ AVM’DE GARAJ İNDİRİM GÜNLERİ DEVAM EDİYOR Edirne’de alışverişin önemli adreslerinden Margi Outlet AVM’de Garaj İnd",
-      "checkedAt": "2026-12-14T13:06:39.107Z"
-    },
-    {
-      "key": "b0385168239dc545",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Yeni yıl takvimlerimizi bastık.Dileyen takipçilerimiz gazetemizden talep edebilirler.",
-      "checkedAt": "2026-12-14T13:35:48.107Z"
-    },
-    {
-      "key": "e3c50511d16b29ea",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "VALİ KARAKAYA'DAN GÖÇ İDARESİ'NE ZİYARET",
-      "snippet": "📍 Edirne İl Göç İdaresi Müdürlüğü Valimiz Ahmet Karakaya, Edirne İl Göç İdaresi Müdürlüğü’nü ziyaret etti. İl Göç İdare",
-      "checkedAt": "2026-12-14T13:36:15.379Z"
-    },
-    {
       "key": "f0eb6ab0883412a6",
       "pageName": "Trakya Üniversitesi",
       "status": "PUBLISHED",
@@ -2549,7 +2506,52 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "https://www.edirnegazetesi.com.tr/alicopehlivan-koyu-nden-cikan-basari-hikayesi/52142/",
       "checkedAt": "2026-12-17T14:07:26.839Z"
+    },
+    {
+      "key": "f019845f480b4d61",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Trakya Üniversitesi'nde Erasmus+ Sınav Sonuçları Açıklandı",
+      "snippet": "📢 Erasmus+ Yabancı Dil Sınavı Sonuçları Açıklandı! 2026 Erasmus+ Yabancı Dil Sınavı sonuçları yayımlanmıştır. Öğrencile",
+      "checkedAt": "2026-12-17T14:36:51.913Z"
+    },
+    {
+      "key": "79caf9ebf7fb24b8",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE VALİSİ KARAKAYA'DAN BELEDİYE BAŞKANI GENCAN'A ZİYARET",
+      "snippet": "Karakaya'dan Gencan'a Ziyaret Edirne Valisi Ahmet Karakaya, Edirne Belediye Başkanı Filiz Gencan'ı ziyaret etti.",
+      "checkedAt": "2026-12-17T14:37:15.634Z"
+    },
+    {
+      "key": "5d4a3c45b95002ea",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "YTB Edirne Koordinatörü Yılmaz'dan Rektör Hatipler'e Ziyaret",
+      "snippet": "YTB EDİRNE KOORDİNATÖRÜ DUHAN CAN YILMAZ’DAN REKTÖR PROF. DR. MUSTAFA HATİPLER’E ZİYARET Yurtdışı Türkler ve Akraba Topl",
+      "checkedAt": "2026-12-17T14:37:55.120Z"
+    },
+    {
+      "key": "9d4a2ae59ef787d5",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ÖĞRENCİLERE ULAŞIM DESTEĞİ PROJESİ",
+      "snippet": "Edirne Şehir Gönüllüleri Vakfı’ndan Öğrencilere Ulaşım Desteği 100 lise öğrencisinin şehir içi ulaşım giderlerine katkı ",
+      "checkedAt": "2026-12-17T14:38:43.423Z"
+    },
+    {
+      "key": "1ec5f37c75b11513",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "EDİRNE BELEDİYESİ'NDE YENİ ATAMA",
+      "snippet": "Edirne Belediyesi’nde müdürlük kadrolarında değişiklik yaşandığı öğrenildi. Belediyede yapılan görev değişikliği kapsamı",
+      "checkedAt": "2026-12-17T14:39:17.380Z"
     }
   ],
-  "lastUpdated": "2026-12-17T14:07:26.839Z"
+  "lastUpdated": "2026-12-17T14:39:17.382Z"
 }
