@@ -1,31 +1,6 @@
 {
   "items": [
     {
-      "key": "06c5f744c9fd5a2c",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Engelli Bakım Merkezleri İçin Denetim Çağrısı Yapıldı",
-      "snippet": "https://www.edirnegazetesi.com.tr/tekin-den-engelli-bakim-merkezleri-icin-denetim-cagrisi/52043/",
-      "checkedAt": "2026-12-14T07:36:24.629Z"
-    },
-    {
-      "key": "21e8f85b9d330039",
-      "pageName": "İlkhaber Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "MOTOSİKLETİN ÇARPTIĞI YAYA İLE SÜRÜCÜ YARALANDI Tekirdağ'ın Çorlu ilçesinde motosikletin yayaya çarp",
-      "checkedAt": "2026-12-14T07:36:35.849Z"
-    },
-    {
-      "key": "804db2ab8822fd52",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Edirne’nin Nişancıpaşa Mahallesi Çokalca Camii Sokak’ta su isale hattında patlak meydana geldi. Arız",
-      "checkedAt": "2026-12-14T07:36:40.812Z"
-    },
-    {
       "key": "4972fe8bbc3603f3",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2549,7 +2524,33 @@
       "skipReason": "duplicate",
       "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-500-yillik-helva-sohbeti-gelenegi-genclerle-yasatildi/52",
       "checkedAt": "2026-12-17T07:07:22.762Z"
+    },
+    {
+      "key": "273bb21b0717a2ac",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "external_link_unreachable_stub",
+      "snippet": "Gazetemizin 17 Aralık 2026 Perşembe Sayısı https://uzunkopruhurgazete.com/",
+      "checkedAt": "2026-12-17T07:36:19.790Z"
+    },
+    {
+      "key": "6ef4f7bfc939b056",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "İPSALA'DA SU ÜRÜNLERİNE SIKI DENETİM",
+      "snippet": "https://www.edirnegazetesi.com.tr/ipsala-da-su-urunlerine-siki-denetim/52124/",
+      "checkedAt": "2026-12-17T07:36:42.050Z"
+    },
+    {
+      "key": "1fce5e8cec3498b4",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "İPSALA'DA SU ÜRÜNLERİ DENETİMLERİ SÜRÜYOR",
+      "snippet": "Balık Tezgahlarında Mevzuat Kontrolü https://www.edirneninsesi.com.tr/balik-tezgahlarinda-mevzuat-kontrolu/45923/",
+      "checkedAt": "2026-12-17T07:37:12.738Z"
     }
   ],
-  "lastUpdated": "2026-12-17T07:07:22.763Z"
+  "lastUpdated": "2026-12-17T07:37:12.739Z"
 }
