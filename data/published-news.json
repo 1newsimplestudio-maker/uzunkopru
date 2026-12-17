@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/gundem/baytar-kurultaya-katildi-228386",
-      "title": "Baytar Kurultaya Katıldı",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-14T09:15:58.890Z"
-    },
-    {
       "link": "https://www.batiekspres.com/gundem/lalapasa-da-fidan-dikildi-228383",
       "title": "Lalapaşa'da Fidan Dikildi",
       "cardTitle": "SKIPPED",
@@ -571,7 +565,13 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-17T15:20:28.072Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/trakya-universitesinde-is-hayatina-gecis-konferansi-duzenlendi/203550",
+      "title": "Trakya Üniversitesinde \"İş Hayatına Geçiş\" konferansı düzenlendi",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-17T16:15:58.842Z"
     }
   ],
-  "lastUpdated": "2026-12-17T15:20:28.072Z"
+  "lastUpdated": "2026-12-17T16:16:05.902Z"
 }
