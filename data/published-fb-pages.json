@@ -1,81 +1,6 @@
 {
   "items": [
     {
-      "key": "e06612f627bc6f0a",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "UZUNKÖPRÜ’DE İKİ ÇEVRE PROJESİNİN SONUÇLARI DEĞERLENDİRİLDİ Haberin detayı: https://uzunkopruhurgaze",
-      "checkedAt": "2026-12-14T10:50:18.408Z"
-    },
-    {
-      "key": "d30959dc3587fb87",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ŞEHİTLİK PARKI YENİLENİYOR",
-      "snippet": "https://www.edirnegazetesi.com.tr/kesan-da-sehitlik-parki-yenileniyor/52050/",
-      "checkedAt": "2026-12-14T10:50:39.201Z"
-    },
-    {
-      "key": "5bf4a7e2ebbf2d6c",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Müzede Çocuklar İçin Drama Atölyesi Düzenlendi",
-      "snippet": "https://www.edirnegazetesi.com.tr/muzede-cocuklar-icin-drama-atolyesi-duzenlendi/52049/",
-      "checkedAt": "2026-12-14T10:51:05.669Z"
-    },
-    {
-      "key": "712287060c8dd4a6",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "MÜFİT DEMİRKOL YAZDI:MADENCİLİK Haberin detayı: https://uzunkopruhurgazete.com/mufit-demirkol-yazdim",
-      "checkedAt": "2026-12-14T11:06:17.481Z"
-    },
-    {
-      "key": "0f5663de68ab6e37",
-      "pageName": "T.C. Edirne Belediye Başkanlığı",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE'DE YEŞİL ALANLAR YENİ FİDANLARLA BÜYÜYOR",
-      "snippet": "🌿 Yeşil Edirne vizyonumuz doğrultusunda ağaçlandırma çalışmalarımızı sürdürüyoruz. Park ve Bahçeler Müdürlüğü ekiplerim",
-      "checkedAt": "2026-12-14T11:06:41.156Z"
-    },
-    {
-      "key": "ada0d97bceef04b5",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/bogazici-mezunu-girisimci-devlet-destegiyle-ciftlik-kurdu/52051/",
-      "checkedAt": "2026-12-14T11:06:49.416Z"
-    },
-    {
-      "key": "c5e95c435b9e6ee4",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "TUNCER IŞIK YAZDI:MİLLETİN AĞZI TORBA DEĞİL Kİ ! Haberin detayı: https://uzunkopruhurgazete.com/tunc",
-      "checkedAt": "2026-12-14T11:07:03.417Z"
-    },
-    {
-      "key": "8d02736342265767",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "AYDIN:ONURLU BİR YAŞAM HEPİMİZİN HAKKI Haberin detayı: https://uzunkopruhurgazete.com/aydinonurlu-bi",
-      "checkedAt": "2026-12-14T11:07:17.417Z"
-    },
-    {
-      "key": "612478b5d4a99bcb",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "MUHASEBE MESLEĞİNİN GELECEĞİ UZUNKÖPRÜ’DE KONUŞULDU Haberin detayı: https://uzunkopruhurgazete.com/m",
-      "checkedAt": "2026-12-14T11:07:31.417Z"
-    },
-    {
       "key": "c4fd8aa72ddac371",
       "pageName": "Hür Gazete",
       "status": "SKIPPED",
@@ -2546,7 +2471,83 @@
       "skipReason": "external_link_unreachable_stub",
       "snippet": "DERBİDE KAZANAN EDİRNESPOR Haberin detayı: https://uzunkopruhurgazete.com/derbide-kazanan-edirnespor",
       "checkedAt": "2026-12-17T11:08:11.748Z"
+    },
+    {
+      "key": "35f4d098121ccf96",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Bilek Güreşinde İl Üçüncülüğü Gururu",
+      "snippet": "🥉 Bilek Güreşinde Bir Gurur Daha! 💪🇹🇷 Edirne’de düzenlenen Okul Sporları Bilek Güreşi Turnuvası Genç Erkekler B kate",
+      "checkedAt": "2026-12-17T11:36:01.009Z"
+    },
+    {
+      "key": "2720ce1e832691e7",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "KÖYLÜ SU ZAMMINA TEPKİLİ:SUYUN TONU 50 TL OLDU! Haberin detayı: https://uzunkopruhurgazete.com/koylu",
+      "checkedAt": "2026-12-17T11:36:26.668Z"
+    },
+    {
+      "key": "2b8822059237f6ef",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE İLGİNÇ HIRSIZLIK: BİSİKLETİ DEĞİL PARÇALARINI ÇALDILAR",
+      "snippet": "https://www.edirnegazetesi.com.tr/bisikleti-degil-parcalarini-caldilar/52137/",
+      "checkedAt": "2026-12-17T11:36:49.061Z"
+    },
+    {
+      "key": "bccbe65e2e77608f",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "USTA YAZAR AHMET ÜMİT TED EDİRNE KOLEJİ'NDE OKURLARIYLA BULUŞUYOR",
+      "checkedAt": "2026-12-17T11:36:59.730Z"
+    },
+    {
+      "key": "8679d62039c72116",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "ÇİFTÇİNİN ÜRÜNÜNE %14,GİRDİLERİNE %56’YA VARAN ZAM! Haberin detayı: https://uzunkopruhurgazete.com/c",
+      "checkedAt": "2026-12-17T11:37:24.312Z"
+    },
+    {
+      "key": "7e497a165b4eef6c",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Bulaşık Tabletini Isıran Çocuk Hastaneye Kaldırıldı",
+      "snippet": "https://www.edirnegazetesi.com.tr/bulasik-tabletini-isiran-cocuk-hastaneye-goturuldu/52136/",
+      "checkedAt": "2026-12-17T11:37:58.005Z"
+    },
+    {
+      "key": "e700cf3e05a85be1",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "SELİM BEKAR YAZDI:UZUNKÖPRÜ’NÜN SESİ HÜR TV, GÜNDEMİ İSE VATANDAŞ OLMALI! Haberin detayı: https://uz",
+      "checkedAt": "2026-12-17T11:38:22.491Z"
+    },
+    {
+      "key": "f8689f4aa9330801",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "KASABALI YAZDI:ÖKÜZÜN ÖNDE GİDENLERİ VARDIR BİR NEDENLERİ Haberin detayı: https://uzunkopruhurgazete",
+      "checkedAt": "2026-12-17T11:38:57.071Z"
+    },
+    {
+      "key": "e2ffb03d7872b4a1",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "OSMAN AYDIN'dan SERT YANIT",
+      "snippet": "AYDIN:MEMLEKET YANGIN YERİ, SEN NEYLE UĞRAŞIYORSUN?” Haberin detayı: https://uzunkopruhurgazete.com/aydinmemleket-yangin",
+      "checkedAt": "2026-12-17T11:39:40.943Z"
     }
   ],
-  "lastUpdated": "2026-12-17T11:08:11.748Z"
+  "lastUpdated": "2026-12-17T11:39:40.945Z"
 }
