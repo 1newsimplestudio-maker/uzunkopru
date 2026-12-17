@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-miniklere-yilbasi-agaci-susleri-yapimi-atolyesi-228299",
-      "title": "‎Edirne’de Miniklere Yılbaşı Ağacı Süsleri Yapımı Atölyesi",
-      "cardTitle": "EDİRNE'DE MİNİKLER İÇİN YILBAŞI SÜSLEME ATÖLYESİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-13T15:16:16.299Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/cop-2/202271",
       "title": "Çöp",
       "cardTitle": "SKIPPED",
@@ -569,7 +561,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-17T10:16:10.677Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/tu-ogretim-gorevlisi-uzunkopru-ye-son-gorev-229175",
+      "title": "‎TÜ Öğretim Görevlisi Uzunköprü’ye Son Görev",
+      "cardTitle": "TÜ ÖĞRETİM GÖREVLİSİ ŞÜKRÜ GÜRKAN UZUNKÖPRÜ SON YOLCULUĞUNA UĞURLANDI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-17T11:16:06.555Z"
     }
   ],
-  "lastUpdated": "2026-12-17T10:16:10.677Z"
+  "lastUpdated": "2026-12-17T11:16:06.555Z"
 }
