@@ -1,31 +1,6 @@
 {
   "items": [
     {
-      "key": "f0eb6ab0883412a6",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KORUYUCU AİLE SEMİNERİ",
-      "snippet": "Bir Çocuğa Yuva Olun, Geleceğine Umut Olun! ❤️ Trakya Üniversitesi Mimarlık Fakültesi ve Edirne Aile ve Sosyal Hizmetler",
-      "checkedAt": "2026-12-14T13:36:42.031Z"
-    },
-    {
-      "key": "dd1e8f521210babf",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/kazaya-karisan-otomobil-dere-yatagina-dustu/52058/",
-      "checkedAt": "2026-12-14T13:36:51.390Z"
-    },
-    {
-      "key": "508fb48311a212c7",
-      "pageName": "Keşan Belediyesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "AK Parti Edirne İl Genel Meclisi Üyesi Taner Altın ve Keşan İlçe Özel İdare eski Müdürü Bülent Sorut",
-      "checkedAt": "2026-12-14T14:06:10.191Z"
-    },
-    {
       "key": "28df91e0728b066d",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2551,7 +2526,32 @@
       "cardTitle": "EDİRNE BELEDİYESİ'NDE YENİ ATAMA",
       "snippet": "Edirne Belediyesi’nde müdürlük kadrolarında değişiklik yaşandığı öğrenildi. Belediyede yapılan görev değişikliği kapsamı",
       "checkedAt": "2026-12-17T14:39:17.380Z"
+    },
+    {
+      "key": "7a42d2ed03fd38b1",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "TED Edirne Kolejinden Kültürel Miras Gezisi TED Edirne Koleji Ortaokulu 7. sınıf öğrencileri, Türk-İ",
+      "checkedAt": "2026-12-17T15:05:59.947Z"
+    },
+    {
+      "key": "46533d00fcecb602",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Lise Öğrencilerinin Ulaşım Giderlerine Katkı https://www.edirneninsesi.com.tr/lise-ogrencilerinin-ul",
+      "checkedAt": "2026-12-17T15:06:16.849Z"
+    },
+    {
+      "key": "177cf6fa5ef806c4",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN'DA KAN BAĞIŞI REKORU PLAKETLE TAÇLANDI",
+      "snippet": "Keşan'ın Kan Bağışı Başarısı Plaketle Taçlandı https://www.edirneninsesi.com.tr/kesan-in-kan-bagisi-basarisi-plaketle-ta",
+      "checkedAt": "2026-12-17T15:06:59.577Z"
     }
   ],
-  "lastUpdated": "2026-12-17T14:39:17.382Z"
+  "lastUpdated": "2026-12-17T15:06:59.579Z"
 }
