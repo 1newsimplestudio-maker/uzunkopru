@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "add718ac1d99ce33",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "LALAPAŞA'DA FİDAN DİKİM ETKİNLİĞİ",
-      "snippet": "https://www.edirnegazetesi.com.tr/lalapasa-nin-vaysal-koyunde-fidan-dikim-etkinligi-duzenlendi/52046/",
-      "checkedAt": "2026-12-14T09:09:03.226Z"
-    },
-    {
       "key": "22131c136b3b0b74",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2548,7 +2539,16 @@
       "skipReason": "other_province_main_subject",
       "snippet": "https://www.edirnegazetesi.com.tr/veteriner-hekimlerin-karla-kapli-koylerde-zorlu-mesaisi/52130/",
       "checkedAt": "2026-12-17T09:06:27.187Z"
+    },
+    {
+      "key": "ef1df06a24158932",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE İNOVASYON ÇALIŞTAYI",
+      "snippet": "TRAKYA ÜNİVERSİTESİNDE AVIAT-STEM İNOVASYON ÇALIŞTAYI TAMAMLANDI Trakya Üniversitesinde, Avrupa Birliği destekli EIT Hig",
+      "checkedAt": "2026-12-17T09:36:24.028Z"
     }
   ],
-  "lastUpdated": "2026-12-17T09:06:27.187Z"
+  "lastUpdated": "2026-12-17T09:36:24.030Z"
 }
