@@ -1,49 +1,6 @@
 {
   "items": [
     {
-      "key": "3f512536fef70ebf",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Değerli okur ve takipçilerimiz youtube kanalımıza abone olarak bize ÜCRETSİZ bir şekilde destek olab",
-      "checkedAt": "2026-12-14T09:06:33.889Z"
-    },
-    {
-      "key": "c9d745ae590e70df",
-      "pageName": "Trakya Üniversitesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Trakya Üniversitesinden Pickleball Seçmeleri",
-      "snippet": "🏓 Trakya Üniversitesi Pickleball Takımı Seçmeleri Başlıyor! Üniversitemizi sportif organizasyonlarda temsil etmek ve Pi",
-      "checkedAt": "2026-12-14T09:06:53.794Z"
-    },
-    {
-      "key": "e01fe41d53df8ad6",
-      "pageName": "Keşan Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "CAMBAZIN CENAZESİ OYUNU KEŞAN'DA SAHNE ALACAK",
-      "snippet": "🎭 TİYATROYA GEL, İYİLİĞE ORTAK OL! 📅 18 Aralık Cuma 🕗 20.00 📍 Keşan Belediyesi Selim Sesler Tiyatro ve Konferans Sal",
-      "checkedAt": "2026-12-14T09:07:16.726Z"
-    },
-    {
-      "key": "cac8b5d93af0c535",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNELİ 7 JUDOCU TÜRKİYE FİNALİNDE",
-      "snippet": "https://www.edirnegazetesi.com.tr/edirneli-7-judocu-turkiye-finalinde/52047/",
-      "checkedAt": "2026-12-14T09:08:03.372Z"
-    },
-    {
-      "key": "7784bc7bbf338ae9",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "24 Yaşındaki Girişimci Kardeşiyle Dev Süt Çiftliği Kurdu https://www.edirneninsesi.com.tr/24-yasinda",
-      "checkedAt": "2026-12-14T09:08:33.052Z"
-    },
-    {
       "key": "add718ac1d99ce33",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2551,7 +2508,47 @@
       "cardTitle": "DOĞAN SEYFİ ATLI UNUTULMADI",
       "snippet": "https://www.edirnegazetesi.com.tr/edirnespor-atli-yi-unutmadi/52129/",
       "checkedAt": "2026-12-17T08:37:29.553Z"
+    },
+    {
+      "key": "d65b5e5faaf02ec0",
+      "pageName": "Havsa Belediyesi",
+      "status": "SKIPPED",
+      "skipReason": "obituary_or_condolence",
+      "snippet": "VEFAT Varoş Mahallesi sakinlerinden, merhum Cemal DOMURCUK ve Raciye DOMURCUK'un kızı, Enver KABAK'ı",
+      "checkedAt": "2026-12-17T09:05:55.838Z"
+    },
+    {
+      "key": "c8b4bb213d0db8bc",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/denizde-erkek-cesedi-bulundu/52131/",
+      "checkedAt": "2026-12-17T09:06:02.438Z"
+    },
+    {
+      "key": "fcd95587eeee28d2",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Kırklareli'nde görev yapan veteriner hekimler, yoğun kar yağışının etkili olduğu kırsal bölgelerdeki",
+      "checkedAt": "2026-12-17T09:06:10.589Z"
+    },
+    {
+      "key": "80bcc0345aacd248",
+      "pageName": "Edirne Postası",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "31 TON ATIK YAĞ TOPLANDI… Edirne Belediyesi, çevrenin ve su kaynaklarının korunması amacıyla bitkise",
+      "checkedAt": "2026-12-17T09:06:20.749Z"
+    },
+    {
+      "key": "4beb635797fd3937",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/veteriner-hekimlerin-karla-kapli-koylerde-zorlu-mesaisi/52130/",
+      "checkedAt": "2026-12-17T09:06:27.187Z"
     }
   ],
-  "lastUpdated": "2026-12-17T08:37:29.554Z"
+  "lastUpdated": "2026-12-17T09:06:27.187Z"
 }
