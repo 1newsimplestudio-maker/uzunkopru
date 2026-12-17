@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/gundem/kirklareli-nde-sicaklik-7-dereceye-yukselecek-228314",
-      "title": "Kırklareli'nde Sıcaklık 7 Dereceye Yükselecek",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-14T06:16:43.584Z"
-    },
-    {
       "link": "https://www.batiekspres.com/asayis/edirne-ve-kirklareli-nde-21-duzensiz-gocmen-yakalandi-228338",
       "title": "Edirne ve Kırklareli'nde 21 Düzensiz Göçmen Yakalandı",
       "cardTitle": "EDİRNE GENELİNDE 21 DÜZENSİZ GÖÇMEN YAKALANDI",
@@ -571,7 +565,13 @@
       "visualMode": "original_photo",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-17T12:16:26.543Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/guncel/hayvan-pazarinda-gorevliye-siddet-kapatma-getirdi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=hayvan-pazarinda-gorevliye-siddet-kapatma-getirdi",
+      "title": "Hayvan pazarında görevliye şiddet kapatma getirdi",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-17T13:15:53.826Z"
     }
   ],
-  "lastUpdated": "2026-12-17T12:16:26.543Z"
+  "lastUpdated": "2026-12-17T13:16:00.930Z"
 }
