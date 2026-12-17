@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "key": "10af5c808364fa62",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/egitim-is-ten-butce-tepkisi/52055/",
-      "checkedAt": "2026-12-14T12:07:18.411Z"
-    },
-    {
-      "key": "a85daf1640efaa84",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "obituary_or_condolence",
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-deki-kazada-olen-cebeci-ye-son-veda/52054/",
-      "checkedAt": "2026-12-14T12:07:27.582Z"
-    },
-    {
-      "key": "2b1060ee947c1f80",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-agaclandirma-calismasi/52053/",
-      "checkedAt": "2026-12-14T12:07:39.083Z"
-    },
-    {
-      "key": "02b1ca3ee542703d",
-      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜ'DE YERLİ ÜRETİM VE MESLEKİ EĞİTİM ETKİNLİĞİ DÜZENLENDİ",
-      "snippet": "🇹🇷 Türkiye Yüzyılı vizyonuyla; Üreten Okul, Güçlü Türkiye! 🏭🌱 Tutum, Yatırım ve Türk Malları Haftası kapsamında, yer",
-      "checkedAt": "2026-12-14T12:36:21.352Z"
-    },
-    {
-      "key": "941d0fc6d066b767",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜLÜ GENÇLERDEN BÜYÜK SPOR BAŞARISI",
-      "snippet": "🥇 GENÇ SPORCULARIMIZDAN BÜYÜK BAŞARI! 🏆 Mimar Muslihiddin Mesleki ve Teknik Anadolu Lisesi öğrencilerimiz, Okul Sporla",
-      "checkedAt": "2026-12-14T12:36:47.480Z"
-    },
-    {
       "key": "94bbf08250a926f0",
       "pageName": "Ediz Martin (Uzunköprü Belediye Başkanı)",
       "status": "SKIPPED",
@@ -2551,7 +2509,49 @@
       "skipReason": "duplicate",
       "snippet": "https://www.edirnegazetesi.com.tr/havsa-hayvan-pazari-1-hafta-kapatiliyor/52140/",
       "checkedAt": "2026-12-17T12:37:45.768Z"
+    },
+    {
+      "key": "512d2fedf5ef0889",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "HAVSA HAYVAN PAZARI BİR HAFTA KAPALI KALACAK Havsa Belediyesi, Hayvan Pazarı’nda görevli belediye pe",
+      "checkedAt": "2026-12-17T13:06:14.410Z"
+    },
+    {
+      "key": "b71162070780dcf1",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN'DA KAZAN DAİRESİ VE KÖMÜR DENETİMİ",
+      "snippet": "DAHA TEMİZ BİR KEŞAN İÇİN DENETİMLERİMİZ DEVAM EDİYOR Keşan Belediyesi İklim Değişikliği ve Sıfır Atık Müdürlüğü ekipler",
+      "checkedAt": "2026-12-17T13:06:38.673Z"
+    },
+    {
+      "key": "52244efd95d39647",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "GAYTANCIOĞLU: ÇELTİKÇİNİN SORUNU AĞIRLAŞTI",
+      "snippet": "GAYTANCIOĞLU: ÇELTİKÇİNİN SORUNU DAHA DA AĞIRLAŞTI Geçmiş dönem Edirne Milletvekili Okan Gaytancıoğlu, çeltik üreticiler",
+      "checkedAt": "2026-12-17T13:07:09.191Z"
+    },
+    {
+      "key": "7b646e41340c1a8f",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Ergene Nehri'ndeki kirlilik ve kaçak deşarjlar Avrupa Birliği desteğiyle yürütülen RiverGuard-AI Pro",
+      "checkedAt": "2026-12-17T13:07:41.198Z"
+    },
+    {
+      "key": "4408406ca42f62a3",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "Kaçak Deşarjlara Yapay Zeka Engeli: Ergene'ye 5 Akıllı Kamera! https://www.edirneninsesi.com.tr/kaca",
+      "checkedAt": "2026-12-17T13:07:59.351Z"
     }
   ],
-  "lastUpdated": "2026-12-17T12:37:45.769Z"
+  "lastUpdated": "2026-12-17T13:07:59.351Z"
 }
