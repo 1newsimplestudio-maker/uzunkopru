@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-hatira-ormani-cevresinde-yarim-kalan-calisma-228251",
-      "title": "‎Edirne’de Hatıra Ormanı Çevresinde Yarım Kalan Çalışma",
-      "cardTitle": "HATIRA ORMANI ÇEVRESİNDE YARIM KALAN TEMİZLİK",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-13T12:16:05.405Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/kirkpinar-spor-lisesi-ne-289-bin-liralik-onarim-228275",
       "title": "Kırkpınar Spor Lisesi’ne 289 Bin Liralık Onarım",
       "cardTitle": "KIRKPINAR SPOR LİSESİ'NE 289 BİN LİRALIK ONARIM",
@@ -571,7 +563,15 @@
       "title": "Edirne’de Şebiarus Coşkusu: Muradiye Mevlevihanesi’nde Manevi Buluşma",
       "cardTitle": "SKIPPED",
       "publishedAt": "2026-12-17T07:43:41.943Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/spor/millilerimiz-costu-costurdu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=millilerimiz-costu-costurdu",
+      "title": "Millilerimiz coştu, coşturdu!",
+      "cardTitle": "EDİRNE'DE FUTSAL MİLLİ MAÇI: TÜRKİYE 7-1 YUNANİSTAN",
+      "visualMode": "original_photo",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-17T08:16:10.705Z"
     }
   ],
-  "lastUpdated": "2026-12-17T07:43:41.943Z"
+  "lastUpdated": "2026-12-17T08:16:10.705Z"
 }
