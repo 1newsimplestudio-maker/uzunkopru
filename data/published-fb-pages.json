@@ -1,65 +1,6 @@
 {
   "items": [
     {
-      "key": "c4fd8aa72ddac371",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "UZUNKÖPRÜ’DE ESNAFA AKARYAKIT VE ELEKTRİK DESTEĞİ Haberin detayı: https://uzunkopruhurgazete.com/uzu",
-      "checkedAt": "2026-12-14T11:07:45.418Z"
-    },
-    {
-      "key": "6875aece0963e2a9",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "ZİRAAT ODASI’NDA GENÇLİK VE TECRÜBE BİRLEŞİYOR Haberin detayı: https://uzunkopruhurgazete.com/ziraat",
-      "checkedAt": "2026-12-14T11:36:17.033Z"
-    },
-    {
-      "key": "c5feb59e8ed1a3db",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Çiftçilere 922 Milyon Liralık Destek Müjdesi",
-      "snippet": "Bakan Yumaklı'dan çiftçilere 922 Milyon Liralık Destek Müjdesi https://www.edirneninsesi.com.tr/bakan-yumakli-dan-ciftci",
-      "checkedAt": "2026-12-14T11:36:35.791Z"
-    },
-    {
-      "key": "0458f59f3eed1872",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "PAZARTESİ PAZARI'NDA FİYATLAR DİKKAT ÇEKTİ",
-      "snippet": "https://www.edirnegazetesi.com.tr/mantar-150-mandalina-25-tl/52052/",
-      "checkedAt": "2026-12-14T11:36:55.308Z"
-    },
-    {
-      "key": "bfbc0bc07e8d0630",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "SELİM BEKAR YAZDI:BURAYA NE KATARIM? Haberin detayı: https://uzunkopruhurgazete.com/selim-bekar-yazd",
-      "checkedAt": "2026-12-14T11:37:22.889Z"
-    },
-    {
-      "key": "f59e861de0e04a31",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Fırsatçılığa Karşı 81 İlde Denetim",
-      "snippet": "Market ve Dijital Satışlara Yakın Takip https://www.edirneninsesi.com.tr/market-ve-dijital-satislara-yakin-takip/45850/",
-      "checkedAt": "2026-12-14T11:37:50.289Z"
-    },
-    {
-      "key": "df08421f85acf480",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "AKALIN: DEVLET YÖNETİMİNDE ESAS OLAN HUKUK VE LİYAKATTİR İYİ Parti Edirne Milletvekili Mehmet Akalın",
-      "checkedAt": "2026-12-14T11:37:54.853Z"
-    },
-    {
       "key": "1b31cbe0af19e1b6",
       "pageName": "Hür Gazete",
       "status": "SKIPPED",
@@ -2547,7 +2488,68 @@
       "cardTitle": "OSMAN AYDIN'dan SERT YANIT",
       "snippet": "AYDIN:MEMLEKET YANGIN YERİ, SEN NEYLE UĞRAŞIYORSUN?” Haberin detayı: https://uzunkopruhurgazete.com/aydinmemleket-yangin",
       "checkedAt": "2026-12-17T11:39:40.943Z"
+    },
+    {
+      "key": "ef804095bdad1396",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "BOKS RINGİNDE ŞAMPİYONLUK GURURU",
+      "snippet": "🥇 Boks Ringinde Şampiyonluk Gururu! 🥊🇹🇷 Edirne’de düzenlenen Okul Sporları Boks Turnuvası Genç Erkekler B kategorisi",
+      "checkedAt": "2026-12-17T12:06:14.978Z"
+    },
+    {
+      "key": "90b3ea267d99b02b",
+      "pageName": "Trakya Üniversitesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE GEÇMİŞTEN GÜNÜMÜZE KAMPÜS DEĞİŞİMİ",
+      "snippet": "Değişen manzaralar, değişmeyen hatıralar… 🎞️ Dersliklerimizden laboratuvarlarımıza, kültür merkezimizden yerleşkelerimi",
+      "checkedAt": "2026-12-17T12:06:42.844Z"
+    },
+    {
+      "key": "58ff0127b4ed2233",
+      "pageName": "Havsa Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "HAVSA HAYVAN PAZARI GEÇİCİ SÜREYLE KAPATILDI",
+      "snippet": "KAMUOYUNA DUYURU Belediyemiz tarafından işletilmekte olan Hayvan Pazarı'nda, 12 Aralık 2026 tarihinde görevini yerine ge",
+      "checkedAt": "2026-12-17T12:07:04.981Z"
+    },
+    {
+      "key": "7158d5dea6f7e4f9",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE EMNİYETİNDE BAŞARI ÖDÜLÜ",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-emniyet-muduru-ayhan-dan-basarili-polislere-hediye/52139/",
+      "checkedAt": "2026-12-17T12:07:27.217Z"
+    },
+    {
+      "key": "81e8b8dde77ae6ba",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "incomplete_5n1k_low_quality",
+      "snippet": "Edirne'de 5 İş Yeri İçin Kilit Değiştirme İddiası",
+      "checkedAt": "2026-12-17T12:07:34.499Z"
+    },
+    {
+      "key": "0afd908e57a61b1d",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Gazeteci Mehmet Karagöz Anıldı Edirne Gazetecileri Derneği’nin Kurucu Başkanı Mehmet Karagöz, ölümün",
+      "checkedAt": "2026-12-17T12:07:39.613Z"
+    },
+    {
+      "key": "046a8cbcea3788b8",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KAPIKULE'DE KAÇAK KUM MİDYESİ OPERASYONU",
+      "snippet": "Kum Midyesi Kaçakçılığına 2 Milyon Liralık Ceza https://www.edirneninsesi.com.tr/kum-midyesi-kacakciligina-2-milyon-lira",
+      "checkedAt": "2026-12-17T12:08:09.347Z"
     }
   ],
-  "lastUpdated": "2026-12-17T11:39:40.945Z"
+  "lastUpdated": "2026-12-17T12:08:09.348Z"
 }
