@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "key": "54974d57c9c2a84f",
-      "pageName": "Hür Gazete",
-      "status": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "Gazetemizin 14 Aralık 2026 Pazartesi Sayısı https://uzunkopruhurgazete.com/",
-      "checkedAt": "2026-12-14T07:06:16.732Z"
-    },
-    {
-      "key": "8464809a38e3e3ec",
-      "pageName": "T.C. Edirne Belediye Başkanlığı",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ÇOCUK GELİŞİM MERKEZİNDE EĞİTİCİ ATÖLYELER",
-      "snippet": "Çocuk Gelişim Merkezimizde geçtiğimiz hafta birbirinden renkli, eğitici ve eğlenceli etkinliklerle dolu güzel anlar yaşa",
-      "checkedAt": "2026-12-14T07:06:44.618Z"
-    },
-    {
-      "key": "6b01276b5bd2e0ce",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "commercial_advertisement",
-      "snippet": "Yeni yıl sofralarınıza ışıltı ve zarafet katacak en şık sunum parçaları yerini aldı. Yılbaşı temalı ",
-      "checkedAt": "2026-12-14T07:06:49.531Z"
-    },
-    {
-      "key": "a25b2fbc4706cdaa",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Meriç'te Feci Kaza: 86 Yaşındaki Yaya Hayatını Kaybetti",
-      "checkedAt": "2026-12-14T07:06:54.872Z"
-    },
-    {
-      "key": "ea2a84099da5db9b",
-      "pageName": "Havsa Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "HAVSA'DA PLANLI ELEKTRİK KESİNTİSİ",
-      "snippet": "PLANLI ELEKTRİK KESİNTİSİ DUYURUSU TREDAŞ tarafından yapılan bildirime göre; 15.12.2026 Salı günü(Yarın) 09:30 - 17:30 s",
-      "checkedAt": "2026-12-14T07:36:01.131Z"
-    },
-    {
       "key": "06c5f744c9fd5a2c",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2551,7 +2509,47 @@
       "skipReason": "duplicate",
       "snippet": "Edirne’nin Babademirtaş Mahallesi’nde su çilesi yedinci gününe girdi. Günlerdir musluklarından su ak",
       "checkedAt": "2026-12-17T06:36:29.579Z"
+    },
+    {
+      "key": "a180045142568cf6",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Vali Karakaya'dan Acil Durum Merkezlerine Ziyaret https://www.edirneninsesi.com.tr/vali-karakaya-dan",
+      "checkedAt": "2026-12-17T07:06:46.659Z"
+    },
+    {
+      "key": "09765a496edc02b6",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "https://www.edirnegazetesi.com.tr/kafe-ve-restoranlarda-yeni-bahsis-sistemi-gundemde/52123/",
+      "checkedAt": "2026-12-17T07:06:57.694Z"
+    },
+    {
+      "key": "77f33f100a39b604",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "https://www.edirnegazetesi.com.tr/plastik-posete-yuzde-30-zam-geldi/52122/",
+      "checkedAt": "2026-12-17T07:07:05.212Z"
+    },
+    {
+      "key": "8d84be5dae8fc239",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "https://www.edirnegazetesi.com.tr/kesan-da-cevre-yolu-guzergahinda-34-gecekondu-tespit-edildi/52120/",
+      "checkedAt": "2026-12-17T07:07:12.539Z"
+    },
+    {
+      "key": "5fce2aab926f6c67",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-500-yillik-helva-sohbeti-gelenegi-genclerle-yasatildi/52",
+      "checkedAt": "2026-12-17T07:07:22.762Z"
     }
   ],
-  "lastUpdated": "2026-12-17T06:36:29.580Z"
+  "lastUpdated": "2026-12-17T07:07:22.763Z"
 }
