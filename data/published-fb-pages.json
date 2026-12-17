@@ -1,32 +1,6 @@
 {
   "items": [
     {
-      "key": "da8b1e65ee50cc2a",
-      "pageName": "Edirne Postası",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ENDER BİLAR 36. KİTABIYLA OKURLARIYLA BULUŞTU",
-      "snippet": "Ender Bilar 36. Kitabıyla Okurlarıyla Buluştu… Araştırmacı yazar Ender Bilar, 36. eseri olan \"Tarih, Kültür, Sanat Kenti",
-      "checkedAt": "2026-12-13T19:06:11.880Z"
-    },
-    {
-      "key": "9318c8db93331a17",
-      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Anahtar Parti’ ye üye ol, çözümün ortağı ol. Tüm halkımızı bekliyoruz.",
-      "checkedAt": "2026-12-13T20:05:53.949Z"
-    },
-    {
-      "key": "322729af92d7c927",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "SUBAŞI'NDA FECİ KAZA: 1 KİŞİ HAYATINI KAYBETTİ",
-      "snippet": "SUBAŞI’NDA FECİ KAZA Edirne’nin Subaşı Beldesi çıkışında, arıtma tesisi yakınlarında meydana gelen trafik kazasında 1940",
-      "checkedAt": "2026-12-13T20:36:15.721Z"
-    },
-    {
       "key": "54974d57c9c2a84f",
       "pageName": "Hür Gazete",
       "status": "SKIPPED",
@@ -2551,7 +2525,33 @@
       "cardTitle": "ERGENE NEHRİ'NDE KİRLİLİK SÜRÜYOR",
       "snippet": "ERGENE NEHRİNİN KURTARILMASI İÇİN 8 MİLYAR LİRA HARCANDI… Trakya’nın can damarı Ergene Nehri’ni kurtarmak için bugüne ka",
       "checkedAt": "2026-12-16T19:38:13.824Z"
+    },
+    {
+      "key": "964eb2763ab2e30b",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KIZILAY'DAN KURTULUŞ MAHALLESİ'NE TEŞEKKÜR",
+      "snippet": "Kızılay'dan Kurtuluş Mahallesi'ne Teşekkür https://www.edirneninsesi.com.tr/kizilay-dan-kurtulus-mahallesi-ne-tesekkur/4",
+      "checkedAt": "2026-12-17T06:36:03.297Z"
+    },
+    {
+      "key": "c44ad67b8ffab090",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE ŞEBSİARUS ETKİNLİKLERİ",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-sebiarus-dolayisiyla-tasavvuf-musikisi-konseri-duzenlendi/52117/",
+      "checkedAt": "2026-12-17T06:36:24.713Z"
+    },
+    {
+      "key": "23ffdce7207959c0",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne’nin Babademirtaş Mahallesi’nde su çilesi yedinci gününe girdi. Günlerdir musluklarından su ak",
+      "checkedAt": "2026-12-17T06:36:29.579Z"
     }
   ],
-  "lastUpdated": "2026-12-16T19:38:13.825Z"
+  "lastUpdated": "2026-12-17T06:36:29.580Z"
 }
