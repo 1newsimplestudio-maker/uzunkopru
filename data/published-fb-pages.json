@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "90879da33919473b",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNELİ GENÇ JUDOCULARDAN BÜYÜK BAŞARI",
-      "snippet": "Edirne'nin Genç Judocularından 7 Final Bileti https://www.edirneninsesi.com.tr/edirne-nin-genc-judocularindan-7-final-bi",
-      "checkedAt": "2026-12-14T14:08:10.543Z"
-    },
-    {
       "key": "8a6038d47a7da788",
       "pageName": "CHP Uzunköprü İlçe Başkanlığı",
       "status": "PUBLISHED",
@@ -2552,7 +2543,15 @@
       "skipReason": "duplicate",
       "snippet": "📌Milliyetçi Hareket Partisi (MHP) Edirne İl Başkanı Ahmet Biçer ve yönetim kurulu üyeleri, 📌 Uzunk",
       "checkedAt": "2026-12-17T16:36:44.333Z"
+    },
+    {
+      "key": "1558e3e4e39c0190",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne'de İkinci Maçta da Milli Heyecan Yaşandı https://www.edirneninsesi.com.tr/edirne-de-ikinci-ma",
+      "checkedAt": "2026-12-17T16:39:34.498Z"
     }
   ],
-  "lastUpdated": "2026-12-17T16:36:44.333Z"
+  "lastUpdated": "2026-12-17T16:39:34.498Z"
 }
