@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "f65ea870a8f97c40",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Kadınlar Şiddetle Mücadele Konusunda Bilgilendirildi https://www.edirneninsesi.com.tr/kadinlar-sidde",
-      "checkedAt": "2026-12-14T14:07:11.722Z"
-    },
-    {
-      "key": "80c6ae2aad91c5ab",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Kızılay Edirne Şubesi Ankara'daki Kurultaya Katıldı",
-      "snippet": "Gözde Emel Baytar Ankara'da Şube kurultayı'nda https://www.edirneninsesi.com.tr/gozde-emel-baytar-ankara-da-sube-kurulta",
-      "checkedAt": "2026-12-14T14:07:36.257Z"
-    },
-    {
       "key": "90879da33919473b",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2552,7 +2535,24 @@
       "skipReason": "duplicate_in_same_run",
       "snippet": "TED Edirne Koleji’nin 3. Kitap, Kültür ve Sanat Festivali kapsamında ağırladığı usta yazar Ahmet Ümi",
       "checkedAt": "2026-12-17T16:07:44.781Z"
+    },
+    {
+      "key": "299015f01d27ea8d",
+      "pageName": "Edirne Valiliği",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "VALİ KARAKAYA'YA KURUM VE İSİMLERDEN ZİYARET",
+      "snippet": "📌 Edirne Baro Başkanı Av. Özgür Yıldırım ve yönetim kurulu üyeleri, 📌İş İnsanı Temel Soyyiğit, 📌 Edirne Mimar Sinan V",
+      "checkedAt": "2026-12-17T16:36:23.817Z"
+    },
+    {
+      "key": "91f41275c9e71a1d",
+      "pageName": "Edirne Valiliği",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "📌Milliyetçi Hareket Partisi (MHP) Edirne İl Başkanı Ahmet Biçer ve yönetim kurulu üyeleri, 📌 Uzunk",
+      "checkedAt": "2026-12-17T16:36:44.333Z"
     }
   ],
-  "lastUpdated": "2026-12-17T16:07:44.781Z"
+  "lastUpdated": "2026-12-17T16:36:44.333Z"
 }
