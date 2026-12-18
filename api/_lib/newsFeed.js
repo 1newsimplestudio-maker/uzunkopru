@@ -1,5 +1,5 @@
 // Canlı Uzunköprü Haber Akışı (Yerel Edirne RSS + Google Haberler — Akıllı Olay Tekilleştirmeli)
-import { dedupeNewsItems, isClickbaitTitle, isSocialNoiseSource } from './_lib/newsDedupe.js';
+import { dedupeNewsItems, isClickbaitTitle, isSocialNoiseSource } from './newsDedupe.js';
 
 const RSS_FEEDS = [
   {
@@ -53,7 +53,6 @@ function extractFirstCompleteSentence(text = '', maxLen = 210) {
   const clean = text.replace(/\s+/g, ' ').trim();
   if (!clean) return '';
 
-  // Cümle sonu noktalama işaretlerini tara (. ! ?), ancak "1. Amatör", "7. hafta", "Dr.", "B." gibi kısaltmaları atla
   const re = /[.!?](?:\s+|$)/g;
   let m;
   while ((m = re.exec(clean)) !== null) {
@@ -61,15 +60,11 @@ function extractFirstCompleteSentence(text = '', maxLen = 210) {
     const candidate = clean.slice(0, endIdx).trim();
     const beforePunct = clean.slice(0, m.index);
 
-    // Sayı sonrası nokta (ör. "7. hafta", "1. Amatör") cümle sonu değildir
     if (clean[m.index] === '.' && /\d$/.test(beforePunct)) continue;
-    // Bilinen Türkçe kısaltmalar cümle sonu değildir
     if (clean[m.index] === '.' && ABBR_END_RE.test(candidate)) continue;
-    // Çok kısa parça (ör. tek harf) atla
     if (candidate.length < 28) continue;
 
     if (candidate.length <= maxLen) return candidate;
-    // Tek cümle 210 karakterden uzunsa noktalı virgül varsa ilk tam yargıyı al
     const semi = candidate.indexOf(';');
     if (semi >= 45 && semi <= maxLen) {
       return candidate.slice(0, semi).trim() + '.';
@@ -96,7 +91,6 @@ function buildCardFields(title, desc, source, isGoogle) {
     cardSubtitle = extractFirstCompleteSentence(desc, 210);
   }
 
-  // Eğer RSS açıklamasında tam cümle yoksa (ör. Google Haberler), başlığı "Başlık! Alt açıklama" veya "Başlık: Alt açıklama" olarak temiz böl
   if (!cardSubtitle) {
     const splitMatch = title.match(/^(.{12,70}?)[!:]\s+(.{12,140})$/);
     if (splitMatch) {
@@ -163,7 +157,6 @@ function parseUzataOsbHtml(html, feed) {
     const pubDate = decodeEntities(block.match(/<div\s+class=["']date["'][^>]*>([\s\S]*?)<\/div>/i)?.[1] || '');
     const ts = parseFlexibleDateMs(pubDate);
     if (Number.isNaN(ts)) continue;
-    // Stüdyo canlı akışında yalnızca son 14 gün içindeki güncel OSB duyuruları üst sıralarda gösterilsin
     if ((Date.now() - ts) / 86400000 > 14) continue;
 
     const { cardTitle, cardSubtitle } = buildCardFields(title, desc, feed.name, false);
@@ -231,33 +224,26 @@ function parseRssItems(xml, feed) {
   return items;
 }
 
-export default async function handler(req, res) {
-  try {
-    const results = await Promise.allSettled(
-      RSS_FEEDS.map(async (feed) => {
-        const controller = new AbortController();
-        const timer = setTimeout(() => controller.abort(), 7000);
-        const r = await fetch(feed.url, {
-          signal: controller.signal,
-          headers: { 'User-Agent': 'Mozilla/5.0 (compatible; UzunkoprudeYasam/1.0)' },
-        });
-        clearTimeout(timer);
-        if (!r.ok) return [];
-        const bodyText = await r.text();
-        return feed.type === 'uzataosb_html' ? parseUzataOsbHtml(bodyText, feed) : parseRssItems(bodyText, feed);
-      })
-    );
+export async function fetchUzunkopruNewsFeed() {
+  const results = await Promise.allSettled(
+    RSS_FEEDS.map(async (feed) => {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 7000);
+      const r = await fetch(feed.url, {
+        signal: controller.signal,
+        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; UzunkoprudeYasam/1.0)' },
+      });
+      clearTimeout(timer);
+      if (!r.ok) return [];
+      const bodyText = await r.text();
+      return feed.type === 'uzataosb_html' ? parseUzataOsbHtml(bodyText, feed) : parseRssItems(bodyText, feed);
+    })
+  );
 
-    const all = results
-      .filter((x) => x.status === 'fulfilled')
-      .flatMap((x) => x.value);
+  const all = results
+    .filter((x) => x.status === 'fulfilled')
+    .flatMap((x) => x.value);
 
-    const unique = dedupeNewsItems(all).slice(0, 12);
-
-    res.setHeader('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=900');
-    return res.status(200).json({ ok: true, count: unique.length, totalScanned: all.length, items: unique });
-  } catch (err) {
-    console.error('[api/news-feed] Error:', err);
-    return res.status(500).json({ ok: false, error: err?.message || 'Haber akışı alınamadı.' });
-  }
+  const unique = dedupeNewsItems(all).slice(0, 12);
+  return { ok: true, count: unique.length, totalScanned: all.length, items: unique };
 }

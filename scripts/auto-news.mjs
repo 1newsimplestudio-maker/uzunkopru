@@ -42,7 +42,6 @@ function formatIstanbulDateTime(ms = Date.now()) {
   return `${d} ${m} ${y} ${dayName}, Saat ${hh}:${mm}`;
 }
 
-const appUrl = (process.env.APP_URL || 'https://uzunkoprudeyasam.vercel.app').replace(/\/$/, '');
 const pageId = process.env.FB_PAGE_ID;
 const fbToken = process.env.FB_PAGE_ACCESS_TOKEN;
 const geminiKeys = (process.env.GEMINI_API_KEY || '')

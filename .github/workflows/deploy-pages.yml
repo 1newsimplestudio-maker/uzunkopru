@@ -1,0 +1,60 @@
+name: Uzunkopru Arayuz (GitHub Pages)
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "public/**"
+      - "assets/**"
+      - "api/_lib/**"
+      - "scripts/build-pages.mjs"
+      - ".github/workflows/deploy-pages.yml"
+      - "package.json"
+  schedule:
+    # Sabah 08:15 ve 09:15 TR saatinde arayüzdeki güncel kart önizlemelerini yeniler
+    - cron: "15 5 * * *"
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Node.js Kurulumu
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Bağımlılıkları Yükle
+        run: npm install --prefer-offline --no-audit --no-fund
+
+      - name: Statik Arayüz ve Kart Paketini Oluştur
+        run: node scripts/build-pages.mjs
+
+      - name: GitHub Pages Yapılandır
+        uses: actions/configure-pages@v5
+
+      - name: Pages Artifact Yükle
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: GitHub Pages Yayınla
+        id: deployment
+        uses: actions/deploy-pages@v4

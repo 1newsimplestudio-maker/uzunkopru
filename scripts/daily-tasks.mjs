@@ -275,7 +275,6 @@ async function fbPublishStory(pageId, token, pngBuffer, filename) {
 }
 
 export async function runScheduledTask(taskName, opts = {}) {
-  const appUrl = (opts.appUrl || process.env.APP_URL || 'https://uzunkoprudeyasam.vercel.app').replace(/\/$/, '');
   const pageId = opts.pageId || process.env.FB_PAGE_ID;
   const token = opts.token || process.env.FB_PAGE_ACCESS_TOKEN;
   const mode = opts.mode || process.env.MODE || 'both';

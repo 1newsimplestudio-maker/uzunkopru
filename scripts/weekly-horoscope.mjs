@@ -22,7 +22,6 @@ const SIGN_NAMES = {
   balik: 'Balık',
 };
 
-const appUrl = (process.env.APP_URL || 'https://uzunkoprudeyasam.vercel.app').replace(/\/$/, '');
 const pageId = process.env.FB_PAGE_ID;
 const fbToken = process.env.FB_PAGE_ACCESS_TOKEN;
 const mode = process.env.MODE || 'both';
