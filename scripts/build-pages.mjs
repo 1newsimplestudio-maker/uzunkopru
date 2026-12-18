@@ -15,7 +15,6 @@ import {
   renderStandingsCardBuffer,
   renderUpcomingCardBuffer,
 } from '../api/_lib/sportCard.js';
-import { renderHoroscopeCardBuffer } from '../api/_lib/horoscopeCard.js';
 import { fetchUzunkopruNewsFeed } from '../api/_lib/newsFeed.js';
 
 const ROOT = process.cwd();
@@ -153,18 +152,7 @@ async function main() {
     console.warn('⚠️ Spor hatası:', siteData.sportError);
   }
 
-  // 4) Haftalık Burç Kartları (1-4)
-  try {
-    for (let page = 1; page <= 4; page++) {
-      const buf = await renderHoroscopeCardBuffer({ page });
-      await fs.writeFile(path.join(CARDS_DIR, `horoscope-${page}.png`), buf);
-    }
-    console.log('✅ Haftalık burç kartları üretildi.');
-  } catch (err) {
-    console.warn('⚠️ Burç kartı hatası:', err?.message || err);
-  }
-
-  // 5) Canlı Haber Akışı
+  // 4) Canlı Haber Akışı
   try {
     const feed = await fetchUzunkopruNewsFeed();
     siteData.news = feed.items || [];

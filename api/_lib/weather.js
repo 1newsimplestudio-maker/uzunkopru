@@ -75,7 +75,7 @@ function buildCaption(weather) {
     '',
     `💡 ${advice}`,
     '',
-    `Uzunköprü'den herkese hayırlı ve bereketli bir gün! 💛`,
+    `Uzunköprü'den herkese hayırlı ve bereketli günler dileriz! 💛`,
     '',
     '#Uzunköprü #UzunköprüdeYaşam #UzunköprüHavaDurumu #Edirne #Trakya #TarihiUzunköprü',
   ];
