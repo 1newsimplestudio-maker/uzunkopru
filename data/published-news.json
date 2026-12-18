@@ -2242,9 +2242,18 @@
       "skipReason": "other_province",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-18T15:07:11.172Z"
+    },
+    {
+      "key": "1f19de3bb4dfc635",
+      "link": "https://www.facebook.com/EdirneAileveSosyalHizmetler",
+      "title": "İl Müdürlüğümüz Kreş ve Gündüz Bakımevi Birimi tarafından, ilimizde faaliyet gösteren kreş ve gündüz bakımevlerine yönelik değerlendirme top",
+      "cardTitle": "SKIPPED",
+      "skipReason": "low_value_other_district",
+      "source": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "publishedAt": "2026-12-18T16:06:12.870Z"
     }
   ],
   "usedImageHashes": [],
   "usedImageUrls": [],
-  "lastUpdated": "2026-12-18T15:07:11.172Z"
+  "lastUpdated": "2026-12-18T16:06:38.004Z"
 }
