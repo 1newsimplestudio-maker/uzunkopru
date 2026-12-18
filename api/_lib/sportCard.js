@@ -332,17 +332,29 @@ export async function renderMatchCardBuffer(match, type = 'post') {
   const isZeroZero = match.home.score === 0 && match.away.score === 0;
 
   const renderCrest = (logoUri, isUz) => {
-    if (isUz) {
-      return logoUri
-        ? h('img', {
-            src: logoUri,
-            width: crestSz,
-            height: crestSz,
-            style: { width: crestSz, height: crestSz, objectFit: 'contain' },
-          })
-        : ShieldFallback(crestSz);
-    }
     const medBox = crestSz + 24;
+    if (isUz) {
+      return h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            width: medBox,
+            height: medBox,
+          },
+        },
+        logoUri
+          ? h('img', {
+              src: logoUri,
+              width: crestSz,
+              height: crestSz,
+              style: { width: crestSz, height: crestSz, objectFit: 'contain' },
+            })
+          : ShieldFallback(crestSz)
+      );
+    }
     return h(
       'div',
       {
@@ -590,7 +602,7 @@ export async function renderMatchCardBuffer(match, type = 'post') {
         })
       ),
 
-      // 2. MERKEZİ SKOR TABELASI
+      // 2. MERKEZİ BLOK (Skor Tabelası + Goller)
       h(
         'div',
         {
@@ -599,219 +611,7 @@ export async function renderMatchCardBuffer(match, type = 'post') {
             flexDirection: 'column',
             alignItems: 'center',
             width: '100%',
-            gap: isStory ? 46 : 26,
-          },
-        },
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              backgroundColor: outcomeCfg.pillBg,
-              border: `1.5px solid ${outcomeCfg.pillBorder}`,
-              borderRadius: 8,
-              padding: isStory ? '10px 26px' : '7px 22px',
-              fontSize: isStory ? 19 : 16,
-              fontWeight: 800,
-              letterSpacing: '1.6px',
-              color: outcomeCfg.pillColor,
-            },
-          },
-          pillText
-        ),
-
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              flexDirection: 'row',
-              alignItems: 'center',
-              justifyContent: 'space-between',
-              width: '100%',
-            },
-          },
-          // Ev sahibi
-          h(
-            'div',
-            {
-              style: {
-                display: 'flex',
-                flexDirection: 'column',
-                alignItems: 'center',
-                width: isStory ? 330 : 320,
-                textAlign: 'center',
-              },
-            },
-            renderCrest(homeLogoUri, uzIsHome),
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  fontSize: isStory ? 32 : 27,
-                  fontWeight: 800,
-                  color: uzIsHome ? gold : '#ffffff',
-                  marginTop: isStory ? 24 : 16,
-                  textAlign: 'center',
-                  lineHeight: 1.15,
-                },
-              },
-              match.home.name
-            ),
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  fontSize: isStory ? 20 : 17,
-                  fontWeight: 500,
-                  color: muted,
-                  marginTop: isStory ? 8 : 5,
-                },
-              },
-              'Ev Sahibi'
-            )
-          ),
-
-          // Orta Skor
-          h(
-            'div',
-            {
-              style: {
-                display: 'flex',
-                flexDirection: 'column',
-                alignItems: 'center',
-                justifyContent: 'center',
-              },
-            },
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  flexDirection: 'row',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: isStory ? 26 : 20,
-                  paddingBottom: isStory ? 56 : 42,
-                },
-              },
-              h(
-                'div',
-                {
-                  style: {
-                    display: 'flex',
-                    fontSize: isStory ? 132 : 112,
-                    fontWeight: 800,
-                    lineHeight: 1,
-                    color: uzIsHome ? gold : '#ffffff',
-                  },
-                },
-                String(match.home.score)
-              ),
-              h(
-                'div',
-                {
-                  style: {
-                    display: 'flex',
-                    fontSize: isStory ? 74 : 62,
-                    fontWeight: 700,
-                    color: '#738c91',
-                  },
-                },
-                '-'
-              ),
-              h(
-                'div',
-                {
-                  style: {
-                    display: 'flex',
-                    fontSize: isStory ? 132 : 112,
-                    fontWeight: 800,
-                    lineHeight: 1,
-                    color: uzIsAway ? gold : '#ffffff',
-                  },
-                },
-                String(match.away.score)
-              )
-            ),
-            showHalfTime
-              ? h(
-                  'div',
-                  {
-                    style: {
-                      display: 'flex',
-                      marginTop: -24,
-                      backgroundColor: 'rgba(255, 255, 255, 0.08)',
-                      borderRadius: 999,
-                      padding: isStory ? '6px 18px' : '5px 15px',
-                      fontSize: isStory ? 18 : 15,
-                      fontWeight: 700,
-                      color: '#d4e3f4',
-                    },
-                  },
-                  match.halfTime
-                )
-              : null
-          ),
-
-          // Deplasman
-          h(
-            'div',
-            {
-              style: {
-                display: 'flex',
-                flexDirection: 'column',
-                alignItems: 'center',
-                width: isStory ? 330 : 320,
-                textAlign: 'center',
-              },
-            },
-            renderCrest(awayLogoUri, uzIsAway),
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  fontSize: isStory ? 32 : 27,
-                  fontWeight: 800,
-                  color: uzIsAway ? gold : '#ffffff',
-                  marginTop: isStory ? 24 : 16,
-                  textAlign: 'center',
-                  lineHeight: 1.15,
-                },
-              },
-              match.away.name
-            ),
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  fontSize: isStory ? 20 : 17,
-                  fontWeight: 500,
-                  color: muted,
-                  marginTop: isStory ? 8 : 5,
-                },
-              },
-              'Deplasman'
-            )
-          )
-        )
-      ),
-
-      // 3. GOLLER ŞERİDİ + ORTALANMIŞ KAPANIŞ & İMZA
-      h(
-        'div',
-        {
-          style: {
-            display: 'flex',
-            flexDirection: 'column',
-            width: '100%',
-            gap: isStory ? 34 : 22,
+            gap: isStory ? 68 : 26,
           },
         },
         h(
@@ -822,11 +622,224 @@ export async function renderMatchCardBuffer(match, type = 'post') {
               flexDirection: 'column',
               alignItems: 'center',
               width: '100%',
+              gap: isStory ? 44 : 22,
+            },
+          },
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                backgroundColor: outcomeCfg.pillBg,
+                border: `1.5px solid ${outcomeCfg.pillBorder}`,
+                borderRadius: 8,
+                padding: isStory ? '10px 26px' : '7px 22px',
+                fontSize: isStory ? 19 : 16,
+                fontWeight: 800,
+                letterSpacing: '1.6px',
+                color: outcomeCfg.pillColor,
+              },
+            },
+            pillText
+          ),
+
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                flexDirection: 'row',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                width: '100%',
+              },
+            },
+            // Ev sahibi
+            h(
+              'div',
+              {
+                style: {
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  width: isStory ? 330 : 320,
+                  textAlign: 'center',
+                },
+              },
+              renderCrest(homeLogoUri, uzIsHome),
+              h(
+                'div',
+                {
+                  style: {
+                    display: 'flex',
+                    fontSize: isStory ? 32 : 27,
+                    fontWeight: 800,
+                    color: uzIsHome ? gold : '#ffffff',
+                    marginTop: isStory ? 20 : 14,
+                    textAlign: 'center',
+                    lineHeight: 1.15,
+                  },
+                },
+                match.home.name
+              ),
+              h(
+                'div',
+                {
+                  style: {
+                    display: 'flex',
+                    fontSize: isStory ? 20 : 17,
+                    fontWeight: 500,
+                    color: muted,
+                    marginTop: isStory ? 8 : 5,
+                  },
+                },
+                'Ev Sahibi'
+              )
+            ),
+
+            // Orta Skor
+            h(
+              'div',
+              {
+                style: {
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                },
+              },
+              h(
+                'div',
+                {
+                  style: {
+                    display: 'flex',
+                    flexDirection: 'row',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: isStory ? 26 : 20,
+                    paddingBottom: isStory ? 56 : 42,
+                  },
+                },
+                h(
+                  'div',
+                  {
+                    style: {
+                      display: 'flex',
+                      fontSize: isStory ? 132 : 112,
+                      fontWeight: 800,
+                      lineHeight: 1,
+                      color: uzIsHome ? gold : '#ffffff',
+                    },
+                  },
+                  String(match.home.score)
+                ),
+                h(
+                  'div',
+                  {
+                    style: {
+                      display: 'flex',
+                      fontSize: isStory ? 74 : 62,
+                      fontWeight: 700,
+                      color: '#738c91',
+                    },
+                  },
+                  '-'
+                ),
+                h(
+                  'div',
+                  {
+                    style: {
+                      display: 'flex',
+                      fontSize: isStory ? 132 : 112,
+                      fontWeight: 800,
+                      lineHeight: 1,
+                      color: uzIsAway ? gold : '#ffffff',
+                    },
+                  },
+                  String(match.away.score)
+                )
+              ),
+              showHalfTime
+                ? h(
+                    'div',
+                    {
+                      style: {
+                        display: 'flex',
+                        marginTop: -24,
+                        backgroundColor: 'rgba(255, 255, 255, 0.08)',
+                        borderRadius: 999,
+                        padding: isStory ? '6px 18px' : '5px 15px',
+                        fontSize: isStory ? 18 : 15,
+                        fontWeight: 700,
+                        color: '#d4e3f4',
+                      },
+                    },
+                    match.halfTime
+                  )
+                : null
+            ),
+
+            // Deplasman
+            h(
+              'div',
+              {
+                style: {
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  width: isStory ? 330 : 320,
+                  textAlign: 'center',
+                },
+              },
+              renderCrest(awayLogoUri, uzIsAway),
+              h(
+                'div',
+                {
+                  style: {
+                    display: 'flex',
+                    fontSize: isStory ? 32 : 27,
+                    fontWeight: 800,
+                    color: uzIsAway ? gold : '#ffffff',
+                    marginTop: isStory ? 20 : 14,
+                    textAlign: 'center',
+                    lineHeight: 1.15,
+                  },
+                },
+                match.away.name
+              ),
+              h(
+                'div',
+                {
+                  style: {
+                    display: 'flex',
+                    fontSize: isStory ? 20 : 17,
+                    fontWeight: 500,
+                    color: muted,
+                    marginTop: isStory ? 8 : 5,
+                  },
+                },
+                'Deplasman'
+              )
+            )
+          )
+        ),
+
+        // GOLLER ŞERİDİ
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              width: '100%',
               borderTop: hairline,
               borderBottom: hairline,
-              paddingTop: isStory ? 26 : 18,
-              paddingBottom: isStory ? 30 : 20,
-              gap: isStory ? 24 : 16,
+              paddingTop: isStory ? 28 : 16,
+              paddingBottom: isStory ? 32 : 18,
+              gap: isStory ? 24 : 14,
             },
           },
           h(
@@ -878,53 +891,53 @@ export async function renderMatchCardBuffer(match, type = 'post') {
                   ? 'Karşılaşmada gol sesi çıkmadı.'
                   : 'Gol dakikaları TFF maç raporunda güncelleniyor.'
               )
-        ),
+        )
+      ),
 
-        // Ortalanmış İtalik Kapanış Notu + Ortalanmış Bülten İmza
+      // 3. ORTALANMIŞ KAPANIŞ & BÜLTEN İMZASI
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            width: '100%',
+            gap: isStory ? 56 : 18,
+          },
+        },
         h(
           'div',
           {
             style: {
               display: 'flex',
-              flexDirection: 'column',
-              alignItems: 'center',
+              justifyContent: 'center',
               width: '100%',
-              gap: isStory ? 44 : 22,
+              fontFamily: 'PlayfairItalic',
+              fontStyle: 'italic',
+              fontSize: isStory ? 34 : 24,
+              fontWeight: 400,
+              color: gold,
+              lineHeight: 1.35,
+              textAlign: 'center',
             },
           },
-          h(
-            'div',
-            {
-              style: {
-                display: 'flex',
-                justifyContent: 'center',
-                width: '100%',
-                fontFamily: 'PlayfairItalic',
-                fontStyle: 'italic',
-                fontSize: isStory ? 33 : 24,
-                fontWeight: 400,
-                color: gold,
-                lineHeight: 1.35,
-                textAlign: 'center',
-              },
+          outcomeCfg.quote
+        ),
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              justifyContent: 'center',
+              width: '100%',
+              fontSize: isStory ? 21 : 17,
+              fontWeight: 700,
+              color: muted,
+              textAlign: 'center',
             },
-            outcomeCfg.quote
-          ),
-          h(
-            'div',
-            {
-              style: {
-                display: 'flex',
-                justifyContent: 'center',
-                width: '100%',
-                fontSize: isStory ? 21 : 17,
-                fontWeight: 700,
-                color: muted,
-                textAlign: 'center',
-              },
-            },
-            "Uzunköprü'de Yaşam  •  Sarı-Yeşil Spor Bülteni"
-          )
+          },
+          "Uzunköprü'de Yaşam  •  Sarı-Yeşil Spor Bülteni"
         )
       )
     )
