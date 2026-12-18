@@ -22,7 +22,7 @@ const LEGACY_FB_STATE_FILE = 'data/published-fb-pages.json';
 
 const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-2.5-flash-lite'];
 const OPENROUTER_VISION_MODELS = ['google/gemma-3-27b-it:free'];
-const OPENROUTER_TEXT_MODELS = ['meta-llama/llama-3.3-70b-instruct:free', 'openrouter/free'];
+const OPENROUTER_TEXT_MODELS = ['openrouter/free'];
 const GROQ_MODELS = ['llama-3.3-70b-versatile'];
 
 const TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
@@ -1020,7 +1020,7 @@ async function callOpenAiCompatible({ url, apiKey, model, prompt, photos = [], p
         { role: 'user', content: userContent },
       ],
     }),
-    signal: AbortSignal.timeout(28000),
+    signal: AbortSignal.timeout(16000),
   });
   const data = await res.json();
   if (!res.ok || data.error) {
@@ -1045,47 +1045,30 @@ async function callEditorialAi(item, articleText, photos, recentSummaries) {
     }
   }
 
-  // 2. Yedek: OpenRouter (önce Multimodal Vision, olmazsa ücretsiz metin modelleri)
-  if (openRouterKey) {
+  // 2. Yedek (Görselli aday varsa): OpenRouter Multimodal Vision
+  if (openRouterKey && photos.length > 0) {
     const orHeaders = {
       'HTTP-Referer': 'https://1newsimplestudio-maker.github.io/uzunkopru/',
       'X-Title': 'Uzunkopru Haber Studio',
     };
-    if (photos.length > 0) {
-      for (const m of OPENROUTER_VISION_MODELS) {
-        try {
-          return await callOpenAiCompatible({
-            url: 'https://openrouter.ai/api/v1/chat/completions',
-            apiKey: openRouterKey,
-            model: m,
-            prompt: promptWithPhotos,
-            photos,
-            providerLabel: 'openrouter-vision',
-            extraHeaders: orHeaders,
-          });
-        } catch (e) {
-          console.warn(`⚠️ OpenRouter Vision yedeği geçildi: ${e.message}`);
-        }
-      }
-    }
-    for (const m of OPENROUTER_TEXT_MODELS) {
+    for (const m of OPENROUTER_VISION_MODELS) {
       try {
         return await callOpenAiCompatible({
           url: 'https://openrouter.ai/api/v1/chat/completions',
           apiKey: openRouterKey,
           model: m,
-          prompt: textOnlyPrompt,
-          photos: [],
-          providerLabel: 'openrouter-text',
+          prompt: promptWithPhotos,
+          photos,
+          providerLabel: 'openrouter-vision',
           extraHeaders: orHeaders,
         });
       } catch (e) {
-        console.warn(`⚠️ OpenRouter Text atlandı: ${e.message}`);
+        console.warn(`⚠️ OpenRouter Vision yedeği geçildi: ${e.message}`);
       }
     }
   }
 
-  // 3. Yedek: Groq (Çok hızlı Llama-3.3-70B)
+  // 3. Yedek (Çok hızlı metin zekası): Groq Llama-3.3-70B
   if (groqKey) {
     for (const m of GROQ_MODELS) {
       try {
@@ -1099,6 +1082,29 @@ async function callEditorialAi(item, articleText, photos, recentSummaries) {
         });
       } catch (e) {
         console.warn(`⚠️ Groq yedeği hatası: ${e.message}`);
+      }
+    }
+  }
+
+  // 4. Son Yedek: OpenRouter ücretsiz metin router
+  if (openRouterKey) {
+    const orHeaders = {
+      'HTTP-Referer': 'https://1newsimplestudio-maker.github.io/uzunkopru/',
+      'X-Title': 'Uzunkopru Haber Studio',
+    };
+    for (const m of OPENROUTER_TEXT_MODELS) {
+      try {
+        return await callOpenAiCompatible({
+          url: 'https://openrouter.ai/api/v1/chat/completions',
+          apiKey: openRouterKey,
+          model: m,
+          prompt: textOnlyPrompt,
+          photos: [],
+          providerLabel: 'openrouter-text',
+          extraHeaders: orHeaders,
+        });
+      } catch (e) {
+        console.warn(`⚠️ OpenRouter Text atlandı: ${e.message}`);
       }
     }
   }
@@ -1333,9 +1339,9 @@ async function main() {
       continue;
     }
 
-    const minBodyLen = item.category === 'institution' || item.category === 'municipality' ? 140 : 240;
+    const minBodyLen = item.category === 'institution' || item.category === 'municipality' ? 190 : 240;
     const strippedBody = articleText.replace(item.title, '').trim();
-    if (articleText.length < minBodyLen || strippedBody.length < 100) {
+    if (articleText.length < minBodyLen || strippedBody.length < 120) {
       console.log(`⏭️ Yetersiz 5N1K detayı (<${minBodyLen} kr): [${item.source}] ${item.title}`);
       continue;
     }
