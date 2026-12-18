@@ -1,31 +1,6 @@
 {
   "items": [
     {
-      "key": "24c1934c3071a12f",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Korkutarak Parasını Aldılar https://www.edirneninsesi.com.tr/korkutarak-parasini-aldilar/45869/",
-      "checkedAt": "2026-12-15T08:07:30.803Z"
-    },
-    {
-      "key": "543c62dcdfd28121",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Dombay Köyü Camisinde Yangın Sonrası İnceleme https://www.edirneninsesi.com.tr/dombay-koyu-camisinde",
-      "checkedAt": "2026-12-15T08:07:44.167Z"
-    },
-    {
-      "key": "21b4c5e50e215eda",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "MERİÇ'TE KAZA: YAŞLI VATANDAŞ YARALANDI",
-      "snippet": "Meriç'te Geri Manevra Kazası: Yaşlı Vatandaş Yaralandı https://www.edirneninsesi.com.tr/meric-te-geri-manevra-kazasi-yas",
-      "checkedAt": "2026-12-15T08:36:31.614Z"
-    },
-    {
       "key": "c76de7b534b34c55",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2553,7 +2528,33 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "Edirne’de sabah saatlerinde etkili olan yoğun sis, kentte görüş mesafesini düşürürken tarihi yapılar",
       "checkedAt": "2026-12-18T09:07:54.030Z"
+    },
+    {
+      "key": "8aa46ff0933a6f90",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "KEŞAN'DA SAĞLIKLI ÇOCUK GELECEK PROJESİ",
+      "snippet": "SAĞLIKLI ÇOCUKLAR, SAĞLIKLI GELECEK İÇİN BİR ARAYA GELDİK Keşan İlçe Sağlık Müdürlüğü ve Keşan İlçe Millî Eğitim Müdürlü",
+      "checkedAt": "2026-12-18T09:36:10.575Z"
+    },
+    {
+      "key": "b7f4af7a23ac9f9d",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Selimiye Camii Gözden Kayboldu https://www.edirneninsesi.com.tr/selimiye-camii-gozden-kayboldu/45946",
+      "checkedAt": "2026-12-18T09:36:23.719Z"
+    },
+    {
+      "key": "a8960006ee3db432",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE 229 KÖY OKULU ATIL DURUMDA BEKLİYOR",
+      "snippet": "EDİRNE’DE 229 KÖY OKULSUZ Edirne Genç Çiftçiler Derneği Başkanı Egemen Ilgın, Edirne’deki köy okullarının büyük bölümünü",
+      "checkedAt": "2026-12-18T09:36:56.569Z"
     }
   ],
-  "lastUpdated": "2026-12-18T09:07:54.030Z"
+  "lastUpdated": "2026-12-18T09:36:56.571Z"
 }
