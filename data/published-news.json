@@ -2260,9 +2260,20 @@
       "skipReason": "low_value_other_district",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-18T18:06:18.039Z"
+    },
+    {
+      "key": "d957478e9d422f21",
+      "link": "https://www.facebook.com/edirnepostasi.net",
+      "title": "YAZGAN’DAN EDİRNE İÇİN TBMM’DE YATIRIM TEPKİSİ…",
+      "cardTitle": "Yazgan’dan Edirne Yatırımlarına TBMM’de Tepki",
+      "snippet": "YAZGAN’DAN EDİRNE İÇİN TBMM’DE YATIRIM TEPKİSİ… CHP Edirne Milletvekili Ahmet Baran Yazgan, TBMM’de 2027 yılı bütçe görüşmeleri sırasında Ed",
+      "visualMode": "custom_card",
+      "source": "Edirne Postası",
+      "provider": "gemini:gemini-2.5-flash",
+      "publishedAt": "2026-12-18T19:06:15.022Z"
     }
   ],
   "usedImageHashes": [],
   "usedImageUrls": [],
-  "lastUpdated": "2026-12-18T18:06:18.039Z"
+  "lastUpdated": "2026-12-18T19:06:15.022Z"
 }
