@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "246262bf500a482e",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜ'DE KAPSAMLI ALTYAPI VE SAHA ÇALIŞMASI",
-      "snippet": "İşimiz Gücümüz Uzunköprü. 🚧 📌 Şehrimiz genelinde yol ve kaldırım tamir çalışmaları yapıldı. 📌 Şehrimiz genelinde kana",
-      "checkedAt": "2026-12-14T16:36:37.320Z"
-    },
-    {
-      "key": "996f33b0921e308e",
-      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Yönetim Kurulu Başkanımız İsmail Akalın, Yunanistan Edirne Konsolosu Sethelos Isidoros Balios’u ziya",
-      "checkedAt": "2026-12-14T17:36:04.813Z"
-    },
-    {
       "key": "6cbce2e4a58649b5",
       "pageName": "Edirne Valiliği",
       "status": "PUBLISHED",
@@ -2555,7 +2538,23 @@
       "cardTitle": "ENEZ'DE ORMANLAR YENİDEN YEŞERİYOR",
       "snippet": "Yanan Ormanlar Yeniden Yeşeriyor AK Parti Enez Gençlik Kolları, ilçede yaşanan orman yangınlarından etkilenen Gülçavuş v",
       "checkedAt": "2026-12-18T06:43:00.363Z"
+    },
+    {
+      "key": "88528fb3ca9c1a6b",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "KREDİ KARTI FAİZLERİNDE YENİ DÖNEM Kredi kartı kullanan milyonlarca vatandaşı ilgilendiren yeni düze",
+      "checkedAt": "2026-12-18T07:06:01.260Z"
+    },
+    {
+      "key": "af2d1cf42fba6c8d",
+      "pageName": "Edirne'nin Sesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Edirne Valiliğince ihya edilen Muradiye Mevlevihanesi'nde 102 yıl sonra yeniden Şeb-i Arus programı ",
+      "checkedAt": "2026-12-18T07:06:11.700Z"
     }
   ],
-  "lastUpdated": "2026-12-18T06:43:00.364Z"
+  "lastUpdated": "2026-12-18T07:06:11.700Z"
 }
