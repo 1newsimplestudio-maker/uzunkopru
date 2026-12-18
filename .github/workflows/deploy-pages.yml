@@ -11,10 +11,6 @@ on:
       - "scripts/build-pages.mjs"
       - ".github/workflows/deploy-pages.yml"
       - "package.json"
-  schedule:
-    # Sabah 08:15 ve 09:15 TR saatinde arayüzdeki güncel kart önizlemelerini yeniler
-    - cron: "15 5 * * *"
-    - cron: "15 6 * * *"
   workflow_dispatch:
 
 permissions:

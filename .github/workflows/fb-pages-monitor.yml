@@ -1,9 +1,6 @@
 name: Kurum ve Basın Facebook Sayfa Takipçisi (30 Dakikada Bir)
 
 on:
-  schedule:
-    # Birincil tetikleyici cron-job.org (her 30 dakikada bir :05 ve :35). GitHub cron yedek sigortadır.
-    - cron: "23 * * * *"
   workflow_dispatch:
     inputs:
       mode:

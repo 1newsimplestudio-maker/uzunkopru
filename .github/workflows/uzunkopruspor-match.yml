@@ -1,9 +1,6 @@
 name: Uzunkopruspor Mac Sonucu Otomasyonu
 
 on:
-  schedule:
-    # Birincil tetikleyici cron-job.org (sadece gerçek maç gününde 16:00-19:30 arası çalışır). GitHub cron'u hafif yedek sigortadır.
-    - cron: "50 13,14,15 * * 0,3,6"
   workflow_dispatch:
     inputs:
       mode:

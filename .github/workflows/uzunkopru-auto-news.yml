@@ -1,10 +1,6 @@
 name: Uzunkopru Otomatik Haber (Gemini AI)
 
 on:
-  schedule:
-    # Saat başı (:00) GitHub kuyruk yoğunluğunu aşmak için her saatin 37. dakikasında çalışır;
-    # ayrıca kaçan sabah hava durumu / nöbetçi eczane paylaşımlarını otomatik telafi eder.
-    - cron: "37 * * * *"
   workflow_dispatch:
     inputs:
       mode:

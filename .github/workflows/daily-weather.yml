@@ -1,9 +1,6 @@
 name: Uzunkopru Gunluk Hava Durumu
 
 on:
-  schedule:
-    # Birincil tetikleyici cron-job.org (tam 08:00:00 TR workflow_dispatch). GitHub cron'u yalnızca 08:25 TR yedek sigortasıdır.
-    - cron: "25 5 * * *"
   workflow_dispatch:
     inputs:
       mode:

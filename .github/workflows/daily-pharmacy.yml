@@ -1,9 +1,6 @@
 name: Uzunkopru Gunluk Nobetci Eczane (09:00)
 
 on:
-  schedule:
-    # Birincil tetikleyici cron-job.org (tam 09:00:00 TR workflow_dispatch). GitHub cron'u yalnızca 09:25 TR yedek sigortasıdır.
-    - cron: "25 6 * * *"
   workflow_dispatch:
     inputs:
       mode:

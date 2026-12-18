@@ -1,9 +1,6 @@
 name: Uzunkopruspor Haftalik Puan Durumu (Carsamba)
 
 on:
-  schedule:
-    # Birincil tetikleyici cron-job.org (Çarşamba tam 12:00:00 TR workflow_dispatch). GitHub cron'u 12:25 TR yedek sigortasıdır.
-    - cron: "25 9 * * 3"
   workflow_dispatch:
     inputs:
       mode:

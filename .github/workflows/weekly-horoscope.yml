@@ -1,9 +1,6 @@
 name: Uzunkopru Haftalik Burc Yorumlari (Pazar 20:00)
 
 on:
-  schedule:
-    # Birincil tetikleyici cron-job.org (Pazar tam 20:00:00 TR workflow_dispatch). GitHub cron'u 20:25 TR yedek sigortasıdır.
-    - cron: "25 17 * * 0"
   workflow_dispatch:
     inputs:
       mode:
