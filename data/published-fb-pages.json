@@ -1,67 +1,6 @@
 {
   "items": [
     {
-      "key": "11ce7f54963584b0",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "UZUNKÖPRÜ'DE KÖPÜK OYUNCAĞI HASTANELİK ETTİ",
-      "snippet": "https://www.edirnegazetesi.com.tr/uzunkopru-de-oyuncakla-oynayan-cocuk-hastanelik-oldu/52066/",
-      "checkedAt": "2026-12-15T07:06:47.804Z"
-    },
-    {
-      "key": "aab944ba10fb2b6f",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "https://www.edirnegazetesi.com.tr/kesan-da-3-5-milyon-liralik-dolandiricilik/52064/",
-      "checkedAt": "2026-12-15T07:06:58.512Z"
-    },
-    {
-      "key": "2d2f4da219cb65d4",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE'DE TARIM VE GIDA ÇALIŞTAYI DÜZENlenecek",
-      "snippet": "EDİRNE’DE TARIM VE GIDANIN GELECEĞİ MASAYA YATIRILACAK Edirne Belediyesi ev sahipliğinde, Edirne Ticaret ve Sanayi Odası",
-      "checkedAt": "2026-12-15T07:07:21.166Z"
-    },
-    {
-      "key": "810f9b11556ce348",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "UZUNKÖPRÜ'DE BİR DEVRİN SONU BEYAZ SARAY YIKILIYOR",
-      "snippet": "UZUNKÖPRÜ’NÜN MAZİSİNE HÜZÜNLÜ VEDA Sevgililerin adresi, vatandaşların buluşma noktası cafe beyaz saray biriktirdiği anı",
-      "checkedAt": "2026-12-15T07:36:21.739Z"
-    },
-    {
-      "key": "607faad28aaf5966",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "5 ARACA ÇARPTI, KAÇTI Edirne’de Kıyık semtinde meydana gelen trafik kazasında park halindeki 5 araç ",
-      "checkedAt": "2026-12-15T07:36:26.681Z"
-    },
-    {
-      "key": "aeff45b547cd5551",
-      "pageName": "Uzunköprü Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "YENİ PARTİ'DEN AKIN'A SERT ROZET YANITI",
-      "snippet": "AYDIN’DAN AKIN’A SERT YANIT: “MEMLEKET YANGIN YERİ, SEN NEYLE UĞRAŞIYORSUN?” İYİ Parti Uzunköprü İlçe Başkanı Bülent Akı",
-      "checkedAt": "2026-12-15T07:36:50.186Z"
-    },
-    {
-      "key": "ad88413d9e9f0ea8",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Edirne L Tipi'nde Görüş Saatleri Uzatıldı",
-      "snippet": "https://www.edirnegazetesi.com.tr/avukatlarin-gorus-saati-kisitlamasi-kaldirildi/52068/",
-      "checkedAt": "2026-12-15T07:37:18.838Z"
-    },
-    {
       "key": "6fc8839497572a66",
       "pageName": "Uzunköprü Gazetesi",
       "status": "SKIPPED",
@@ -2552,7 +2491,68 @@
       "cardTitle": "Edirne'nin Tarımı İçin Yol Haritası Şart",
       "snippet": "Kurban: “Edirne'nin tarımı için 2035'e uzanan sürdürülebilir yol haritası oluşturmalıyız” Edirne Ticaret Borsası Başkanı",
       "checkedAt": "2026-12-18T08:08:16.272Z"
+    },
+    {
+      "key": "fa22696cb4639510",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "GÖKÇEN SEVEN ANAOKULU'NDA YERLİ MALI HAFTASI",
+      "snippet": "İlçe Millî Eğitim Şube Müdürlerimiz Sayın Mehmet Ali Sucu ve Sayın Görkem Çifçi, Tutum, Yatırım ve Türk Malları Haftası ",
+      "checkedAt": "2026-12-18T08:36:20.703Z"
+    },
+    {
+      "key": "726e6eefe66fb8e5",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "17 Yaşındaki Güreşçi Avrupa'ya Odaklandı",
+      "snippet": "Genç Güreşçi Avrupa ve Dünya Şampiyonluğuna Odaklandı https://www.edirneninsesi.com.tr/genc-guresci-avrupa-ve-dunya-samp",
+      "checkedAt": "2026-12-18T08:36:50.401Z"
+    },
+    {
+      "key": "128c88338beec3da",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "SÜPER AMATÖR'DE HEYECAN KALDIĞI YERDEN DEVAM EDİYOR",
+      "snippet": "https://www.edirnegazetesi.com.tr/super-amator-de-heyecan-kaldigi-yerden-devam-ediyor/52151/",
+      "checkedAt": "2026-12-18T08:37:15.745Z"
+    },
+    {
+      "key": "29caeb6d555081de",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "EDİRNE'DE YILBAŞI MALİYETLERİ BELLİ OLDU",
+      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-yilbasi-hazirliklarinin-maliyeti-belli-oldu/52150/",
+      "checkedAt": "2026-12-18T08:37:41.386Z"
+    },
+    {
+      "key": "b4aeb2ae1d30acfb",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Vali Yardımcısı Coşğun: “Edirne, Türkiye'nin önemli tarımsal üretim merkezlerinden biri” Edirne Vali",
+      "checkedAt": "2026-12-18T08:37:48.065Z"
+    },
+    {
+      "key": "8da37b6476502544",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Gencan: “Edirne'nin tarım geleceğini bilimle ve ortak akılla planlamalıyız” Edirne Belediye Başkanı ",
+      "checkedAt": "2026-12-18T08:37:56.714Z"
+    },
+    {
+      "key": "a631c74513fe94d4",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MERİÇ'TE TSKGV TANITIM SUNUMU",
+      "snippet": "https://www.edirnegazetesi.com.tr/kaymakami-odabasi-tskgv-tanitim-programina-katildi/52149/",
+      "checkedAt": "2026-12-18T08:38:24.749Z"
     }
   ],
-  "lastUpdated": "2026-12-18T08:08:16.273Z"
+  "lastUpdated": "2026-12-18T08:38:24.751Z"
 }
