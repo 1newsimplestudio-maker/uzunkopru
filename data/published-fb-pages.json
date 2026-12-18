@@ -1,32 +1,6 @@
 {
   "items": [
     {
-      "key": "21aeed6b43568979",
-      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "İŞ BANKASI MÜDÜRÜNDEN UTSO BAŞKANI AKALIN'A ZİYARET",
-      "snippet": "İş Bankası Uzunköprü Şube Müdürü Çağatay Çobanoğlu ve Şube Yetkilisi Evrim Yıldırım, Yönetim Kurulu Başkanımız İsmail Ak",
-      "checkedAt": "2026-12-14T16:06:22.231Z"
-    },
-    {
-      "key": "b5ca5093b7477c41",
-      "pageName": "CHP Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Uzunköprü’müzde kapılarını açan Ebruli 90’lar Cafe’nin değerli kadın girişimcisi Ebru Hanım’a, İlçe ",
-      "checkedAt": "2026-12-14T16:06:28.567Z"
-    },
-    {
-      "key": "2fadfe2c29d14a5a",
-      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "ÖZEL EĞİTİM OKULUNDAN UTSO BAŞKANI AKALIN'A ZİYARET",
-      "snippet": "Uzunköprü Özel Eğitim Uygulama Okulu Müdürü Miray Aydın, Müdür Yardımcısı Aysan Terlikçi, Özel Eğitim Öğretmeni Gülşen Ö",
-      "checkedAt": "2026-12-14T16:36:00.775Z"
-    },
-    {
       "key": "246262bf500a482e",
       "pageName": "Uzunköprü Belediyesi",
       "status": "PUBLISHED",
@@ -2554,7 +2528,34 @@
       "cardTitle": "YILDIZ PARKI'NDA YENİLEME ÇALIŞMALARI",
       "snippet": "YILDIZ PARKI’NDA ÇOCUK OYUN ALANLARI YENİLENDİ Edirne Belediye Başkanı Filiz Gencan, Yancıkçışahin Mahallesi’nde bulunan",
       "checkedAt": "2026-12-18T06:06:30.807Z"
+    },
+    {
+      "key": "5498f76e057227aa",
+      "pageName": "Uzunköprü Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜ'DE SAHA ÇALIŞMALARI SÜRÜYOR",
+      "snippet": "Araştırmaları, yazıları ve aydınlanma mücadelesiyle Türkiye'nin yakın tarihine iz bırakan akademisyen ve yazar Necip Hab",
+      "checkedAt": "2026-12-18T06:42:01.929Z"
+    },
+    {
+      "key": "f615c714490143a8",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MURADİYE MEVLEVİHANESİ'NDE 102 YIL SONRA SEMA VAKTİ",
+      "snippet": "Küllerinden doğan mevlevihanede 102 yıl sonra sema vakti! https://www.edirneninsesi.com.tr/kullerinden-dogan-mevlevihane",
+      "checkedAt": "2026-12-18T06:42:35.736Z"
+    },
+    {
+      "key": "4d9b4f26abbba435",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ENEZ'DE ORMANLAR YENİDEN YEŞERİYOR",
+      "snippet": "Yanan Ormanlar Yeniden Yeşeriyor AK Parti Enez Gençlik Kolları, ilçede yaşanan orman yangınlarından etkilenen Gülçavuş v",
+      "checkedAt": "2026-12-18T06:43:00.363Z"
     }
   ],
-  "lastUpdated": "2026-12-18T06:06:30.810Z"
+  "lastUpdated": "2026-12-18T06:43:00.364Z"
 }
