@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-yilbasi-pazari-kurulacak-228425",
-      "title": "Edirne’de Yılbaşı Pazarı Kurulacak",
-      "cardTitle": "SARAÇLAR CADDESİ'NDE YILBAŞI PAZARI KURULUYOR",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-14T11:16:05.941Z"
-    },
-    {
-      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-17/202759",
-      "title": "Edirne'den kısa kısa",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-14T12:15:52.285Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/gundem/trakya-universitesinde-dermokozmetik-zirvesi-2026-tamamlandi-228458",
-      "title": "Trakya Üniversitesinde Dermokozmetik Zirvesi 2026 Tamamlandı",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-14T12:15:56.687Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/stat-yikildi-o-cesmenin-kalintilari-ortaya-cikti-228422",
       "title": "Stat Yıkıldı, O Çeşmenin Kalıntıları Ortaya Çıktı",
       "cardTitle": "25 KASIM STADI YIKILDI HACI HÜSEYİN ÇEŞMESİ KALINTILARI ORTAYA ÇIKTI",
@@ -575,7 +555,27 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-18T03:16:34.727Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/uzunkopru-de-yol-kaldirim-ve-altyapi-calismalari-suruyor-229064",
+      "title": "Uzunköprü’de Yol, Kaldırım ve Altyapı Çalışmaları Sürüyor",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-18T04:16:04.129Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/guncel/edirne-egitim-sende-yeni-baskan-esra-demiray/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-egitim-sende-yeni-baskan-esra-demiray",
+      "title": "Edirne Eğitim Sen'de yeni başkan Esra Demiray",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-18T04:16:08.041Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/guncel/hedef-tarim-gida-ve-kirsal-yasam-2035-yol-haritasi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=hedef-tarim-gida-ve-kirsal-yasam-2035-yol-haritasi",
+      "title": "Hedef ‘Tarım, Gıda ve Kırsal Yaşam 2035 Yol Haritası’",
+      "cardTitle": "EDİRNE'DE TARIM VE GIDA ÇALIŞTAYI BAŞLIYOR",
+      "visualMode": "original_photo",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-18T04:16:31.095Z"
     }
   ],
-  "lastUpdated": "2026-12-18T03:16:34.727Z"
+  "lastUpdated": "2026-12-18T04:16:31.095Z"
 }
