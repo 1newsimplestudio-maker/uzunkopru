@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "key": "c76de7b534b34c55",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "EDİRNE'DE REKOR ALKOLLÜ SÜRÜCÜ YAKALANDI",
-      "snippet": "3,38 Promil Alkolle Direksiyon Başında Yakalandı https://www.edirneninsesi.com.tr/3-38-promil-alkolle-direksiyon-basinda",
-      "checkedAt": "2026-12-15T08:36:58.093Z"
-    },
-    {
-      "key": "26a54482ec3eef1c",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Caddede Seyir Halindeyken Bir Anda Yere Düştüler",
-      "checkedAt": "2026-12-15T08:37:04.591Z"
-    },
-    {
       "key": "77f4e305bd74fd5d",
       "pageName": "Edirne'nin Sesi",
       "status": "PUBLISHED",
@@ -2554,7 +2537,24 @@
       "cardTitle": "EDİRNE'DE 229 KÖY OKULU ATIL DURUMDA BEKLİYOR",
       "snippet": "EDİRNE’DE 229 KÖY OKULSUZ Edirne Genç Çiftçiler Derneği Başkanı Egemen Ilgın, Edirne’deki köy okullarının büyük bölümünü",
       "checkedAt": "2026-12-18T09:36:56.569Z"
+    },
+    {
+      "key": "03c88606dc7b04e2",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Promosyonlarımızı teslim ediyoruz.Promosyon ürünleri çakmak ve kalem ürünlerinde bizleri tercih eden",
+      "checkedAt": "2026-12-18T10:06:10.144Z"
+    },
+    {
+      "key": "08883518ff087445",
+      "pageName": "Keşan Belediyesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ERİKLİ SAHİLİ'NİN GELECEĞİ GÖRÜŞÜLDÜ",
+      "snippet": "Belediyemiz mücavir alanında bulunan Erikli Sahili’nde uzun yıllardır devam eden mülkiyet konusu ve bunlarla bağlantılı ",
+      "checkedAt": "2026-12-18T10:06:32.360Z"
     }
   ],
-  "lastUpdated": "2026-12-18T09:36:56.571Z"
+  "lastUpdated": "2026-12-18T10:06:32.362Z"
 }
