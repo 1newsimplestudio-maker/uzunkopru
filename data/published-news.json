@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/tu-nun-bakimsiz-alani-tepki-cekiyor-228497",
-      "title": "TÜ'nün Bakımsız Alanı Tepki Çekiyor",
-      "cardTitle": "TÜ KAMPÜSÜNDE BAKIMSIZ ALAN TEPKİ ÇEKİYOR",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-14T13:16:03.074Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/kibris-gazisi-serbest-son-yolculuguna-ugurlandi/202798",
       "title": "Kıbrıs gazisi Serbest, son yolculuğuna uğurlandı",
       "cardTitle": "SKIPPED",
@@ -577,7 +569,15 @@
       "visualMode": "original_photo",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-18T07:16:16.006Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/berkin-elvan-parki-nda-yenileme-calismalari-suruyor-229343",
+      "title": "Berkin Elvan Parkı’nda Yenileme Çalışmaları Sürüyor",
+      "cardTitle": "KEŞAN'DA PARKLAR YENİLENİYOR",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-18T08:16:13.472Z"
     }
   ],
-  "lastUpdated": "2026-12-18T07:16:16.006Z"
+  "lastUpdated": "2026-12-18T08:16:13.472Z"
 }
