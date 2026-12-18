@@ -205,7 +205,7 @@ function ScorerColumn(teamName, scorers, align = 'left', highlight = false, comp
           marginBottom: 2,
         },
       },
-      teamName.toUpperCase()
+      teamName.toLocaleUpperCase('tr-TR')
     ),
     ...(items.length > 0
       ? items.map((g) =>
@@ -272,44 +272,172 @@ export async function renderMatchCardBuffer(match, type = 'post') {
     loadTeamLogoDataUri(match.away.id),
   ]);
 
-  const uzIsHome = match.home.name.toLowerCase().includes('uzunköprü');
-  const uzIsAway = match.away.name.toLowerCase().includes('uzunköprü');
+  const uzIsHome = match.home.name.toLocaleLowerCase('tr-TR').includes('uzunköprü');
+  const uzIsAway = match.away.name.toLocaleLowerCase('tr-TR').includes('uzunköprü');
+
+  const gold = '#f4c55e';
+  const green = '#4ade80';
+  const muted = '#9db2c9';
+  const hairline = '1px solid rgba(255, 255, 255, 0.14)';
 
   const outcomeCfg =
     match.outcome === 'win'
       ? {
-          badge: 'GALİBİYET • 3 PUAN',
-          badgeBg: 'rgba(24, 154, 78, 0.28)',
-          badgeBorder: '#35d178',
-          badgeColor: '#b9ffcf',
-          bgGrad: 'linear-gradient(160deg, #071b24 0%, #0d2e29 48%, #16302a 100%)',
-          glow: 'radial-gradient(circle at 50% 24%, rgba(244, 208, 63, 0.24) 0%, rgba(24, 154, 78, 0.16) 40%, rgba(7, 27, 36, 0) 70%)',
+          headline: 'GALİBİYET!',
+          pillBg: 'rgba(74, 222, 128, 0.14)',
+          pillBorder: 'rgba(74, 222, 128, 0.52)',
+          pillColor: green,
+          glow: 'radial-gradient(circle at 50% 34%, rgba(34, 197, 94, 0.18) 0%, rgba(244, 197, 94, 0.10) 36%, rgba(9, 24, 23, 0) 70%)',
+          quote: 'Tebrikler Uzunköprüspor! Sarı-yeşil sevdamız yoluna kararlılıkla devam ediyor.',
         }
       : match.outcome === 'draw'
       ? {
-          badge: 'MAÇ SONUCU • BERABERLİK',
-          badgeBg: 'rgba(240, 202, 117, 0.2)',
-          badgeBorder: '#f0ca75',
-          badgeColor: '#fdf2cf',
-          bgGrad: 'linear-gradient(160deg, #0a1b31 0%, #132c4a 52%, #2b323b 100%)',
-          glow: 'radial-gradient(circle at 50% 24%, rgba(240, 202, 117, 0.22) 0%, rgba(10, 27, 49, 0) 65%)',
+          headline: 'BERABERLİK',
+          pillBg: 'rgba(244, 197, 94, 0.14)',
+          pillBorder: 'rgba(244, 197, 94, 0.50)',
+          pillColor: gold,
+          glow: 'radial-gradient(circle at 50% 34%, rgba(244, 197, 94, 0.16) 0%, rgba(34, 197, 94, 0.08) 36%, rgba(9, 24, 23, 0) 70%)',
+          quote: 'Mücadeleniz için teşekkürler, sarı-yeşil sevdamızın her zaman yanındayız.',
         }
       : {
-          badge: 'MAÇ SONUCU',
-          badgeBg: 'rgba(240, 202, 117, 0.16)',
-          badgeBorder: 'rgba(240, 202, 117, 0.65)',
-          badgeColor: '#f7e1a0',
-          bgGrad: 'linear-gradient(160deg, #09182c 0%, #112844 52%, #1d2f44 100%)',
-          glow: 'radial-gradient(circle at 50% 24%, rgba(240, 202, 117, 0.18) 0%, rgba(9, 24, 44, 0) 65%)',
+          headline: 'MAÇ SONUCU',
+          pillBg: 'rgba(255, 255, 255, 0.06)',
+          pillBorder: 'rgba(244, 197, 94, 0.38)',
+          pillColor: gold,
+          glow: 'radial-gradient(circle at 50% 36%, rgba(244, 197, 94, 0.12) 0%, rgba(34, 197, 94, 0.07) 34%, rgba(9, 24, 23, 0) 68%)',
+          quote: "Sahada ter döken Uzunköprüspor'umuza karşılaşmadaki mücadelesi için teşekkürler.",
         };
 
-  const padTop = isStory ? 150 : 44;
-  const padBottom = isStory ? 160 : 38;
-  const padX = isStory ? 58 : 52;
+  const padTop = isStory ? 112 : 48;
+  const padBottom = isStory ? 72 : 40;
+  const padX = isStory ? 66 : 64;
+  const botH = isStory ? 680 : 380;
+  const logoSize = isStory ? 164 : 132;
+  const crestSz = isStory ? 172 : 142;
 
-  const hasScorers = match.homeScorers.length > 0 || match.awayScorers.length > 0;
+  const stadiumText = match.stadium || '';
+  const subParts = [match.competition, stadiumText].filter(Boolean);
+  const subTitle = subParts.join('  •  ');
+  const dateLabel = (match.dateShort || match.dateFull || '').toLocaleUpperCase('tr-TR');
+  const pillText = dateLabel ? `${dateLabel}  •  MAÇ SONU` : 'MAÇ SONU';
+
+  const showHalfTime =
+    match.halfTime &&
+    match.halfTime !== match.stadium &&
+    /\d/.test(String(match.halfTime));
+
+  const homeScorers = (match.homeScorers || []).slice(0, isStory ? 6 : 5);
+  const awayScorers = (match.awayScorers || []).slice(0, isStory ? 6 : 5);
+  const hasScorers = homeScorers.length > 0 || awayScorers.length > 0;
   const isZeroZero = match.home.score === 0 && match.away.score === 0;
-  const showGoalsPanel = hasScorers || isZeroZero;
+
+  const renderCrest = (logoUri, isUz) => {
+    if (isUz) {
+      return logoUri
+        ? h('img', {
+            src: logoUri,
+            width: crestSz,
+            height: crestSz,
+            style: { width: crestSz, height: crestSz, objectFit: 'contain' },
+          })
+        : ShieldFallback(crestSz);
+    }
+    const medBox = crestSz + 24;
+    return h(
+      'div',
+      {
+        style: {
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          width: medBox,
+          height: medBox,
+          borderRadius: Math.round(medBox / 2),
+          backgroundColor: 'rgba(255, 255, 255, 0.94)',
+          border: '2px solid rgba(255, 255, 255, 0.32)',
+        },
+      },
+      logoUri
+        ? h('img', {
+            src: logoUri,
+            width: Math.round(crestSz * 0.92),
+            height: Math.round(crestSz * 0.92),
+            style: { width: Math.round(crestSz * 0.92), height: Math.round(crestSz * 0.92), objectFit: 'contain' },
+          })
+        : ShieldFallback(Math.round(crestSz * 0.72))
+    );
+  };
+
+  const renderScorerSide = (scorers, alignRight, isUzSide) => {
+    const minColor = isUzSide ? gold : '#a5bed2';
+    return h(
+      'div',
+      {
+        style: {
+          display: 'flex',
+          flexDirection: 'column',
+          flex: 1,
+          alignItems: alignRight ? 'flex-end' : 'flex-start',
+          gap: isStory ? 16 : 12,
+        },
+      },
+      ...(scorers.length > 0
+        ? scorers.map((g) =>
+            h(
+              'div',
+              {
+                style: {
+                  display: 'flex',
+                  flexDirection: alignRight ? 'row' : 'row-reverse',
+                  alignItems: 'center',
+                  gap: isStory ? 16 : 14,
+                },
+              },
+              h(
+                'div',
+                {
+                  style: {
+                    display: 'flex',
+                    fontSize: isStory ? 26 : 22,
+                    fontWeight: 700,
+                    color: '#ffffff',
+                    textAlign: alignRight ? 'right' : 'left',
+                  },
+                },
+                g.name
+              ),
+              g.detail
+                ? h(
+                    'div',
+                    {
+                      style: {
+                        display: 'flex',
+                        fontSize: isStory ? 22 : 18,
+                        fontWeight: 700,
+                        color: minColor,
+                      },
+                    },
+                    g.detail
+                  )
+                : null
+            )
+          )
+        : [
+            h(
+              'div',
+              {
+                style: {
+                  display: 'flex',
+                  fontSize: isStory ? 22 : 19,
+                  fontWeight: 500,
+                  color: '#6f859c',
+                },
+              },
+              '—'
+            ),
+          ])
+    );
+  };
 
   const element = h(
     'div',
@@ -320,26 +448,15 @@ export async function renderMatchCardBuffer(match, type = 'post') {
         height,
         display: 'flex',
         flexDirection: 'column',
-        backgroundImage: outcomeCfg.bgGrad,
+        justifyContent: 'space-between',
+        backgroundColor: '#091817',
+        backgroundImage: 'linear-gradient(155deg, #071613 0%, #08171c 55%, #050d11 100%)',
         color: '#ffffff',
         fontFamily: 'PlusJakarta',
         overflow: 'hidden',
       },
     },
-    h('img', {
-      src: assets.bgUri,
-      width,
-      height: isStory ? 720 : 460,
-      style: {
-        position: 'absolute',
-        bottom: 0,
-        left: 0,
-        width,
-        height: isStory ? 720 : 460,
-        objectFit: 'cover',
-        opacity: 0.28,
-      },
-    }),
+    // Yumuşak Sarı-Yeşil stadyum ışık geçişi
     h('div', {
       style: {
         position: 'absolute',
@@ -347,10 +464,44 @@ export async function renderMatchCardBuffer(match, type = 'post') {
         left: 0,
         width,
         height,
-        backgroundImage: `linear-gradient(180deg, rgba(8, 22, 38, 0.72) 0%, rgba(8, 22, 38, 0.56) 52%, rgba(8, 22, 38, 0.88) 100%), ${outcomeCfg.glow}`,
+        backgroundImage: outcomeCfg.glow,
       },
     }),
 
+    // Altta yumuşak geçişli Uzunköprü Taş Köprü silueti
+    h(
+      'div',
+      {
+        style: {
+          position: 'absolute',
+          bottom: 0,
+          left: 0,
+          width,
+          height: botH,
+          overflow: 'hidden',
+          display: 'flex',
+        },
+      },
+      h('img', {
+        src: assets.bgUri,
+        width,
+        height: botH,
+        style: { width, height: botH, objectFit: 'cover', opacity: 0.24 },
+      }),
+      h('div', {
+        style: {
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          width,
+          height: botH,
+          backgroundImage:
+            'linear-gradient(180deg, #071518 0%, rgba(7, 21, 24, 0.86) 38%, rgba(5, 13, 17, 0.74) 100%)',
+        },
+      })
+    ),
+
+    // ANA İÇERİK
     h(
       'div',
       {
@@ -365,62 +516,81 @@ export async function renderMatchCardBuffer(match, type = 'post') {
         },
       },
 
-      // 1. HEADER
+      // 1. ÜST BAŞLIK + BEYAZ LOGO
       h(
         'div',
         {
           style: {
             display: 'flex',
             flexDirection: 'row',
-            alignItems: 'center',
             justifyContent: 'space-between',
+            alignItems: 'flex-start',
             width: '100%',
           },
         },
         h(
           'div',
-          { style: { display: 'flex', flexDirection: 'row', alignItems: 'center' } },
-          h('img', {
-            src: assets.brandLogoUri,
-            width: isStory ? 84 : 74,
-            height: isStory ? 84 : 74,
-            style: { borderRadius: 42, border: '3px solid #f4d03f', marginRight: 16 },
-          }),
+          { style: { display: 'flex', flexDirection: 'column', maxWidth: width - padX * 2 - logoSize - 24 } },
           h(
             'div',
-            { style: { display: 'flex', flexDirection: 'column' } },
-            h(
-              'div',
-              { style: { fontSize: isStory ? 30 : 27, fontWeight: 800, color: '#f7df9d', letterSpacing: '0.5px' } },
-              "UZUNKÖPRÜ'DE YAŞAM"
-            ),
-            h(
-              'div',
-              { style: { fontSize: isStory ? 21 : 19, fontWeight: 600, color: '#c8d8ea', marginTop: 2 } },
-              match.competition
-            )
-          )
-        ),
-        h(
-          'div',
-          {
+            {
+              style: {
+                display: 'flex',
+                fontSize: isStory ? 22 : 18,
+                fontWeight: 800,
+                letterSpacing: '2px',
+                color: gold,
+              },
+            },
+            `UZUNKÖPRÜSPOR  •  ${match.week}. HAFTA`
+          ),
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                fontSize: isStory ? 62 : 52,
+                fontWeight: 800,
+                color: '#ffffff',
+                lineHeight: 1.05,
+                marginTop: isStory ? 10 : 6,
+                letterSpacing: '-0.8px',
+              },
+            },
+            outcomeCfg.headline
+          ),
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                fontSize: isStory ? 24 : 20,
+                fontWeight: 500,
+                color: muted,
+                marginTop: isStory ? 10 : 6,
+              },
+            },
+            subTitle
+          ),
+          h('div', {
             style: {
               display: 'flex',
-              alignItems: 'center',
-              backgroundColor: 'rgba(244, 208, 63, 0.14)',
-              border: '1.5px solid #f4d03f',
-              borderRadius: 999,
-              padding: isStory ? '10px 22px' : '8px 20px',
-              fontSize: isStory ? 21 : 19,
-              fontWeight: 700,
-              color: '#fdf3d4',
+              width: 86,
+              height: 3,
+              backgroundColor: gold,
+              marginTop: isStory ? 20 : 14,
             },
-          },
-          match.dateShort
-        )
+          })
+        ),
+        h('img', {
+          src: assets.logoWhiteUri,
+          width: logoSize,
+          height: logoSize,
+          style: { width: logoSize, height: logoSize, marginTop: -8 },
+        })
       ),
 
-      // 2. RESULT BADGE + MAIN SCOREBOARD
+      // 2. MERKEZİ SKOR TABELASI
       h(
         'div',
         {
@@ -429,10 +599,7 @@ export async function renderMatchCardBuffer(match, type = 'post') {
             flexDirection: 'column',
             alignItems: 'center',
             width: '100%',
-            backgroundColor: 'rgba(9, 23, 41, 0.78)',
-            border: '2px solid rgba(244, 208, 63, 0.36)',
-            borderRadius: isStory ? 36 : 32,
-            padding: isStory ? '52px 42px' : '28px 34px',
+            gap: isStory ? 46 : 26,
           },
         },
         h(
@@ -442,21 +609,19 @@ export async function renderMatchCardBuffer(match, type = 'post') {
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              backgroundColor: outcomeCfg.badgeBg,
-              border: `1.5px solid ${outcomeCfg.badgeBorder}`,
-              borderRadius: 999,
-              padding: isStory ? '10px 30px' : '8px 26px',
-              fontSize: isStory ? 22 : 19,
+              backgroundColor: outcomeCfg.pillBg,
+              border: `1.5px solid ${outcomeCfg.pillBorder}`,
+              borderRadius: 8,
+              padding: isStory ? '10px 26px' : '7px 22px',
+              fontSize: isStory ? 19 : 16,
               fontWeight: 800,
-              letterSpacing: '2.2px',
-              color: outcomeCfg.badgeColor,
-              marginBottom: isStory ? 44 : 22,
+              letterSpacing: '1.6px',
+              color: outcomeCfg.pillColor,
             },
           },
-          outcomeCfg.badge
+          pillText
         ),
 
-        // Teams + Score row
         h(
           'div',
           {
@@ -468,7 +633,7 @@ export async function renderMatchCardBuffer(match, type = 'post') {
               width: '100%',
             },
           },
-          // Home team
+          // Ev sahibi
           h(
             'div',
             {
@@ -476,34 +641,42 @@ export async function renderMatchCardBuffer(match, type = 'post') {
                 display: 'flex',
                 flexDirection: 'column',
                 alignItems: 'center',
-                width: isStory ? 310 : 285,
+                width: isStory ? 330 : 320,
                 textAlign: 'center',
               },
             },
-            TeamCrestMedallion(homeLogoUri, isStory ? 156 : 118, uzIsHome, isStory ? 30 : 24),
+            renderCrest(homeLogoUri, uzIsHome),
             h(
               'div',
               {
                 style: {
                   display: 'flex',
-                  fontSize: isStory ? 30 : 27,
+                  fontSize: isStory ? 32 : 27,
                   fontWeight: 800,
-                  color: uzIsHome ? '#f7df87' : '#ffffff',
-                  marginTop: isStory ? 22 : 16,
+                  color: uzIsHome ? gold : '#ffffff',
+                  marginTop: isStory ? 24 : 16,
                   textAlign: 'center',
-                  lineHeight: 1.18,
+                  lineHeight: 1.15,
                 },
               },
               match.home.name
             ),
             h(
               'div',
-              { style: { display: 'flex', fontSize: isStory ? 17 : 15, fontWeight: 600, color: '#9bb3cc', marginTop: 4 } },
-              'EV SAHİBİ'
+              {
+                style: {
+                  display: 'flex',
+                  fontSize: isStory ? 20 : 17,
+                  fontWeight: 500,
+                  color: muted,
+                  marginTop: isStory ? 8 : 5,
+                },
+              },
+              'Ev Sahibi'
             )
           ),
 
-          // Center Score
+          // Orta Skor
           h(
             'div',
             {
@@ -512,7 +685,6 @@ export async function renderMatchCardBuffer(match, type = 'post') {
                 flexDirection: 'column',
                 alignItems: 'center',
                 justifyContent: 'center',
-                width: isStory ? 260 : 300,
               },
             },
             h(
@@ -523,7 +695,8 @@ export async function renderMatchCardBuffer(match, type = 'post') {
                   flexDirection: 'row',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  gap: isStory ? 18 : 16,
+                  gap: isStory ? 26 : 20,
+                  paddingBottom: isStory ? 56 : 42,
                 },
               },
               h(
@@ -531,17 +704,24 @@ export async function renderMatchCardBuffer(match, type = 'post') {
                 {
                   style: {
                     display: 'flex',
-                    fontSize: isStory ? 124 : 102,
+                    fontSize: isStory ? 132 : 112,
                     fontWeight: 800,
                     lineHeight: 1,
-                    color: uzIsHome ? '#f4d03f' : '#ffffff',
+                    color: uzIsHome ? gold : '#ffffff',
                   },
                 },
                 String(match.home.score)
               ),
               h(
                 'div',
-                { style: { display: 'flex', fontSize: isStory ? 72 : 62, fontWeight: 700, color: '#6b88a8' } },
+                {
+                  style: {
+                    display: 'flex',
+                    fontSize: isStory ? 74 : 62,
+                    fontWeight: 700,
+                    color: '#738c91',
+                  },
+                },
                 '-'
               ),
               h(
@@ -549,29 +729,28 @@ export async function renderMatchCardBuffer(match, type = 'post') {
                 {
                   style: {
                     display: 'flex',
-                    fontSize: isStory ? 124 : 102,
+                    fontSize: isStory ? 132 : 112,
                     fontWeight: 800,
                     lineHeight: 1,
-                    color: uzIsAway ? '#f4d03f' : '#ffffff',
+                    color: uzIsAway ? gold : '#ffffff',
                   },
                 },
                 String(match.away.score)
               )
             ),
-            match.halfTime
+            showHalfTime
               ? h(
                   'div',
                   {
                     style: {
                       display: 'flex',
-                      marginTop: isStory ? 18 : 14,
+                      marginTop: -24,
                       backgroundColor: 'rgba(255, 255, 255, 0.08)',
                       borderRadius: 999,
-                      padding: isStory ? '8px 20px' : '7px 18px',
-                      fontSize: isStory ? 21 : 18,
+                      padding: isStory ? '6px 18px' : '5px 15px',
+                      fontSize: isStory ? 18 : 15,
                       fontWeight: 700,
                       color: '#d4e3f4',
-                      textAlign: 'center',
                     },
                   },
                   match.halfTime
@@ -579,7 +758,7 @@ export async function renderMatchCardBuffer(match, type = 'post') {
               : null
           ),
 
-          // Away team
+          // Deplasman
           h(
             'div',
             {
@@ -587,109 +766,167 @@ export async function renderMatchCardBuffer(match, type = 'post') {
                 display: 'flex',
                 flexDirection: 'column',
                 alignItems: 'center',
-                width: isStory ? 310 : 285,
+                width: isStory ? 330 : 320,
                 textAlign: 'center',
               },
             },
-            TeamCrestMedallion(awayLogoUri, isStory ? 156 : 118, uzIsAway, isStory ? 30 : 24),
+            renderCrest(awayLogoUri, uzIsAway),
             h(
               'div',
               {
                 style: {
                   display: 'flex',
-                  fontSize: isStory ? 30 : 27,
+                  fontSize: isStory ? 32 : 27,
                   fontWeight: 800,
-                  color: uzIsAway ? '#f7df87' : '#ffffff',
-                  marginTop: isStory ? 22 : 16,
+                  color: uzIsAway ? gold : '#ffffff',
+                  marginTop: isStory ? 24 : 16,
                   textAlign: 'center',
-                  lineHeight: 1.18,
+                  lineHeight: 1.15,
                 },
               },
               match.away.name
             ),
             h(
               'div',
-              { style: { display: 'flex', fontSize: isStory ? 17 : 15, fontWeight: 600, color: '#9bb3cc', marginTop: 4 } },
-              'DEPLASMAN'
+              {
+                style: {
+                  display: 'flex',
+                  fontSize: isStory ? 20 : 17,
+                  fontWeight: 500,
+                  color: muted,
+                  marginTop: isStory ? 8 : 5,
+                },
+              },
+              'Deplasman'
             )
           )
         )
       ),
 
-      // 3. GOLLER PANELİ (yalnızca gol bilgisi varsa veya maç 0-0 bittiyse gösterilir)
-      showGoalsPanel
-        ? h(
+      // 3. GOLLER ŞERİDİ + ORTALANMIŞ KAPANIŞ & İMZA
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flexDirection: 'column',
+            width: '100%',
+            gap: isStory ? 34 : 22,
+          },
+        },
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              width: '100%',
+              borderTop: hairline,
+              borderBottom: hairline,
+              paddingTop: isStory ? 26 : 18,
+              paddingBottom: isStory ? 30 : 20,
+              gap: isStory ? 24 : 16,
+            },
+          },
+          h(
             'div',
             {
               style: {
                 display: 'flex',
-                flexDirection: 'column',
-                width: '100%',
-                backgroundColor: 'rgba(9, 23, 41, 0.78)',
-                border: '1.5px solid rgba(255, 255, 255, 0.15)',
-                borderRadius: isStory ? 30 : 26,
-                padding: isStory ? '36px 40px' : '22px 32px',
-                minHeight: isStory ? 340 : hasScorers ? 185 : 130,
-                justifyContent: hasScorers ? 'flex-start' : 'center',
+                fontSize: isStory ? 19 : 16,
+                fontWeight: 800,
+                color: gold,
+                letterSpacing: '2.6px',
               },
             },
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: 10,
-                  fontSize: isStory ? 21 : 19,
-                  fontWeight: 800,
-                  color: '#f4d03f',
-                  letterSpacing: '2.4px',
-                  marginBottom: hasScorers ? (isStory ? 24 : 16) : 10,
+            'GOLLER'
+          ),
+          hasScorers
+            ? h(
+                'div',
+                {
+                  style: {
+                    display: 'flex',
+                    flexDirection: 'row',
+                    alignItems: 'stretch',
+                    width: '100%',
+                    gap: 28,
+                  },
                 },
-              },
-              FootballIcon(isStory ? 24 : 21, '#f4d03f'),
-              h('div', { style: { display: 'flex' } }, 'GOLLER')
-            ),
-            hasScorers
-              ? h(
-                  'div',
-                  {
-                    style: {
-                      display: 'flex',
-                      flexDirection: 'row',
-                      width: '100%',
-                      gap: 24,
-                    },
+                renderScorerSide(homeScorers, true, uzIsHome),
+                h('div', {
+                  style: {
+                    display: 'flex',
+                    width: 1.5,
+                    backgroundColor: 'rgba(255, 255, 255, 0.14)',
                   },
-                  ScorerColumn(match.home.name, match.homeScorers, 'left', uzIsHome, !isStory),
-                  h('div', {
-                    style: {
-                      width: 1.5,
-                      backgroundColor: 'rgba(255, 255, 255, 0.14)',
-                    },
-                  }),
-                  ScorerColumn(match.away.name, match.awayScorers, 'right', uzIsAway, !isStory)
-                )
-              : h(
-                  'div',
-                  {
-                    style: {
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      fontSize: isStory ? 25 : 22,
-                      fontWeight: 600,
-                      color: '#c7d8ea',
-                    },
+                }),
+                renderScorerSide(awayScorers, false, uzIsAway)
+              )
+            : h(
+                'div',
+                {
+                  style: {
+                    display: 'flex',
+                    fontSize: isStory ? 24 : 20,
+                    fontWeight: 500,
+                    color: '#c7d8ea',
                   },
-                  'Karşılaşmada gol sesi çıkmadı.'
-                )
-          )
-        : null,
+                },
+                isZeroZero
+                  ? 'Karşılaşmada gol sesi çıkmadı.'
+                  : 'Gol dakikaları TFF maç raporunda güncelleniyor.'
+              )
+        ),
 
-      // 4. FOOTER
-      FollowFooter('Uzunköprüspor maç sonuçları ve şehir gündemi için takip edin!', !isStory)
+        // Ortalanmış İtalik Kapanış Notu + Ortalanmış Bülten İmza
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              width: '100%',
+              gap: isStory ? 44 : 22,
+            },
+          },
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                justifyContent: 'center',
+                width: '100%',
+                fontFamily: 'PlayfairItalic',
+                fontStyle: 'italic',
+                fontSize: isStory ? 33 : 24,
+                fontWeight: 400,
+                color: gold,
+                lineHeight: 1.35,
+                textAlign: 'center',
+              },
+            },
+            outcomeCfg.quote
+          ),
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                justifyContent: 'center',
+                width: '100%',
+                fontSize: isStory ? 21 : 17,
+                fontWeight: 700,
+                color: muted,
+                textAlign: 'center',
+              },
+            },
+            "Uzunköprü'de Yaşam  •  Sarı-Yeşil Spor Bülteni"
+          )
+        )
+      )
     )
   );
 

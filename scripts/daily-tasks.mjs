@@ -12,7 +12,7 @@ import { renderUpcomingCardBuffer, renderStandingsCardBuffer } from '../api/_lib
 
 const GRAPH_VERSION = 'v22.0';
 const MIN_SCHEDULE_LEAD_SEC = 720; // Meta en az 10 dk (600 sn) ister; güvenli marj 12 dk (720 sn)
-const MATCH_CRON_JOB_ID = 9025730; // cron-job.org üzerindeki 7. Görev (Uzunköprüspor Maç Sonucu Takibi)
+const MATCH_CRON_JOB_ID = 9109852; // cron-job.org üzerindeki 7. Görev (Uzunköprüspor Maç Sonucu Takibi)
 
 function toAsciiTitle(str = '') {
   return String(str)
@@ -60,12 +60,12 @@ export async function syncMatchResultCronJob(nextMatch, opts = {}) {
     const cleanDate = toAsciiTitle(nextMatch.dateShort || `${mday}.${month}`);
     jobPatch = {
       enabled: true,
-      title: `7. Uzunkopruspor Mac Sonucu (${cleanDate} ${startH}:00-${endH}:30)`,
+      title: `7. Uzunkopruspor Mac Sonucu (${cleanDate} ${startH}:00-${endH}:45)`,
       schedule: {
         timezone: 'Europe/Istanbul',
         expiresAt: 0,
         hours,
-        minutes: [0, 15, 30],
+        minutes: [0, 15, 30, 45],
         mdays: [mday],
         months: [month],
         wdays: [wday],
@@ -556,6 +556,9 @@ export async function runScheduledTask(taskName, opts = {}) {
         const storyRes = await fbPublishStory(pageId, token, storyPng, 'puan-durumu-story.png');
         console.log('✅ Puan durumu hikayesi yayınlandı:', JSON.stringify(storyRes));
       }
+    }
+    if (groupData.nextMatch) {
+      await syncMatchResultCronJob(groupData.nextMatch, { dryRun });
     }
     return { skipped: false, preScheduled: canPreSchedule };
   }
