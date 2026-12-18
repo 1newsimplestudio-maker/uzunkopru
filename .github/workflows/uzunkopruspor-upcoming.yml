@@ -1,4 +1,4 @@
-name: Uzunkopruspor Siradaki Mac Duyurusu (Pazartesi ve Persembe 11:00)
+name: Uzunkopruspor Mac Duyurusu (T-3 ve T-1 Gun • 11:30)
 
 on:
   workflow_dispatch:

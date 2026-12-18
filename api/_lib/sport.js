@@ -684,11 +684,12 @@ export async function fetchUpcomingMatchDetails(nextMatchSummary, standings) {
   return upcoming;
 }
 
-export function buildUpcomingCaption(match) {
+export function buildUpcomingCaption(match, daysLeft = null) {
   const { home, away, uzIsHome, competition, week, dateFull, kickoffTime, stadium } = match;
+  const dayTag = daysLeft === 1 ? 'YARIN MAÇ VAR' : daysLeft === 3 ? 'MAÇA 3 GÜN KALDI' : 'MAÇ HAFTASI';
   const header = uzIsHome
-    ? `🏟️ MAÇ HAFTASI | EVİMİZDE MAÇ VAR!`
-    : `🚌 MAÇ HAFTASI | DEPLASMAN MÜCADELESİ!`;
+    ? `🏟️ ${dayTag} | EVİMİZDE MAÇ VAR!`
+    : `🚌 ${dayTag} | DEPLASMAN MÜCADELESİ!`;
 
   const support = uzIsHome
     ? `Tribünleri sarı-yeşile boyayıp Uzunköprüspor'umuza hep birlikte destek olalım! 💛💚`

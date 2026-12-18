@@ -111,9 +111,14 @@ async function main() {
     const latestMatch = matchDetailsList.find(Boolean) || null;
 
     if (upcomingMatch) {
+      const trNowIso = new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(0, 10);
+      const matchIso = new Date((upcomingMatch.timestamp + 3 * 3600) * 1000).toISOString().slice(0, 10);
+      const [ty, tm, td] = trNowIso.split('-').map(Number);
+      const [my, mm, md] = matchIso.split('-').map(Number);
+      const daysLeft = Math.round((Date.UTC(my, mm - 1, md) - Date.UTC(ty, tm - 1, td)) / 86400000);
       const [uPost, uStory] = await Promise.all([
-        renderUpcomingCardBuffer(upcomingMatch, 'post'),
-        renderUpcomingCardBuffer(upcomingMatch, 'story'),
+        renderUpcomingCardBuffer(upcomingMatch, 'post', { daysLeft }),
+        renderUpcomingCardBuffer(upcomingMatch, 'story', { daysLeft }),
       ]);
       await Promise.all([
         fs.writeFile(path.join(CARDS_DIR, 'upcoming-post.png'), uPost),

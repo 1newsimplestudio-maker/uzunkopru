@@ -7,6 +7,7 @@ import { renderWeatherCardBuffer } from '../api/_lib/card.js';
 import { fetchUzunkopruPharmacy } from '../api/_lib/pharmacy.js';
 import { renderPharmacyCardBuffer } from '../api/_lib/pharmacyCard.js';
 import { fetchUzunkopruGroupData, fetchUpcomingMatchDetails } from '../api/_lib/sport.js';
+import { buildUpcomingCaption } from '../api/_lib/sport.js';
 import { renderUpcomingCardBuffer, renderStandingsCardBuffer } from '../api/_lib/sportCard.js';
 
 const GRAPH_VERSION = 'v22.0';
@@ -431,15 +432,6 @@ export async function runScheduledTask(taskName, opts = {}) {
   }
 
   if (taskName === 'upcoming') {
-    // Sıradaki Maç kuralı: Sadece Pazartesi (1) ve Perşembe (4) günleri günde 1 kez saat 11:00'de paylaşılır!
-    const isScheduledDay = trNow.dayOfWeek === 1 || trNow.dayOfWeek === 4;
-    if (!force && !dryRun && !isScheduledDay) {
-      if (!quietIfDone) {
-        console.log(`ℹ️ Sıradaki Maç yalnızca Pazartesi ve Perşembe 11:00'de paylaşılır (bugün gün=${trNow.dayOfWeek}), atlandı.`);
-      }
-      return { skipped: true, reason: 'not_scheduled_day' };
-    }
-
     const groupData = await fetchUzunkopruGroupData();
     const nextMatch = await fetchUpcomingMatchDetails(groupData.nextMatch, groupData.standings);
     if (!nextMatch) {
@@ -448,20 +440,18 @@ export async function runScheduledTask(taskName, opts = {}) {
       return { skipped: true, reason: 'no_match' };
     }
 
-    const daysUntil = (nextMatch.timestamp - Math.floor(Date.now() / 1000)) / 86400;
-    if (!force && !dryRun && daysUntil <= 0.04) {
+    const matchIso = new Date((nextMatch.timestamp + 3 * 3600) * 1000).toISOString().slice(0, 10);
+    const [ty, tm, td] = trNow.dateIso.split('-').map(Number);
+    const [my, mm, md] = matchIso.split('-').map(Number);
+    const diffDays = Math.round((Date.UTC(my, mm - 1, md) - Date.UTC(ty, tm - 1, td)) / 86400000);
+
+    if (!force && !dryRun && diffDays !== 3 && diffDays !== 1) {
       if (!quietIfDone) {
-        console.log('Maç saati gelmiş veya başlamış; Sıradaki Maç duyurusu atlandı.');
+        console.log(`ℹ️ Sıradaki Maç yalnızca maça 3 gün ve 1 gün kala (11:30 TR) paylaşılır (kalan=${diffDays} gün), atlandı.`);
       }
-      return { skipped: true, reason: 'already_started' };
+      return { skipped: true, reason: 'not_target_countdown_day', daysLeft: diffDays };
     }
-    if (!force && !dryRun && daysUntil > 10) {
-      await syncMatchResultCronJob(null, { dryRun });
-      if (!quietIfDone) {
-        console.log('Bu hafta Uzunköprüspor maçı yok (10 günden uzak), paylaşım atlandı.');
-      }
-      return { skipped: true, reason: 'too_far' };
-    }
+    nextMatch.caption = buildUpcomingCaption(nextMatch, diffDays);
 
     // cron-job.org üzerindeki 7. Maç Sonucu görevini sadece bu haftaki gerçek maç gününe ve bitiş saatine kilitle
     await syncMatchResultCronJob(nextMatch, { dryRun });
@@ -479,15 +469,15 @@ export async function runScheduledTask(taskName, opts = {}) {
       return { skipped: true, reason: 'already_published', postId: existing.id, scheduled: existing.isScheduled };
     }
 
-    const target1100 = getIstanbulTargetUnix(trNow.dateIso, 11, 0);
-    const canPreSchedule = !force && isScheduledDay && target1100 - trNow.nowUnix >= MIN_SCHEDULE_LEAD_SEC;
+    const target1130 = getIstanbulTargetUnix(trNow.dateIso, 11, 30);
+    const canPreSchedule = !force && (diffDays === 3 || diffDays === 1) && target1130 - trNow.nowUnix >= MIN_SCHEDULE_LEAD_SEC;
 
     console.log(
-      `Sıradaki Maç (${nextMatch.week}. Hafta | ${canPreSchedule ? '11:00:00 Ön-Planlama' : 'Canlı Yayın'}): ${nextMatch.home.name} vs ${nextMatch.away.name} | ${nextMatch.dateShort} ${nextMatch.kickoffTime} | ${nextMatch.stadium}`
+      `Sıradaki Maç (${nextMatch.week}. Hafta | ${canPreSchedule ? '11:30:00 Ön-Planlama' : 'Canlı Yayın'}): ${nextMatch.home.name} vs ${nextMatch.away.name} | ${nextMatch.dateShort} ${nextMatch.kickoffTime} | ${nextMatch.stadium}`
     );
 
     if (doPost) {
-      const postPng = await renderUpcomingCardBuffer(nextMatch, 'post');
+      const postPng = await renderUpcomingCardBuffer(nextMatch, 'post', { daysLeft: diffDays });
       if (dryRun) {
         console.log(`[DRY RUN] Sıradaki maç gönderi kartı hazır (${postPng.length} bytes), atlandı.`);
       } else if (canPreSchedule) {
@@ -495,9 +485,9 @@ export async function runScheduledTask(taskName, opts = {}) {
           filename: 'siradaki-mac-post.png',
           message: nextMatch.caption,
           published: false,
-          scheduledPublishTime: target1100,
+          scheduledPublishTime: target1130,
         });
-        console.log(`⏰ Sıradaki maç gönderisi tam 11:00:00 TR için Facebook'a planlandı:`, postRes.post_id || postRes.id);
+        console.log(`⏰ Sıradaki maç gönderisi tam 11:30:00 TR için Facebook'a planlandı:`, postRes.post_id || postRes.id);
       } else {
         const postRes = await fbPostPhoto(pageId, token, postPng, {
           filename: 'siradaki-mac-post.png',
@@ -508,7 +498,7 @@ export async function runScheduledTask(taskName, opts = {}) {
       }
     }
     if (doStory) {
-      const storyPng = await renderUpcomingCardBuffer(nextMatch, 'story');
+      const storyPng = await renderUpcomingCardBuffer(nextMatch, 'story', { daysLeft: diffDays });
       if (dryRun) {
         console.log(`[DRY RUN] Sıradaki maç hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
       } else {
@@ -600,8 +590,8 @@ export async function runDailyWatchdog(opts = {}) {
     }
   }
 
-  // 3) Sıradaki Maç: Sadece Pazartesi (1) ve Perşembe (4) 11:00 (telafi penceresi sadece 11:15 - 11:55)
-  if ((tr.dayOfWeek === 1 || tr.dayOfWeek === 4) && tr.hour === 11 && tr.minute >= 15 && tr.minute <= 55) {
+  // 3) Maç Duyurusu: Maça 3 & 1 gün kala 11:30 (telafi penceresi sadece 11:35 - 11:55)
+  if (tr.hour === 11 && tr.minute >= 35 && tr.minute <= 55) {
     try {
       await runScheduledTask('upcoming', { ...opts, quietIfDone: true });
     } catch (err) {
