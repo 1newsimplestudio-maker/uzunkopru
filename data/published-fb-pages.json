@@ -1,22 +1,6 @@
 {
   "items": [
     {
-      "key": "90c5606b198b28d2",
-      "pageName": "Edirne'nin Sesi",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "İÇ ÇAMAŞIRINDAN 846 GRAM ALTIN ÇIKTI https://www.edirneninsesi.com.tr/ic-camasirindan-846-gram-altin",
-      "checkedAt": "2026-12-14T15:06:14.098Z"
-    },
-    {
-      "key": "be1214a47bb72bec",
-      "pageName": "Edirne Gazetesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "KOZAN: KONUYU ADALET BAKANLIĞI’NA İLETECEĞİZ Edirne Barosu Genel Sekreteri Avukat Adem Eray Kozan da",
-      "checkedAt": "2026-12-14T15:06:18.837Z"
-    },
-    {
       "key": "be1214a47bb72bec",
       "pageName": "Edirne Gazetesi",
       "status": "SKIPPED",
@@ -2552,7 +2536,24 @@
       "cardTitle": "MURADİYE MEVLEVİHANESİ'NDE VUSLAT GECESİ PROGRAMI",
       "snippet": "Valimiz Ahmet Karakaya, Hazreti Mevlânâ Celâleddîn-i Rûmî’nin Hakk’a vuslatının 753. yıl dönümü dolayısıyla Edirne Murad",
       "checkedAt": "2026-12-17T21:06:57.310Z"
+    },
+    {
+      "key": "1041afffa1d2b075",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "GENCAN, HİLLY OTEL KAVŞAĞI'NDA İNCELEMELERDE BULUNDU",
+      "snippet": "GENCAN, HİLLY OTEL KAVŞAĞI’NDAKİ ÇALIŞMALARI İNCELEDİ Edirne Belediye Başkanı Filiz Gencan, Hilly Otel Kavşağı’nda devam",
+      "checkedAt": "2026-12-18T05:35:57.887Z"
+    },
+    {
+      "key": "831344f37374331e",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "Edirne'deki tarihi Muradiye Mevlevihanesi'nde yıllar sonra yeniden Şeb-i Arus programı gerçekleştiri",
+      "checkedAt": "2026-12-18T05:36:02.832Z"
     }
   ],
-  "lastUpdated": "2026-12-17T21:06:57.313Z"
+  "lastUpdated": "2026-12-18T05:36:02.832Z"
 }
