@@ -1,22 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/vatandas-kestanenin-ustunu-cizdi/202789",
-      "title": "Vatandaş kestanenin üstünü çizdi",
-      "cardTitle": "EDİRNE PAZARI'NDA KESTANENİN KİLOSU 500 TL OLDU",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-14T14:16:09.306Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/edirne-barosu-ndan-cezaevine-23-01-de-gece-cikarmasi-228515",
-      "title": "Edirne Barosu’ndan Cezaevine 23.01’de Gece Çıkarması",
-      "cardTitle": "EDİRNE BAROSU'NDAN CEZAEVİNE GECE ÇIKARMASI TEPKİSİ",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-14T15:16:15.286Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-kavsaklardaki-sus-havuzlarinin-suyu-kesildi-228509",
       "title": "Edirne’de Kavşaklardaki Süs Havuzlarının Suyu Kesildi",
       "cardTitle": "EDİRNE'DE KAVŞAKLARDAKİ SÜS HAVUZLARININ SUYU KESİLDİ",
@@ -579,7 +563,21 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-18T09:16:26.232Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/edirne-de-sis-etkili-oluyor-229370",
+      "title": "Edirne'de Sis Etkili Oluyor",
+      "cardTitle": "SKIPPED",
+      "publishedAt": "2026-12-18T10:15:54.208Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/havsa-da-gencler-ve-aileler-camide-bulustu-229355",
+      "title": "Havsa’da Gençler ve Aileler Camide Buluştu",
+      "cardTitle": "HAVSA'DA GENÇLER VE AİLELER CAMİDE BULUŞTU",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-18T10:16:10.224Z"
     }
   ],
-  "lastUpdated": "2026-12-18T09:16:26.232Z"
+  "lastUpdated": "2026-12-18T10:16:10.224Z"
 }
