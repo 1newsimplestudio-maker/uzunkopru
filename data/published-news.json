@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/gundem/edirne-de-agaclandirma-calismalari-suruyor-228443",
-      "title": "Edirne’de Ağaçlandırma Çalışmaları Sürüyor",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-14T11:15:50.470Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-yilbasi-pazari-kurulacak-228425",
       "title": "Edirne’de Yılbaşı Pazarı Kurulacak",
       "cardTitle": "SARAÇLAR CADDESİ'NDE YILBAŞI PAZARI KURULUYOR",
@@ -573,7 +567,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-17T18:16:18.489Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/edirne/gulden-coni-cinayetinde-yargitay-dan-bozma-karari-kardesimin-kani-yerde-kalmasin-229199",
+      "title": "Gülden Coni Cinayetinde Yargıtay’dan Bozma Kararı: “Kardeşimin Kanı Yerde Kalmasın”",
+      "cardTitle": "GÜLDEN CONİ CİNAYETİNDE YARGITAY'DAN BOZMA KARARI",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-18T03:16:34.727Z"
     }
   ],
-  "lastUpdated": "2026-12-17T18:16:18.489Z"
+  "lastUpdated": "2026-12-18T03:16:34.727Z"
 }
