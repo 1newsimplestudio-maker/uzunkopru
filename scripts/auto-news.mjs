@@ -39,7 +39,6 @@ const geminiKeys = [
 const openRouterKey = String(process.env.OPENROUTER_API_KEY || '').trim();
 const groqKey = String(process.env.GROQ_API_KEY || '').trim();
 
-const mode = process.env.MODE || 'both';
 const dryRun = process.env.DRY_RUN === 'true';
 const maxAgeHours = Math.max(1, Number(process.env.MAX_AGE_HOURS || 12));
 const maxPostsPerRun = Math.max(1, Math.min(10, Number(process.env.MAX_POSTS_PER_RUN || 2)));
@@ -1154,27 +1153,6 @@ async function fbPostMultiPhotoAlbum(photoItems, message) {
   return data;
 }
 
-async function fbPublishStory(pngBuffer) {
-  const uploaded = await fbPostImage(pngBuffer, 'image/png', { published: false });
-  await sleep(2500);
-  const publishOnce = async () => {
-    const params = new URLSearchParams({ photo_id: uploaded.id, access_token: fbToken });
-    const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/photo_stories`, {
-      method: 'POST',
-      body: params,
-    });
-    const data = await res.json();
-    return { ok: res.ok && !data.error, status: res.status, data };
-  };
-  let attempt = await publishOnce();
-  if (!attempt.ok) {
-    await sleep(3000);
-    attempt = await publishOnce();
-  }
-  if (!attempt.ok) throw new Error(`Facebook hikaye hatası: ${attempt.data?.error?.message || attempt.status}`);
-  return { photoId: uploaded.id, ...attempt.data };
-}
-
 // =========================================================================
 // 6. ANA BİRLEŞİK AKIŞ
 // =========================================================================
@@ -1307,8 +1285,6 @@ async function main() {
   console.log(`🔎 Ham aday: ${rawFb.length} FB + ${rawRss.length} RSS -> Filtre & tekilleştirme sonrası benzersiz aday: ${candidates.length} (Maks paylaşım: ${maxPostsPerRun})`);
 
   let stateDirty = false;
-  const doPost = mode === 'both' || mode === 'post';
-  const doStory = mode === 'both' || mode === 'story';
   const publishedInThisRun = [];
 
   const markSkipped = (item, skipReason) => {
@@ -1427,55 +1403,36 @@ async function main() {
     console.log(`Metin       :\n${cleanedPostText}`);
 
     try {
-      if (doPost) {
-        if (useOriginalPhoto) {
-          if (approvedPhotos.length >= 2) {
-            if (!dryRun) {
-              const alb = await fbPostMultiPhotoAlbum(approvedPhotos, cleanedPostText);
-              console.log('✅ Çoklu orijinal fotoğraf albümü yayınlandı:', alb.id);
-            } else {
-              console.log('[DRY RUN] Çoklu albüm atlandı.');
-            }
+      if (useOriginalPhoto) {
+        if (approvedPhotos.length >= 2) {
+          if (!dryRun) {
+            const alb = await fbPostMultiPhotoAlbum(approvedPhotos, cleanedPostText);
+            console.log('✅ Çoklu orijinal fotoğraf albümü yayınlandı:', alb.id);
           } else {
-            if (!dryRun) {
-              const pr = await fbPostImage(approvedPhotos[0].buffer, approvedPhotos[0].mimeType, { message: cleanedPostText, published: true });
-              console.log('✅ Orijinal fotoğraflı gönderi yayınlandı:', pr.post_id || pr.id);
-            } else {
-              console.log('[DRY RUN] Orijinal fotoğraf gönderisi atlandı.');
-            }
+            console.log('[DRY RUN] Çoklu albüm atlandı.');
           }
         } else {
-          const postPng = await renderNewsCardBuffer({
-            title: ai.cardTitle || item.title,
-            subtitle: ai.cardSubtitle || '',
-            tag: ai.cardTag || 'GÜNDEM',
-            accent: ai.accent || 'red',
-            type: 'post',
-          });
-          console.log(`Haber gönderi kartı hazır: ${postPng.length} bytes`);
           if (!dryRun) {
-            const pr = await fbPostImage(postPng, 'image/png', { message: cleanedPostText, published: true });
-            console.log('✅ Haber kartı gönderisi yayınlandı:', pr.post_id || pr.id);
+            const pr = await fbPostImage(approvedPhotos[0].buffer, approvedPhotos[0].mimeType, { message: cleanedPostText, published: true });
+            console.log('✅ Orijinal fotoğraflı gönderi yayınlandı:', pr.post_id || pr.id);
           } else {
-            console.log('[DRY RUN] Haber kartı gönderisi atlandı.');
+            console.log('[DRY RUN] Orijinal fotoğraf gönderisi atlandı.');
           }
         }
-      }
-
-      if (doStory) {
-        const storyPng = await renderNewsCardBuffer({
+      } else {
+        const postPng = await renderNewsCardBuffer({
           title: ai.cardTitle || item.title,
           subtitle: ai.cardSubtitle || '',
           tag: ai.cardTag || 'GÜNDEM',
           accent: ai.accent || 'red',
-          type: 'story',
+          type: 'post',
         });
-        console.log(`Haber hikaye kartı hazır: ${storyPng.length} bytes`);
+        console.log(`Haber gönderi kartı hazır: ${postPng.length} bytes`);
         if (!dryRun) {
-          const sr = await fbPublishStory(storyPng);
-          console.log('✅ Haber hikayesi yayınlandı:', JSON.stringify(sr));
+          const pr = await fbPostImage(postPng, 'image/png', { message: cleanedPostText, published: true });
+          console.log('✅ Haber kartı gönderisi yayınlandı:', pr.post_id || pr.id);
         } else {
-          console.log('[DRY RUN] Haber hikayesi atlandı.');
+          console.log('[DRY RUN] Haber kartı gönderisi atlandı.');
         }
       }
 

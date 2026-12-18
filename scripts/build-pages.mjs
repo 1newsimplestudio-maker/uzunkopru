@@ -189,27 +189,15 @@ async function main() {
       siteData.newsHistory = { published: [], skipped: [] };
     }
     const sample = siteData.news[0];
-    const [nPost, nStory] = await Promise.all([
-      renderNewsCardBuffer({
-        title: sample?.cardTitle || "Uzunköprü'de Yeni Dönem:\nTarım ve Üretim Destekleri Başlıyor",
-        subtitle: sample?.cardSubtitle || 'Üreticilere yönelik yeni hibe ve mazot desteği başvuruları bu hafta itibarıyla alınacak.',
-        tag: 'GÜNDEM',
-        accent: 'red',
-        type: 'post',
-      }),
-      renderNewsCardBuffer({
-        title: sample?.cardTitle || "Uzunköprü'de Yeni Dönem:\nTarım ve Üretim Destekleri Başlıyor",
-        subtitle: sample?.cardSubtitle || 'Üreticilere yönelik yeni hibe ve mazot desteği başvuruları bu hafta itibarıyla alınacak.',
-        tag: 'GÜNDEM',
-        accent: 'red',
-        type: 'story',
-      }),
-    ]);
-    await Promise.all([
-      fs.writeFile(path.join(CARDS_DIR, 'news-post.png'), nPost),
-      fs.writeFile(path.join(CARDS_DIR, 'news-story.png'), nStory),
-    ]);
-    console.log(`✅ Haber akışı (${siteData.news.length} haber) ve haber kartları üretildi.`);
+    const nPost = await renderNewsCardBuffer({
+      title: sample?.cardTitle || "Uzunköprü'de Yeni Dönem:\nTarım ve Üretim Destekleri Başlıyor",
+      subtitle: sample?.cardSubtitle || 'Üreticilere yönelik yeni hibe ve mazot desteği başvuruları bu hafta itibarıyla alınacak.',
+      tag: 'GÜNDEM',
+      accent: 'red',
+      type: 'post',
+    });
+    await fs.writeFile(path.join(CARDS_DIR, 'news-post.png'), nPost);
+    console.log(`✅ Haber akışı (${siteData.news.length} haber) ve haber gönderi kartı üretildi.`);
   } catch (err) {
     siteData.newsError = err?.message || 'Haber akışı alınamadı.';
     console.warn('⚠️ Haber akışı hatası:', siteData.newsError);

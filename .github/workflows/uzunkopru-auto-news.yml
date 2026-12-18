@@ -3,15 +3,6 @@ name: Uzunkopru Birlesik Haber & Kurum Takibi
 on:
   workflow_dispatch:
     inputs:
-      mode:
-        description: "Paylaşım türü (both / post / story)"
-        required: false
-        default: "both"
-        type: choice
-        options:
-          - both
-          - post
-          - story
       max_age_hours:
         description: "Son kaç saatteki içerikler taransın (varsayılan: 12)"
         required: false
@@ -63,7 +54,6 @@ jobs:
           GEMINI_FB_API_KEY: ${{ secrets.GEMINI_FB_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          MODE: ${{ github.event.inputs.mode || 'both' }}
           MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '12' }}
           MAX_POSTS_PER_RUN: ${{ github.event.inputs.max_posts || '2' }}
           TARGET_QUERY: ${{ github.event.inputs.target_query || '' }}
