@@ -1,6 +1,8 @@
 // Uzunköprü Nöbetçi Eczane servisi
-// Birincil: eczaneler.gen.tr (gün/nöbet saat aralığı + temiz adres)
-// Yedek & Harita Konumu: edirneeo.org.tr (Resmi Edirne Eczacı Odası)
+// Birincil: widget.eczaneleri.org get.php (hafif, tek istek, GPS koordinatlı, 403 engeli yok)
+// Yedekler: edirneeo.org.tr (Resmi Edirne Eczacı Odası) ve eczaneler.gen.tr
+const WIDGET_GET_URL =
+  'https://widget.eczaneleri.org/api/widget/get.php?key=1f3b69c829e2eff0a40ca79ce64f7856&theme=light-minimal';
 const ECZANELER_URL = 'https://www.eczaneler.gen.tr/nobetci-edirne-uzunkopru';
 const EDIRNEEO_URL = 'https://www.edirneeo.org.tr/nobetci-eczaneler';
 
@@ -19,6 +21,22 @@ function decodeHtml(str = '') {
     .replace(/&amp;/g, '&')
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function normalizeTurkishAddress(str = '') {
+  return str
+    .replace(/\bKesan\b/gi, 'Keşan')
+    .replace(/\bUzunkopru\b/gi, 'Uzunköprü')
+    .replace(/\bPasaji\b/gi, 'Pasajı')
+    .replace(/\bCaddesi\b/gi, 'Caddesi')
+    .replace(/\bMahallesi\b/gi, 'Mahallesi')
+    .replace(/\bAtaturk\b/gi, 'Atatürk')
+    .replace(/\bInonu\b/gi, 'İnönü')
+    .replace(/\bHurriyet\b/gi, 'Hürriyet')
+    .replace(/\bCumhuriyet\b/gi, 'Cumhuriyet')
+    .replace(/\bMuradiye\b/gi, 'Muradiye')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -68,7 +86,7 @@ function formatTrPhone(raw = '') {
   const digits = raw.replace(/\D/g, '');
   const d10 = digits.length === 11 && digits.startsWith('0') ? digits.slice(1) : digits;
   if (d10.length === 10) {
-    return `0 (${d10.slice(0, 3)}) ${d10.slice(3, 6)} ${d10.slice(6, 8)} ${d10.slice(8, 10)}`;
+    return `0${d10.slice(0, 3)} ${d10.slice(3, 6)} ${d10.slice(6, 8)} ${d10.slice(8, 10)}`;
   }
   return raw.trim();
 }
@@ -89,6 +107,67 @@ function getIstanbulToday() {
     dateFull: `${day} ${monthName} ${year} • ${dayName}`,
     dateShort: `${day} ${monthName} ${dayName}`,
     dateIso: `${year}-${String(monthIdx + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`,
+  };
+}
+
+async function fetchFromEczaneleriWidget(today) {
+  const res = await fetch(WIDGET_GET_URL, {
+    headers: {
+      'User-Agent':
+        'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
+      'Accept-Language': 'tr-TR,tr;q=0.9',
+    },
+  });
+  if (!res.ok) throw new Error(`widget.eczaneleri.org HTTP ${res.status}`);
+  const jsText = await res.text();
+
+  const match = jsText.match(/var\s+eorg_html\s*=\s*"([\s\S]*?)";/);
+  if (!match) throw new Error('widget.eczaneleri.org yanıtında eorg_html bulunamadı');
+
+  const html = match[1]
+    .replace(/\\"/g, '"')
+    .replace(/\\\//g, '/')
+    .replace(/\\n/g, ' ')
+    .replace(/\\t/g, ' ');
+
+  const pharmacies = [];
+  const blockRe = /<div\s+class=["']eczane["'][^>]*>([\s\S]*?)<\/div>/gi;
+  let m;
+  while ((m = blockRe.exec(html)) !== null) {
+    const block = m[1];
+    const linkMatch = block.match(/<a[^>]+href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/i);
+    const mapsUrlRaw = linkMatch ? decodeHtml(linkMatch[1]) : '';
+    const nameRaw = linkMatch ? decodeHtml(linkMatch[2].replace(/<[^>]+>/g, ' ')) : '';
+    if (!nameRaw) continue;
+
+    const cleanName = toTurkishTitleCase(nameRaw);
+    const phoneMatch = block.match(/<i[^>]+class=["']_p["'][^>]*><\/i>\s*:?\s*([^<\r\n]+)/i);
+    const phone = formatTrPhone(phoneMatch ? decodeHtml(phoneMatch[1]) : '') || 'Telefon bilgisi yok';
+
+    const addrMatch = block.match(/<i[^>]+class=["']_a["'][^>]*><\/i>\s*:?\s*([\s\S]*?)(?:<\/p>|$)/i);
+    const addrClean = normalizeTurkishAddress(
+      decodeHtml((addrMatch ? addrMatch[1] : '').replace(/<[^>]+>/g, ' '))
+    );
+
+    pharmacies.push({
+      name: cleanName,
+      address: addrClean || 'Uzunköprü / Edirne',
+      phone,
+      mapsUrl:
+        mapsUrlRaw ||
+        `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${cleanName} Uzunköprü Edirne`)}`,
+    });
+  }
+
+  if (pharmacies.length === 0) {
+    throw new Error('widget.eczaneleri.org üzerinde Uzunköprü nöbetçi eczane listesi boş');
+  }
+
+  return {
+    source: 'widget.eczaneleri.org',
+    period: `${today.dateShort} • Ertesi gün 09:00'a kadar açık`,
+    badgeText: "ERTESİ GÜN 09:00'A KADAR AÇIK",
+    pharmacies,
   };
 }
 
@@ -145,7 +224,7 @@ async function fetchFromEczanelerGenTr(today) {
 
   const bugunIdx = html.indexOf('id="nav-bugun"');
   const yarinIdx = html.indexOf('id="nav-yarin"');
-  if (bugunIdx < 0) throw new Error('eczaneler.gen.tr nav-bugun bulunamadı');
+  if (bugunIdx < 0) throw new Error('eczaneler.gen.tr nöbetçi tablosu bulunamadı');
 
   const bugunHtml = yarinIdx > bugunIdx ? html.slice(bugunIdx, yarinIdx) : html.slice(bugunIdx);
   const yarinHtml = yarinIdx > 0 ? html.slice(yarinIdx, yarinIdx + 5000) : '';
@@ -153,8 +232,6 @@ async function fetchFromEczanelerGenTr(today) {
   const bugun = parseTabPane(bugunHtml);
   const yarin = parseTabPane(yarinHtml);
 
-  // Sabah 07:00'de eczaneler.gen.tr henüz dünün nöbetini nav-bugun'de tutuyorsa
-  // bugünün tarihine ("6 Aralık") eşleşen sekmeyi otomatik seçer.
   let chosen = bugun;
   const startsWithToday = (p) =>
     p.period && p.period.toLocaleLowerCase('tr-TR').startsWith(today.dayMonthKey.toLocaleLowerCase('tr-TR'));
@@ -170,6 +247,7 @@ async function fetchFromEczanelerGenTr(today) {
   return {
     source: 'eczaneler.gen.tr',
     period: chosen.period || `${today.dateShort} nöbetçi eczane`,
+    badgeText: "ERTESİ GÜN 09:00'A KADAR AÇIK",
     pharmacies: chosen.pharmacies,
   };
 }
@@ -220,6 +298,7 @@ async function fetchFromEdirneEo(today) {
   return {
     source: 'edirneeo.org.tr',
     period: `${today.dateShort} • Edirne Eczacı Odası Resmi Listesi`,
+    badgeText: "ERTESİ GÜN 09:00'A KADAR AÇIK",
     pharmacies,
   };
 }
@@ -253,29 +332,22 @@ function buildPharmacyCaption(data) {
 export async function fetchUzunkopruPharmacy() {
   const today = getIstanbulToday();
 
-  const [primaryRes, backupRes] = await Promise.allSettled([
-    fetchFromEczanelerGenTr(today),
+  const [widgetRes, eoRes, genTrRes] = await Promise.allSettled([
+    fetchFromEczaneleriWidget(today),
     fetchFromEdirneEo(today),
+    fetchFromEczanelerGenTr(today),
   ]);
 
   let result;
-  if (primaryRes.status === 'fulfilled') {
-    result = primaryRes.value;
-    // Eğer Edirne Eczacı Odası'ndan kesin GPS Harita linki geldiyse eşleştirip zenginleştir
-    if (backupRes.status === 'fulfilled') {
-      for (const p of result.pharmacies) {
-        const norm = p.name.toLocaleLowerCase('tr-TR');
-        const match = backupRes.value.pharmacies.find(
-          (b) => b.name.toLocaleLowerCase('tr-TR') === norm
-        );
-        if (match?.mapsUrl) p.mapsUrl = match.mapsUrl;
-      }
-    }
-  } else if (backupRes.status === 'fulfilled') {
-    result = backupRes.value;
+  if (widgetRes.status === 'fulfilled') {
+    result = widgetRes.value;
+  } else if (eoRes.status === 'fulfilled') {
+    result = eoRes.value;
+  } else if (genTrRes.status === 'fulfilled') {
+    result = genTrRes.value;
   } else {
     throw new Error(
-      `Nöbetçi eczane verisi alınamadı: ${primaryRes.reason?.message || ''} | ${backupRes.reason?.message || ''}`
+      `Nöbetçi eczane verisi alınamadı: ${widgetRes.reason?.message || ''} | ${eoRes.reason?.message || ''} | ${genTrRes.reason?.message || ''}`
     );
   }
 
@@ -284,7 +356,12 @@ export async function fetchUzunkopruPharmacy() {
     dateIso: today.dateIso,
     dateFull: today.dateFull,
     dateShort: today.dateShort,
+    day: today.day,
+    monthName: today.monthName,
+    year: today.year,
+    dayName: today.dayName,
     period: result.period,
+    badgeText: result.badgeText || "ERTESİ GÜN 09:00'A KADAR AÇIK",
     source: result.source,
     pharmacies: result.pharmacies,
   };

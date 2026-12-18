@@ -1,3 +1,4 @@
+// Uzunköprü Nöbetçi Eczane Kart Motoru (Gönderi 1:1 & Story 9:16 — Beyaz Logo + Kırmızı Kurumsal Tasarım)
 import { ImageResponse } from '@vercel/og';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -12,12 +13,13 @@ async function loadAssets() {
   if (cachedAssets) return cachedAssets;
 
   const base = path.join(process.cwd(), 'assets');
-  const [f500, f700, f800, logoBuf, wmBuf] = await Promise.all([
+  const [f500, f700, f800, fItalic, logoWhiteBuf, wmBuf] = await Promise.all([
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-500.ttf')),
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-700.ttf')),
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-800.ttf')),
-    fs.readFile(path.join(base, 'img', 'logo-hd.jpg')),
-    fs.readFile(path.join(base, 'img', 'bridge-watermark.jpg')),
+    fs.readFile(path.join(base, 'fonts', 'PlayfairDisplay-Italic.woff')),
+    fs.readFile(path.join(base, 'img', 'logo-white.png')),
+    fs.readFile(path.join(base, 'img', 'pharmacy-wm.png')),
   ]);
 
   cachedAssets = {
@@ -25,9 +27,10 @@ async function loadAssets() {
       { name: 'PlusJakarta', data: toArrayBuffer(f500), weight: 500, style: 'normal' },
       { name: 'PlusJakarta', data: toArrayBuffer(f700), weight: 700, style: 'normal' },
       { name: 'PlusJakarta', data: toArrayBuffer(f800), weight: 800, style: 'normal' },
+      { name: 'PlayfairItalic', data: toArrayBuffer(fItalic), weight: 400, style: 'italic' },
     ],
-    logoUri: `data:image/jpeg;base64,${logoBuf.toString('base64')}`,
-    wmUri: `data:image/jpeg;base64,${wmBuf.toString('base64')}`,
+    logoWhiteUri: `data:image/png;base64,${logoWhiteBuf.toString('base64')}`,
+    wmUri: `data:image/png;base64,${wmBuf.toString('base64')}`,
   };
   return cachedAssets;
 }
@@ -43,59 +46,7 @@ function h(type, props, ...children) {
   };
 }
 
-function PharmacyESign(size = 86) {
-  const s = String(size);
-  return h(
-    'div',
-    {
-      style: {
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        width: size,
-        height: size,
-        borderRadius: Math.round(size * 0.25),
-        backgroundImage: 'linear-gradient(145deg, #ef233c 0%, #c81d32 100%)',
-        boxShadow: '0 10px 24px rgba(225, 29, 72, 0.26)',
-        border: '3px solid #ffffff',
-      },
-    },
-    h(
-      'svg',
-      { width: s, height: s, viewBox: '0 0 80 80', fill: 'none' },
-      h('rect', {
-        x: '7',
-        y: '7',
-        width: '66',
-        height: '66',
-        rx: '15',
-        stroke: 'rgba(255,255,255,0.45)',
-        strokeWidth: '2.5',
-      }),
-      h('path', {
-        d: 'M25 20H56V30H36V35.5H52.5V45H36V50.5H56V60.5H25V20Z',
-        fill: '#ffffff',
-      })
-    )
-  );
-}
-
-function PinIcon(size = 28) {
-  const s = String(size);
-  return h(
-    'svg',
-    { width: s, height: s, viewBox: '0 0 24 24', fill: 'none' },
-    h('path', {
-      d: 'M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2Z',
-      stroke: '#e11d48',
-      strokeWidth: '2.2',
-      fill: 'rgba(225, 29, 72, 0.12)',
-    }),
-    h('circle', { cx: '12', cy: '9', r: '2.6', fill: '#e11d48' })
-  );
-}
-
-function PhoneIcon(size = 30) {
+function WhitePhoneIcon(size = 32) {
   const s = String(size);
   return h(
     'svg',
@@ -107,77 +58,108 @@ function PhoneIcon(size = 30) {
   );
 }
 
-function PharmacyCardBox(p, isSingle, isStory) {
+function WhitePinIcon(size = 32) {
+  const s = String(size);
+  return h(
+    'svg',
+    { width: s, height: s, viewBox: '0 0 24 24', fill: 'none' },
+    h('path', {
+      d: 'M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z',
+      fill: '#ffffff',
+    })
+  );
+}
+
+function DoubleEBadge(size) {
+  return h(
+    'div',
+    {
+      style: {
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        width: size,
+        height: size,
+        border: '5px solid #ffffff',
+        padding: 8,
+      },
+    },
+    h(
+      'div',
+      {
+        style: {
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          width: '100%',
+          height: '100%',
+          border: '2.5px solid #ffffff',
+          color: '#ffffff',
+          fontSize: Math.round(size * 0.62),
+          fontWeight: 800,
+          lineHeight: 1,
+        },
+      },
+      'E'
+    )
+  );
+}
+
+function parseDateParts(data) {
+  if (data.day && data.monthName && data.year && data.dayName) {
+    return {
+      dayMonth: `${String(data.day).padStart(2, '0')} ${data.monthName.toLocaleUpperCase('tr-TR')}`,
+      year: String(data.year),
+      dayName: data.dayName.toLocaleUpperCase('tr-TR'),
+    };
+  }
+  const clean = String(data.dateFull || '').replace('•', ' ').trim().split(/\s+/);
+  const d = (clean[0] || '').padStart(2, '0');
+  const m = (clean[1] || '').toLocaleUpperCase('tr-TR');
+  const y = clean[2] || String(new Date().getFullYear());
+  const dn = (clean[3] || '').toLocaleUpperCase('tr-TR');
+  return { dayMonth: `${d} ${m}`.trim(), year: y, dayName: dn };
+}
+
+function PharmacyItemBlock(p, { isStory, count, badgeText }) {
+  const isSingle = count === 1;
+  const isTwo = count === 2;
+
+  const nameSize = isStory
+    ? isSingle ? 52 : isTwo ? 44 : 38
+    : isSingle ? 40 : isTwo ? 33 : 28;
+  const phoneSize = isStory
+    ? isSingle ? 40 : isTwo ? 34 : 30
+    : isSingle ? 31 : isTwo ? 26 : 22;
+  const addrSize = isStory
+    ? isSingle ? 36 : isTwo ? 31 : 27
+    : isSingle ? 28 : isTwo ? 24 : 20;
+  const iconSize = isStory ? (isSingle ? 34 : 28) : isSingle ? 27 : 22;
+
   return h(
     'div',
     {
       style: {
         display: 'flex',
         flexDirection: 'column',
+        gap: isStory ? (isSingle ? 18 : 12) : isSingle ? 14 : 9,
         width: '100%',
-        backgroundColor: 'rgba(255, 255, 255, 0.96)',
-        border: '2px solid #dde8f3',
-        borderRadius: isStory ? 34 : 28,
-        padding: isSingle ? (isStory ? '50px 46px' : '30px 38px') : isStory ? '28px 34px' : '18px 26px',
-        gap: isSingle ? (isStory ? 32 : 20) : isStory ? 16 : 10,
-        boxShadow: '0 22px 50px rgba(15, 41, 74, 0.09)',
       },
     },
-    // Pharmacy Name Header
     h(
       'div',
       {
         style: {
           display: 'flex',
-          flexDirection: 'row',
-          alignItems: 'center',
-          gap: isSingle ? (isStory ? 24 : 20) : 16,
+          fontSize: nameSize,
+          fontWeight: 800,
+          color: '#ffffff',
+          letterSpacing: '0.5px',
+          lineHeight: 1.12,
         },
       },
-      PharmacyESign(isSingle ? (isStory ? 90 : 76) : isStory ? 66 : 52),
-      h(
-        'div',
-        { style: { display: 'flex', flexDirection: 'column', flex: 1 } },
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              fontSize: isSingle ? (isStory ? 20 : 17) : isStory ? 17 : 15,
-              fontWeight: 800,
-              color: '#e11d48',
-              letterSpacing: '2.2px',
-              marginBottom: isStory ? 6 : 4,
-            },
-          },
-          'UZUNKÖPRÜ NÖBETÇİ ECZANESİ'
-        ),
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              fontSize: isSingle ? (isStory ? 62 : 48) : isStory ? 40 : 32,
-              fontWeight: 800,
-              color: '#0b1f38',
-              lineHeight: 1.08,
-            },
-          },
-          p.name
-        )
-      )
+      String(p.name || '').toLocaleUpperCase('tr-TR')
     ),
-
-    // Divider
-    h('div', {
-      style: {
-        width: '100%',
-        height: 2,
-        backgroundImage: 'linear-gradient(90deg, #e11d48 0%, #fb7185 38%, #e2ecf5 100%)',
-      },
-    }),
-
-    // Address box
     h(
       'div',
       {
@@ -185,104 +167,103 @@ function PharmacyCardBox(p, isSingle, isStory) {
           display: 'flex',
           flexDirection: 'row',
           alignItems: 'center',
-          gap: isStory ? 18 : 16,
-          backgroundColor: '#f4f8fc',
-          border: '1.5px solid #dce7f3',
-          borderRadius: isStory ? 22 : 18,
-          padding: isSingle ? (isStory ? '24px 28px' : '18px 24px') : isStory ? '18px 22px' : '12px 18px',
+          gap: isStory ? 16 : 12,
         },
       },
+      WhitePhoneIcon(iconSize),
       h(
         'div',
         {
           style: {
             display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            width: isSingle ? (isStory ? 54 : 46) : 38,
-            height: isSingle ? (isStory ? 54 : 46) : 38,
-            borderRadius: 999,
-            backgroundColor: '#ffe4e8',
-          },
-        },
-        PinIcon(isSingle ? (isStory ? 30 : 26) : 22)
-      ),
-      h(
-        'div',
-        { style: { display: 'flex', flexDirection: 'column', flex: 1, gap: isStory ? 5 : 3 } },
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              fontSize: isSingle ? (isStory ? 17 : 15) : 14,
-              fontWeight: 800,
-              color: '#647d99',
-              letterSpacing: '2px',
-            },
-          },
-          'ADRES BİLGİSİ'
-        ),
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              fontSize: isSingle ? (isStory ? 32 : 25) : isStory ? 23 : 19,
-              fontWeight: 700,
-              color: '#122844',
-              lineHeight: 1.32,
-            },
-          },
-          p.address
-        )
-      )
-    ),
-
-    // Phone CTA pill
-    h(
-      'div',
-      {
-        style: {
-          display: 'flex',
-          flexDirection: 'row',
-          alignItems: 'center',
-          justifyContent: 'center',
-          gap: isStory ? 18 : 14,
-          backgroundImage: 'linear-gradient(135deg, #e11d48 0%, #be123c 100%)',
-          borderRadius: isStory ? 22 : 18,
-          padding: isSingle ? (isStory ? '24px 30px' : '18px 26px') : isStory ? '16px 24px' : '12px 20px',
-          boxShadow: '0 12px 28px rgba(225, 29, 72, 0.25)',
-        },
-      },
-      PhoneIcon(isSingle ? (isStory ? 36 : 30) : isStory ? 28 : 24),
-      h(
-        'div',
-        {
-          style: {
-            display: 'flex',
-            fontSize: isSingle ? (isStory ? 44 : 36) : isStory ? 30 : 25,
-            fontWeight: 800,
+            fontSize: phoneSize,
+            fontWeight: 500,
             color: '#ffffff',
-            letterSpacing: '1.2px',
+            lineHeight: 1.2,
           },
         },
         p.phone
       )
-    )
+    ),
+    h(
+      'div',
+      {
+        style: {
+          display: 'flex',
+          flexDirection: 'row',
+          alignItems: 'flex-start',
+          gap: isStory ? 16 : 12,
+        },
+      },
+      h(
+        'div',
+        { style: { display: 'flex', paddingTop: isStory ? 5 : 4 } },
+        WhitePinIcon(iconSize)
+      ),
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flex: 1,
+            fontSize: addrSize,
+            fontWeight: 500,
+            color: '#ffffff',
+            lineHeight: 1.32,
+          },
+        },
+        p.address
+      )
+    ),
+    isSingle
+      ? h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              marginTop: isStory ? 10 : 6,
+            },
+          },
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                backgroundColor: '#ffffff',
+                color: '#a80c16',
+                padding: isStory ? '10px 22px' : '8px 18px',
+                fontSize: isStory ? 28 : 22,
+                fontWeight: 800,
+                letterSpacing: '0.6px',
+              },
+            },
+            badgeText
+          )
+        )
+      : null
   );
 }
 
 export async function renderPharmacyCardBuffer(data, type = 'post') {
+  const assets = await loadAssets();
   const isStory = type === 'story';
   const width = 1080;
   const height = isStory ? 1920 : 1080;
-  const assets = await loadAssets();
 
-  const list = data.pharmacies.slice(0, 2);
-  const isSingle = list.length === 1;
-  const padTop = isStory ? 145 : 42;
-  const padBottom = isStory ? 150 : 32;
+  const list = (data.pharmacies || []).slice(0, 4);
+  const count = Math.max(1, list.length);
+  const dateParts = parseDateParts(data);
+  const badgeText = data.badgeText || "ERTESİ GÜN 09:00'A KADAR AÇIK";
+
+  const padX = isStory ? 96 : 86;
+  const padTop = isStory ? 118 : 74;
+  const padBottom = isStory ? 120 : 68;
+  const eSize = isStory ? 204 : 152;
+  const logoSize = isStory ? 268 : 212;
+
+  const wmSize = isStory ? 1280 : 980;
+  const wmLeft = isStory ? 60 : 240;
+  const wmTop = isStory ? 460 : 190;
 
   const element = h(
     'div',
@@ -293,51 +274,28 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
         height,
         display: 'flex',
         flexDirection: 'column',
-        backgroundImage: 'linear-gradient(180deg, #ffffff 0%, #f6f9fd 52%, #eaf2fa 100%)',
-        color: '#0d213a',
+        justifyContent: 'space-between',
+        backgroundImage: 'linear-gradient(180deg, #c0121c 0%, #940912 100%)',
+        padding: `${padTop}px ${padX}px ${padBottom}px ${padX}px`,
         fontFamily: 'PlusJakarta',
         overflow: 'hidden',
       },
     },
-    // Subtle Uzunköprü stone bridge watermark across lower canvas
+    // Arka plan koyu kırmızı Uzunköprü Taş Köprü & Güneş filigranı
     h('img', {
       src: assets.wmUri,
-      width: 1080,
-      height: 608,
+      width: wmSize,
+      height: wmSize,
       style: {
         position: 'absolute',
-        bottom: isStory ? 70 : 0,
-        left: 0,
-        width: 1080,
-        height: 608,
-        objectFit: 'cover',
-        opacity: 0.78,
-      },
-    }),
-    // Soft ambient light tint overlay
-    h('div', {
-      style: {
-        position: 'absolute',
-        top: 0,
-        left: 0,
-        width,
-        height,
-        backgroundImage:
-          'radial-gradient(circle at 86% 10%, rgba(225, 29, 72, 0.08) 0%, rgba(14, 165, 233, 0.05) 42%, rgba(255, 255, 255, 0) 70%)',
-      },
-    }),
-    // Crisp top medical-red & Uzunköprü-navy accent strip
-    h('div', {
-      style: {
-        position: 'absolute',
-        top: 0,
-        left: 0,
-        width: 1080,
-        height: isStory ? 10 : 8,
-        backgroundImage: 'linear-gradient(90deg, #e11d48 0%, #f43f5e 48%, #0f294a 100%)',
+        left: wmLeft,
+        top: wmTop,
+        width: wmSize,
+        height: wmSize,
       },
     }),
 
+    // ÜST BÖLÜM: Sol [E] + Tarih + Başlık | Sağ Beyaz Uzunköprü'de Yaşam Logosu
     h(
       'div',
       {
@@ -345,92 +303,39 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
           position: 'relative',
           display: 'flex',
           flexDirection: 'column',
-          justifyContent: 'space-between',
           width: '100%',
-          height: '100%',
-          padding: `${padTop}px ${isStory ? 58 : 52}px ${padBottom}px ${isStory ? 58 : 52}px`,
         },
       },
-
-      // 1. HEADER
+      // Üst satır: [ E ] ve Beyaz Logo
       h(
         'div',
         {
           style: {
             display: 'flex',
             flexDirection: 'row',
-            alignItems: 'center',
             justifyContent: 'space-between',
+            alignItems: 'flex-start',
             width: '100%',
           },
         },
-        h(
-          'div',
-          { style: { display: 'flex', flexDirection: 'row', alignItems: 'center' } },
-          h('img', {
-            src: assets.logoUri,
-            width: isStory ? 86 : 74,
-            height: isStory ? 86 : 74,
-            style: {
-              borderRadius: 43,
-              border: '3px solid #0f294a',
-              marginRight: 16,
-              boxShadow: '0 8px 20px rgba(15, 41, 74, 0.16)',
-            },
-          }),
-          h(
-            'div',
-            { style: { display: 'flex', flexDirection: 'column' } },
-            h(
-              'div',
-              { style: { fontSize: isStory ? 31 : 27, fontWeight: 800, color: '#0d213a', letterSpacing: '0.4px' } },
-              "UZUNKÖPRÜ'DE YAŞAM"
-            ),
-            h(
-              'div',
-              { style: { fontSize: isStory ? 21 : 19, fontWeight: 600, color: '#4c6684', marginTop: 2 } },
-              'Günlük Nöbetçi Eczane Bilgilendirmesi'
-            )
-          )
-        ),
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              flexDirection: 'row',
-              alignItems: 'center',
-              gap: 10,
-              backgroundColor: '#fff1f3',
-              border: '1.5px solid #fecdd3',
-              borderRadius: 999,
-              padding: isStory ? '11px 24px' : '9px 20px',
-              fontSize: isStory ? 21 : 19,
-              fontWeight: 800,
-              color: '#be123c',
-            },
-          },
-          h('div', {
-            style: {
-              width: 10,
-              height: 10,
-              borderRadius: 5,
-              backgroundColor: '#e11d48',
-            },
-          }),
-          h('div', { style: { display: 'flex' } }, data.dateShort)
-        )
+        DoubleEBadge(eSize),
+        h('img', {
+          src: assets.logoWhiteUri,
+          width: logoSize,
+          height: logoSize,
+          style: { width: logoSize, height: logoSize, marginTop: -8 },
+        })
       ),
 
-      // 2 & 3. CENTERED SHIFT BANNER + PHARMACY HERO CARD(S)
+      // Tarih Bloğu
       h(
         'div',
         {
           style: {
             display: 'flex',
             flexDirection: 'column',
-            width: '100%',
-            gap: isStory ? 28 : isSingle ? 18 : 12,
+            marginTop: isStory ? 44 : 26,
+            gap: isStory ? 4 : 2,
           },
         },
         h(
@@ -439,108 +344,131 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
             style: {
               display: 'flex',
               flexDirection: 'row',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: 10,
-              width: '100%',
-              backgroundColor: 'rgba(255, 255, 255, 0.92)',
-              border: '1.5px solid #d7e4f2',
-              borderRadius: isStory ? 20 : 16,
-              padding: isStory ? '16px 26px' : '11px 22px',
-              fontSize: isStory ? 22 : 19,
-              fontWeight: 700,
-              color: '#1b3656',
-              textAlign: 'center',
-              boxShadow: '0 6px 18px rgba(15, 41, 74, 0.04)',
+              alignItems: 'baseline',
+              gap: 14,
+              fontSize: isStory ? 54 : 42,
+              color: '#ffffff',
+              lineHeight: 1.08,
             },
           },
-          h('div', {
-            style: {
-              width: 10,
-              height: 10,
-              borderRadius: 5,
-              backgroundColor: '#0ea5e9',
-            },
-          }),
-          h('div', { style: { display: 'flex' } }, data.period)
+          h('span', { style: { fontWeight: 800 } }, dateParts.dayMonth),
+          h('span', { style: { fontWeight: 500 } }, dateParts.year)
         ),
-        ...list.map((p) => PharmacyCardBox(p, isSingle, isStory))
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              fontSize: isStory ? 54 : 42,
+              fontWeight: 800,
+              color: '#ffffff',
+              lineHeight: 1.08,
+            },
+          },
+          dateParts.dayName
+        )
       ),
 
-      // 4. REMINDER + FOLLOW FOOTER
+      // Başlık: UZUNKÖPRÜ / NÖBETÇİ ECZANELER
       h(
         'div',
-        { style: { display: 'flex', flexDirection: 'column', width: '100%', gap: isStory ? 18 : 12 } },
+        {
+          style: {
+            display: 'flex',
+            flexDirection: 'column',
+            marginTop: isStory ? 84 : count > 1 ? 36 : 50,
+            gap: 2,
+          },
+        },
         h(
           'div',
           {
             style: {
               display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              backgroundColor: 'rgba(255, 255, 255, 0.90)',
-              border: '1.5px solid #d8e5f2',
-              borderRadius: isStory ? 18 : 15,
-              padding: isStory ? '15px 24px' : '11px 20px',
-              fontSize: isStory ? 20 : 18,
-              fontWeight: 700,
-              color: '#2c4666',
-              textAlign: 'center',
+              fontSize: isStory ? 44 : 34,
+              fontWeight: 500,
+              color: '#ffffff',
+              lineHeight: 1.12,
             },
           },
-          'Gitmeden önce telefonla teyit etmeniz önerilir  •  Acil Sağlık: 112'
+          'UZUNKÖPRÜ'
         ),
         h(
           'div',
           {
             style: {
               display: 'flex',
-              flexDirection: 'column',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: isStory ? 6 : 4,
+              fontSize: isStory ? 56 : 44,
+              fontWeight: 800,
+              color: '#ffffff',
+              lineHeight: 1.1,
             },
           },
-          h(
-            'div',
-            { style: { display: 'flex', fontSize: isStory ? 20 : 18, fontWeight: 800, color: '#0f294a' } },
-            'Her sabah güncel nöbetçi eczane ve şehir bilgileri için takip edin!'
-          ),
-          h(
-            'div',
-            {
-              style: {
-                display: 'flex',
-                flexDirection: 'row',
-                alignItems: 'center',
-                gap: 10,
-                fontSize: isStory ? 17 : 15,
-                fontWeight: 700,
-                letterSpacing: '0.8px',
-                color: '#3e5a7a',
-              },
-            },
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  width: isStory ? 24 : 22,
-                  height: isStory ? 24 : 22,
-                  borderRadius: 12,
-                  backgroundColor: '#1877f2',
-                  color: '#ffffff',
-                  fontSize: isStory ? 16 : 14,
-                  fontWeight: 800,
-                },
-              },
-              'f'
-            ),
-            h('div', { style: { display: 'flex' } }, "Uzunköprü'de Yaşam  •  Beğen & Takip Et")
-          )
+          'NÖBETÇİ ECZANELER'
         )
+      ),
+
+      // Eczane Listesi
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flexDirection: 'column',
+            marginTop: isStory ? (count === 1 ? 92 : 64) : count === 1 ? 52 : 30,
+            gap: isStory ? (count === 2 ? 56 : 42) : count === 2 ? 28 : 20,
+            width: '100%',
+          },
+        },
+        ...list.map((p) => PharmacyItemBlock(p, { isStory, count, badgeText })),
+        count > 1
+          ? h(
+              'div',
+              { style: { display: 'flex', marginTop: isStory ? 6 : 2 } },
+              h(
+                'div',
+                {
+                  style: {
+                    display: 'flex',
+                    backgroundColor: '#ffffff',
+                    color: '#a80c16',
+                    padding: isStory ? '9px 20px' : '7px 16px',
+                    fontSize: isStory ? 25 : 20,
+                    fontWeight: 800,
+                    letterSpacing: '0.6px',
+                  },
+                },
+                badgeText
+              )
+            )
+          : null
+      )
+    ),
+
+    // ALT SAĞ İMZA: Acil şifalar dileriz.
+    h(
+      'div',
+      {
+        style: {
+          position: 'relative',
+          display: 'flex',
+          justifyContent: 'flex-end',
+          width: '100%',
+        },
+      },
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            fontFamily: 'PlayfairItalic',
+            fontStyle: 'italic',
+            fontSize: isStory ? 44 : 35,
+            fontWeight: 400,
+            color: '#ffffff',
+          },
+        },
+        'Acil şifalar dileriz.'
       )
     )
   );
