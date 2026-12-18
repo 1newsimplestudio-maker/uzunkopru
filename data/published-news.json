@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/egitim-isten-tbmm-onunde-butce-tepkisi/202773",
-      "title": "Eğitim İş’ten TBMM önünde bütçe tepkisi",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-14T13:15:47.685Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/tu-nun-bakimsiz-alani-tepki-cekiyor-228497",
       "title": "TÜ'nün Bakımsız Alanı Tepki Çekiyor",
       "cardTitle": "TÜ KAMPÜSÜNDE BAKIMSIZ ALAN TEPKİ ÇEKİYOR",
@@ -575,7 +569,15 @@
       "visualMode": "original_photo",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-18T05:50:07.645Z"
+    },
+    {
+      "link": "https://edirnesonhaber.com/yesilaydan-uzunkoprude-ogrencilere-bagimlilikla-mucadele-bilgilendirmesi/203627",
+      "title": "Yeşilaydan Uzunköprü'de öğrencilere bağımlılıkla mücadele bilgilendirmesi",
+      "cardTitle": "UZUNKÖPRÜ'DE ÖĞRENCİLERE BAĞIMLILIKLA MÜCADELE BİLGİLENDİRMESİ",
+      "visualMode": "original_photo",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-18T07:16:16.006Z"
     }
   ],
-  "lastUpdated": "2026-12-18T05:50:07.645Z"
+  "lastUpdated": "2026-12-18T07:16:16.006Z"
 }
