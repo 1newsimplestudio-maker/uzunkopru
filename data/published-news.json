@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/stat-yikildi-o-cesmenin-kalintilari-ortaya-cikti-228422",
-      "title": "Stat Yıkıldı, O Çeşmenin Kalıntıları Ortaya Çıktı",
-      "cardTitle": "25 KASIM STADI YIKILDI HACI HÜSEYİN ÇEŞMESİ KALINTILARI ORTAYA ÇIKTI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-14T12:16:19.668Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/egitim-isten-tbmm-onunde-butce-tepkisi/202773",
       "title": "Eğitim İş’ten TBMM önünde bütçe tepkisi",
       "cardTitle": "SKIPPED",
@@ -575,7 +567,15 @@
       "visualMode": "original_photo",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-18T04:16:31.095Z"
+    },
+    {
+      "link": "https://hudutgazetesi.com/guncel/edirnede-gumruk-sektorune-dernek-catisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnede-gumruk-sektorune-dernek-catisi",
+      "title": "Edirne'de gümrük sektörüne dernek çatısı",
+      "cardTitle": "EDİRNE'DE GÜMRÜKÇÜLER DERNEK ÇATISI ALTINDA BİRLEŞİYOR",
+      "visualMode": "original_photo",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-18T05:50:07.645Z"
     }
   ],
-  "lastUpdated": "2026-12-18T04:16:31.095Z"
+  "lastUpdated": "2026-12-18T05:50:07.645Z"
 }
