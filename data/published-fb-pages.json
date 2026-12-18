@@ -1,91 +1,6 @@
 {
   "items": [
     {
-      "key": "edc9fc3262a20ced",
-      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Anahtar Parti Kırklareli Olağan İl Kongresi’nde teşkilatımızın heyecanına ve birlik ruhuna ortak old",
-      "checkedAt": "2026-12-14T19:06:03.111Z"
-    },
-    {
-      "key": "edad74a1a96063dd",
-      "pageName": "Edirne SYDV",
-      "status": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "SODAM Merkezimizde bir araya gelen kadın koromuzun Rumeli ezgileriyle yükselen sesi basına yansıdı. ",
-      "checkedAt": "2026-12-14T20:36:15.116Z"
-    },
-    {
-      "key": "edb33efd570aed28",
-      "pageName": "Anahtar Parti Edirne İl Başkanlığı",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "DÜNYA TÜRK DİLİ AİLESİ GÜNÜ KUTLU OLSUN",
-      "snippet": "Bir dil, yalnızca kelimelerden ibaret değildir; bir milletin hafızası, kültürü ve geleceğe bıraktığı en kıymetli mirasıd",
-      "checkedAt": "2026-12-15T05:06:32.359Z"
-    },
-    {
-      "key": "edc2b11a29e7e3bc",
-      "pageName": "İYİ Parti Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "12–18 Aralık Tutum, Yatırım ve Yerli Malı Haftası kapsamında Cumhuriyetin kazanımlarını yerli üretim",
-      "checkedAt": "2026-12-15T06:05:53.432Z"
-    },
-    {
-      "key": "12a8d008063c0dd1",
-      "pageName": "İYİ Parti Uzunköprü İlçe Başkanlığı",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "536 ADET TIR 13bin100 TON 8 km KONVOY",
-      "checkedAt": "2026-12-15T06:35:51.981Z"
-    },
-    {
-      "key": "aaa4a3988a7e4dd6",
-      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
-      "status": "PUBLISHED",
-      "visualMode": "custom_card",
-      "cardTitle": "UTSO BİNASI KİRALAMA VE LOKAL İŞLETMECİLİĞİ BAŞVURU SÜRESİ UZATILDI",
-      "snippet": "📢LOKAL İŞLETMESİ VE ESKİ HİZMET BİNAMIZDA YER ALAN 3 AYRI KATIN KİRALANMASI İÇİN SON BAŞVURU TARİHİ 21 ARALIK'A KADAR U",
-      "checkedAt": "2026-12-15T06:36:10.684Z"
-    },
-    {
-      "key": "11346a148a1c9655",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "GENCAN YILDIRIM MAHALLESİ'NDE",
-      "snippet": "https://www.edirnegazetesi.com.tr/baskan-gencan-yildirim-mahallesi-nde-vatandaslarla-bulustu/52063/",
-      "checkedAt": "2026-12-15T06:36:31.046Z"
-    },
-    {
-      "key": "6ce159dfb34b2f69",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "MÜFTÜ ÇAKIR'DAN YANGIN BÖLGESİNE ZİYARET",
-      "snippet": "https://www.edirnegazetesi.com.tr/muftu-cakir-yanginda-zarar-goren-camiyi-inceledi/52062/",
-      "checkedAt": "2026-12-15T06:36:54.239Z"
-    },
-    {
-      "key": "718e173783f711ce",
-      "pageName": "Uzunköprü Belediyesi",
-      "status": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Günaydın Uzunköprü! Tüm vatandaşlarımıza iyi günler, esnafımıza hayırlı işler diliyoruz.",
-      "checkedAt": "2026-12-15T07:05:59.895Z"
-    },
-    {
-      "key": "6091352ba0f35713",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KAMYONCULARIN BEKLEDİĞİ PROJE HAYATA GEÇİYOR",
-      "snippet": "https://www.edirnegazetesi.com.tr/kamyoncularin-bekledigi-proje-hayata-geciyor/52067/",
-      "checkedAt": "2026-12-15T07:06:20.291Z"
-    },
-    {
       "key": "11ce7f54963584b0",
       "pageName": "Edirne Gazetesi",
       "status": "PUBLISHED",
@@ -2553,7 +2468,91 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "2027 yeni yıl takvimlerimizi teslim etmeye devam ediyoruz.Serem Köy Muhtarlığına bizleri tercih etti",
       "checkedAt": "2026-12-18T07:37:29.730Z"
+    },
+    {
+      "key": "7432b44d4e697920",
+      "pageName": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Bina Yangın Yönetmeliği Resmî Gazete’de Yayımlandı",
+      "snippet": "İlgili Yönetmeliğin Ayrıntıları İçin Linke Tıklayınız ⤵️ https://www.utso.org.tr/tr/utso-paylasimlari/bina-yangin-yonetm",
+      "checkedAt": "2026-12-18T08:06:21.592Z"
+    },
+    {
+      "key": "fb735d0f8ea76730",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "MUZAFFER ATASAY LİSESİ VOLEYBOLDA İL ŞAMPİYONU",
+      "snippet": "MUZAFFER ATASAY ANADOLU LİSESİ VOLEYBOLDA İL ŞAMPİYONU Okul Sporları kapsamında Keşan’da düzenlenen Genç Erkekler Voleyb",
+      "checkedAt": "2026-12-18T08:06:45.797Z"
+    },
+    {
+      "key": "2f364de693114954",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Kırbiç: “Çiftçimizin en büyük sorunu gençleri tarımda tutabilmek” Trakya Birlik Yönetim Kurulu Başka",
+      "checkedAt": "2026-12-18T08:06:51.080Z"
+    },
+    {
+      "key": "7f07ea1e32c38007",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "ERGENE NEHRİ'NDEKİ KİRLİLİK YAPAY ZEKA DESTEKLİ KAMERALARLA İZLENİYOR Ergene Nehri'ndeki kirlilik ve",
+      "checkedAt": "2026-12-18T08:06:59.848Z"
+    },
+    {
+      "key": "92bb52b265573ce0",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "duplicate",
+      "snippet": "MİMAR MUSLİHİDDİN’DEN İKİ BRANŞTA ÜÇ MADALYA Uzunköprü Mimar Muslihiddin Mesleki ve Teknik Anadolu L",
+      "checkedAt": "2026-12-18T08:07:04.302Z"
+    },
+    {
+      "key": "f01016d7f2b6931f",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "SAADET PARTİSİ'NDEN BÜYÜKELÇİ YÖRÜK'E ZİYARET",
+      "snippet": "https://www.edirnegazetesi.com.tr/saadet-partisi-heyetinden-buyukelci-yoruk-e-ziyaret/52148/",
+      "checkedAt": "2026-12-18T08:07:30.128Z"
+    },
+    {
+      "key": "f84c5006e1d63b15",
+      "pageName": "İlkhaber Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "3 GÜNDÜR KAYIP OLAN KİŞİNİN CESEDİ DENİZDE BULUNDU Tekirdağ'da 3 gündür kayıp olarak aranan kişinin ",
+      "checkedAt": "2026-12-18T08:07:38.255Z"
+    },
+    {
+      "key": "1db2ec8bf3f97167",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "YENİ PARTİ’DEN YEDİ MADDELİK TÜRKİYE VİZYONU “Yeni Parti geliyor, yeni siyaset başlıyor” sloganıyla ",
+      "checkedAt": "2026-12-18T08:07:47.583Z"
+    },
+    {
+      "key": "13e58ff6b768f040",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "CHP Edirne İl Başkanı Özlem Becan ve beraberindeki heyet, Keşan Ticaret Borsasını ziyaret etti. Part",
+      "checkedAt": "2026-12-18T08:07:53.201Z"
+    },
+    {
+      "key": "16a98b47ee4ee753",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "custom_card",
+      "cardTitle": "Edirne'nin Tarımı İçin Yol Haritası Şart",
+      "snippet": "Kurban: “Edirne'nin tarımı için 2035'e uzanan sürdürülebilir yol haritası oluşturmalıyız” Edirne Ticaret Borsası Başkanı",
+      "checkedAt": "2026-12-18T08:08:16.272Z"
     }
   ],
-  "lastUpdated": "2026-12-18T07:37:29.730Z"
+  "lastUpdated": "2026-12-18T08:08:16.273Z"
 }
