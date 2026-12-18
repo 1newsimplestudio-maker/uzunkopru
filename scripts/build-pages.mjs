@@ -159,6 +159,35 @@ async function main() {
   try {
     const feed = await fetchUzunkopruNewsFeed();
     siteData.news = feed.items || [];
+    try {
+      const rawHist = JSON.parse(await fs.readFile(path.join(ROOT, 'data', 'published-news.json'), 'utf8'));
+      const allHist = Array.isArray(rawHist.published) ? rawHist.published : [];
+      const reversed = [...allHist].reverse();
+      siteData.newsHistory = {
+        published: reversed
+          .filter((x) => x.cardTitle && x.cardTitle !== 'SKIPPED')
+          .slice(0, 30)
+          .map((x) => ({
+            title: x.title || '',
+            cardTitle: x.cardTitle || '',
+            source: x.source || '',
+            visualMode: x.visualMode || 'custom_card',
+            provider: x.provider || '',
+            publishedAt: x.publishedAt || '',
+          })),
+        skipped: reversed
+          .filter((x) => x.cardTitle === 'SKIPPED')
+          .slice(0, 35)
+          .map((x) => ({
+            title: x.title || '',
+            source: x.source || '',
+            skipReason: x.skipReason || 'filtered',
+            publishedAt: x.publishedAt || '',
+          })),
+      };
+    } catch {
+      siteData.newsHistory = { published: [], skipped: [] };
+    }
     const sample = siteData.news[0];
     const [nPost, nStory] = await Promise.all([
       renderNewsCardBuffer({
