@@ -1,67 +1,6 @@
 {
   "items": [
     {
-      "key": "6cbce2e4a58649b5",
-      "pageName": "Edirne Valiliği",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "VALİ KARAKAYA'YA KURUM VE DERNEKLERDEN HAYIRLI OLSUN ZİYARETİ",
-      "snippet": "📌 Edirne Milletvekili Ahmet Baran Yazgan, 📌Uluslararası Tır Şoförleri Derneği Yönetim Kurulu Başkanı Sedat Kaplan ve Y",
-      "checkedAt": "2026-12-14T17:36:46.174Z"
-    },
-    {
-      "key": "368c907c176ae920",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "MEMUR-SEN'DEN İL MÜDÜRÜ SARI'YA ZİYARET",
-      "snippet": "EDİRNE MEMUR-SEN’DEN ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ İL MÜDÜRÜ AYŞE SARI’YA ZİYARET Edirne Memur-Sen İl Temsilcis",
-      "checkedAt": "2026-12-14T17:37:11.693Z"
-    },
-    {
-      "key": "66cc765eea060556",
-      "pageName": "Edirne Gazetesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KENT MÜZESİ'NDE DRAMA İLE TARİH",
-      "snippet": "EDİRNE KENT MÜZESİ’NDE TARİHİ DRAMA İLE YENİDEN CANLANDIRDILAR Nesneler konuştu, geçmiş canlandı! Çağdaş Drama Derneği E",
-      "checkedAt": "2026-12-14T17:37:35.775Z"
-    },
-    {
-      "key": "80124e3bbcc67e4b",
-      "pageName": "Edirne Valiliği",
-      "status": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "📌 Batı Trakya Türklerinin unutulmaz lideri merhum Dr. Sadık Ahmet’in eşi Işık Sadık Ahmet, oğlu Lev",
-      "checkedAt": "2026-12-14T18:06:38.695Z"
-    },
-    {
-      "key": "9d325fdeb8cd7ff3",
-      "pageName": "Edirne Postası",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "YILDIZ PARKI'NDA ÇALIŞMALAR SÜRÜYOR",
-      "snippet": "YILDIZ PARKINDAKİ ÇALIŞMALARDA SONA DOĞRU… Vatandaşların dinlenmek, çocuklarıyla vakit geçirmek ve doğayla iç içe zaman ",
-      "checkedAt": "2026-12-14T18:36:11.122Z"
-    },
-    {
-      "key": "3ce89e11dcc2b9fe",
-      "pageName": "Edirne Postası",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "Saraçlar'da Kadın Eli 80 Üreticiye Stant",
-      "snippet": "KADIN EL EMEKLERİ SARAÇLARDA… Edirne Belediyesi tarafından yeni yıl dolayısıyla Saraçlar Caddesi’nde kurulan Kadın El Em",
-      "checkedAt": "2026-12-14T18:36:39.243Z"
-    },
-    {
-      "key": "45343abffef119d8",
-      "pageName": "Edirne Postası",
-      "status": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "EDOSK, ISTRANCALARDA KIŞ YÜRÜYÜŞÜNDE… 20 doğasever, karla kaplanan Istrancalar’da zorlu ama unutulma",
-      "checkedAt": "2026-12-14T18:36:50.244Z"
-    },
-    {
       "key": "edc9fc3262a20ced",
       "pageName": "Anahtar Parti Edirne İl Başkanlığı",
       "status": "SKIPPED",
@@ -2554,7 +2493,67 @@
       "skipReason": "competitor_media_self_promo",
       "snippet": "Edirne Valiliğince ihya edilen Muradiye Mevlevihanesi'nde 102 yıl sonra yeniden Şeb-i Arus programı ",
       "checkedAt": "2026-12-18T07:06:11.700Z"
+    },
+    {
+      "key": "e9defd6aed43a559",
+      "pageName": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "UZUNKÖPRÜLÜ GENÇLERDEN SPORDA ÜÇ MADALYA",
+      "snippet": "🏆 İki Branşta Üç Madalya! Uzunköprü Mimar Muslihiddin Mesleki ve Teknik Anadolu Lisesi öğrencilerimiz, katıldıkları Oku",
+      "checkedAt": "2026-12-18T07:36:09.365Z"
+    },
+    {
+      "key": "d69e696b974af184",
+      "pageName": "Hür Gazete",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "DUR İKAZINA UYMAYAN ALKOLLÜ SÜRÜCÜYE 232 BİN TL CEZA",
+      "snippet": "POLİSİN DUR İKAZINA UYMAYAN ALKOLLÜ SÜRÜCÜYE 232 BİN 500 TL CEZA Polis ekiplerinin dur ihtarına uymayarak kaçan kamyonet",
+      "checkedAt": "2026-12-18T07:36:30.092Z"
+    },
+    {
+      "key": "029abce9670bd089",
+      "pageName": "Edirne Gazetesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "ISITAN ELLER PROJESİ ÖĞRENCİLERİN YÜZÜNÜ GÜLDÜRDÜ",
+      "snippet": "https://www.edirnegazetesi.com.tr/isitan-eller-projesi-ogrencilerin-yuzunu-guldurdu/52145/",
+      "checkedAt": "2026-12-18T07:36:51.959Z"
+    },
+    {
+      "key": "80021745a310735a",
+      "pageName": "Edirne'nin Sesi",
+      "status": "PUBLISHED",
+      "visualMode": "original_photo",
+      "cardTitle": "Öğrencilerden Akıllı Serum Takip Cihazı",
+      "snippet": "Serum Bitmeden Haber Veren Akıllı Sistem Geliştirdiler https://www.edirneninsesi.com.tr/serum-bitmeden-haber-veren-akill",
+      "checkedAt": "2026-12-18T07:37:14.506Z"
+    },
+    {
+      "key": "40d9367c33681670",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "Uzunköprü Belediyesi için yaptığımız takvimlerimizi teslim ettik. Bize uğramadan karar vermeyin 0537",
+      "checkedAt": "2026-12-18T07:37:19.037Z"
+    },
+    {
+      "key": "4d4ce0b20b59c669",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "other_province_main_subject",
+      "snippet": "https://www.edirnegazetesi.com.tr/vize-basvurularinda-vfs-ye-gecici-tedbir/52144/",
+      "checkedAt": "2026-12-18T07:37:25.185Z"
+    },
+    {
+      "key": "69e7fe5889b7efae",
+      "pageName": "Hür Gazete",
+      "status": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "snippet": "2027 yeni yıl takvimlerimizi teslim etmeye devam ediyoruz.Serem Köy Muhtarlığına bizleri tercih etti",
+      "checkedAt": "2026-12-18T07:37:29.730Z"
     }
   ],
-  "lastUpdated": "2026-12-18T07:06:11.700Z"
+  "lastUpdated": "2026-12-18T07:37:29.730Z"
 }
