@@ -1,12 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/kibris-gazisi-serbest-son-yolculuguna-ugurlandi/202798",
-      "title": "Kıbrıs gazisi Serbest, son yolculuğuna uğurlandı",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-14T14:15:53.432Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/vatandas-kestanenin-ustunu-cizdi/202789",
       "title": "Vatandaş kestanenin üstünü çizdi",
       "cardTitle": "EDİRNE PAZARI'NDA KESTANENİN KİLOSU 500 TL OLDU",
@@ -577,7 +571,15 @@
       "visualMode": "original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-18T08:16:13.472Z"
+    },
+    {
+      "link": "https://www.batiekspres.com/gundem/kesan-da-kati-yakit-ve-kazan-dairesi-denetimleri-suruyor-229340",
+      "title": "Keşan’da Katı Yakıt ve Kazan Dairesi Denetimleri Sürüyor",
+      "cardTitle": "KEŞAN BELEDİYESİ'NDEN KATI YAKIT VE KAZAN DAİRESİ DENETİMİ",
+      "visualMode": "original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-18T09:16:26.232Z"
     }
   ],
-  "lastUpdated": "2026-12-18T08:16:13.472Z"
+  "lastUpdated": "2026-12-18T09:16:26.232Z"
 }
