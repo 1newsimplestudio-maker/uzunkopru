@@ -531,8 +531,8 @@ export async function runScheduledTask(taskName, opts = {}) {
       return { skipped: true, reason: 'already_published', postId: existing.id, scheduled: existing.isScheduled };
     }
 
-    const target1200 = getIstanbulTargetUnix(trNow.dateIso, 12, 0);
-    const canPreSchedule = !force && trNow.dayOfWeek === 3 && target1200 - trNow.nowUnix >= MIN_SCHEDULE_LEAD_SEC;
+    const target1000 = getIstanbulTargetUnix(trNow.dateIso, 10, 0);
+    const canPreSchedule = !force && trNow.dayOfWeek === 1 && target1000 - trNow.nowUnix >= MIN_SCHEDULE_LEAD_SEC;
 
     const groupData = await fetchUzunkopruGroupData();
     const standings = groupData.standings;
@@ -546,9 +546,9 @@ export async function runScheduledTask(taskName, opts = {}) {
           filename: 'puan-durumu-post.png',
           message: standings.caption,
           published: false,
-          scheduledPublishTime: target1200,
+          scheduledPublishTime: target1000,
         });
-        console.log(`⏰ Puan durumu gönderisi tam 12:00:00 TR için Facebook'a planlandı:`, postRes.post_id || postRes.id);
+        console.log(`⏰ Puan durumu gönderisi tam 10:00:00 TR için Facebook'a planlandı:`, postRes.post_id || postRes.id);
       } else {
         const postRes = await fbPostPhoto(pageId, token, postPng, {
           filename: 'puan-durumu-post.png',
@@ -609,8 +609,8 @@ export async function runDailyWatchdog(opts = {}) {
     }
   }
 
-  // 4) Haftalık Puan Durumu: Sadece Çarşamba (3) 12:00 (telafi penceresi sadece 12:15 - 12:55)
-  if (tr.dayOfWeek === 3 && tr.hour === 12 && tr.minute >= 15 && tr.minute <= 55) {
+  // 4) Haftalık Puan Durumu: Sadece Pazartesi (1) 10:00 (telafi penceresi sadece 10:15 - 10:55)
+  if (tr.dayOfWeek === 1 && tr.hour === 10 && tr.minute >= 15 && tr.minute <= 55) {
     try {
       await runScheduledTask('standings', { ...opts, quietIfDone: true });
     } catch (err) {

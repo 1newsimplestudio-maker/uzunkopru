@@ -13,11 +13,12 @@ async function loadLocalAssets() {
   if (cachedAssets) return cachedAssets;
 
   const base = path.join(process.cwd(), 'assets');
-  const [f500, f700, f800, logoBuf, bgBuf] = await Promise.all([
+  const [f500, f700, f800, logoBuf, logoWhiteBuf, bgBuf] = await Promise.all([
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-500.ttf')),
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-700.ttf')),
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-800.ttf')),
     fs.readFile(path.join(base, 'img', 'logo.jpg')),
+    fs.readFile(path.join(base, 'img', 'logo-white.png')),
     fs.readFile(path.join(base, 'img', 'bridge-bg.jpg')),
   ]);
 
@@ -28,6 +29,7 @@ async function loadLocalAssets() {
       { name: 'PlusJakarta', data: toArrayBuffer(f800), weight: 800, style: 'normal' },
     ],
     brandLogoUri: `data:image/jpeg;base64,${logoBuf.toString('base64')}`,
+    logoWhiteUri: `data:image/png;base64,${logoWhiteBuf.toString('base64')}`,
     bgUri: `data:image/jpeg;base64,${bgBuf.toString('base64')}`,
   };
   return cachedAssets;
@@ -709,9 +711,25 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
   const nextHomeLogo = nextMatch ? await loadTeamLogoDataUri(nextMatch.home.id) : null;
   const nextAwayLogo = nextMatch ? await loadTeamLogoDataUri(nextMatch.away.id) : null;
 
-  const padTop = isStory ? 135 : 32;
-  const padBottom = isStory ? 145 : 28;
-  const rowPy = isStory ? 15 : 6;
+  const padX = isStory ? 62 : 56;
+  const padTop = isStory ? 82 : 40;
+  const padBottom = isStory ? 62 : 34;
+
+  const gold = '#f4c55e';
+  const green = '#4ade80';
+  const red = '#f87171';
+  const muted = '#b2c6da';
+  const hairline = '1px solid rgba(255, 255, 255, 0.11)';
+
+  const botH = isStory ? 500 : 340;
+  const logoSize = isStory ? 186 : 132;
+  const rowCount = standings.rows.length || 11;
+  const rowPy = isStory ? (rowCount <= 11 ? 15 : 10) : rowCount <= 11 ? 10 : 7;
+  const crestBox = isStory ? 38 : 30;
+  const crestImg = isStory ? 32 : 26;
+
+  const uz = standings.uzunkopru;
+  const uzLogoUri = uz ? logoByTeamId.get(uz.teamId) : null;
 
   const element = h(
     'div',
@@ -722,26 +740,16 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
         height,
         display: 'flex',
         flexDirection: 'column',
-        backgroundImage: 'linear-gradient(160deg, #08182b 0%, #102a47 50%, #163332 100%)',
+        justifyContent: 'space-between',
+        backgroundColor: '#091817',
+        backgroundImage:
+          'linear-gradient(155deg, #081612 0%, #09181d 55%, #0a1626 100%)',
         color: '#ffffff',
         fontFamily: 'PlusJakarta',
         overflow: 'hidden',
       },
     },
-    h('img', {
-      src: assets.bgUri,
-      width,
-      height: isStory ? 720 : 450,
-      style: {
-        position: 'absolute',
-        bottom: 0,
-        left: 0,
-        width,
-        height: isStory ? 720 : 450,
-        objectFit: 'cover',
-        opacity: 0.25,
-      },
-    }),
+    // Sağ üst yumuşak altın-yeşil radyal ışık
     h('div', {
       style: {
         position: 'absolute',
@@ -750,10 +758,44 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
         width,
         height,
         backgroundImage:
-          'linear-gradient(180deg, rgba(8, 22, 38, 0.74) 0%, rgba(8, 22, 38, 0.62) 55%, rgba(8, 22, 38, 0.9) 100%), radial-gradient(circle at 80% 10%, rgba(244, 208, 63, 0.2) 0%, rgba(8, 22, 38, 0) 55%)',
+          'radial-gradient(circle at 84% 10%, rgba(244, 197, 94, 0.15) 0%, rgba(34, 197, 94, 0.08) 32%, rgba(9, 24, 23, 0) 64%)',
       },
     }),
 
+    // Alt kısımda yumuşak geçişli Uzunköprü Taş Köprü silueti
+    h(
+      'div',
+      {
+        style: {
+          position: 'absolute',
+          bottom: 0,
+          left: 0,
+          width,
+          height: botH,
+          overflow: 'hidden',
+          display: 'flex',
+        },
+      },
+      h('img', {
+        src: assets.bgUri,
+        width,
+        height: botH,
+        style: { width, height: botH, objectFit: 'cover', opacity: 0.28 },
+      }),
+      h('div', {
+        style: {
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          width,
+          height: botH,
+          backgroundImage:
+            'linear-gradient(180deg, #09181d 0%, rgba(9, 24, 29, 0.86) 38%, rgba(8, 18, 24, 0.72) 100%)',
+        },
+      })
+    ),
+
+    // ANA İÇERİK
     h(
       'div',
       {
@@ -764,81 +806,140 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
           justifyContent: 'space-between',
           width: '100%',
           height: '100%',
-          padding: `${padTop}px ${isStory ? 52 : 48}px ${padBottom}px ${isStory ? 52 : 48}px`,
+          padding: `${padTop}px ${padX}px ${padBottom}px ${padX}px`,
         },
       },
-
-      // 1. HEADER
+      // 1. ÜST BAŞLIK + BEYAZ LOGO
       h(
         'div',
         {
           style: {
             display: 'flex',
             flexDirection: 'row',
-            alignItems: 'center',
             justifyContent: 'space-between',
+            alignItems: 'flex-start',
             width: '100%',
           },
         },
         h(
           'div',
-          { style: { display: 'flex', flexDirection: 'row', alignItems: 'center' } },
-          h('img', {
-            src: assets.brandLogoUri,
-            width: isStory ? 80 : 66,
-            height: isStory ? 80 : 66,
-            style: { borderRadius: 40, border: '3px solid #f4d03f', marginRight: 16 },
-          }),
+          { style: { display: 'flex', flexDirection: 'column' } },
           h(
             'div',
-            { style: { display: 'flex', flexDirection: 'column' } },
+            {
+              style: {
+                display: 'flex',
+                fontSize: isStory ? 22 : 17,
+                fontWeight: 800,
+                letterSpacing: '2px',
+                color: gold,
+              },
+            },
+            'UZUNKÖPRÜSPOR  •  HAFTALIK BÜLTEN'
+          ),
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                fontSize: isStory ? 56 : 42,
+                fontWeight: 800,
+                color: '#ffffff',
+                lineHeight: 1.05,
+                marginTop: isStory ? 8 : 4,
+                letterSpacing: '-0.6px',
+              },
+            },
+            'PUAN DURUMU'
+          ),
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                fontSize: isStory ? 24 : 19,
+                fontWeight: 500,
+                color: muted,
+                marginTop: isStory ? 8 : 4,
+              },
+            },
+            `${standings.competition}  •  ${standings.dateShort}`
+          ),
+          h('div', {
+            style: {
+              display: 'flex',
+              width: 84,
+              height: 3,
+              backgroundColor: gold,
+              marginTop: isStory ? 18 : 12,
+            },
+          })
+        ),
+        h('img', {
+          src: assets.logoWhiteUri,
+          width: logoSize,
+          height: logoSize,
+          style: { width: logoSize, height: logoSize, marginTop: -8 },
+        })
+      ),
+
+      // STORY ÖZEL: UZUNKÖPRÜSPOR ÖZET BANDI
+      isStory && uz
+        ? h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                flexDirection: 'row',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                width: '100%',
+                backgroundColor: 'rgba(13, 34, 28, 0.72)',
+                borderTop: hairline,
+                borderBottom: hairline,
+                borderLeft: `5px solid ${gold}`,
+                padding: '22px 24px',
+              },
+            },
             h(
               'div',
-              { style: { fontSize: isStory ? 31 : 27, fontWeight: 800, color: '#f7df9d', letterSpacing: '0.4px' } },
-              'HAFTALIK PUAN DURUMU'
+              { style: { display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 18 } },
+              uzLogoUri
+                ? h('img', {
+                    src: uzLogoUri,
+                    width: 72,
+                    height: 72,
+                    style: { width: 72, height: 72, objectFit: 'contain' },
+                  })
+                : ShieldFallback(64),
+              h(
+                'div',
+                { style: { display: 'flex', flexDirection: 'column', gap: 4 } },
+                h(
+                  'div',
+                  { style: { display: 'flex', fontSize: 28, fontWeight: 800, color: gold } },
+                  'Uzunköprüspor'
+                ),
+                h(
+                  'div',
+                  { style: { display: 'flex', fontSize: 20, fontWeight: 500, color: muted } },
+                  `${uz.played} Maç  •  ${uz.won}G ${uz.drawn}B ${uz.lost}M  •  AV: ${uz.gd > 0 ? `+${uz.gd}` : uz.gd}`
+                )
+              )
             ),
             h(
               'div',
-              { style: { fontSize: isStory ? 21 : 18, fontWeight: 600, color: '#c6d8ec', marginTop: 2 } },
-              `${standings.competition} • Uzunköprüspor`
+              { style: { display: 'flex', fontSize: 34, fontWeight: 800, color: '#ffffff' } },
+              `${uz.rank}. Sıra  •  ${uz.points} Puan`
             )
           )
-        ),
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              alignItems: 'center',
-              backgroundColor: 'rgba(244, 208, 63, 0.14)',
-              border: '1.5px solid #f4d03f',
-              borderRadius: 999,
-              padding: isStory ? '10px 22px' : '8px 18px',
-              fontSize: isStory ? 20 : 18,
-              fontWeight: 700,
-              color: '#fdf3d4',
-            },
-          },
-          standings.dateShort
-        )
-      ),
+        : null,
 
-      // 2. STANDINGS TABLE
+      // 2. EDİTORYAL YAYIN TABLOSU (Dış kutu yok, ince çizgiler)
       h(
         'div',
-        {
-          style: {
-            display: 'flex',
-            flexDirection: 'column',
-            width: '100%',
-            backgroundColor: 'rgba(9, 23, 41, 0.80)',
-            border: '1.5px solid rgba(244, 208, 63, 0.30)',
-            borderRadius: isStory ? 28 : 24,
-            padding: isStory ? '26px 26px' : '12px 20px',
-            gap: isStory ? 9 : 4,
-          },
-        },
-        // Table Header Row
+        { style: { display: 'flex', flexDirection: 'column', width: '100%' } },
+        // Başlık satırı
         h(
           'div',
           {
@@ -846,28 +947,38 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
               display: 'flex',
               flexDirection: 'row',
               alignItems: 'center',
-              padding: isStory ? '6px 14px 12px 14px' : '4px 12px 8px 12px',
-              borderBottom: '1px solid rgba(255, 255, 255, 0.14)',
-              fontSize: isStory ? 18 : 16,
+              padding: isStory ? '12px 12px' : '9px 10px',
+              borderTop: hairline,
+              borderBottom: '1.5px solid rgba(244, 197, 94, 0.42)',
+              fontSize: isStory ? 18 : 15,
               fontWeight: 800,
-              color: '#f4d03f',
+              color: gold,
               letterSpacing: '1px',
             },
           },
-          h('div', { style: { display: 'flex', width: 52, justifyContent: 'center' } }, '#'),
-          h('div', { style: { display: 'flex', flex: 1, paddingLeft: 8 } }, 'TAKIM'),
-          h('div', { style: { display: 'flex', width: 58, justifyContent: 'center' } }, 'O'),
-          h('div', { style: { display: 'flex', width: 58, justifyContent: 'center' } }, 'G'),
-          h('div', { style: { display: 'flex', width: 58, justifyContent: 'center' } }, 'B'),
-          h('div', { style: { display: 'flex', width: 58, justifyContent: 'center' } }, 'M'),
-          h('div', { style: { display: 'flex', width: 68, justifyContent: 'center' } }, 'AV'),
-          h('div', { style: { display: 'flex', width: 68, justifyContent: 'center' } }, 'P')
+          h('div', { style: { display: 'flex', width: 46, justifyContent: 'center' } }, '#'),
+          h('div', { style: { display: 'flex', flex: 1, paddingLeft: 10 } }, 'TAKIM'),
+          h('div', { style: { display: 'flex', width: 54, justifyContent: 'center' } }, 'O'),
+          h('div', { style: { display: 'flex', width: 54, justifyContent: 'center' } }, 'G'),
+          h('div', { style: { display: 'flex', width: 54, justifyContent: 'center' } }, 'B'),
+          h('div', { style: { display: 'flex', width: 54, justifyContent: 'center' } }, 'M'),
+          h('div', { style: { display: 'flex', width: 64, justifyContent: 'center' } }, 'AV'),
+          h('div', { style: { display: 'flex', width: 62, justifyContent: 'center' } }, 'P')
         ),
 
-        // Team Rows
-        ...standings.rows.map((r) => {
+        // Takım satırları
+        ...standings.rows.map((r, idx) => {
           const logoUri = logoByTeamId.get(r.teamId);
-          const isUz = r.isUzunkopru;
+          const isUz = Boolean(r.isUzunkopru);
+          const isLead = r.rank === 1;
+          const rowBg = isUz
+            ? 'linear-gradient(90deg, rgba(244, 197, 94, 0.28) 0%, rgba(22, 163, 74, 0.20) 100%)'
+            : isLead
+            ? 'rgba(34, 197, 94, 0.12)'
+            : idx % 2 === 1
+            ? 'rgba(255, 255, 255, 0.03)'
+            : 'transparent';
+
           return h(
             'div',
             {
@@ -875,19 +986,14 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
                 display: 'flex',
                 flexDirection: 'row',
                 alignItems: 'center',
-                padding: `${rowPy}px ${isStory ? 14 : 12}px`,
-                borderRadius: isStory ? 16 : 13,
-                backgroundColor: isUz
-                  ? 'rgba(244, 208, 63, 0.22)'
-                  : r.rank === 1
-                  ? 'rgba(46, 204, 113, 0.12)'
-                  : 'rgba(255, 255, 255, 0.035)',
-                border: isUz
-                  ? '2px solid #f4d03f'
-                  : '1px solid rgba(255, 255, 255, 0.05)',
+                padding: `${rowPy}px ${isStory ? 12 : 10}px`,
+                backgroundImage: isUz ? rowBg : undefined,
+                backgroundColor: isUz ? undefined : rowBg,
+                borderLeft: isUz ? `5px solid ${gold}` : isLead ? `4px solid ${green}` : '4px solid transparent',
+                borderBottom: hairline,
                 fontSize: isStory ? 23 : 19,
-                fontWeight: isUz ? 800 : 600,
-                color: isUz ? '#fff9dc' : '#edf4fc',
+                fontWeight: isUz || isLead ? 800 : 500,
+                color: isUz ? gold : '#ffffff',
               },
             },
             h(
@@ -895,10 +1001,10 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
               {
                 style: {
                   display: 'flex',
-                  width: 52,
+                  width: 46,
                   justifyContent: 'center',
                   fontWeight: 800,
-                  color: isUz ? '#f4d03f' : r.rank === 1 ? '#5ce196' : '#a7bfd9',
+                  color: isUz ? gold : isLead ? green : muted,
                 },
               },
               String(r.rank)
@@ -912,7 +1018,7 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
                   flexDirection: 'row',
                   alignItems: 'center',
                   gap: isStory ? 14 : 12,
-                  paddingLeft: 8,
+                  paddingLeft: 10,
                 },
               },
               h(
@@ -922,17 +1028,15 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    width: isStory ? 44 : 32,
-                    height: isStory ? 44 : 32,
-                    borderRadius: 22,
-                    backgroundColor: 'rgba(255, 255, 255, 0.94)',
+                    width: crestBox,
+                    height: crestBox,
                   },
                 },
                 logoUri
                   ? h('img', {
                       src: logoUri,
-                      width: isStory ? 34 : 25,
-                      height: isStory ? 34 : 25,
+                      width: crestImg,
+                      height: crestImg,
                       style: { objectFit: 'contain' },
                     })
                   : ShieldFallback(isStory ? 26 : 20)
@@ -942,25 +1046,26 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
                 {
                   style: {
                     display: 'flex',
-                    color: isUz ? '#f7df87' : '#ffffff',
-                    fontWeight: isUz ? 800 : 700,
+                    color: isUz ? gold : '#ffffff',
+                    fontWeight: isUz || isLead ? 800 : 600,
                   },
                 },
                 r.teamName
               )
             ),
-            h('div', { style: { display: 'flex', width: 58, justifyContent: 'center', color: '#cfe0f3' } }, String(r.played)),
-            h('div', { style: { display: 'flex', width: 58, justifyContent: 'center', color: '#cfe0f3' } }, String(r.won)),
-            h('div', { style: { display: 'flex', width: 58, justifyContent: 'center', color: '#cfe0f3' } }, String(r.drawn)),
-            h('div', { style: { display: 'flex', width: 58, justifyContent: 'center', color: '#cfe0f3' } }, String(r.lost)),
+            h('div', { style: { display: 'flex', width: 54, justifyContent: 'center', color: muted } }, String(r.played)),
+            h('div', { style: { display: 'flex', width: 54, justifyContent: 'center', color: muted } }, String(r.won)),
+            h('div', { style: { display: 'flex', width: 54, justifyContent: 'center', color: muted } }, String(r.drawn)),
+            h('div', { style: { display: 'flex', width: 54, justifyContent: 'center', color: muted } }, String(r.lost)),
             h(
               'div',
               {
                 style: {
                   display: 'flex',
-                  width: 68,
+                  width: 64,
                   justifyContent: 'center',
-                  color: r.gd > 0 ? '#7de8ab' : r.gd < 0 ? '#ff9d9d' : '#cfe0f3',
+                  fontWeight: 800,
+                  color: r.gd > 0 ? green : r.gd < 0 ? red : muted,
                 },
               },
               r.gd > 0 ? `+${r.gd}` : String(r.gd)
@@ -970,11 +1075,11 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
               {
                 style: {
                   display: 'flex',
-                  width: 68,
+                  width: 62,
                   justifyContent: 'center',
                   fontWeight: 800,
-                  fontSize: isStory ? 26 : 21,
-                  color: isUz ? '#f4d03f' : '#ffffff',
+                  fontSize: isStory ? 25 : 21,
+                  color: isUz ? gold : '#ffffff',
                 },
               },
               String(r.points)
@@ -983,7 +1088,7 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
         })
       ),
 
-      // 3. NEXT MATCH BANNER (if available)
+      // 3. SIRADAKİ MAÇ ŞERİDİ
       nextMatch
         ? h(
             'div',
@@ -994,74 +1099,76 @@ export async function renderStandingsCardBuffer(standings, nextMatch, type = 'po
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 width: '100%',
-                backgroundColor: 'rgba(244, 208, 63, 0.14)',
-                border: '1.5px solid rgba(244, 208, 63, 0.45)',
-                borderRadius: isStory ? 22 : 18,
-                padding: isStory ? '22px 28px' : '11px 22px',
+                backgroundColor: 'rgba(9, 23, 35, 0.72)',
+                borderTop: hairline,
+                borderBottom: hairline,
+                borderLeft: `4px solid ${green}`,
+                padding: isStory ? '22px 24px' : '14px 20px',
               },
             },
             h(
               'div',
-              { style: { display: 'flex', flexDirection: 'column' } },
+              { style: { display: 'flex', flexDirection: 'column', gap: 4 } },
               h(
                 'div',
-                { style: { display: 'flex', fontSize: isStory ? 16 : 14, fontWeight: 800, color: '#f4d03f', letterSpacing: '1.8px' } },
+                {
+                  style: {
+                    display: 'flex',
+                    fontSize: isStory ? 16 : 13,
+                    fontWeight: 800,
+                    color: gold,
+                    letterSpacing: '1.6px',
+                  },
+                },
                 'SIRADAKİ MAÇ'
               ),
               h(
                 'div',
-                { style: { display: 'flex', fontSize: isStory ? 22 : 19, fontWeight: 800, color: '#ffffff', marginTop: 2 } },
-                `${nextMatch.home.name}  -  ${nextMatch.away.name}`
+                { style: { display: 'flex', fontSize: isStory ? 25 : 20, fontWeight: 800, color: '#ffffff' } },
+                `${nextMatch.home.name} – ${nextMatch.away.name}`
               )
             ),
             h(
               'div',
               { style: { display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 12 } },
               nextHomeLogo
-                ? h(
-                    'div',
-                    {
-                      style: {
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        width: isStory ? 44 : 38,
-                        height: isStory ? 44 : 38,
-                        borderRadius: 22,
-                        backgroundColor: 'rgba(255,255,255,0.94)',
-                      },
-                    },
-                    h('img', { src: nextHomeLogo, width: isStory ? 34 : 28, height: isStory ? 34 : 28, style: { objectFit: 'contain' } })
-                  )
+                ? h('img', {
+                    src: nextHomeLogo,
+                    width: isStory ? 40 : 34,
+                    height: isStory ? 40 : 34,
+                    style: { objectFit: 'contain' },
+                  })
                 : null,
               h(
                 'div',
-                { style: { display: 'flex', fontSize: isStory ? 19 : 17, fontWeight: 700, color: '#fdf2cf' } },
+                { style: { display: 'flex', fontSize: isStory ? 21 : 17, fontWeight: 800, color: gold } },
                 `${nextMatch.dateShort} • ${nextMatch.kickoffTime}`
               ),
               nextAwayLogo
-                ? h(
-                    'div',
-                    {
-                      style: {
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        width: isStory ? 44 : 38,
-                        height: isStory ? 44 : 38,
-                        borderRadius: 22,
-                        backgroundColor: 'rgba(255,255,255,0.94)',
-                      },
-                    },
-                    h('img', { src: nextAwayLogo, width: isStory ? 34 : 28, height: isStory ? 34 : 28, style: { objectFit: 'contain' } })
-                  )
+                ? h('img', {
+                    src: nextAwayLogo,
+                    width: isStory ? 40 : 34,
+                    height: isStory ? 40 : 34,
+                    style: { objectFit: 'contain' },
+                  })
                 : null
             )
           )
         : null,
 
-      // 4. FOOTER
-      FollowFooter('Uzunköprüspor haberleri ve haftalık puan durumu için takip edin!', !isStory)
+      // 4. ALT BÜLTEN İMZASI
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            fontSize: isStory ? 20 : 16,
+            fontWeight: 500,
+            color: muted,
+          },
+        },
+        "Uzunköprü'de Yaşam  •  Sarı-Yeşil Spor Bülteni"
+      )
     )
   );
 

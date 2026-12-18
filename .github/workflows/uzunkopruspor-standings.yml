@@ -1,4 +1,4 @@
-name: Uzunkopruspor Haftalik Puan Durumu (Carsamba)
+name: Uzunkopruspor Haftalik Puan Durumu (Pazartesi 10:00)
 
 on:
   workflow_dispatch:
