@@ -1,6 +1,12 @@
+// Uzunköprü'de Yaşam — Birleşik Akıllı Haber & Kurum Sayfası Otomasyonu (Saatlik)
+// 1) 8 RSS/Web kaynağı + 25 Facebook sayfasını tek havuzda tarar ve olay bazlı tekilleştirir
+// 2) Rakip medya fotoğraflarını yasaklar; resmi kurum fotoğraflarında SHA-1 tekrarı & konu uyumu denetler
+// 3) "Görsele muhtaç" içerikleri (fotoğraf yoksa) eler; 3 katmanlı ücretsiz AI zinciri kullanır (Gemini -> OpenRouter -> Groq)
+
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
@@ -10,46 +16,35 @@ import { fetchRecentPagePosts, runDailyWatchdog } from './daily-tasks.mjs';
 
 const execFileAsync = promisify(execFile);
 
-function findChromeBinary() {
-  const candidates = [
-    process.env.CHROME_PATH,
-    '/usr/bin/google-chrome',
-    '/usr/bin/google-chrome-stable',
-    '/usr/bin/chromium-browser',
-    '/usr/bin/chromium',
-    'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
-    'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
-  ].filter(Boolean);
-  return candidates.find((p) => fs.existsSync(p)) || null;
-}
-
 const GRAPH_VERSION = 'v22.0';
 const STATE_FILE = 'data/published-news.json';
-const FB_PAGES_STATE_FILE = 'data/published-fb-pages.json';
-const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash-lite'];
+const LEGACY_FB_STATE_FILE = 'data/published-fb-pages.json';
+
+const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-2.5-flash-lite'];
+const OPENROUTER_VISION_MODELS = ['google/gemma-3-27b-it:free'];
+const OPENROUTER_TEXT_MODELS = ['meta-llama/llama-3.3-70b-instruct:free', 'openrouter/free'];
+const GROQ_MODELS = ['llama-3.3-70b-versatile'];
 
 const TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
 const TR_DAYS = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
 
-function formatIstanbulDateTime(ms = Date.now()) {
-  const tr = new Date(ms + 3 * 3600 * 1000);
-  const d = tr.getUTCDate();
-  const m = TR_MONTHS[tr.getUTCMonth()];
-  const y = tr.getUTCFullYear();
-  const dayName = TR_DAYS[tr.getUTCDay()];
-  const hh = String(tr.getUTCHours()).padStart(2, '0');
-  const mm = String(tr.getUTCMinutes()).padStart(2, '0');
-  return `${d} ${m} ${y} ${dayName}, Saat ${hh}:${mm}`;
-}
-
 const pageId = process.env.FB_PAGE_ID;
 const fbToken = process.env.FB_PAGE_ACCESS_TOKEN;
-const geminiKeys = (process.env.GEMINI_API_KEY || '')
-  .split(',')
+const geminiKeys = [
+  ...(process.env.GEMINI_API_KEY || '').split(','),
+  ...(process.env.GEMINI_FB_API_KEY || '').split(','),
+]
   .map((k) => k.trim())
-  .filter(Boolean);
+  .filter((k, idx, arr) => Boolean(k) && arr.indexOf(k) === idx);
+const openRouterKey = String(process.env.OPENROUTER_API_KEY || '').trim();
+const groqKey = String(process.env.GROQ_API_KEY || '').trim();
+
 const mode = process.env.MODE || 'both';
 const dryRun = process.env.DRY_RUN === 'true';
+const maxAgeHours = Math.max(1, Number(process.env.MAX_AGE_HOURS || 12));
+const maxPostsPerRun = Math.max(1, Math.min(10, Number(process.env.MAX_POSTS_PER_RUN || 2)));
+const maxAlbumPhotos = 6;
+const targetQuery = (process.env.TARGET_QUERY || '').trim().toLocaleLowerCase('tr-TR');
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -59,25 +54,74 @@ const RSS_FEEDS = [
     url: 'https://www.uzataosb.org.tr/tr/osb-paylasimlari/',
     isGoogle: false,
     type: 'uzataosb_html',
-    alwaysLocal: true,
+    scope: 'uzunkopru',
+    category: 'institution',
+    isMediaSource: false,
   },
-  { name: 'Uzunköprü Hür Gazete', url: 'https://uzunkopruhurgazete.com/feed/', isGoogle: false },
-  { name: 'Hudut Gazetesi', url: 'https://www.hudutgazetesi.com/rss', isGoogle: false },
-  { name: 'Edirne Haber', url: 'https://www.edirnehaber.org/rss', isGoogle: false },
-  { name: 'Edirne Ahval', url: 'https://www.edirneahval.com/rss', isGoogle: false },
-  { name: 'Batı Ekspres', url: 'https://www.batiekspres.com/rss', isGoogle: false },
-  { name: 'Edirne Sonhaber', url: 'https://www.edirnesonhaber.com/rss', isGoogle: false },
+  { name: 'Uzunköprü Hür Gazete', url: 'https://uzunkopruhurgazete.com/feed/', isGoogle: false, scope: 'uzunkopru', category: 'media', isMediaSource: true },
+  { name: 'Hudut Gazetesi', url: 'https://www.hudutgazetesi.com/rss', isGoogle: false, scope: 'regional', category: 'media', isMediaSource: true },
+  { name: 'Edirne Haber', url: 'https://www.edirnehaber.org/rss', isGoogle: false, scope: 'regional', category: 'media', isMediaSource: true },
+  { name: 'Edirne Ahval', url: 'https://www.edirneahval.com/rss', isGoogle: false, scope: 'regional', category: 'media', isMediaSource: true },
+  { name: 'Batı Ekspres', url: 'https://www.batiekspres.com/rss', isGoogle: false, scope: 'regional', category: 'media', isMediaSource: true },
+  { name: 'Edirne Sonhaber', url: 'https://www.edirnesonhaber.com/rss', isGoogle: false, scope: 'regional', category: 'media', isMediaSource: true },
   {
     name: 'Google Haberler',
     url: 'https://news.google.com/rss/search?q=Uzunk%C3%B6pr%C3%BC+when:1d&hl=tr&gl=TR&ceid=TR:tr',
     isGoogle: true,
+    scope: 'uzunkopru',
+    category: 'media',
+    isMediaSource: true,
   },
 ];
 
-const BLOCKED_RE =
-  /hava durumu|saatlik hava|namaz vakit|imsakiye|nöbetçi eczane|günlük burç|haftalık burç|altın fiyat|döviz kuru|sayısal loto|şans topu|süper loto|uzunköprüspor.*puan durumu|vefat ve başsağlığı|vefat ilanı|vefat etti/i;
+const MONITORED_PAGES = [
+  // Uzunköprü Resmi Kurum, Oda, Eğitim ve Spor
+  { name: 'Uzunköprü Belediyesi', url: 'https://www.facebook.com/uzunkoprubel', category: 'municipality', scope: 'uzunkopru', method: 'chrome' },
+  { name: 'Ediz Martin (Uzunköprü Belediye Başkanı)', url: 'https://www.facebook.com/ediz.martin.9', category: 'mayor', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Uzunköprü İlçe Milli Eğitim Müdürlüğü', url: 'https://www.facebook.com/profile.php?id=100093362911248', category: 'education', scope: 'uzunkopru', method: 'chrome' },
+  { name: 'Uzunköprü Uygulamalı Bilimler Yüksekokulu', url: 'https://www.facebook.com/uubyobvs', category: 'education', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Uzunköprü Ticaret ve Sanayi Odası (UTSO)', url: 'https://www.facebook.com/UTSO22', category: 'chamber', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Uzunköprüspor Kulübü 1970', url: 'https://www.facebook.com/profile.php?id=61550648086680', category: 'sport', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Uzunköprüspor Futbol Akademisi 1970', url: 'https://www.facebook.com/22UZKOP22', category: 'sport', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Hür Gazete', url: 'https://www.facebook.com/UzunkopruHurGazete', category: 'media', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Uzunköprü Gazetesi', url: 'https://www.facebook.com/profile.php?id=61581123808995', category: 'media', scope: 'uzunkopru', method: 'plugin' },
 
-// Rakip yerel gazete ve haber sitelerinin kendi ofis ziyaretlerini, takip/abonelik duyurularını ve marka etiketlerini engelleyen kalkan
+  // Siyasi Parti / Teşkilatlar (Kesin Tarafsızlık)
+  { name: 'CHP Uzunköprü İlçe Başkanlığı', url: 'https://www.facebook.com/ChpUzunkopru', category: 'party', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'İYİ Parti Uzunköprü İlçe Başkanlığı', url: 'https://www.facebook.com/iyipartiuzunkopru22', category: 'party', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Uzunköprü Ülkü Ocağı', url: 'https://www.facebook.com/UzunkopruUlkuOcagi', category: 'party', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Anahtar Parti Edirne İl Başkanlığı', url: 'https://www.facebook.com/profile.php?id=61574275223635', category: 'party', scope: 'regional', method: 'plugin' },
+
+  // Edirne İl Geneli Kurumlar
+  { name: 'Edirne Valiliği', url: 'https://www.facebook.com/evalilik22', category: 'institution', scope: 'province', method: 'plugin' },
+  { name: 'Trakya Üniversitesi', url: 'https://www.facebook.com/trakyauniversitesirektorlugu', category: 'education', scope: 'province', method: 'plugin' },
+  { name: 'T.C. Edirne Belediye Başkanlığı', url: 'https://www.facebook.com/edirnebelediyebaskanligi', category: 'municipality', scope: 'regional', method: 'plugin' },
+  { name: 'Edirne SYDV', url: 'https://www.facebook.com/edirne.sydv', category: 'institution', scope: 'province', method: 'plugin' },
+  { name: 'Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü', url: 'https://www.facebook.com/EdirneAileveSosyalHizmetler', category: 'institution', scope: 'province', method: 'plugin' },
+
+  // Komşu İlçe Belediyeleri ve Edirne Yerel Basını
+  { name: 'Keşan Belediyesi', url: 'https://www.facebook.com/kesanbeltr', category: 'municipality', scope: 'regional', method: 'chrome' },
+  { name: 'Havsa Belediyesi', url: 'https://www.facebook.com/havsabelediyesi22', category: 'municipality', scope: 'regional', method: 'chrome' },
+  { name: 'Edirne Gazetesi', url: 'https://www.facebook.com/edirnegazetem', category: 'media', scope: 'regional', method: 'plugin' },
+  { name: 'İlkhaber Gazetesi', url: 'https://www.facebook.com/ilkhabergazetesi.com.tr', category: 'media', scope: 'regional', method: 'plugin' },
+  { name: "Edirne'nin Sesi", url: 'https://www.facebook.com/edirneninsesi22', category: 'media', scope: 'regional', method: 'plugin' },
+  { name: 'Edirne Medya', url: 'https://www.facebook.com/edirnemedyatv', category: 'media', scope: 'regional', method: 'plugin' },
+  { name: 'Edirne Postası', url: 'https://www.facebook.com/edirnepostasi.net', category: 'media', scope: 'regional', method: 'plugin' },
+];
+
+const BLOCKED_RE =
+  /hava\s+durumu|saatlik\s+hava|namaz\s+vakit|imsakiye|nöbetçi\s+eczaneler?\b|günlük\s+burç|haftalık\s+burç|altın\s+fiyat|döviz\s+kuru|sayısal\s+loto|şans\s+topu|süper\s+loto|uzunköprüspor.*puan\s+durumu|vefat\s+ve\s+başsağlığı|vefat\s+ilanı|vefat\s+etti|cenazesi\s+.*toprağa\s+veril|hayırlı\s+cumalar|cumamız\s+mübarek/i;
+
+// Görsele muhtaç içerik ifadeleri (fotoğraf yoksa asla düz Haber Kartı ile basılmayacak!)
+const VISUAL_DEPENDENT_RE =
+  /dün\s+geceden\s+kareler|geceden\s+kareler|etkinlikten\s+kareler|sergiden\s+kareler|törenden\s+kareler|kareler\s+paylaşıldı|işte\s+o\s+(?:anlar|kareler|görüntüler)|renkli\s+görüntüler(?:e\s+sahne)?|objektiflere\s+(?:böyle\s+)?yansıdı|fotoğraf\s+galerisi|görüntüleri\s+dikkat\s+çekti/i;
+
+const EDIRNE_REGION_RE =
+  /uzunköprü|edirne|keşan|ipsala|havsa|meriç|enez|lalapaşa|süloğlu|karaağaç|kapıkule|pazarkule|hamzabeyli|saros|erikli|trakya üniversitesi|selimiye/;
+
+const OTHER_PROVINCE_TITLE_RE =
+  /^(çanakkale|tekirdağ|kırklareli|bursa|balıkesir|istanbul|ankara|izmir|kocaeli|sakarya|yalova|bolu|manisa|aydın|antalya|adana|konya|samsun|trabzon|erzurum|gaziantep|diyarbakır)['’]?(de|da|den|dan|nin|nın|ye|ya|li|lı)\b/i;
+
 const COMPETITOR_MEDIA_NAMES_SRC =
   '(?:uzunköprü\\s+hür\\s+gazete(?:si)?|hür\\s+gazete(?:si)?|uzunköprü\\s+gazetesi|adalet\\s+gazetesi|hudut\\s+gazetesi|gündem\\s+saros|edirne\\s+gazetesi|edirne[\'’]?nin\\s+sesi|edirnenin\\s+sesi|edirne\\s+postası|edirne\\s+medya|ilkhaber\\s+gazetesi|edirne\\s+haber|edirne\\s+ahval|batı\\s+ekspres|edirne\\s+sonhaber|keşan\\s+postası|trakya\\s+gazetesi)';
 
@@ -104,6 +148,9 @@ const COMPETITOR_ATTRIBUTION_PHRASE_RE = new RegExp(
   'gi'
 );
 
+const BROKEN_POINTER_SENTENCE_RE =
+  /[^.!?\n]*\b(?:detaylar|ayrıntılar|gelişmeler|haberin\s+(?:detayı|detayları|devamı|tamamı)|yazının\s+devamı|tüm\s+detaylar)[^.!?\n]*\b(?:haberimizde|sitemizde|internet\s+sitemizde|web\s+sitemizde|linkte|bağlantıda|yorumda|yorumlarda|yorumlardaki|profilde|hikayede|tıklayın|tıklayınız)\b[^.!?\n]*[.!?]?/gi;
+
 function isCompetitorSelfPromoText(text = '') {
   const low = String(text || '').toLocaleLowerCase('tr-TR');
   if (COMPETITOR_SELF_PROMO_RE.test(low)) return true;
@@ -116,32 +163,7 @@ function isCompetitorSelfPromoText(text = '') {
   return false;
 }
 
-const EDIRNE_REGION_RE =
-  /uzunköprü|edirne|keşan|ipsala|havsa|meriç|enez|lalapaşa|süloğlu|karaağaç|kapıkule|pazarkule|hamzabeyli|saros|erikli|trakya üniversitesi|selimiye/;
-
-// Başlığı doğrudan başka bir ille başlayan ve başlığında Edirne/ilçeleri hiç geçmeyen il-dışı ajans haberlerini ele
-const OTHER_PROVINCE_TITLE_RE =
-  /^(çanakkale|tekirdağ|kırklareli|bursa|balıkesir|istanbul|ankara|izmir|kocaeli|sakarya|yalova|bolu|manisa|aydın|antalya|adana|konya|samsun|trabzon|erzurum|gaziantep|diyarbakır)['’]?(de|da|den|dan|nin|nın|ye|ya|li|lı)\b/i;
-
-function decodeEntities(str = '') {
-  return str
-    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
-    .replace(/&amp;/g, '&')
-    .replace(/&nbsp;|&#160;/g, ' ')
-    .replace(/&#8217;|&#039;|&apos;/g, "'")
-    .replace(/&#8220;|&#8221;|&quot;/g, '"')
-    .replace(/&#8211;|&#8212;/g, '–')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-const BROKEN_POINTER_SENTENCE_RE =
-  /[^.!?\n]*\b(?:detaylar|ayrıntılar|gelişmeler|haberin\s+(?:detayı|detayları|devamı|tamamı)|yazının\s+devamı|tüm\s+detaylar)[^.!?\n]*\b(?:haberimizde|sitemizde|internet\s+sitemizde|web\s+sitemizde|linkte|bağlantıda|yorumda|yorumlarda|yorumlardaki|profilde|hikayede|tıklayın|tıklayınız)\b[^.!?\n]*[.!?]?/gi;
-
-function sanitizePostHashtags(text = '') {
+function sanitizePostText(text = '') {
   return String(text)
     .replace(BROKEN_POINTER_SENTENCE_RE, '')
     .replace(/https?:\/\/\S+/gi, '')
@@ -156,13 +178,90 @@ function sanitizePostHashtags(text = '') {
     .trim();
 }
 
-function readState() {
+function decodeEntities(str = '') {
+  return String(str)
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/&amp;/g, '&')
+    .replace(/&nbsp;|&#160;/g, ' ')
+    .replace(/&#8217;|&#8216;|&#039;|&apos;/g, "'")
+    .replace(/&#8220;|&#8221;|&quot;/g, '"')
+    .replace(/&#8211;|&#8212;/g, '–')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function formatIstanbulDateTime(ms = Date.now()) {
+  const tr = new Date(ms + 3 * 3600 * 1000);
+  const d = tr.getUTCDate();
+  const m = TR_MONTHS[tr.getUTCMonth()];
+  const y = tr.getUTCFullYear();
+  const dayName = TR_DAYS[tr.getUTCDay()];
+  const hh = String(tr.getUTCHours()).padStart(2, '0');
+  const mm = String(tr.getUTCMinutes()).padStart(2, '0');
+  return `${d} ${m} ${y} ${dayName}, Saat ${hh}:${mm}`;
+}
+
+function findChromeBinary() {
+  const candidates = [
+    process.env.CHROME_PATH,
+    '/usr/bin/google-chrome',
+    '/usr/bin/google-chrome-stable',
+    '/usr/bin/chromium-browser',
+    '/usr/bin/chromium',
+    'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+    'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
+    'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
+  ].filter(Boolean);
+  return candidates.find((p) => fs.existsSync(p)) || null;
+}
+
+function sha1Hex(input) {
+  return crypto.createHash('sha1').update(input).digest('hex');
+}
+
+function normalizePhotoUrlKey(rawUrl = '') {
+  try {
+    const u = new URL(rawUrl);
+    // Facebook scontent CDN dosya kimliğini çıkar (token yenilense bile aynı resmi tanır)
+    const fbAsset = u.pathname.match(/\/(\d+_\d+_\d+_[no]\.[a-z0-9]+)$/i);
+    if (fbAsset) return `fb:${fbAsset[1].toLowerCase()}`;
+    return `${u.origin}${u.pathname}`.toLowerCase();
+  } catch {
+    return String(rawUrl || '').split('?')[0].toLowerCase();
+  }
+}
+
+function makeFbPostKey(pageUrl, message) {
+  const normMsg = String(message || '')
+    .toLocaleLowerCase('tr-TR')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, 140);
+  return sha1Hex(`${pageUrl}|${normMsg}`).slice(0, 16);
+}
+
+function readUnifiedState() {
+  let state = { published: [], usedImageHashes: [], usedImageUrls: [], lastUpdated: null };
   try {
     const s = JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
-    return { published: Array.isArray(s.published) ? s.published : [], lastUpdated: s.lastUpdated || null };
-  } catch {
-    return { published: [], lastUpdated: null };
-  }
+    state = {
+      published: Array.isArray(s.published) ? s.published : [],
+      usedImageHashes: Array.isArray(s.usedImageHashes) ? s.usedImageHashes : [],
+      usedImageUrls: Array.isArray(s.usedImageUrls) ? s.usedImageUrls : [],
+      lastUpdated: s.lastUpdated || null,
+    };
+  } catch {}
+
+  let legacyFbItems = [];
+  try {
+    const raw = JSON.parse(fs.readFileSync(LEGACY_FB_STATE_FILE, 'utf8'));
+    if (Array.isArray(raw.items)) legacyFbItems = raw.items;
+  } catch {}
+
+  return { state, legacyFbItems };
 }
 
 function parseFlexibleDateMs(raw = '') {
@@ -193,6 +292,9 @@ function parseFlexibleDateMs(raw = '') {
   return Number.isNaN(ms) ? Date.parse(raw) : ms;
 }
 
+// =========================================================================
+// 1. WEB / RSS KAYNAKLARI ÇEKİCİ
+// =========================================================================
 function parseUzataOsbHtml(html, feed) {
   const items = [];
   const blocks = String(html).split(/<div\s+class=["']item["']\s*>/i).slice(1);
@@ -217,8 +319,7 @@ function parseUzataOsbHtml(html, feed) {
     const dateRaw = decodeEntities(block.match(/<div\s+class=["']date["'][^>]*>([\s\S]*?)<\/div>/i)?.[1] || '');
     const ts = parseFlexibleDateMs(dateRaw);
     if (Number.isNaN(ts)) continue;
-    const ageHours = (Date.now() - ts) / 3600000;
-    if (ageHours > 48) continue;
+    if ((Date.now() - ts) / 3600000 > Math.max(maxAgeHours, 36)) continue;
 
     const thumbRel = block.match(/data-src=["']([^"']+)["']/i)?.[1] || '';
     let rssImg = '';
@@ -230,15 +331,18 @@ function parseUzataOsbHtml(html, feed) {
     }
 
     items.push({
+      kind: 'rss',
+      key: link,
       title,
       link,
       source: feed.name,
+      category: feed.category,
+      scope: feed.scope,
       isGoogle: false,
-      alwaysLocal: true,
-      pubDateRaw: dateRaw,
+      isMediaSource: feed.isMediaSource,
       timestamp: ts,
       body: desc.slice(0, 3200),
-      rssImg,
+      candidatePhotoUrls: rssImg ? [rssImg] : [],
     });
   }
   return items;
@@ -258,11 +362,6 @@ function parseRssItems(xml, feed) {
         block.match(/<description>([\s\S]*?)<\/description>/i)?.[1] ||
         ''
     );
-    const rssImg =
-      block.match(/<enclosure[^>]+url=["']([^"']+)["']/i)?.[1] ||
-      block.match(/<media:content[^>]+url=["']([^"']+)["']/i)?.[1] ||
-      block.match(/<img[^>]+src=["']([^"']+)["']/i)?.[1] ||
-      '';
     const sourceTag = decodeEntities(block.match(/<source[^>]*>([\s\S]*?)<\/source>/i)?.[1] || '');
     if (!title || !link) continue;
 
@@ -284,22 +383,301 @@ function parseRssItems(xml, feed) {
 
     const ts = pubDate ? Date.parse(pubDate) : Date.now();
     const ageHours = (Date.now() - (Number.isNaN(ts) ? Date.now() : ts)) / 3600000;
-    if (ageHours > 48) continue;
+    if (ageHours > maxAgeHours) continue;
 
     items.push({
+      kind: 'rss',
+      key: link,
       title,
       link,
       source,
+      category: feed.category,
+      scope: titleLow.includes('uzunköprü') ? 'uzunkopru' : feed.scope,
       isGoogle: feed.isGoogle,
-      pubDateRaw: pubDate || '',
+      isMediaSource: feed.isMediaSource,
       timestamp: Number.isNaN(ts) ? Date.now() : ts,
       body: desc.slice(0, 3200),
-      rssImg: rssImg ? decodeEntities(rssImg) : '',
+      candidatePhotoUrls: [], // Medya RSS fotoğraflarını almıyoruz (logosuz/özgünlük koruması)
     });
   }
   return items;
 }
 
+// =========================================================================
+// 2. FACEBOOK SAYFALARI ÇEKİCİ (HATASIZ EŞLEŞTİRME, fallbackPhotos[0] YOK)
+// =========================================================================
+function extractJsonArrayAfterMarker(str, marker) {
+  const idx = str.indexOf(marker);
+  if (idx === -1) return null;
+  const start = str.indexOf('[', idx + marker.length - 1);
+  if (start === -1) return null;
+
+  let depth = 0;
+  let inStr = false;
+  let escaped = false;
+  for (let i = start; i < str.length; i++) {
+    const ch = str[i];
+    if (inStr) {
+      if (escaped) escaped = false;
+      else if (ch === '\\') escaped = true;
+      else if (ch === '"') inStr = false;
+    } else {
+      if (ch === '"') inStr = true;
+      else if (ch === '[') depth++;
+      else if (ch === ']') {
+        depth--;
+        if (depth === 0) {
+          try {
+            return JSON.parse(str.slice(start, i + 1));
+          } catch {
+            return null;
+          }
+        }
+      }
+    }
+  }
+  return null;
+}
+
+async function fetchViaPagePlugin(page) {
+  const pluginUrl =
+    `https://www.facebook.com/plugins/page.php?href=${encodeURIComponent(page.url)}` +
+    `&tabs=timeline&width=500&height=800&small_header=true`;
+  const res = await fetch(pluginUrl, {
+    headers: {
+      'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
+      Accept: 'text/html,application/xhtml+xml',
+      'Accept-Language': 'tr-TR,tr;q=0.9',
+    },
+    signal: AbortSignal.timeout(9000),
+  });
+  if (!res.ok) return [];
+  const html = await res.text();
+  const arr = extractJsonArrayAfterMarker(html, '"timelinePosts":');
+  if (!Array.isArray(arr)) return [];
+
+  const posts = [];
+  for (const raw of arr) {
+    const message = String(raw?.message || '').trim();
+    if (!message || message.length < 30) continue;
+    const createdSec = Number(raw?.createdTime) || Math.floor(Date.now() / 1000);
+    const isMediaSource = page.category === 'media';
+    const rawPhotoUrls = isMediaSource
+      ? []
+      : Array.isArray(raw?.albumPhotoURLs) && raw.albumPhotoURLs.length > 0
+      ? raw.albumPhotoURLs.slice(0, maxAlbumPhotos)
+      : raw?.photoURL
+      ? [raw.photoURL]
+      : [];
+
+    const firstLineTitle = message.split('\n').map((s) => s.trim()).find((s) => s.length > 8) || message.slice(0, 110);
+    posts.push({
+      kind: 'fb',
+      key: makeFbPostKey(page.url, message),
+      title: firstLineTitle.slice(0, 140),
+      link: page.url,
+      source: page.name,
+      pageUrl: page.url,
+      category: page.category,
+      scope: page.scope,
+      isGoogle: false,
+      isMediaSource,
+      message,
+      body: message,
+      timestamp: createdSec * 1000,
+      createdSec,
+      candidatePhotoUrls: rawPhotoUrls,
+      isPreUpgradedHd: false,
+    });
+  }
+  return posts;
+}
+
+async function fetchViaHeadlessChrome(page, chromeBin) {
+  if (!chromeBin) return [];
+  try {
+    const { stdout: dom } = await execFileAsync(
+      chromeBin,
+      [
+        '--headless=new',
+        '--disable-gpu',
+        '--no-sandbox',
+        '--disable-dev-shm-usage',
+        '--blink-settings=imagesEnabled=false',
+        '--virtual-time-budget=3800',
+        '--dump-dom',
+        page.url,
+      ],
+      { encoding: 'utf8', maxBuffer: 25 * 1024 * 1024, timeout: 16000 }
+    );
+
+    const posts = [];
+    const seenMsgs = new Set();
+    const isMediaSource = page.category === 'media';
+    const scripts = [...dom.matchAll(/<script type="application\/json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+
+    for (const sc of scripts) {
+      if (!sc.includes('"message":{"text":')) continue;
+      const msgMatches = [...sc.matchAll(/"message"\s*:\s*\{\s*"text"\s*:\s*"((?:\\.|[^"\\]){20,})"/g)];
+      if (msgMatches.length === 0) continue;
+
+      const times = [...sc.matchAll(/"creation_time"\s*:\s*(\d{10})/g)].map((m) => Number(m[1]));
+      const viewerPhotos = isMediaSource
+        ? []
+        : [
+            ...new Set(
+              [...sc.matchAll(/"viewer_image"\s*:\s*\{[^}]*"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/g)]
+                .map((m) => {
+                  try {
+                    return JSON.parse(`"${m[1]}"`);
+                  } catch {
+                    return null;
+                  }
+                })
+                .filter(Boolean)
+            ),
+          ];
+
+      msgMatches.forEach((mm, idx) => {
+        let message = '';
+        try {
+          message = JSON.parse(`"${mm[1]}"`).trim();
+        } catch {
+          return;
+        }
+        if (!message || message.length < 30 || seenMsgs.has(message)) return;
+        seenMsgs.add(message);
+
+        const createdSec = times[idx] || times[0] || Math.floor(Date.now() / 1000);
+        // KRİTİK DÜZELTME: Birden fazla gönderi olan script bloğunda asla fallbackPhotos[0] almıyoruz!
+        const strictPhotos =
+          !isMediaSource && msgMatches.length === 1 && viewerPhotos.length > 0
+            ? viewerPhotos.slice(0, maxAlbumPhotos)
+            : [];
+
+        const firstLineTitle = message.split('\n').map((s) => s.trim()).find((s) => s.length > 8) || message.slice(0, 110);
+        posts.push({
+          kind: 'fb',
+          key: makeFbPostKey(page.url, message),
+          title: firstLineTitle.slice(0, 140),
+          link: page.url,
+          source: page.name,
+          pageUrl: page.url,
+          category: page.category,
+          scope: page.scope,
+          isGoogle: false,
+          isMediaSource,
+          message,
+          body: message,
+          timestamp: createdSec * 1000,
+          createdSec,
+          candidatePhotoUrls: strictPhotos,
+          isPreUpgradedHd: strictPhotos.length > 0,
+        });
+      });
+    }
+    return posts;
+  } catch (err) {
+    console.warn(`[Chrome] ${page.name} okunamadı: ${err.message.slice(0, 100)}`);
+    return [];
+  }
+}
+
+async function resolveFullHdPhotoUrls(post, chromeBin) {
+  if (post.isMediaSource) return [];
+
+  const initialList = Array.isArray(post.candidatePhotoUrls) ? post.candidatePhotoUrls.slice(0, maxAlbumPhotos) : [];
+  if (post.isPreUpgradedHd && initialList.length > 0) return initialList;
+
+  // Resmi kurum Chrome sayfasından geldiyse (veya thumbnail büyük gerekiyorsa) kendi gönderi bloğunu doğrulayarak HD çek
+  if (post.kind === 'fb' && chromeBin && (initialList.length === 0 || initialList.some((u) => /p261x260|s261x260|p168x128|s350x|p350x/.test(u)))) {
+    const assetMatch = (initialList[0] || '').match(/\/(\d+_\d+)_\d+_n\./);
+    const assetBase = assetMatch ? assetMatch[1] : null;
+    const msgAnchor = post.message.replace(/\s+/g, ' ').trim().slice(0, 32);
+
+    try {
+      const { stdout: dom } = await execFileAsync(
+        chromeBin,
+        [
+          '--headless=new',
+          '--disable-gpu',
+          '--no-sandbox',
+          '--disable-dev-shm-usage',
+          '--blink-settings=imagesEnabled=false',
+          '--virtual-time-budget=3800',
+          '--dump-dom',
+          post.pageUrl,
+        ],
+        { encoding: 'utf8', maxBuffer: 25 * 1024 * 1024, timeout: 15000 }
+      );
+      const scripts = [...dom.matchAll(/<script type="application\/json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+      for (const sc of scripts) {
+        const decoded = sc.replace(/\\u([0-9a-fA-F]{4})/g, (_, h) => String.fromCharCode(parseInt(h, 16)));
+        const matchesMsg = msgAnchor.length >= 18 && decoded.includes(msgAnchor);
+        const matchesAsset = assetBase && sc.includes(assetBase);
+        if (!matchesMsg && !matchesAsset) continue;
+
+        // Blokta tek gönderi yoksa sadece fbid eşleştirmesine güven (yan gönderinin fotoğrafı karışmasın)
+        const postMsgCount = (sc.match(/"message"\s*:\s*\{\s*"text"\s*:/g) || []).length;
+        if (postMsgCount <= 1 || matchesAsset) {
+          const viewerUris = [
+            ...new Set(
+              [...sc.matchAll(/"viewer_image"\s*:\s*\{[^}]*"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/g)]
+                .map((m) => {
+                  try {
+                    return JSON.parse(`"${m[1]}"`);
+                  } catch {
+                    return null;
+                  }
+                })
+                .filter(Boolean)
+            ),
+          ];
+          if (viewerUris.length > 0) return viewerUris.slice(0, maxAlbumPhotos);
+        }
+      }
+    } catch {}
+
+    // Çoklu gönderi bloğunda ise doğrudan FBID photo sayfasından güvenli çöz
+    if (initialList.length > 0) {
+      const upgraded = [];
+      for (const thumbUrl of initialList.slice(0, 4)) {
+        const fbidMatch = thumbUrl.match(/\/\d+_(\d{10,22})_\d+_n\./);
+        if (!fbidMatch) continue;
+        try {
+          const { stdout: pDom } = await execFileAsync(
+            chromeBin,
+            [
+              '--headless=new',
+              '--disable-gpu',
+              '--no-sandbox',
+              '--disable-dev-shm-usage',
+              '--blink-settings=imagesEnabled=false',
+              '--virtual-time-budget=2800',
+              '--dump-dom',
+              `https://www.facebook.com/photo/?fbid=${fbidMatch[1]}`,
+            ],
+            { encoding: 'utf8', maxBuffer: 15 * 1024 * 1024, timeout: 10000 }
+          );
+          const m =
+            pDom.match(/"viewer_image"\s*:\s*\{[^}]*"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/) ||
+            pDom.match(/"image"\s*:\s*\{[^}]*"uri"\s*:\s*"(https:\\\/\\\/scontent[^"]+)"/);
+          if (m) {
+            const cleanUri = JSON.parse(`"${m[1]}"`);
+            if (cleanUri && !/s40x40|p50x50|p261x260/.test(cleanUri)) upgraded.push(cleanUri);
+          }
+        } catch {}
+      }
+      if (upgraded.length > 0) return [...new Set(upgraded)].slice(0, maxAlbumPhotos);
+    }
+  }
+
+  return initialList;
+}
+
+// =========================================================================
+// 3. HARİCİ MAKALE + GÖRSEL İNDİRME VE SHA-1 TEKRAR ENGELİ
+// =========================================================================
 function getImageDimensions(buf, mimeType) {
   try {
     if (mimeType === 'image/png' && buf.length >= 24 && buf[0] === 0x89 && buf[1] === 0x50) {
@@ -332,50 +710,30 @@ async function convertWebpToJpeg(buf) {
   const tmpHtml = path.join(os.tmpdir(), `uzk_cv_${stamp}.html`);
   try {
     fs.writeFileSync(tmpIn, buf);
-
     const cliAttempts = [
-      ['php', ['-r', '$i=@imagecreatefromwebp($argv[1]);if(!$i)exit(1);imagejpeg($i,$argv[2],93);', tmpIn, tmpOut]],
       ['python3', ['-c', "from PIL import Image;import sys;Image.open(sys.argv[1]).convert('RGB').save(sys.argv[2],'JPEG',quality=93)", tmpIn, tmpOut]],
       ['ffmpeg', ['-y', '-i', tmpIn, '-q:v', '2', tmpOut]],
-      ['dwebp', [tmpIn, '-o', tmpOut]],
     ];
     for (const [cmd, args] of cliAttempts) {
       try {
         await execFileAsync(cmd, args, { timeout: 6000 });
-        if (fs.existsSync(tmpOut) && fs.statSync(tmpOut).size > 5000) {
-          return fs.readFileSync(tmpOut);
-        }
+        if (fs.existsSync(tmpOut) && fs.statSync(tmpOut).size > 5000) return fs.readFileSync(tmpOut);
       } catch {}
     }
-
     const chromeBin = findChromeBinary();
     if (chromeBin) {
-      const b64 = buf.toString('base64');
-      const html = `<!doctype html><html><body><img id="im" src="data:image/webp;base64,${b64}"><script>
-        (async () => {
-          const im = document.getElementById('im');
-          if (!im.complete) await new Promise((r) => { im.onload = r; im.onerror = r; });
-          if (im.naturalWidth > 0) {
-            const c = document.createElement('canvas');
-            c.width = im.naturalWidth;
-            c.height = im.naturalHeight;
-            c.getContext('2d').drawImage(im, 0, 0);
-            document.body.textContent = 'UZK_JPG:' + c.toDataURL('image/jpeg', 0.93) + ':END_JPG';
-          }
-        })();
-      </script></body></html>`;
-      fs.writeFileSync(tmpHtml, html, 'utf8');
+      fs.writeFileSync(
+        tmpHtml,
+        `<!doctype html><html><body><img id="im" src="data:image/webp;base64,${buf.toString('base64')}"><script>
+          (async()=>{const im=document.getElementById('im');if(!im.complete)await new Promise(r=>{im.onload=r;im.onerror=r;});
+          if(im.naturalWidth>0){const c=document.createElement('canvas');c.width=im.naturalWidth;c.height=im.naturalHeight;
+          c.getContext('2d').drawImage(im,0,0);document.body.textContent='UZK_JPG:'+c.toDataURL('image/jpeg',0.93)+':END_JPG';}})();
+        </script></body></html>`,
+        'utf8'
+      );
       const { stdout: dom } = await execFileAsync(
         chromeBin,
-        [
-          '--headless=new',
-          '--disable-gpu',
-          '--no-sandbox',
-          '--disable-dev-shm-usage',
-          '--virtual-time-budget=1800',
-          '--dump-dom',
-          pathToFileURL(tmpHtml).href,
-        ],
+        ['--headless=new', '--disable-gpu', '--no-sandbox', '--disable-dev-shm-usage', '--virtual-time-budget=1800', '--dump-dom', pathToFileURL(tmpHtml).href],
         { timeout: 10000, maxBuffer: 16 * 1024 * 1024 }
       );
       const m = dom.match(/UZK_JPG:data:image\/jpeg;base64,([A-Za-z0-9+/=]+):END_JPG/);
@@ -391,27 +749,18 @@ async function convertWebpToJpeg(buf) {
   }
 }
 
-async function normalizePhotoBuffer(buf, mimeType) {
-  // Facebook Graph API /photos yalnızca JPEG/PNG kabul eder; WebP gelirse yüksek kaliteli JPEG'e dönüştür
-  if (mimeType === 'image/jpeg' || mimeType === 'image/png') {
-    const dims = getImageDimensions(buf, mimeType);
-    return { buffer: buf, mimeType, ...dims };
-  }
-  if (mimeType === 'image/webp' || mimeType.includes('webp') || (buf.length > 16 && buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP')) {
-    const jpgBuf = await convertWebpToJpeg(buf);
-    if (!jpgBuf) return null;
-    const dims = getImageDimensions(jpgBuf, 'image/jpeg');
-    return { buffer: jpgBuf, mimeType: 'image/jpeg', ...dims };
-  }
-  return null;
-}
-
-async function fetchPhotoPart(photoUrl, pageOriginUrl) {
+async function fetchAndValidatePhoto(photoUrl, pageOriginUrl, usedHashesSet, usedUrlsSet) {
   if (!photoUrl) return null;
   try {
     const resolvedUrl = new URL(photoUrl, pageOriginUrl || undefined).toString();
-    if (!resolvedUrl.startsWith('https://') && !resolvedUrl.startsWith('http://')) return null;
+    if (!resolvedUrl.startsWith('http://') && !resolvedUrl.startsWith('https://')) return null;
     if (/logo|avatar|favicon|default|placeholder|icon|uzunkopru-osb_png/i.test(resolvedUrl)) return null;
+
+    const urlKey = normalizePhotoUrlKey(resolvedUrl);
+    if (usedUrlsSet.has(urlKey)) {
+      console.log(`🛡️ Daha önce kullanılmış görsel URL engellendi: ${urlKey}`);
+      return null;
+    }
 
     const res = await fetch(resolvedUrl, {
       headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0' },
@@ -421,45 +770,66 @@ async function fetchPhotoPart(photoUrl, pageOriginUrl) {
     const rawCt = (res.headers.get('content-type') || 'image/jpeg').split(';')[0].trim().toLowerCase();
     if (!rawCt.startsWith('image/')) return null;
     const rawBuf = Buffer.from(await res.arrayBuffer());
-    if (rawBuf.length < 18000 || rawBuf.length > 8 * 1024 * 1024) return null;
+    if (rawBuf.length < 15000 || rawBuf.length > 8 * 1024 * 1024) return null;
 
-    const norm = await normalizePhotoBuffer(rawBuf, rawCt);
-    if (!norm || norm.width < 600 || norm.height < 340) return null;
+    let finalBuf = rawBuf;
+    let mimeType = rawCt;
+    if (rawCt.includes('webp') || (rawBuf.length > 16 && rawBuf.toString('ascii', 0, 4) === 'RIFF' && rawBuf.toString('ascii', 8, 12) === 'WEBP')) {
+      finalBuf = await convertWebpToJpeg(rawBuf);
+      if (!finalBuf) return null;
+      mimeType = 'image/jpeg';
+    } else if (mimeType !== 'image/jpeg' && mimeType !== 'image/png') {
+      return null;
+    }
+
+    const dims = getImageDimensions(finalBuf, mimeType);
+    if (Math.max(dims.width, dims.height) < 500 || Math.min(dims.width, dims.height) < 330) return null;
+
+    const hash = sha1Hex(finalBuf);
+    if (usedHashesSet.has(hash)) {
+      console.log(`🛡️ Aynı görsel hash'i (SHA-1=${hash.slice(0, 10)}) daha önce paylaşıldığı için engellendi.`);
+      return null;
+    }
 
     return {
-      buffer: norm.buffer,
-      mimeType: norm.mimeType,
-      width: norm.width,
-      height: norm.height,
-      base64: norm.buffer.toString('base64'),
+      buffer: finalBuf,
+      mimeType,
+      width: dims.width,
+      height: dims.height,
+      base64: finalBuf.toString('base64'),
+      hash,
+      urlKey,
     };
   } catch {
     return null;
   }
 }
 
-async function fetchArticleDetails(item) {
-  // Doğrudan haber sitelerinde ASLA 220 karakterlik RSS özetinde durma; her zaman tam haber metnini ve og:image fotoğrafını çek!
-  if (item.isGoogle) {
-    return { text: item.body || '', imagePart: null };
+async function fetchFullArticleTextAndOptionalOfficialPhoto(item) {
+  let fullText = item.body || '';
+  const discoveredPhotos = [...(item.candidatePhotoUrls || [])];
+
+  // Harici haber URL'si (RSS veya FB mesajı içindeki link)
+  let targetUrl = '';
+  if (item.kind === 'rss' && !item.isGoogle) {
+    targetUrl = item.link;
+  } else if (item.kind === 'fb') {
+    const ext = [...String(item.message || '').matchAll(/https?:\/\/[^\s"'<>]+/gi)]
+      .map((m) => m[0].replace(/[.,;:!?)]+$/, ''))
+      .find((u) => !/(?:facebook\.com|fb\.watch|fb\.me|instagram\.com|youtube\.com|youtu\.be)/i.test(u));
+    if (ext) targetUrl = ext;
   }
 
-  let fullText = item.body || '';
-  let photoUrl = item.rssImg || '';
+  if (!targetUrl) return { text: fullText, photoUrls: item.isMediaSource ? [] : discoveredPhotos };
 
   try {
-    const controller = new AbortController();
-    const t = setTimeout(() => controller.abort(), 8000);
-    const r = await fetch(item.link, {
-      signal: controller.signal,
+    const r = await fetch(targetUrl, {
       headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0' },
+      signal: AbortSignal.timeout(9000),
     });
-    clearTimeout(t);
-
     if (r.ok) {
       const rawHtml = await r.text();
       let jsonLdBody = '';
-      let jsonLdImg = '';
       const ldRe = /<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
       let ldm;
       while ((ldm = ldRe.exec(rawHtml)) !== null) {
@@ -467,132 +837,122 @@ async function fetchArticleDetails(item) {
           const parsed = JSON.parse(ldm[1].trim());
           const nodes = Array.isArray(parsed) ? parsed : Array.isArray(parsed?.['@graph']) ? parsed['@graph'] : [parsed];
           for (const node of nodes) {
-            if (!node || typeof node !== 'object') continue;
-            if (typeof node.articleBody === 'string') {
-              const cleanLd = decodeEntities(node.articleBody);
-              if (cleanLd.length > jsonLdBody.length) jsonLdBody = cleanLd;
-            }
-            if (!jsonLdImg && node.image) {
-              const imgVal = Array.isArray(node.image) ? node.image[0] : node.image;
-              const imgUrl = typeof imgVal === 'string' ? imgVal : imgVal?.url || '';
-              if (imgUrl) jsonLdImg = decodeEntities(imgUrl);
+            if (typeof node?.articleBody === 'string') {
+              const c = decodeEntities(node.articleBody);
+              if (c.length > jsonLdBody.length) jsonLdBody = c;
             }
           }
         } catch {}
       }
 
-      const galleryImg =
-        rawHtml.match(/<a[^>]+href=["']([^"']+\.(?:jpe?g|png|webp))["'][^>]+data-gallery-item-image/i)?.[1] ||
-        rawHtml.match(/<a[^>]+data-gallery-item-image[^>]+href=["']([^"']+\.(?:jpe?g|png|webp))["']/i)?.[1] ||
-        '';
-
-      const ogImg =
-        galleryImg ||
-        rawHtml.match(/<meta[^>]+(?:property|name)=["']og:image["'][^>]+content=["']([^"']+)["']/i)?.[1] ||
-        rawHtml.match(/<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']og:image["']/i)?.[1] ||
-        rawHtml.match(/<meta[^>]+(?:property|name)=["']twitter:image(?::src)?["'][^>]+content=["']([^"']+)["']/i)?.[1] ||
-        jsonLdImg ||
-        '';
-      if (ogImg && !/uzunkopru-osb_png/i.test(ogImg)) photoUrl = decodeEntities(ogImg);
+      if (!item.isMediaSource) {
+        const galleryImg =
+          rawHtml.match(/<a[^>]+href=["']([^"']+\.(?:jpe?g|png|webp))["'][^>]+data-gallery-item-image/i)?.[1] ||
+          rawHtml.match(/<meta[^>]+(?:property|name)=["']og:image["'][^>]+content=["']([^"']+)["']/i)?.[1] ||
+          '';
+        if (galleryImg && !/uzunkopru-osb_png/i.test(galleryImg)) {
+          try {
+            discoveredPhotos.unshift(new URL(decodeEntities(galleryImg), targetUrl).toString());
+          } catch {}
+        }
+      }
 
       let cleanHtml = rawHtml
         .replace(/<script[\s\S]*?<\/script>/gi, ' ')
         .replace(/<style[\s\S]*?<\/style>/gi, ' ')
         .replace(/<(?:nav|header|footer|aside)[\s\S]*?<\/(?:nav|header|footer|aside)>/gi, ' ');
-      const otherSectionIdx = cleanHtml.indexOf('Diğer Duyurular');
-      if (otherSectionIdx > 0) {
-        cleanHtml = cleanHtml.slice(0, otherSectionIdx);
-      }
+      const otherIdx = cleanHtml.indexOf('Diğer Duyurular');
+      if (otherIdx > 0) cleanHtml = cleanHtml.slice(0, otherIdx);
 
       const ps = [];
-      const pRe = /<p[^>]*>([\s\S]*?)<\/p>/gi;
+      const pRe = /<(?:p|li)[^>]*>([\s\S]*?)<\/(?:p|li)>/gi;
       let pm;
       while ((pm = pRe.exec(cleanHtml)) !== null) {
-        const text = decodeEntities(pm[1]);
-        if (
-          text.length >= 45 &&
-          !/çerez|cookie|abone ol|tüm hakları|reklam|yasal uyarı|izinsiz kullanılamaz/i.test(text)
-        ) {
-          ps.push(text);
+        const t = decodeEntities(pm[1]);
+        if (t.length >= 35 && !/çerez|cookie|abone ol|tüm hakları|reklam|yasal uyarı|izinsiz kullanılamaz|yorum yaz/i.test(t)) {
+          ps.push(t);
         }
-        if (ps.join(' ').length > 3400) break;
+        if (ps.join(' ').length > 3500) break;
       }
 
-      const bestExtracted = [ps.join('\n').trim(), jsonLdBody.trim()].sort((a, b) => b.length - a.length)[0] || '';
-      if (bestExtracted.length > fullText.length) {
-        fullText = bestExtracted.slice(0, 3600);
+      const best = [ps.join('\n').trim(), jsonLdBody.trim()].sort((a, b) => b.length - a.length)[0] || '';
+      if (best.length > fullText.length) {
+        fullText = item.kind === 'fb' ? `${item.message}\n\n${best}`.slice(0, 3800) : best.slice(0, 3600);
       }
     }
-  } catch {
-    // Sayfa çekilemezse mevcut RSS metni ile devam et
-  }
+  } catch {}
 
-  const candidatePhotoUrls = [...new Set([item.rssImg, photoUrl].filter(Boolean))];
-  const fetchedPhotos = (await Promise.all(candidatePhotoUrls.map((u) => fetchPhotoPart(u, item.link)))).filter(Boolean);
-  fetchedPhotos.sort((a, b) => b.width * b.height - a.width * a.height || b.buffer.length - a.buffer.length);
-  const imagePart = fetchedPhotos[0] || null;
-  return { text: fullText, imagePart };
+  return { text: fullText, photoUrls: item.isMediaSource ? [] : [...new Set(discoveredPhotos)] };
 }
 
-async function callGeminiEditor(item, articleText, imagePart, recentTitles) {
-  if (geminiKeys.length === 0) {
-    throw new Error('GEMINI_API_KEY GitHub Secret tanımlı değil!');
-  }
-
+// =========================================================================
+// 4. 3 KATMANLI ÜCRETSİZ AI EDİTÖR (GEMINI -> OPENROUTER -> GROQ)
+// =========================================================================
+function buildEditorialPrompt(item, articleText, photos, recentSummaries) {
   const nowStr = formatIstanbulDateTime(Date.now());
-  const pubStr = item.timestamp ? formatIstanbulDateTime(item.timestamp) : 'Bilinmiyor';
-  const ageHoursRounded = Math.max(0, Math.round((Date.now() - (item.timestamp || Date.now())) / 3600000));
+  const pubStr = formatIstanbulDateTime(item.timestamp);
 
-  const prompt = [
-    'Sen Edirne ili ve ilçelerine (Uzunköprü, Edirne Merkez, Keşan, İpsala, Havsa, Meriç, Enez, Lalapaşa, Süloğlu) yayın yapan yüksek standartlı "Uzunköprü\'de Yaşam" Facebook sayfasının sorumlu yazı işleri müdürüsün.',
-    'Aşağıdaki aday haberi (ve varsa ekteki haber fotoğrafını) titizlikle incele, SADECE geçerli bir JSON objesi döndür.',
+  return [
+    'Sen Edirne ili (öncelikle Uzunköprü, ayrıca Edirne Merkez, Keşan, İpsala, Havsa, Meriç, Enez, Lalapaşa, Süloğlu) okurlarına yayın yapan "Uzunköprü\'de Yaşam" Facebook sayfasının sorumlu baş editörüsün.',
+    `Aşağıdaki aday haberi${photos.length > 0 ? ` ve ekteki ${photos.length} adet resmi kurum fotoğrafını` : ''} titizlikle incele, SADECE geçerli bir JSON objesi döndür.`,
     '',
-    'ZAMAN BAĞLAMI:',
-    `• ŞU ANKİ TÜRKİYE TARİHİ VE SAATİ: ${nowStr}`,
-    `• HABERİN KAYNAKTA YAYINLANMA TARİHİ: ${pubStr} (~${ageHoursRounded} saat önce)`,
+    'ZAMAN:',
+    `• Şu anki Türkiye saati: ${nowStr}`,
+    `• İçerik tarihi: ${pubStr}`,
     '',
-    'KESİN EDİTORYAL KALİTE KURALLARI:',
-    '1. ANA KONU VE BÖLGE DOĞRULUĞU (ÇOK ÖNEMLİ): Haberin ANA OLAYI ve ÖZNESİ doğrudan Edirne ilinde veya ilçelerinde (Uzunköprü, Edirne Merkez, Keşan, İpsala, Havsa, Meriç, Enez, Lalapaşa, Süloğlu) geçmelidir! Eğer haberin asıl konusu BAŞKA BİR İLDEYSE (örneğin "Çanakkale\'de ambulans helikopter...", "Tekirdağ\'da...", "Bursa\'da...") ve Edirne/Uzunköprü metinde sadece hizmet verilen çevre ilçeler listesinde yan detay olarak geçiyorsa KESİNLİKLE YAYINLAMA -> "shouldPublish": false, "skipReason": "other_province_main_subject".',
-    '1b. RAKİP YEREL GAZETE / MEDYA REKLAMI KESİN YASAĞI (ÇOK KRİTİK!): Biz "Uzunköprü\'de Yaşam" olarak kendi bağımsız yayın markamızız. Başka bir yerel gazetenin, haber sitesinin veya medya kuruluşunun (Hür Gazete, Uzunköprü Gazetesi, Adalet Gazetesi, Hudut Gazetesi, Gündem Saros, Edirne Gazetesi, Edirne\'nin Sesi, Edirne Postası, Edirne Haber, Edirne Ahval, Batı Ekspres, Edirne Sonhaber vb.) ofisine yapılan ziyaretleri ("gazetemizi ziyaret etti", "Hür Gazete\'ye ziyaret"), gazete yönetimiyle çekilen hatıra fotoğraflarını, gazete yıldönümü/abonelik/yayın/reklam duyurularını KESİNLİKLE YAYINLAMA -> "shouldPublish": false, "skipReason": "competitor_media_self_promo"! Gerçek kamu haberlerinde dahi metin içinde veya hashtag\'lerde ASLA kaynak/rakip gazete adı ("Hür Gazete", "#HürGazete", "Hudut Gazetesi\'ne konuşan", "gazetemize yaptığı açıklamada" vb.) GEÇİRME!',
-    '2. 5N1K VE TAM VERİ BARAJI (ÇOK KRİTİK — SAYFA KALİTESİNİ KORU): Haberde KİMİN yaptığı veya açıkladığı (kişi/kurum adı ve unvanı), KİME/NEREDE yapıldığı, NE olduğu ve somut olgular/rakamlar NET DEĞİLSE; metin "çalışmaları anlatıldı", "süreçleri paylaşıldı", "bilgi verildi", "değerlendirmelerde bulunuldu" gibi öznesi veya muhatabı belirsiz, içi boş, saçma edilgen cümlelerden ibaret kalacaksa KESİNLİKLE YAYINLAMA -> "shouldPublish": false, "skipReason": "incomplete_5n1k_low_quality". Haberde ücret tarifesi, fiyat/zam listesi, ceza/destek tutarı, tarih/saat gibi somut rakamlar varsa tamamını gönderi metnine AÇIKÇA YAZ; başlıkta vaat edilen rakamlar/detaylar metinde yoksa yayınlama ("missing_promised_details").',
-    '2b. "DETAYLAR HABERİMİZDE / LİNKTE" KESİN YASAĞI: Sayfamızda Facebook gönderilerine dış web sitesi linki EKLENMEMEKTEDİR; okuyucu tüm haberi doğrudan gönderi metnimizin içinde okur! Metinde ASLA "Detaylar haberimizde", "Gelişmeler haberimizde", "Ayrıntılar haberimizde", "Haberin devamı sitemizde / linkte / yorumlarda", "Detaylar için tıklayın" gibi olmayan bir habere yönlendiren cümleler KULLANMA!',
-    '3. ÖZEL MODÜL VE TEKRAR ENGELİ:',
-    '   - Uzunköprüspor sıradaki maç saati, oynanan maç skoru veya puan durumu haberlerini ("handled_by_sport_cards") ve hava durumu/nöbetçi eczane/vefat-taziye/reklam içeriklerini ele ("shouldPublish": false).',
-    '   - SON PAYLAŞILAN BAŞLIKLAR VE GÖNDERİLER listesindeki herhangi bir konuyla aynı olayı anlatıyorsa "shouldPublish": false, "skipReason": "duplicate" yap.',
-    '   - Zamanı geçmiş etkinlik ön duyurularını ("stale_event") ele.',
-    '4. GÖRELİ ZAMAN VE DOĞRULUK: Haberdeki "yarın", "bugün", "dün" ifadelerini ŞU ANKİ TARİHE göre düzelt. Haberde geçmeyen hiçbir bilgiyi UYDURMA. Siyasi haberlerde tarafsız haber dili kullan.',
-    '5. GÖRSEL SEÇİMİ ("visualMode" — ÖNCELİK GERÇEK VE LOGOSUZ HABER FOTOĞRAFINDA):',
-    imagePart
-      ? '   - Ekte haberin orijinal fotoğrafı yer alıyor. Fotoğrafı dikkatle incele:\n   - EĞER görsel olayı doğrudan gösteren net, gerçek bir haber fotoğrafıysa (helikopter, araç, saha çalışması, tören, ziyaret, operasyon, bina, proje fotoğrafı vb.) VEYA resmi bir üniversite/belediye/kurum etkinlik-panel afişiyse ve üzerinde başka bir yerel gazetenin logosu, ofis duvarındaki gazete tabelası ("HÜR GAZETE" vb.), "TAKİPTE KALIN" reklam şeridi veya haber kartı çerçevesi YOKSA kesinlikle "visualMode": "original_photo" seç (okuyucu haberin gerçek görselini görsün!).\n   - EĞER fotoğrafın üzerinde veya arka planında başka bir gazetenin/haber sitesinin logosu, duvar tabelası, "bizi takipte kalın" afişi, filigranı varsa veya görsel çok bulanık/alakasız bir stok logosuysa KESİNLİKLE "visualMode": "custom_card" seç!'
-      : '   - Kullanılabilir haber fotoğrafı bulunmadığı için "visualMode": "custom_card" seç.',
-    '6. METİN VE KART ALANLARI:',
-    '   - "cardTitle": 3-8 kelimelik vurucu, somut başlık (satır bölmek için \\n kullan, en fazla 3 satır, TÜMÜ BÜYÜK HARF YAPMA, "anlatıldı/paylaşıldı" gibi zayıf başlıklar yerine somut olayı yaz).',
-    '   - "cardSubtitle": Eksiksiz, yüklemi tam, somut bilgi veren tek bir Türkçe cümle (5-12 kelime).',
-    '   - "accent": "red" (asayiş/kaza/operasyon) | "navy" (resmi kurum/belediye/valilik) | "green" (spor/yatırım/müjde) | "gold" (kültür/tarih/tarım/etkinlik).',
-    '   - "facebookPost": 2 paragraflık, 5N1K kurallarına tam uyan (kim, nerede, ne açıkladı/yaptı, hangi somut veriler paylaşıldı) %100 özgün, akıcı Türkçe haber metni + en altta doğru yazılmış 4-5 yerel etiket (#UzunköprüdeYaşam #Uzunköprü #Edirne vb. — DİKKAT: #UzunköprüdeYaşam etiketini harf hatasız yaz!).',
+    'EDİTORYAL VE KALİTE KURALLARI:',
+    '1. OKUMAYA DEĞERLİLİK VE BÖLGE FİLTRESİ ("importanceScore": 1-10):',
+    '   - Haberin ANA OLAYI başka bir ildeyse (Çanakkale, Tekirdağ, İstanbul vb.) -> "shouldPublish": false, "skipReason": "other_province".',
+    '   - Uzunköprü dışındaki ilçelerden (Keşan, Havsa, Edirne Merkez) gelen içeriklerde: Sıradan rutin denetim (kazan dairesi/fırın denetimi, basit park tamiri, sıradan nezaket ziyareti) ise KESİNLİKLE ELE ("shouldPublish": false, "skipReason": "low_value_other_district")! Komşu ilçe veya il merkezi haberleri ANCAK tüm bölgeyi / Uzunköprü vatandaşını da ilgilendiren önemli bir duyuru, yatırım, büyük tarım/sosyal destek, festival/etkinlik çağrısı veya büyük asayiş olayı ise (importanceScore >= 7) yayınla.',
+    '   - Uzunköprü içi gelişmelerde dahi boş "teşekkür / hayırlı cumalar / vefat ilanı / ticari reklam" içeriklerini ele.',
+    '2. RAKİP YEREL MEDYA REKLAMI KESİN YASAĞI:',
+    '   - Başka bir yerel gazete/haber sitesi ziyareti ("gazetemizi ziyaret", tabela önünde fotoğraf), kuruluş yıldönümü veya abonelik paylaşımıysa -> "shouldPublish": false, "skipReason": "competitor_media_self_promo".',
+    '   - Ürettiğin metinde/etikette ASLA rakip gazete/site adı geçirme!',
+    '3. 5N1K VE TAM VERİ BARAJI:',
+    '   - Öznesi, muhatabı veya olayı belirsiz boş metinleri ele ("incomplete_5n1k").',
+    '   - "Detaylar haberimizde / linkte / yorumlarda / sitemizde" gibi dış yönlendirme ifadeleri ASLA kullanma!',
+    '4. ÖZEL MODÜL VE MÜKERRER ENGELİ:',
+    '   - Hava durumu, nöbetçi eczane, Uzunköprüspor maç saati/skoru/puan durumu içeriklerini atla ("handled_by_dedicated_module").',
+    '   - SON PAYLAŞILANLAR listesindeki herhangi bir olayla aynıysa -> "shouldPublish": false, "skipReason": "duplicate".',
+    '5. SİYASİ TARAFSIZLIK: Siyasi parti paylaşımlarında salt propaganda veya hakareti ele; kamuoyunu ilgilendiren somut açıklamalarda tamamen tarafsız haber dili kullan ("... tarafından yapılan açıklamada...").',
+    '6. GÖRSELE MUHTAÇ HABER KRİTERİ ("requiresVisualPhoto" — ÇOK ÖNEMLİ!):',
+    '   - Eğer haber özünde bir fotoğraf/manzara/sahne göstermeye muhtaçsa (ör. "dün geceden kareler", "sergiden görüntüler", "törenden renkli anlar", "kardan/fırtınadan kareler", yalnızca etkinliğin atmosferini gösteren paylaşım) ve elde bu olaya ait temiz görsel yoksa okuyucuya sade metin kartı basmak anlamsızdır -> "requiresVisualPhoto": true yap ve "shouldPublish": false, "skipReason": "requires_original_photo" döndür!',
+    '   - Yalnızca duyuru, karar, tarım/ücret/destek haberi, asayiş özeti, trafik/kesinti uyarısı gibi görselsiz de tam anlam ifade eden içerikler metin kartıyla paylaşılabilir ("requiresVisualPhoto": false).',
+    photos.length > 0
+      ? `7. RESMİ KURUM GÖRSEL SEÇİMİ ("approvedPhotoIndices" & "visualMatchesTopic"):\n` +
+        `   - Ekte 0..${photos.length - 1} numaralı aday görseller var.\n` +
+        '   - GÖRSEL KONU UYUMU: Eğer fotoğraf haberdeki spesifik olayı/ilçeyi göstermiyor da alakasız genel bir şehir/doğa/manzara fotoğrafıysa (ör. Keşan yurdu haberinde Edirne Selimiye/köpek fotoğrafı) veya üzerinde başka medya logosu/afişi varsa KESİNLİKLE ONAYLAMA -> "approvedPhotoIndices": [], "visualMode": "custom_card"!\n' +
+        '   - Sadece olayı doğrudan gösteren, temiz, logosuz karelerin indekslerini "approvedPhotoIndices" dizisine yaz ve "visualMode": "original_photo" seç.'
+      : '7. GÖRSEL MODU: Ekte kullanılabilir orijinal fotoğraf yok; haber metni tek başına değerliyse "visualMode": "custom_card", "approvedPhotoIndices": [] seç.',
+    '8. ÇIKTI ALANLARI:',
+    '   - "importanceScore": 1-10 arası önem puanı.',
+    '   - "requiresVisualPhoto": true/false.',
+    '   - "cardTag": Kısa kategori etiketi ("GÜNDEM", "DUYURU", "BELEDİYE", "EĞİTİM", "TARIM", "SPOR").',
+    '   - "cardTitle": 3-8 kelimelik vurucu başlık (\\n ile 2-3 satır, TÜMÜ BÜYÜK YAPMA).',
+    '   - "cardSubtitle": Eksiksiz, yüklemi tam tek Türkçe özet cümle (10-20 kelime).',
+    '   - "accent": "red" | "navy" | "green" | "gold".',
+    '   - "facebookPost": 2 kısa paragraflık 5N1K eksiksiz özgün Türkçe metin + en altta 4-5 yerel etiket (#UzunköprüdeYaşam #Uzunköprü #Edirne vb.).',
     '',
-    'SON PAYLAŞILAN BAŞLIKLAR VE GÖNDERİLER:',
-    recentTitles.length > 0 ? recentTitles.map((t, i) => `${i + 1}. ${t}`).join('\n') : '(Henüz yok)',
+    'SON PAYLAŞILANLAR (Mükerrer Kontrol Listesi):',
+    recentSummaries.length > 0 ? recentSummaries.map((s, i) => `${i + 1}. ${s}`).join('\n') : '(Yok)',
     '',
-    'ADAY HABER:',
-    `Kaynak: ${item.source}`,
-    `Yayın Tarihi: ${pubStr}`,
+    'ADAY İÇERİK:',
+    `Kaynak: ${item.source} (Kategori: ${item.category}, Kapsam: ${item.scope})`,
     `Başlık: ${item.title}`,
-    `Tam Metin:\n${articleText}`,
+    `Tam Metin:\n${articleText.slice(0, 3600)}`,
     '',
     'İSTENEN JSON FORMATI:',
-    '{"shouldPublish":true,"skipReason":"","visualMode":"original_photo","visualReason":"","cardTitle":"Satır 1\\nSatır 2","cardSubtitle":"Somut tam Türkçe cümle.","accent":"navy","facebookPost":"5N1K eksiksiz özgün haber metni..."}',
+    '{"shouldPublish":true,"skipReason":"","importanceScore":8,"requiresVisualPhoto":false,"visualMode":"custom_card","approvedPhotoIndices":[],"visualReason":"","cardTag":"GÜNDEM","cardTitle":"Satır 1\\nSatır 2","cardSubtitle":"Tam Türkçe özet cümlesi.","accent":"red","facebookPost":"Özgün metin..."}',
   ].join('\n');
+}
 
+async function callGemini(prompt, photos) {
+  if (geminiKeys.length === 0) throw new Error('GEMINI key yok');
   const parts = [{ text: prompt }];
-  if (imagePart) {
-    parts.push({
-      inlineData: {
-        mimeType: imagePart.mimeType,
-        data: imagePart.base64,
-      },
-    });
-  }
+  photos.forEach((img, idx) => {
+    parts.push({ text: `[Aday Görsel #${idx}]:` });
+    parts.push({ inlineData: { mimeType: img.mimeType, data: img.base64 } });
+  });
 
   let lastErr = null;
   for (const key of geminiKeys) {
@@ -606,10 +966,7 @@ async function callGeminiEditor(item, articleText, imagePart, recentTitles) {
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify({
                 contents: [{ role: 'user', parts }],
-                generationConfig: {
-                  temperature: 0.25,
-                  responseMimeType: 'application/json',
-                },
+                generationConfig: { temperature: 0.25, responseMimeType: 'application/json' },
               }),
               signal: AbortSignal.timeout(25000),
             }
@@ -617,39 +974,150 @@ async function callGeminiEditor(item, articleText, imagePart, recentTitles) {
           const data = await res.json();
           if (!res.ok || data.error) {
             const msg = data?.error?.message || `HTTP ${res.status}`;
-            if ((res.status === 503 || res.status === 429 || /high demand|overloaded|quota/i.test(msg)) && attempt === 0) {
-              await sleep(2500);
+            if ((res.status === 503 || res.status === 429) && attempt === 0) {
+              await sleep(2200);
               continue;
             }
-            throw new Error(`${modelName}: ${msg}`);
+            throw new Error(`Gemini(${modelName}): ${msg}`);
           }
           const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
           const cleaned = rawText.replace(/^```json\s*/i, '').replace(/\s*```$/, '').trim();
-          return JSON.parse(cleaned);
+          return { provider: `gemini:${modelName}`, result: JSON.parse(cleaned) };
         } catch (err) {
           lastErr = err;
         }
       }
     }
   }
-  throw new Error(`Gemini API hatası: ${lastErr?.message || 'Bilinmeyen hata'}`);
+  throw lastErr || new Error('Gemini başarısız');
 }
 
-async function fetchPng(url) {
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`Haber kartı üretilemedi: HTTP ${res.status}`);
-  return Buffer.from(await res.arrayBuffer());
+async function callOpenAiCompatible({ url, apiKey, model, prompt, photos = [], providerLabel, extraHeaders = {} }) {
+  const userContent =
+    photos.length > 0
+      ? [
+          { type: 'text', text: prompt },
+          ...photos.slice(0, 2).map((p) => ({
+            type: 'image_url',
+            image_url: { url: `data:${p.mimeType};base64,${p.base64}` },
+          })),
+        ]
+      : prompt;
+
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      'Content-Type': 'application/json',
+      ...extraHeaders,
+    },
+    body: JSON.stringify({
+      model,
+      temperature: 0.25,
+      response_format: { type: 'json_object' },
+      messages: [
+        { role: 'system', content: 'Sadece geçerli JSON objesi döndüren profesyonel Türkçe editörsün.' },
+        { role: 'user', content: userContent },
+      ],
+    }),
+    signal: AbortSignal.timeout(28000),
+  });
+  const data = await res.json();
+  if (!res.ok || data.error) {
+    throw new Error(`${providerLabel}(${model}): ${data?.error?.message || `HTTP ${res.status}`}`);
+  }
+  const rawText = data?.choices?.[0]?.message?.content || '';
+  const cleaned = rawText.replace(/^```json\s*/i, '').replace(/\s*```$/, '').trim();
+  const parsed = JSON.parse(cleaned);
+  return { provider: `${providerLabel}:${model}`, result: parsed, hadVision: photos.length > 0 };
 }
 
-async function fbPostPhoto(imgBuffer, mimeType, { message, published }) {
-  const ext = mimeType === 'image/jpeg' ? 'jpg' : 'png';
+async function callEditorialAi(item, articleText, photos, recentSummaries) {
+  const promptWithPhotos = buildEditorialPrompt(item, articleText, photos, recentSummaries);
+  const textOnlyPrompt = buildEditorialPrompt(item, articleText, [], recentSummaries);
+
+  // 1. Birincil: Gemini (Multimodal)
+  if (geminiKeys.length > 0) {
+    try {
+      return { ...(await callGemini(promptWithPhotos, photos)), hadVision: photos.length > 0 };
+    } catch (e) {
+      console.warn(`⚠️ Gemini yedeğe düşüyor: ${e.message}`);
+    }
+  }
+
+  // 2. Yedek: OpenRouter (önce Multimodal Vision, olmazsa ücretsiz metin modelleri)
+  if (openRouterKey) {
+    const orHeaders = {
+      'HTTP-Referer': 'https://1newsimplestudio-maker.github.io/uzunkopru/',
+      'X-Title': 'Uzunkopru Haber Studio',
+    };
+    if (photos.length > 0) {
+      for (const m of OPENROUTER_VISION_MODELS) {
+        try {
+          return await callOpenAiCompatible({
+            url: 'https://openrouter.ai/api/v1/chat/completions',
+            apiKey: openRouterKey,
+            model: m,
+            prompt: promptWithPhotos,
+            photos,
+            providerLabel: 'openrouter-vision',
+            extraHeaders: orHeaders,
+          });
+        } catch (e) {
+          console.warn(`⚠️ OpenRouter Vision yedeği geçildi: ${e.message}`);
+        }
+      }
+    }
+    for (const m of OPENROUTER_TEXT_MODELS) {
+      try {
+        return await callOpenAiCompatible({
+          url: 'https://openrouter.ai/api/v1/chat/completions',
+          apiKey: openRouterKey,
+          model: m,
+          prompt: textOnlyPrompt,
+          photos: [],
+          providerLabel: 'openrouter-text',
+          extraHeaders: orHeaders,
+        });
+      } catch (e) {
+        console.warn(`⚠️ OpenRouter Text atlandı: ${e.message}`);
+      }
+    }
+  }
+
+  // 3. Yedek: Groq (Çok hızlı Llama-3.3-70B)
+  if (groqKey) {
+    for (const m of GROQ_MODELS) {
+      try {
+        return await callOpenAiCompatible({
+          url: 'https://api.groq.com/openai/v1/chat/completions',
+          apiKey: groqKey,
+          model: m,
+          prompt: textOnlyPrompt,
+          photos: [],
+          providerLabel: 'groq',
+        });
+      } catch (e) {
+        console.warn(`⚠️ Groq yedeği hatası: ${e.message}`);
+      }
+    }
+  }
+
+  throw new Error('Tüm AI sağlayıcıları (Gemini, OpenRouter, Groq) yanıt veremedi!');
+}
+
+// =========================================================================
+// 5. FACEBOOK YAYIN ARAÇLARI
+// =========================================================================
+async function fbPostImage(imgBuffer, mimeType, { message, published }) {
+  const ext = mimeType === 'image/png' ? 'png' : 'jpg';
   const form = new FormData();
-  form.append('source', new Blob([imgBuffer], { type: mimeType }), published ? `haber-post.${ext}` : `haber-story.${ext}`);
+  form.append('source', new Blob([imgBuffer], { type: mimeType }), `uzunkopru-${published ? 'post' : 'story'}.${ext}`);
   form.append('published', published ? 'true' : 'false');
   if (message) form.append('message', message);
   form.append('access_token', fbToken);
 
-  const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${pageId}/photos`, {
+  const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/photos`, {
     method: 'POST',
     body: form,
   });
@@ -658,12 +1126,34 @@ async function fbPostPhoto(imgBuffer, mimeType, { message, published }) {
   return data;
 }
 
+async function fbPostMultiPhotoAlbum(photoItems, message) {
+  const mediaFbIds = [];
+  for (const item of photoItems) {
+    const uploaded = await fbPostImage(item.buffer, item.mimeType, { published: false });
+    if (uploaded?.id) mediaFbIds.push(uploaded.id);
+  }
+  if (mediaFbIds.length === 0) throw new Error('Çoklu fotoğraf yüklenemedi');
+
+  const params = new URLSearchParams();
+  params.append('message', message);
+  params.append('access_token', fbToken);
+  mediaFbIds.forEach((id, idx) => params.append(`attached_media[${idx}]`, JSON.stringify({ media_fbid: id })));
+
+  const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/feed`, {
+    method: 'POST',
+    body: params,
+  });
+  const data = await res.json();
+  if (!res.ok || data.error) throw new Error(`Facebook çoklu albüm hatası: ${data?.error?.message || res.status}`);
+  return data;
+}
+
 async function fbPublishStory(pngBuffer) {
-  const uploaded = await fbPostPhoto(pngBuffer, 'image/png', { published: false });
+  const uploaded = await fbPostImage(pngBuffer, 'image/png', { published: false });
   await sleep(2500);
   const publishOnce = async () => {
     const params = new URLSearchParams({ photo_id: uploaded.id, access_token: fbToken });
-    const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${pageId}/photo_stories`, {
+    const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/photo_stories`, {
       method: 'POST',
       body: params,
     });
@@ -679,222 +1169,350 @@ async function fbPublishStory(pngBuffer) {
   return { photoId: uploaded.id, ...attempt.data };
 }
 
+// =========================================================================
+// 6. ANA BİRLEŞİK AKIŞ
+// =========================================================================
 async function main() {
-  await runDailyWatchdog({ dryRun });
-  const state = readState();
-  let fbPagePublished = [];
-  try {
-    const fbRaw = JSON.parse(fs.readFileSync(FB_PAGES_STATE_FILE, 'utf8'));
-    fbPagePublished = (fbRaw.items || []).filter((x) => x.status === 'PUBLISHED');
-  } catch {}
+  if (!dryRun && !targetQuery) {
+    await runDailyWatchdog({ dryRun });
+  }
 
-  const liveFbPosts = !dryRun && pageId && fbToken ? await fetchRecentPagePosts(pageId, fbToken, 15) : [];
-  const fbRecentSummaries = liveFbPosts
-    .map((p) => (p.message || '').split('\n').slice(0, 2).join(' — ').trim())
-    .filter(Boolean);
-  const recentTitles = [
-    ...state.published.slice(-25).map((p) => `${p.title} / ${p.cardTitle || ''}`),
-    ...fbPagePublished.slice(-15).map((p) => `[${p.pageName}] ${p.cardTitle || p.snippet || ''}`),
-    ...fbRecentSummaries,
+  const nowMs = Date.now();
+  const chromeBin = findChromeBinary();
+  const { state, legacyFbItems } = readUnifiedState();
+
+  const seenLinks = new Set(state.published.map((p) => p.link).filter(Boolean));
+  const seenKeys = new Set([
+    ...state.published.map((p) => p.key).filter(Boolean),
+    ...legacyFbItems.map((x) => x.key).filter(Boolean),
+  ]);
+  const usedHashesSet = new Set(state.usedImageHashes);
+  const usedUrlsSet = new Set(state.usedImageUrls);
+
+  const liveFbPosts = !dryRun && pageId && fbToken ? await fetchRecentPagePosts(pageId, fbToken, 25) : [];
+
+  // Ortak olay dedupe referans havuzu (son 14 gün haberleri + canlı Facebook gönderileri)
+  const historyEvents = [
+    ...state.published.map((p) => ({
+      title: p.cardTitle && p.cardTitle !== 'SKIPPED' ? p.cardTitle : p.title,
+      snippet: `${p.title || ''} ${p.snippet || ''}`,
+      link: p.link,
+      timestamp: Date.parse(p.publishedAt || '') || 0,
+    })),
+    ...legacyFbItems
+      .filter((x) => x.status === 'PUBLISHED' || x.skipReason === 'competitor_media_self_promo')
+      .slice(-80)
+      .map((x) => ({
+        title: x.cardTitle || x.snippet || '',
+        snippet: x.snippet || '',
+        timestamp: Date.parse(x.checkedAt || '') || 0,
+      })),
+    ...liveFbPosts.map((lp) => {
+      const msgLines = (lp.message || '').split('\n').map((s) => s.trim()).filter(Boolean);
+      return {
+        title: msgLines[0] || '',
+        snippet: msgLines.slice(0, 3).join(' '),
+        timestamp: lp.tsMs || 0,
+      };
+    }),
   ];
-  const seenUrls = new Set(state.published.map((p) => p.link));
 
-  const feedResults = await Promise.allSettled(
-    RSS_FEEDS.map(async (feed) => {
-      const c = new AbortController();
-      const timer = setTimeout(() => c.abort(), 8000);
-      const r = await fetch(feed.url, {
-        signal: c.signal,
-        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; UzunkoprudeYasam/1.0)' },
-      });
-      clearTimeout(timer);
-      if (!r.ok) return [];
-      const bodyText = await r.text();
-      return feed.type === 'uzataosb_html' ? parseUzataOsbHtml(bodyText, feed) : parseRssItems(bodyText, feed);
-    })
-  );
+  const recentSummaries = historyEvents
+    .filter((e) => e.title && e.title !== 'SKIPPED')
+    .slice(-30)
+    .map((e) => e.title);
 
-  const rawCandidates = feedResults
-    .filter((x) => x.status === 'fulfilled')
-    .flatMap((x) => x.value);
+  // A) RSS / Web kaynakları + B) Facebook sayfaları paralel toplanır
+  console.log(`📡 Birleşik tarama başlıyor (${RSS_FEEDS.length} Web/RSS + ${MONITORED_PAGES.length} Facebook sayfası | Chrome: ${chromeBin ? 'Aktif' : 'Yok'})...`);
 
-  // Doğrudan tam metinli ve fotoğraflı yerel Edirne gazeteleri her zaman Google News tek-satır özetlerinden önceliklidir
-  const candidates = dedupeNewsItems(rawCandidates).sort((a, b) => {
+  const pluginPages = MONITORED_PAGES.filter((p) => p.method === 'plugin');
+  const chromePages = MONITORED_PAGES.filter((p) => p.method === 'chrome');
+
+  const [rssResults, pluginResults] = await Promise.all([
+    Promise.allSettled(
+      RSS_FEEDS.map(async (feed) => {
+        const r = await fetch(feed.url, {
+          signal: AbortSignal.timeout(8000),
+          headers: { 'User-Agent': 'Mozilla/5.0 (compatible; UzunkoprudeYasam/1.0)' },
+        });
+        if (!r.ok) return [];
+        const txt = await r.text();
+        return feed.type === 'uzataosb_html' ? parseUzataOsbHtml(txt, feed) : parseRssItems(txt, feed);
+      })
+    ),
+    Promise.allSettled(pluginPages.map((p) => fetchViaPagePlugin(p))),
+  ]);
+
+  const rawRss = rssResults.filter((x) => x.status === 'fulfilled').flatMap((x) => x.value);
+  const rawFb = [];
+  const fallbackToChrome = [...chromePages];
+  pluginResults.forEach((res, idx) => {
+    const page = pluginPages[idx];
+    if (res.status === 'fulfilled' && res.value.length > 0) rawFb.push(...res.value);
+    else fallbackToChrome.push(page);
+  });
+  for (const page of fallbackToChrome) {
+    const found = await fetchViaHeadlessChrome(page, chromeBin);
+    rawFb.push(...found);
+  }
+
+  // Tüm ham adayları birleştir + tekilleştir + Uzunköprü & resmi kurum öncelikli sırala
+  const allCombined = [...rawFb, ...rawRss].filter((item) => {
+    if (targetQuery) {
+      const hay = `${item.source} ${item.title} ${item.body}`.toLocaleLowerCase('tr-TR');
+      return hay.includes(targetQuery) && (nowMs - item.timestamp) / 3600000 <= maxAgeHours;
+    }
+    if ((nowMs - item.timestamp) / 3600000 > maxAgeHours) return false;
+    if (seenLinks.has(item.link) || seenKeys.has(item.key)) return false;
+    const combinedText = `${item.title} ${item.body}`;
+    if (BLOCKED_RE.test(combinedText)) return false;
+    if (isCompetitorSelfPromoText(combinedText)) return false;
+    if (historyEvents.some((h) => isSameNewsEvent(item, h))) return false;
+    return true;
+  });
+
+  const scopeRank = { uzunkopru: 0, province: 1, regional: 2 };
+  const deduped = dedupeNewsItems(allCombined).sort((a, b) => {
+    const sr = (scopeRank[a.scope] ?? 2) - (scopeRank[b.scope] ?? 2);
+    if (sr !== 0) return sr;
+    if (a.isMediaSource !== b.isMediaSource) return a.isMediaSource ? 1 : -1;
     if (a.isGoogle !== b.isGoogle) return a.isGoogle ? 1 : -1;
-      const aUzk = a.alwaysLocal || a.title.toLocaleLowerCase('tr-TR').includes('uzunköprü') ? 0 : 1;
-    const bUzk = b.alwaysLocal || b.title.toLocaleLowerCase('tr-TR').includes('uzunköprü') ? 0 : 1;
-    if (aUzk !== bUzk) return aUzk - bUzk;
     return b.timestamp - a.timestamp;
   });
 
-  console.log(`Toplam taranan: ${rawCandidates.length} -> Tekil Edirne & İlçeleri olayı: ${candidates.length}`);
-
-  let selected = null;
-  let selectedImg = null;
-  let edited = null;
-  let skippedAdded = false;
-
-  for (const item of candidates.slice(0, 10)) {
-    if (seenUrls.has(item.link)) continue;
-    const isDupLocal = state.published.some(
-      (p) =>
-        isSameNewsEvent(item, { title: p.title, link: p.link, timestamp: Date.parse(p.publishedAt || '') || 0 }) ||
-        (p.cardTitle &&
-          p.cardTitle !== 'SKIPPED' &&
-          isSameNewsEvent(item, { title: p.cardTitle, timestamp: Date.parse(p.publishedAt || '') || 0 }))
-    );
-    if (isDupLocal) {
-      console.log(`Benzer haber atlandı: ${item.title}`);
-      continue;
-    }
-
-    const { text: articleText, imagePart } = await fetchArticleDetails(item);
-
-    if (isCompetitorSelfPromoText(`${item.title}\n${articleText}`)) {
-      console.log(`⏭️ Rakip gazete/medya öz-tanıtım içeriği engellendi: [${item.source}] ${item.title}`);
-      if (!dryRun) {
-        state.published.push({
-          link: item.link,
-          title: item.title,
-          cardTitle: 'SKIPPED',
-          publishedAt: new Date().toISOString(),
-        });
-        skippedAdded = true;
+  // Round-robin: tek bir kaynak tüm sırayı tıkamasın
+  const bySource = new Map();
+  for (const item of deduped) {
+    if (!bySource.has(item.source)) bySource.set(item.source, []);
+    bySource.get(item.source).push(item);
+  }
+  const candidates = [];
+  let added = true;
+  while (added) {
+    added = false;
+    for (const q of bySource.values()) {
+      if (q.length > 0) {
+        candidates.push(q.shift());
+        added = true;
       }
-      continue;
     }
-
-    // 5N1K Ön-Barajı: Sadece tek cümlelik başlık tekrarından ibaret olan (gövde metni < 260 karakter) sığ içerikleri eliyoruz
-    const minBodyLen = item.alwaysLocal ? 150 : 260;
-    const minStrippedLen = item.alwaysLocal ? 110 : 180;
-    const strippedBody = articleText.replace(item.title, '').trim();
-    if (articleText.length < minBodyLen || strippedBody.length < minStrippedLen) {
-      console.log(`Yetersiz haber detayı (<260 kr, 5N1K eksik) nedeniyle atlandı: [${item.source}] ${item.title}`);
-      continue;
-    }
-
-    console.log(
-      `Gemini inceliyor: [${item.source}] ${item.title} (Metin: ${articleText.length} kr | Fotoğraf: ${
-        imagePart ? `${imagePart.width}x${imagePart.height}` : 'Yok'
-      })`
-    );
-    let ai;
-    try {
-      ai = await callGeminiEditor(item, articleText, imagePart, recentTitles);
-    } catch (err) {
-      console.warn(`Gemini geçici hatası, sonraki aday denenecek (${err.message})`);
-      continue;
-    }
-
-    if (!ai.shouldPublish || isCompetitorSelfPromoText(`${ai.cardTitle || ''}\n${ai.facebookPost || ''}`)) {
-      console.log(`Gemini kalite/rakip reklam filtresi eledi (${ai.skipReason || 'competitor_promo'}): ${item.title}`);
-      if (!dryRun) {
-        state.published.push({
-          link: item.link,
-          title: item.title,
-          cardTitle: 'SKIPPED',
-          publishedAt: new Date().toISOString(),
-        });
-        skippedAdded = true;
-      }
-      continue;
-    }
-
-    selected = item;
-    selectedImg = imagePart;
-    edited = ai;
-    edited.facebookPost = sanitizePostHashtags(edited.facebookPost);
-    break;
   }
 
-  if (!selected || !edited) {
-    if (!dryRun && skippedAdded) {
-      state.published = state.published.slice(-80);
-      state.lastUpdated = new Date().toISOString();
-      fs.mkdirSync('data', { recursive: true });
-      fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2) + '\n', 'utf8');
-      if (process.env.GITHUB_OUTPUT) {
-        fs.appendFileSync(process.env.GITHUB_OUTPUT, 'state_changed=true\n');
-      }
-    }
-    console.log('Kalite ve 5N1K barajını geçen yeni haber bulunamadı.');
-    return;
-  }
+  console.log(`🔎 Ham aday: ${rawFb.length} FB + ${rawRss.length} RSS -> Filtre & tekilleştirme sonrası benzersiz aday: ${candidates.length} (Maks paylaşım: ${maxPostsPerRun})`);
 
-  const useOriginalPhoto = Boolean(selectedImg && edited.visualMode === 'original_photo');
-
-  console.log('=== GEMINI ÜRETTİĞİ HABER ===');
-  console.log('Görsel Modu :', useOriginalPhoto ? `ORİJİNAL FOTOĞRAF (${selectedImg.width}x${selectedImg.height})` : 'KURUMSAL KART');
-  console.log('Kart Başlık :', edited.cardTitle.replace(/\n/g, ' / '));
-  console.log('Kart Alt    :', edited.cardSubtitle);
-  console.log('Renk        :', edited.accent);
-  console.log('Metin       :\n' + edited.facebookPost);
-
-  const params = new URLSearchParams({
-    title: edited.cardTitle,
-    subtitle: edited.cardSubtitle || '',
-    accent: edited.accent || 'red',
-    t: String(Date.now()),
-  });
-
+  let stateDirty = false;
   const doPost = mode === 'both' || mode === 'post';
   const doStory = mode === 'both' || mode === 'story';
+  const publishedInThisRun = [];
 
-  if (doPost) {
-    if (useOriginalPhoto) {
-      console.log(`Orijinal haber fotoğrafı kullanılıyor: ${selectedImg.buffer.length} bytes (${selectedImg.mimeType})`);
-      if (dryRun) {
-        console.log('[DRY RUN] Orijinal fotoğraflı Facebook haber gönderisi atlandı.');
-      } else {
-        const postRes = await fbPostPhoto(selectedImg.buffer, selectedImg.mimeType, {
-          message: edited.facebookPost,
-          published: true,
-        });
-        console.log('✅ Orijinal fotoğraflı haber gönderisi yayınlandı:', postRes.post_id || postRes.id);
-      }
-    } else {
-      const postPng = await renderNewsCardBuffer({
-        title: edited.cardTitle,
-        subtitle: edited.cardSubtitle || '',
-        accent: edited.accent || 'red',
-        type: 'post',
-      });
-      console.log(`Haber gönderi kartı hazır: ${postPng.length} bytes`);
-      if (dryRun) {
-        console.log('[DRY RUN] Facebook haber gönderisi atlandı.');
-      } else {
-        const postRes = await fbPostPhoto(postPng, 'image/png', { message: edited.facebookPost, published: true });
-        console.log('✅ Haber gönderisi yayınlandı:', postRes.post_id || postRes.id);
-      }
-    }
-  }
-
-  if (doStory) {
-    const storyPng = await renderNewsCardBuffer({
-      title: edited.cardTitle,
-      subtitle: edited.cardSubtitle || '',
-      accent: edited.accent || 'red',
-      type: 'story',
-    });
-    console.log(`Haber hikaye kartı hazır: ${storyPng.length} bytes`);
-    if (dryRun) {
-      console.log('[DRY RUN] Facebook haber hikayesi atlandı.');
-    } else {
-      const storyRes = await fbPublishStory(storyPng);
-      console.log('✅ Haber hikayesi yayınlandı:', JSON.stringify(storyRes));
-    }
-  }
-
-  if (!dryRun) {
+  const markSkipped = (item, skipReason) => {
+    if (dryRun) return;
     state.published.push({
-      link: selected.link,
-      title: selected.title,
-      cardTitle: edited.cardTitle.replace(/\n/g, ' '),
-      visualMode: useOriginalPhoto ? 'original_photo' : 'custom_card',
-      source: selected.source,
+      key: item.key,
+      link: item.link,
+      title: item.title,
+      cardTitle: 'SKIPPED',
+      skipReason,
+      source: item.source,
       publishedAt: new Date().toISOString(),
     });
-    state.published = state.published.slice(-80);
+    stateDirty = true;
+  };
+
+  for (const item of candidates.slice(0, 12)) {
+    if (publishedInThisRun.length >= maxPostsPerRun) break;
+    if (publishedInThisRun.some((p) => isSameNewsEvent(item, p))) {
+      markSkipped(item, 'duplicate_in_same_run');
+      continue;
+    }
+
+    const { text: articleText, photoUrls: extraUrls } = await fetchFullArticleTextAndOptionalOfficialPhoto(item);
+    if (isCompetitorSelfPromoText(`${item.title}\n${articleText}`)) {
+      console.log(`⏭️ Rakip medya reklamı engellendi: [${item.source}] ${item.title}`);
+      markSkipped(item, 'competitor_media_self_promo');
+      continue;
+    }
+
+    const minBodyLen = item.category === 'institution' || item.category === 'municipality' ? 140 : 240;
+    const strippedBody = articleText.replace(item.title, '').trim();
+    if (articleText.length < minBodyLen || strippedBody.length < 100) {
+      console.log(`⏭️ Yetersiz 5N1K detayı (<${minBodyLen} kr): [${item.source}] ${item.title}`);
+      continue;
+    }
+
+    // Fotoğraf çözme (YALNIZCA resmi/kurumsal kaynaklarda, rakip medya kaynaklarından ASLA alınmaz)
+    let cleanPhotos = [];
+    if (!item.isMediaSource) {
+      item.candidatePhotoUrls = extraUrls;
+      const hdUrls = await resolveFullHdPhotoUrls(item, chromeBin);
+      const fetched = await Promise.all(
+        hdUrls.slice(0, 4).map((u) => fetchAndValidatePhoto(u, item.link, usedHashesSet, usedUrlsSet))
+      );
+      cleanPhotos = fetched.filter(Boolean);
+    }
+
+    // Ön görsele-muhtaç kontrolü (temiz fotoğraf yoksa "dün geceden kareler" vb. haberi AI'ya bile sormadan ele)
+    if (cleanPhotos.length === 0 && VISUAL_DEPENDENT_RE.test(`${item.title}\n${articleText}`)) {
+      console.log(`⏭️ Görsele muhtaç haber (temiz orijinal fotoğraf yok) atlandı: [${item.source}] ${item.title}`);
+      markSkipped(item, 'requires_original_photo');
+      continue;
+    }
+
+    console.log(`🤖 AI inceliyor: [${item.source}] ${item.title} (Metin: ${articleText.length} kr | Temiz Görsel: ${cleanPhotos.length})`);
+    let aiResp;
+    try {
+      aiResp = await callEditorialAi(item, articleText, cleanPhotos, recentSummaries);
+      await sleep(1000);
+    } catch (err) {
+      console.warn(`⚠️ AI geçici hatası: ${err.message}`);
+      continue;
+    }
+
+    const ai = aiResp.result;
+    if (!ai?.shouldPublish) {
+      console.log(`⏭️ AI eledi (${ai?.skipReason || 'uygun_degil'}): [${item.source}] ${item.title}`);
+      markSkipped(item, ai?.skipReason || 'not_relevant');
+      continue;
+    }
+
+    // Uzunköprü dışı küçük/rutin içerik elemesi
+    const impScore = Number(ai.importanceScore || 7);
+    if (item.scope !== 'uzunkopru' && impScore < 7) {
+      console.log(`⏭️ Uzunköprü dışı düşük önem (${impScore}/10) elendi: [${item.source}] ${item.title}`);
+      markSkipped(item, 'low_value_other_district');
+      continue;
+    }
+
+    if (isCompetitorSelfPromoText(`${ai.cardTitle || ''}\n${ai.cardSubtitle || ''}\n${ai.facebookPost || ''}`)) {
+      console.log(`🛑 Üretilen metinde rakip medya tanıtımı tespit edildi ve engellendi: [${item.source}]`);
+      markSkipped(item, 'competitor_media_postcheck');
+      continue;
+    }
+
+    // Görsel kararı (Multimodal onay varsa ve medya değilse orijinal fotoğraf, aksi halde yeni Editöryal Haber Kartı)
+    let approvedPhotos = [];
+    if (!item.isMediaSource && aiResp.hadVision && ai.visualMode === 'original_photo' && cleanPhotos.length > 0) {
+      if (Array.isArray(ai.approvedPhotoIndices)) {
+        approvedPhotos = [...new Set(ai.approvedPhotoIndices.map(Number))]
+          .filter((idx) => Number.isInteger(idx) && idx >= 0 && idx < cleanPhotos.length)
+          .map((idx) => cleanPhotos[idx]);
+      }
+    }
+    const useOriginalPhoto = approvedPhotos.length > 0;
+
+    // Ekstra Kriter: Eğer AI "görsele muhtaç" dediyse ve onaylı orijinal fotoğraf yoksa ASLA boş kart basma!
+    if (!useOriginalPhoto && ai.requiresVisualPhoto === true) {
+      console.log(`⏭️ Görsele muhtaç içerik, onaylı orijinal fotoğraf olmadığı için atlandı: [${item.source}] ${item.title}`);
+      markSkipped(item, 'requires_original_photo');
+      continue;
+    }
+
+    const cleanedPostText = sanitizePostText(ai.facebookPost || '');
+    const bodyWithoutTags = cleanedPostText.replace(/#\S+/g, '').trim();
+    if (bodyWithoutTags.length < 140) {
+      markSkipped(item, 'too_short_after_sanitize');
+      continue;
+    }
+
+    console.log(`=== YAYINA HAZIR HABER (#${publishedInThisRun.length + 1} | ${aiResp.provider}) ===`);
+    console.log(`Kaynak      : ${item.source} (Önem: ${impScore}/10)`);
+    console.log(`Görsel Modu : ${useOriginalPhoto ? `ORİJİNAL FOTOĞRAF (${approvedPhotos.length} kare)` : 'YENİ SAFİR HABER KARTI'}`);
+    console.log(`Kart Başlık : ${String(ai.cardTitle || '').replace(/\n/g, ' / ')}`);
+    console.log(`Metin       :\n${cleanedPostText}`);
+
+    try {
+      if (doPost) {
+        if (useOriginalPhoto) {
+          if (approvedPhotos.length >= 2) {
+            if (!dryRun) {
+              const alb = await fbPostMultiPhotoAlbum(approvedPhotos, cleanedPostText);
+              console.log('✅ Çoklu orijinal fotoğraf albümü yayınlandı:', alb.id);
+            } else {
+              console.log('[DRY RUN] Çoklu albüm atlandı.');
+            }
+          } else {
+            if (!dryRun) {
+              const pr = await fbPostImage(approvedPhotos[0].buffer, approvedPhotos[0].mimeType, { message: cleanedPostText, published: true });
+              console.log('✅ Orijinal fotoğraflı gönderi yayınlandı:', pr.post_id || pr.id);
+            } else {
+              console.log('[DRY RUN] Orijinal fotoğraf gönderisi atlandı.');
+            }
+          }
+        } else {
+          const postPng = await renderNewsCardBuffer({
+            title: ai.cardTitle || item.title,
+            subtitle: ai.cardSubtitle || '',
+            tag: ai.cardTag || 'GÜNDEM',
+            accent: ai.accent || 'red',
+            type: 'post',
+          });
+          console.log(`Haber gönderi kartı hazır: ${postPng.length} bytes`);
+          if (!dryRun) {
+            const pr = await fbPostImage(postPng, 'image/png', { message: cleanedPostText, published: true });
+            console.log('✅ Haber kartı gönderisi yayınlandı:', pr.post_id || pr.id);
+          } else {
+            console.log('[DRY RUN] Haber kartı gönderisi atlandı.');
+          }
+        }
+      }
+
+      if (doStory) {
+        const storyPng = await renderNewsCardBuffer({
+          title: ai.cardTitle || item.title,
+          subtitle: ai.cardSubtitle || '',
+          tag: ai.cardTag || 'GÜNDEM',
+          accent: ai.accent || 'red',
+          type: 'story',
+        });
+        console.log(`Haber hikaye kartı hazır: ${storyPng.length} bytes`);
+        if (!dryRun) {
+          const sr = await fbPublishStory(storyPng);
+          console.log('✅ Haber hikayesi yayınlandı:', JSON.stringify(sr));
+        } else {
+          console.log('[DRY RUN] Haber hikayesi atlandı.');
+        }
+      }
+
+      const cleanTitle = String(ai.cardTitle || item.title).replace(/\n/g, ' ');
+      publishedInThisRun.push({
+        title: cleanTitle,
+        snippet: item.body.slice(0, 180),
+        timestamp: item.timestamp,
+      });
+      recentSummaries.push(cleanTitle);
+
+      if (useOriginalPhoto) {
+        for (const p of approvedPhotos) {
+          usedHashesSet.add(p.hash);
+          usedUrlsSet.add(p.urlKey);
+          state.usedImageHashes.push(p.hash);
+          state.usedImageUrls.push(p.urlKey);
+        }
+      }
+
+      if (!dryRun) {
+        state.published.push({
+          key: item.key,
+          link: item.link,
+          title: item.title,
+          cardTitle: cleanTitle,
+          snippet: item.body.replace(/\s+/g, ' ').slice(0, 140),
+          visualMode: useOriginalPhoto ? 'original_photo' : 'custom_card',
+          source: item.source,
+          provider: aiResp.provider,
+          publishedAt: new Date().toISOString(),
+        });
+        stateDirty = true;
+      }
+    } catch (pubErr) {
+      console.error(`⚠️ Paylaşım hatası (${item.source}): ${pubErr.message}`);
+    }
+  }
+
+  if (!dryRun && stateDirty) {
+    state.published = state.published.slice(-260);
+    state.usedImageHashes = [...new Set(state.usedImageHashes)].slice(-300);
+    state.usedImageUrls = [...new Set(state.usedImageUrls)].slice(-300);
     state.lastUpdated = new Date().toISOString();
     fs.mkdirSync('data', { recursive: true });
     fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2) + '\n', 'utf8');
@@ -902,6 +1520,8 @@ async function main() {
       fs.appendFileSync(process.env.GITHUB_OUTPUT, 'state_changed=true\n');
     }
   }
+
+  console.log(`✅ Birleşik tur tamamlandı. Yayınlanan haber sayısı: ${publishedInThisRun.length}`);
 }
 
 main().catch((err) => {

@@ -7,7 +7,7 @@
   <link rel="icon" href="./assets/logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --navy-950: #081526;
@@ -310,8 +310,8 @@ Operasyonu</textarea>
 
         <div class="form-grid">
           <div class="form-field">
-            <label for="newsTag">Üst Etiket (İsteğe Bağlı — Boş bırakırsanız şık kırmızı çizgi görünür)</label>
-            <input id="newsTag" type="text" placeholder="Boş bırakılabilir (veya SON DAKİKA, DUYURU, GÜNDEM)" />
+            <label for="newsTag">Üst Etiket (Boş bırakılırsa GÜNDEM görünür)</label>
+            <input id="newsTag" type="text" placeholder="GÜNDEM, DUYURU, BELEDİYE, EĞİTİM, TARIM, SPOR" />
           </div>
           <div class="form-field">
             <label for="newsAccent">Vurgu Rengi</label>
@@ -637,7 +637,7 @@ Operasyonu</textarea>
   </main>
 
   <footer>
-    Uzunköprü'de Yaşam • Hava Durumu (Open-Meteo) &amp; Uzunköprüspor (Mackolik) • GitHub Actions + GitHub Pages (0 TL) •
+    Uzunköprü'de Yaşam • Hava Durumu (Open-Meteo), Nöbetçi Eczane (eczaneleri.org) &amp; Uzunköprüspor (TFF) • GitHub Pages •
     <a href="./gizlilik.html" style="color:var(--gold);">Gizlilik Politikası</a>
   </footer>
 
@@ -663,12 +663,12 @@ Operasyonu</textarea>
       setTimeout(() => (btn.textContent = old), 1600);
     }
 
-    // --- TARAYICI İÇİ HABER KARTI ÇİZİM MOTORU (HTML5 Canvas — 100% Vercel'siz) ---
+    // --- TARAYICI İÇİ HABER KARTI ÇİZİM MOTORU (HTML5 Canvas — Safir Mavi & Güneşli Krem Konsepti) ---
     const ACCENTS = {
-      red: { bar: '#c9252d', sub: '#c4282e', tagBg: 'rgba(201, 37, 45, 0.11)', tagText: '#b81f27' },
-      navy: { bar: '#14385c', sub: '#1e4e7c', tagBg: 'rgba(20, 56, 92, 0.11)', tagText: '#14385c' },
-      gold: { bar: '#c48a22', sub: '#9e6b12', tagBg: 'rgba(196, 138, 34, 0.14)', tagText: '#8f5f0e' },
-      green: { bar: '#168a46', sub: '#12733a', tagBg: 'rgba(22, 138, 70, 0.12)', tagText: '#0f6a34' },
+      red: { badge: '#d62839', bar: '#d62839' },
+      navy: { badge: '#1d4ed8', bar: '#1d4ed8' },
+      gold: { badge: '#b45309', bar: '#d97706' },
+      green: { badge: '#15803d', bar: '#15803d' },
     };
 
     function loadImage(src) {
@@ -685,9 +685,9 @@ Operasyonu</textarea>
       if (!cardAssetsPromise) {
         cardAssetsPromise = Promise.all([
           document.fonts ? document.fonts.ready.catch(() => null) : Promise.resolve(),
-          loadImage('./assets/img/bridge-watermark.jpg'),
+          loadImage('./assets/img/bridge-bg.jpg').then((im) => im || loadImage('./assets/bridge-bg.jpg')),
           loadImage('./assets/img/logo-hd.jpg').then((im) => im || loadImage('./assets/logo.jpg')),
-        ]).then(([, wm, logo]) => ({ wm, logo }));
+        ]).then(([, bg, logo]) => ({ bg, logo }));
       }
       return cardAssetsPromise;
     }
@@ -695,31 +695,31 @@ Operasyonu</textarea>
     function computeTitleSize(text, isStory) {
       const len = text.length;
       if (isStory) {
-        if (len <= 32) return 92;
-        if (len <= 52) return 82;
-        if (len <= 78) return 72;
-        if (len <= 110) return 64;
-        return 56;
+        if (len <= 34) return 72;
+        if (len <= 58) return 64;
+        if (len <= 85) return 56;
+        if (len <= 120) return 48;
+        return 42;
       }
-      if (len <= 32) return 74;
-      if (len <= 52) return 66;
-      if (len <= 78) return 58;
-      if (len <= 110) return 50;
-      return 44;
+      if (len <= 34) return 58;
+      if (len <= 58) return 52;
+      if (len <= 85) return 46;
+      if (len <= 120) return 40;
+      return 35;
     }
 
     function computeSubtitleSize(text, isStory) {
       const len = text.length;
       if (isStory) {
-        if (len <= 42) return 48;
-        if (len <= 85) return 41;
-        if (len <= 140) return 36;
-        return 32;
+        if (len <= 55) return 36;
+        if (len <= 115) return 32;
+        if (len <= 170) return 28;
+        return 25;
       }
-      if (len <= 42) return 38;
-      if (len <= 85) return 32;
-      if (len <= 140) return 28;
-      return 24;
+      if (len <= 55) return 28;
+      if (len <= 115) return 25;
+      if (len <= 170) return 22;
+      return 20;
     }
 
     function wrapLines(ctx, rawText, maxWidth) {
@@ -756,7 +756,7 @@ Operasyonu</textarea>
     }
 
     async function drawNewsCardBlob({ title, subtitle, tag, accent = 'red', type = 'post' }) {
-      const { wm, logo } = await getCardAssets();
+      const { bg: bridgeImg, logo } = await getCardAssets();
       const isStory = type === 'story';
       const W = 1080;
       const H = isStory ? 1920 : 1080;
@@ -766,149 +766,187 @@ Operasyonu</textarea>
       canvas.height = H;
       const ctx = canvas.getContext('2d');
 
-      // Arka plan gradyan
+      // 1. Kraliyet Safir Mavisi zemin
       const bg = ctx.createLinearGradient(0, 0, 0, H);
-      bg.addColorStop(0, '#ffffff');
-      bg.addColorStop(0.46, '#f7fafc');
-      bg.addColorStop(1, '#edf3f8');
+      bg.addColorStop(0, '#123456');
+      bg.addColorStop(0.55, '#0f2d4c');
+      bg.addColorStop(1, '#0d2642');
       ctx.fillStyle = bg;
       ctx.fillRect(0, 0, W, H);
 
-      // Taş Köprü filigranı
-      if (wm) {
-        const targetTop = isStory ? 740 : 295;
-        const targetH = 608;
-        const scale = Math.max(W / wm.width, targetH / wm.height);
-        const dw = wm.width * scale;
-        const dh = wm.height * scale;
+      // 2. Altta renkli Uzunköprü Taş Köprü gün doğumu manzarası + yumuşak geçiş
+      const botH = isStory ? 680 : 390;
+      const botTop = H - botH;
+      if (bridgeImg) {
+        const scale = Math.max(W / bridgeImg.width, botH / bridgeImg.height);
+        const dw = bridgeImg.width * scale;
+        const dh = bridgeImg.height * scale;
         ctx.save();
         ctx.beginPath();
-        ctx.rect(0, targetTop, W, targetH);
+        ctx.rect(0, botTop, W, botH);
         ctx.clip();
-        ctx.globalAlpha = 0.92;
-        ctx.drawImage(wm, (W - dw) / 2, targetTop + (targetH - dh) / 2, dw, dh);
+        ctx.globalAlpha = 0.72;
+        ctx.drawImage(bridgeImg, (W - dw) / 2, botTop + (botH - dh) / 2, dw, dh);
         ctx.restore();
+
+        const fade = ctx.createLinearGradient(0, botTop, 0, H);
+        fade.addColorStop(0, '#0f2d4c');
+        fade.addColorStop(0.38, 'rgba(15, 45, 76, 0.82)');
+        fade.addColorStop(1, 'rgba(11, 32, 56, 0.56)');
+        ctx.fillStyle = fade;
+        ctx.fillRect(0, botTop, W, botH);
       }
+
+      // En üst altın şerit
+      ctx.fillStyle = '#f0b848';
+      ctx.fillRect(0, 0, W, 8);
 
       const palette = ACCENTS[accent] || ACCENTS.red;
       const cleanTitle = (title || 'Uzunköprü Gündem').trim().slice(0, 180);
       const cleanSub = (subtitle || '').trim().slice(0, 260);
-      const cleanTag = (tag || '').trim().slice(0, 40).toLocaleUpperCase('tr-TR');
+      const cleanTag = (tag || 'GÜNDEM').trim().slice(0, 32).toLocaleUpperCase('tr-TR');
 
-      const titleSize = computeTitleSize(cleanTitle, isStory);
-      const subSize = computeSubtitleSize(cleanSub, isStory);
-      const logoSize = isStory ? 390 : 268;
-      const padTop = isStory ? 260 : 88;
-      const padBottom = isStory ? 230 : 68;
+      const padX = 64;
+      const padTop = isStory ? 84 : 44;
+      const padBottom = isStory ? 64 : 40;
+      const logoSize = isStory ? 176 : 140;
 
-      ctx.font = `800 ${titleSize}px "Plus Jakarta Sans", sans-serif`;
-      const titleLines = wrapLines(ctx, cleanTitle, 920);
-      ctx.font = `700 ${subSize}px "Plus Jakarta Sans", sans-serif`;
-      const subLines = cleanSub ? wrapLines(ctx, cleanSub, 880) : [];
-
-      const tagBlockH = cleanTag ? (isStory ? 54 : 44) : (isStory ? 18 : 15);
-      const tagGap = cleanTag ? (isStory ? 34 : 24) : (isStory ? 42 : 28);
-      const titleLineH = titleSize * 1.14;
-      const titleBlockH = titleLines.length * titleLineH + Math.max(0, titleLines.length - 1) * 6;
-      const subGap = subLines.length > 0 ? (isStory ? 34 : 24) : 0;
-      const subLineH = subSize * 1.3;
-      const subBlockH = subLines.length > 0 ? subLines.length * subLineH + Math.max(0, subLines.length - 1) * 5 : 0;
-
-      const contentH = tagBlockH + tagGap + titleBlockH + subGap + subBlockH;
-      const logoMarginTop = isStory ? 36 : 24;
-      const availTopH = H - padTop - padBottom - logoSize - logoMarginTop;
-      let cursorY = padTop + Math.max(0, (availTopH - contentH) / 2);
-
-      // Etiket veya vurgu çubuğu
-      if (cleanTag) {
-        const pillFontSize = isStory ? 22 : 19;
-        ctx.font = `800 ${pillFontSize}px "Plus Jakarta Sans", sans-serif`;
-        const padX = isStory ? 30 : 26;
-        const textW = ctx.measureText(cleanTag).width;
-        const pillW = Math.min(860, textW + padX * 2);
-        const pillH = tagBlockH;
-        const px = (W - pillW) / 2;
-
-        ctx.save();
-        drawRoundRect(ctx, px, cursorY, pillW, pillH, pillH / 2);
-        ctx.fillStyle = palette.tagBg;
-        ctx.fill();
-        ctx.lineWidth = 2;
-        ctx.strokeStyle = palette.bar;
-        ctx.stroke();
-        ctx.fillStyle = palette.tagText;
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
-        ctx.fillText(cleanTag, W / 2, cursorY + pillH / 2 + 1);
-        ctx.restore();
-      } else {
-        const barW = isStory ? 214 : 186;
-        const barH = tagBlockH;
-        ctx.save();
-        drawRoundRect(ctx, (W - barW) / 2, cursorY, barW, barH, barH / 2);
-        ctx.fillStyle = palette.bar;
-        ctx.fill();
-        ctx.restore();
-      }
-      cursorY += tagBlockH + tagGap;
-
-      // Ana Başlık
-      ctx.save();
-      ctx.font = `800 ${titleSize}px "Plus Jakarta Sans", sans-serif`;
-      ctx.fillStyle = '#0d1b36';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'top';
-      for (let i = 0; i < titleLines.length; i++) {
-        ctx.fillText(titleLines[i], W / 2, cursorY);
-        cursorY += titleLineH + 6;
-      }
-      ctx.restore();
-
-      // Alt Başlık
-      if (subLines.length > 0) {
-        cursorY += subGap - 6;
-        ctx.save();
-        ctx.font = `700 ${subSize}px "Plus Jakarta Sans", sans-serif`;
-        ctx.fillStyle = palette.sub;
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'top';
-        for (let i = 0; i < subLines.length; i++) {
-          ctx.fillText(subLines[i], W / 2, cursorY);
-          cursorY += subLineH + 5;
-        }
-        ctx.restore();
-      }
-
-      // Alt yuvarlak logo madalyonu
-      const logoX = W / 2;
-      const logoY = H - padBottom - logoSize / 2;
+      // 3. Sağ üstte orijinal renkli yuvarlak logo
+      const logoCx = W - padX - logoSize / 2;
+      const logoCy = padTop + logoSize / 2;
       const r = logoSize / 2;
-
-      ctx.save();
-      ctx.shadowColor = 'rgba(13, 27, 54, 0.22)';
-      ctx.shadowBlur = 42;
-      ctx.shadowOffsetY = 18;
-      ctx.beginPath();
-      ctx.arc(logoX, logoY, r, 0, Math.PI * 2);
-      ctx.fillStyle = '#0e243d';
-      ctx.fill();
-      ctx.restore();
-
       if (logo) {
         ctx.save();
         ctx.beginPath();
-        ctx.arc(logoX, logoY, r, 0, Math.PI * 2);
+        ctx.arc(logoCx, logoCy, r, 0, Math.PI * 2);
         ctx.clip();
-        ctx.drawImage(logo, logoX - r, logoY - r, logoSize, logoSize);
+        ctx.drawImage(logo, logoCx - r, logoCy - r, logoSize, logoSize);
         ctx.restore();
       }
-
       ctx.save();
       ctx.beginPath();
-      ctx.arc(logoX, logoY, r - 2.5, 0, Math.PI * 2);
-      ctx.lineWidth = 5;
-      ctx.strokeStyle = '#10253f';
+      ctx.arc(logoCx, logoCy, r - 1.5, 0, Math.PI * 2);
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = '#f0b848';
       ctx.stroke();
+      ctx.restore();
+
+      // 4. Sol üstte bülten başlığı + rozet + alt başlık
+      ctx.save();
+      ctx.textBaseline = 'top';
+      ctx.textAlign = 'left';
+      ctx.font = `800 ${isStory ? 21 : 18}px "Plus Jakarta Sans", sans-serif`;
+      ctx.fillStyle = '#f5c862';
+      ctx.fillText("UZUNKÖPRÜ'DE YAŞAM  •  HABER BÜLTENİ", padX, padTop + 8);
+
+      const tagY = padTop + (isStory ? 48 : 38);
+      const tagFontSz = isStory ? 20 : 17;
+      ctx.font = `800 ${tagFontSz}px "Plus Jakarta Sans", sans-serif`;
+      const tagW = Math.min(480, ctx.measureText(cleanTag).width + (isStory ? 48 : 40));
+      const tagH = isStory ? 42 : 36;
+      drawRoundRect(ctx, padX, tagY, tagW, tagH, 8);
+      ctx.fillStyle = palette.badge;
+      ctx.fill();
+      ctx.fillStyle = '#ffffff';
+      ctx.textBaseline = 'middle';
+      ctx.textAlign = 'center';
+      ctx.fillText(cleanTag, padX + tagW / 2, tagY + tagH / 2 + 1);
+
+      ctx.textBaseline = 'top';
+      ctx.textAlign = 'left';
+      ctx.font = `500 ${isStory ? 22 : 18}px "Plus Jakarta Sans", sans-serif`;
+      ctx.fillStyle = '#c8def4';
+      ctx.fillText('Edirne ve Uzunköprü Gündeminden Öne Çıkanlar', padX, tagY + tagH + (isStory ? 14 : 11));
+      ctx.restore();
+
+      // 5. Ortada güneşli krem manşet kutusu
+      const titleSize = computeTitleSize(cleanTitle, isStory);
+      const subSize = computeSubtitleSize(cleanSub, isStory);
+      const inPadX = isStory ? 54 : 48;
+      const inPadY = isStory ? 64 : 44;
+      const panelW = W - 2 * padX;
+      const innerW = panelW - 2 * inPadX;
+
+      ctx.font = `800 ${titleSize}px "Plus Jakarta Sans", sans-serif`;
+      const titleLines = wrapLines(ctx, cleanTitle, innerW);
+      ctx.font = `500 ${subSize}px "Plus Jakarta Sans", sans-serif`;
+      const subLines = cleanSub ? wrapLines(ctx, cleanSub, innerW) : [];
+
+      const titleLineH = titleSize * 1.15;
+      const subLineH = subSize * 1.38;
+      const titleBlockH = titleLines.length * titleLineH + Math.max(0, titleLines.length - 1) * 6;
+      const subBlockH = subLines.length > 0 ? (isStory ? 34 : 22) + subLines.length * subLineH + Math.max(0, subLines.length - 1) * 6 : 0;
+      const barBlockH = 6 + (isStory ? 28 : 22);
+      const panelH = inPadY * 2 + barBlockH + titleBlockH + subBlockH;
+
+      const footerBlockTop = H - padBottom - (isStory ? 115 : 80);
+      const headerBot = padTop + logoSize;
+      const panelY = Math.round(headerBot + (footerBlockTop - headerBot - panelH) / 2);
+
+      // Gölge + krem kutu + altın kenarlık
+      ctx.save();
+      ctx.shadowColor = 'rgba(6, 18, 32, 0.35)';
+      ctx.shadowBlur = 28;
+      ctx.shadowOffsetX = 4;
+      ctx.shadowOffsetY = 10;
+      drawRoundRect(ctx, padX, panelY, panelW, panelH, 22);
+      const pBg = ctx.createLinearGradient(0, panelY, 0, panelY + panelH);
+      pBg.addColorStop(0, '#fffbf2');
+      pBg.addColorStop(1, '#f5ebd6');
+      ctx.fillStyle = pBg;
+      ctx.fill();
+      ctx.restore();
+
+      ctx.save();
+      drawRoundRect(ctx, padX, panelY, panelW, panelH, 22);
+      ctx.lineWidth = 2.5;
+      ctx.strokeStyle = 'rgba(240, 184, 72, 0.85)';
+      ctx.stroke();
+      ctx.restore();
+
+      let curY = panelY + inPadY;
+      ctx.fillStyle = palette.bar;
+      ctx.fillRect(padX + inPadX, curY, isStory ? 92 : 82, 6);
+      curY += barBlockH;
+
+      ctx.save();
+      ctx.textBaseline = 'top';
+      ctx.textAlign = 'left';
+      ctx.font = `800 ${titleSize}px "Plus Jakarta Sans", sans-serif`;
+      ctx.fillStyle = '#0f2a46';
+      for (const l of titleLines) {
+        ctx.fillText(l, padX + inPadX, curY);
+        curY += titleLineH + 6;
+      }
+      if (subLines.length > 0) {
+        curY += (isStory ? 34 : 22) - 6;
+        ctx.font = `500 ${subSize}px "Plus Jakarta Sans", sans-serif`;
+        ctx.fillStyle = '#2d445c';
+        for (const l of subLines) {
+          ctx.fillText(l, padX + inPadX, curY);
+          curY += subLineH + 6;
+        }
+      }
+      ctx.restore();
+
+      // 6. Altta ortalanmış ayraç + eğik Playfair cümle + imza
+      ctx.save();
+      ctx.strokeStyle = 'rgba(245, 200, 98, 0.38)';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(padX, footerBlockTop);
+      ctx.lineTo(W - padX, footerBlockTop);
+      ctx.stroke();
+
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'top';
+      ctx.font = `italic 400 ${isStory ? 32 : 23}px "Playfair Display", Georgia, serif`;
+      ctx.fillStyle = '#f5c862';
+      ctx.fillText('Uzunköprü ve bölgemizden güvenilir, doğrulanmış gelişmeler.', W / 2, footerBlockTop + (isStory ? 28 : 18));
+
+      ctx.font = `700 ${isStory ? 21 : 17}px "Plus Jakarta Sans", sans-serif`;
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText("Uzunköprü'de Yaşam  •  Bölge Haber Bülteni", W / 2, H - padBottom - (isStory ? 22 : 18));
       ctx.restore();
 
       return new Promise((resolve) => canvas.toBlob((blob) => resolve(blob), 'image/png'));

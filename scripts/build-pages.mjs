@@ -16,6 +16,7 @@ import {
   renderUpcomingCardBuffer,
 } from '../api/_lib/sportCard.js';
 import { fetchUzunkopruNewsFeed } from '../api/_lib/newsFeed.js';
+import { renderNewsCardBuffer } from '../api/_lib/newsCard.js';
 
 const ROOT = process.cwd();
 const OUT_DIR = path.join(ROOT, '_site');
@@ -31,10 +32,7 @@ async function main() {
   await fs.cp(path.join(ROOT, 'public'), OUT_DIR, { recursive: true });
   await fs.mkdir(path.join(OUT_DIR, 'assets', 'img'), { recursive: true });
   await fs.copyFile(path.join(ROOT, 'assets', 'img', 'logo-hd.jpg'), path.join(OUT_DIR, 'assets', 'img', 'logo-hd.jpg'));
-  await fs.copyFile(
-    path.join(ROOT, 'assets', 'img', 'bridge-watermark.jpg'),
-    path.join(OUT_DIR, 'assets', 'img', 'bridge-watermark.jpg')
-  );
+  await fs.copyFile(path.join(ROOT, 'assets', 'img', 'bridge-bg.jpg'), path.join(OUT_DIR, 'assets', 'img', 'bridge-bg.jpg'));
   await fs.writeFile(path.join(OUT_DIR, '.nojekyll'), '');
 
   const siteData = {
@@ -157,11 +155,32 @@ async function main() {
     console.warn('⚠️ Spor hatası:', siteData.sportError);
   }
 
-  // 4) Canlı Haber Akışı
+  // 4) Canlı Haber Akışı + Örnek Haber Kartı Önizlemesi
   try {
     const feed = await fetchUzunkopruNewsFeed();
     siteData.news = feed.items || [];
-    console.log(`✅ Haber akışı alındı (${siteData.news.length} haber).`);
+    const sample = siteData.news[0];
+    const [nPost, nStory] = await Promise.all([
+      renderNewsCardBuffer({
+        title: sample?.cardTitle || "Uzunköprü'de Yeni Dönem:\nTarım ve Üretim Destekleri Başlıyor",
+        subtitle: sample?.cardSubtitle || 'Üreticilere yönelik yeni hibe ve mazot desteği başvuruları bu hafta itibarıyla alınacak.',
+        tag: 'GÜNDEM',
+        accent: 'red',
+        type: 'post',
+      }),
+      renderNewsCardBuffer({
+        title: sample?.cardTitle || "Uzunköprü'de Yeni Dönem:\nTarım ve Üretim Destekleri Başlıyor",
+        subtitle: sample?.cardSubtitle || 'Üreticilere yönelik yeni hibe ve mazot desteği başvuruları bu hafta itibarıyla alınacak.',
+        tag: 'GÜNDEM',
+        accent: 'red',
+        type: 'story',
+      }),
+    ]);
+    await Promise.all([
+      fs.writeFile(path.join(CARDS_DIR, 'news-post.png'), nPost),
+      fs.writeFile(path.join(CARDS_DIR, 'news-story.png'), nStory),
+    ]);
+    console.log(`✅ Haber akışı (${siteData.news.length} haber) ve haber kartları üretildi.`);
   } catch (err) {
     siteData.newsError = err?.message || 'Haber akışı alınamadı.';
     console.warn('⚠️ Haber akışı hatası:', siteData.newsError);

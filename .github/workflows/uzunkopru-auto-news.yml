@@ -1,4 +1,4 @@
-name: Uzunkopru Otomatik Haber (Gemini AI)
+name: Uzunkopru Birlesik Haber & Kurum Takibi
 
 on:
   workflow_dispatch:
@@ -12,8 +12,23 @@ on:
           - both
           - post
           - story
+      max_age_hours:
+        description: "Son kaç saatteki içerikler taransın (varsayılan: 12)"
+        required: false
+        default: "12"
+        type: string
+      max_posts:
+        description: "Bu turda en fazla kaç yeni haber paylaşılsın (varsayılan: 2)"
+        required: false
+        default: "2"
+        type: string
+      target_query:
+        description: "İsteğe bağlı özel haber/kurum arama kelimesi (boş = tüm adaylar)"
+        required: false
+        default: ""
+        type: string
       dry_run:
-        description: "Güvenli test (true = Facebook'a atmadan Gemini özetini ve kartı dene)"
+        description: "Güvenli test (true = Facebook'a atmadan AI ve filtreleri dene)"
         required: false
         default: false
         type: boolean
@@ -22,11 +37,11 @@ permissions:
   contents: write
 
 concurrency:
-  group: uzunkopru-auto-news
+  group: uzunkopru-unified-news
   cancel-in-progress: false
 
 jobs:
-  auto-news:
+  unified-news:
     runs-on: ubuntu-latest
     steps:
       - name: Depoyu indir
@@ -38,22 +53,27 @@ jobs:
           node-version: "22"
       - run: npm install --prefer-offline --no-audit --no-fund
 
-      - name: Yeni Uzunköprü Haberini Bul, Gemini ile Özetle ve Paylaş
+      - name: Tüm Haber & Kurum Kaynaklarını Tara, Denetle ve Paylaş
         id: news
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           CRONJOB_API_KEY: ${{ secrets.CRONJOB_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_FB_API_KEY: ${{ secrets.GEMINI_FB_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           MODE: ${{ github.event.inputs.mode || 'both' }}
+          MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '12' }}
+          MAX_POSTS_PER_RUN: ${{ github.event.inputs.max_posts || '2' }}
+          TARGET_QUERY: ${{ github.event.inputs.target_query || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: node scripts/auto-news.mjs
 
-      - name: Paylaşılan Haber Kaydını Güncelle
+      - name: Birleşik Haber & Görsel Hafızasını Kaydet
         if: steps.news.outputs.state_changed == 'true'
         run: |
           git config user.name "Uzunkoprude Yasam Bot"
           git config user.email "bot@uzunkoprudeyasam.local"
-          git pull --rebase origin main || true
           git add data/published-news.json
-          git diff --cached --quiet || (git commit -m "chore: record published Uzunkopru news item [skip ci]" && git push)
+          git diff --cached --quiet || (git commit -m "chore: update unified Uzunkopru news state [skip ci]" && git pull --rebase origin main && git push)
