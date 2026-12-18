@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "77f4e305bd74fd5d",
-      "pageName": "Edirne'nin Sesi",
-      "status": "PUBLISHED",
-      "visualMode": "original_photo",
-      "cardTitle": "KEŞAN'DA 3.5 MİLYONLUK DOLANDIRICILIK ŞOKU",
-      "snippet": "Milyonluk Mağduriyet Polise Taşındı https://www.edirneninsesi.com.tr/milyonluk-magduriyet-polise-tasindi/45876/",
-      "checkedAt": "2026-12-15T08:37:28.895Z"
-    },
-    {
       "key": "9e25f840281488ec",
       "pageName": "Edirne'nin Sesi",
       "status": "SKIPPED",
@@ -2554,7 +2545,15 @@
       "cardTitle": "ERİKLİ SAHİLİ'NİN GELECEĞİ GÖRÜŞÜLDÜ",
       "snippet": "Belediyemiz mücavir alanında bulunan Erikli Sahili’nde uzun yıllardır devam eden mülkiyet konusu ve bunlarla bağlantılı ",
       "checkedAt": "2026-12-18T10:06:32.360Z"
+    },
+    {
+      "key": "5f4f89ce8d9ecefa",
+      "pageName": "Edirne Gazetesi",
+      "status": "SKIPPED",
+      "skipReason": "commercial_advertisement",
+      "snippet": "Evinizde o sıcak yeni yıl atmosferini kurma vakti geldi! Işıl ışıl çam ağaçlarından her tarza uygun ",
+      "checkedAt": "2026-12-18T10:36:12.451Z"
     }
   ],
-  "lastUpdated": "2026-12-18T10:06:32.362Z"
+  "lastUpdated": "2026-12-18T10:36:12.452Z"
 }
