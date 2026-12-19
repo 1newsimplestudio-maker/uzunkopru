@@ -151,6 +151,319 @@ function RichWeatherIcon(type, size = 120, uid = 'ic') {
   );
 }
 
+function buildWeatherTopHero(weather, assets, isStory, { includeHeroIcon = true } = {}) {
+  const heroIconSize = isStory ? 270 : 216;
+  const logoSize = isStory ? 204 : 164;
+  const tempSize = isStory ? 210 : 164;
+  const gold = '#f4c55e';
+  const muted = '#b6cae2';
+
+  return h(
+    'div',
+    { style: { display: 'flex', flexDirection: 'column', width: '100%' } },
+    h(
+      'div',
+      {
+        style: {
+          display: 'flex',
+          flexDirection: 'row',
+          justifyContent: 'space-between',
+          alignItems: 'flex-start',
+          width: '100%',
+        },
+      },
+      h(
+        'div',
+        { style: { display: 'flex', flexDirection: 'column', gap: isStory ? 6 : 4 } },
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              fontSize: isStory ? 25 : 20,
+              fontWeight: 800,
+              letterSpacing: '2.2px',
+              color: gold,
+            },
+          },
+          'UZUNKÖPRÜ  •  HAVA DURUMU'
+        ),
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              fontSize: isStory ? 42 : 33,
+              fontWeight: 800,
+              color: '#ffffff',
+              lineHeight: 1.1,
+            },
+          },
+          weather.dateShort
+        ),
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              fontSize: isStory ? 26 : 21,
+              fontWeight: 500,
+              color: muted,
+            },
+          },
+          'Sabah Gün Doğumu Raporu'
+        )
+      ),
+      h('img', {
+        src: assets.logoWhiteUri,
+        width: logoSize,
+        height: logoSize,
+        style: { width: logoSize, height: logoSize, marginTop: -8 },
+      })
+    ),
+    h(
+      'div',
+      {
+        style: {
+          display: 'flex',
+          flexDirection: 'row',
+          justifyContent: 'space-between',
+          alignItems: 'center',
+          width: '100%',
+          marginTop: isStory ? 115 : 44,
+        },
+      },
+      h(
+        'div',
+        { style: { display: 'flex', flexDirection: 'column' } },
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              fontSize: tempSize,
+              fontWeight: 800,
+              color: '#ffffff',
+              lineHeight: 0.94,
+              letterSpacing: '-4px',
+            },
+          },
+          `${weather.current.temp}°`
+        ),
+        h('div', {
+          style: {
+            display: 'flex',
+            width: 78,
+            height: 3,
+            backgroundColor: gold,
+            marginTop: isStory ? 24 : 16,
+            marginBottom: isStory ? 14 : 10,
+          },
+        }),
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              fontSize: isStory ? 46 : 36,
+              fontWeight: 800,
+              color: '#ffffff',
+              lineHeight: 1.1,
+            },
+          },
+          weather.current.label
+        ),
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              fontSize: isStory ? 27 : 21,
+              fontWeight: 500,
+              color: muted,
+              marginTop: isStory ? 10 : 6,
+            },
+          },
+          `Hissedilen ${weather.current.feelsLike}°   •   En Yüksek ${weather.today.max}° / En Düşük ${weather.today.min}°`
+        )
+      ),
+      includeHeroIcon
+        ? h(
+            'div',
+            { style: { display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: isStory ? 10 : 0 } },
+            RichWeatherIcon(weather.current.icon, heroIconSize, `hero_${isStory ? 'story' : 'post'}`)
+          )
+        : h('div', { style: { display: 'flex', width: heroIconSize, height: heroIconSize } })
+    )
+  );
+}
+
+function buildWeatherBottomGrid(weather, isStory) {
+  const hairline = '1px solid rgba(255, 255, 255, 0.16)';
+  const gold = '#f4c55e';
+  const muted = '#b6cae2';
+  const metrics = [
+    { lbl: 'RÜZGAR', val: `${weather.current.wind} km/s` },
+    { lbl: 'NEM', val: `%${weather.current.humidity}` },
+    { lbl: 'YAĞIŞ', val: `%${weather.today.rainProb}` },
+    { lbl: 'GÜN BATIMI', val: weather.today.sunset || '17:45' },
+  ];
+
+  return h(
+    'div',
+    { style: { display: 'flex', flexDirection: 'column', width: '100%', gap: isStory ? 34 : 20 } },
+    h(
+      'div',
+      {
+        style: {
+          display: 'flex',
+          flexDirection: 'row',
+          width: '100%',
+          borderTop: hairline,
+          paddingTop: isStory ? 32 : 20,
+        },
+      },
+      ...metrics.map((m, i) =>
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              flexDirection: 'column',
+              flex: 1,
+              borderLeft: i > 0 ? hairline : 'none',
+              paddingLeft: i > 0 ? 22 : 0,
+              gap: isStory ? 6 : 3,
+            },
+          },
+          h('div', { style: { display: 'flex', fontSize: isStory ? 20 : 16, fontWeight: 800, letterSpacing: '1.4px', color: gold } }, m.lbl),
+          h('div', { style: { display: 'flex', fontSize: isStory ? 34 : 26, fontWeight: 800, color: '#ffffff' } }, m.val)
+        )
+      )
+    ),
+    h(
+      'div',
+      {
+        style: {
+          display: 'flex',
+          flexDirection: 'column',
+          width: '100%',
+          borderTop: hairline,
+          paddingTop: isStory ? 28 : 18,
+          gap: isStory ? 20 : 12,
+        },
+      },
+      h('div', { style: { display: 'flex', fontSize: isStory ? 20 : 16, fontWeight: 800, letterSpacing: '1.6px', color: gold } }, 'GÜN İÇİ SEYİR'),
+      h(
+        'div',
+        { style: { display: 'flex', flexDirection: 'row', width: '100%' } },
+        ...weather.slots.map((slot, i) =>
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                flexDirection: 'row',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                flex: 1,
+                borderLeft: i > 0 ? hairline : 'none',
+                paddingLeft: i > 0 ? 26 : 0,
+                paddingRight: i < 2 ? 22 : 0,
+              },
+            },
+            h(
+              'div',
+              { style: { display: 'flex', flexDirection: 'column' } },
+              h('div', { style: { display: 'flex', fontSize: isStory ? 27 : 21, fontWeight: 800, color: '#ffffff' } }, slot.label),
+              h('div', { style: { display: 'flex', fontSize: isStory ? 21 : 17, fontWeight: 500, color: muted } }, slot.time),
+              h('div', { style: { display: 'flex', fontSize: isStory ? 50 : 38, fontWeight: 800, color: '#ffffff', marginTop: isStory ? 6 : 2 } }, `${slot.temp}°`)
+            ),
+            RichWeatherIcon(slot.icon, isStory ? 74 : 58, `sl_${i}_${isStory ? 's' : 'p'}`)
+          )
+        )
+      )
+    ),
+    h(
+      'div',
+      {
+        style: {
+          display: 'flex',
+          flexDirection: 'column',
+          width: '100%',
+          borderTop: hairline,
+          paddingTop: isStory ? 28 : 18,
+          gap: isStory ? 20 : 12,
+        },
+      },
+      h('div', { style: { display: 'flex', fontSize: isStory ? 20 : 16, fontWeight: 800, letterSpacing: '1.6px', color: gold } }, 'ÖNÜMÜZDEKİ 3 GÜN'),
+      h(
+        'div',
+        { style: { display: 'flex', flexDirection: 'row', width: '100%' } },
+        ...weather.nextDays.map((d, i) =>
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                flexDirection: 'row',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                flex: 1,
+                borderLeft: i > 0 ? hairline : 'none',
+                paddingLeft: i > 0 ? 26 : 0,
+                paddingRight: i < 2 ? 22 : 0,
+              },
+            },
+            h(
+              'div',
+              { style: { display: 'flex', flexDirection: 'column' } },
+              h('div', { style: { display: 'flex', fontSize: isStory ? 27 : 21, fontWeight: 800, color: '#ffffff' } }, d.dayName),
+              h('div', { style: { display: 'flex', fontSize: isStory ? 21 : 17, fontWeight: 500, color: muted } }, d.dateShort),
+              h(
+                'div',
+                { style: { display: 'flex', flexDirection: 'row', alignItems: 'baseline', gap: 8, marginTop: isStory ? 8 : 4 } },
+                h('span', { style: { fontSize: isStory ? 38 : 30, fontWeight: 800, color: gold } }, `${d.max}°`),
+                h('span', { style: { fontSize: isStory ? 30 : 24, fontWeight: 500, color: muted } }, `/ ${d.min}°`)
+              )
+            ),
+            RichWeatherIcon(d.icon, isStory ? 66 : 52, `nd_${i}_${isStory ? 's' : 'p'}`)
+          )
+        )
+      )
+    ),
+    h(
+      'div',
+      {
+        style: {
+          display: 'flex',
+          flexDirection: 'column',
+          width: '100%',
+          borderTop: hairline,
+          paddingTop: isStory ? 28 : 16,
+          gap: isStory ? 24 : 14,
+        },
+      },
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            fontFamily: 'PlayfairItalic',
+            fontStyle: 'italic',
+            fontSize: isStory ? 31 : 23,
+            fontWeight: 400,
+            color: gold,
+            lineHeight: 1.3,
+          },
+        },
+        weather.advice
+      ),
+      h('div', { style: { display: 'flex', fontSize: isStory ? 20 : 16, fontWeight: 500, color: muted } }, "Uzunköprü'de Yaşam  •  Günlük Şehir Bülteni")
+    )
+  );
+}
+
 export async function renderWeatherCardBuffer(weather, type = 'post') {
   const assets = await loadAssets();
   const isStory = type === 'story';
@@ -161,21 +474,6 @@ export async function renderWeatherCardBuffer(weather, type = 'post') {
   const padTop = isStory ? 90 : 56;
   const padBottom = isStory ? 66 : 38;
   const heroH = isStory ? Math.round(height * 0.5) : Math.round(height * 0.55);
-
-  const logoSize = isStory ? 204 : 164;
-  const heroIconSize = isStory ? 270 : 216;
-  const tempSize = isStory ? 210 : 164;
-
-  const hairline = '1px solid rgba(255, 255, 255, 0.16)';
-  const gold = '#f4c55e';
-  const muted = '#b6cae2';
-
-  const metrics = [
-    { lbl: 'RÜZGAR', val: `${weather.current.wind} km/s` },
-    { lbl: 'NEM', val: `%${weather.current.humidity}` },
-    { lbl: 'YAĞIŞ', val: `%${weather.today.rainProb}` },
-    { lbl: 'GÜN BATIMI', val: weather.today.sunset || '17:45' },
-  ];
 
   const element = h(
     'div',
@@ -192,26 +490,10 @@ export async function renderWeatherCardBuffer(weather, type = 'post') {
         overflow: 'hidden',
       },
     },
-    // Üst atmosferik gün doğumu Uzunköprü Taş Köprü fotoğrafı (strictly clipped to heroH)
     h(
       'div',
-      {
-        style: {
-          position: 'absolute',
-          top: 0,
-          left: 0,
-          width,
-          height: heroH,
-          overflow: 'hidden',
-          display: 'flex',
-        },
-      },
-      h('img', {
-        src: assets.bridgeUri,
-        width,
-        height: heroH,
-        style: { width, height: heroH, objectFit: 'cover' },
-      }),
+      { style: { position: 'absolute', top: 0, left: 0, width, height: heroH, overflow: 'hidden', display: 'flex' } },
+      h('img', { src: assets.bridgeUri, width, height: heroH, style: { width, height: heroH, objectFit: 'cover' } }),
       h('div', {
         style: {
           position: 'absolute',
@@ -219,13 +501,10 @@ export async function renderWeatherCardBuffer(weather, type = 'post') {
           left: 0,
           width,
           height: heroH,
-          backgroundImage:
-            'linear-gradient(180deg, rgba(8, 19, 36, 0.62) 0%, rgba(8, 19, 36, 0.44) 46%, #0a1628 100%)',
+          backgroundImage: 'linear-gradient(180deg, rgba(8, 19, 36, 0.62) 0%, rgba(8, 19, 36, 0.44) 46%, #0a1628 100%)',
         },
       })
     ),
-
-    // ANA İÇERİK
     h(
       'div',
       {
@@ -239,420 +518,176 @@ export async function renderWeatherCardBuffer(weather, type = 'post') {
           padding: `${padTop}px ${padX}px ${padBottom}px ${padX}px`,
         },
       },
-      // 1. ÜST HERO BÖLÜMÜ (Başlık + Beyaz Logo + Büyük Sıcaklık)
-      h(
-        'div',
-        { style: { display: 'flex', flexDirection: 'column', width: '100%' } },
-        // Üst satır: Şehir / Tarih + Beyaz Logo
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              flexDirection: 'row',
-              justifyContent: 'space-between',
-              alignItems: 'flex-start',
-              width: '100%',
-            },
-          },
-          h(
-            'div',
-            { style: { display: 'flex', flexDirection: 'column', gap: isStory ? 6 : 4 } },
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  fontSize: isStory ? 25 : 20,
-                  fontWeight: 800,
-                  letterSpacing: '2.2px',
-                  color: gold,
-                },
-              },
-              'UZUNKÖPRÜ  •  HAVA DURUMU'
-            ),
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  fontSize: isStory ? 42 : 33,
-                  fontWeight: 800,
-                  color: '#ffffff',
-                  lineHeight: 1.1,
-                },
-              },
-              weather.dateShort
-            ),
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  fontSize: isStory ? 26 : 21,
-                  fontWeight: 500,
-                  color: muted,
-                },
-              },
-              'Sabah Gün Doğumu Raporu'
-            )
-          ),
-          h('img', {
-            src: assets.logoWhiteUri,
-            width: logoSize,
-            height: logoSize,
-            style: { width: logoSize, height: logoSize, marginTop: -8 },
-          })
-        ),
-
-        // Sıcaklık + Boyutlu Hava İkonu
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              flexDirection: 'row',
-              justifyContent: 'space-between',
-              alignItems: 'center',
-              width: '100%',
-              marginTop: isStory ? 115 : 44,
-            },
-          },
-          h(
-            'div',
-            { style: { display: 'flex', flexDirection: 'column' } },
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  fontSize: tempSize,
-                  fontWeight: 800,
-                  color: '#ffffff',
-                  lineHeight: 0.94,
-                  letterSpacing: '-4px',
-                },
-              },
-              `${weather.current.temp}°`
-            ),
-            h('div', {
-              style: {
-                display: 'flex',
-                width: 78,
-                height: 3,
-                backgroundColor: gold,
-                marginTop: isStory ? 24 : 16,
-                marginBottom: isStory ? 14 : 10,
-              },
-            }),
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  fontSize: isStory ? 46 : 36,
-                  fontWeight: 800,
-                  color: '#ffffff',
-                  lineHeight: 1.1,
-                },
-              },
-              weather.current.label
-            ),
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  fontSize: isStory ? 27 : 21,
-                  fontWeight: 500,
-                  color: muted,
-                  marginTop: isStory ? 10 : 6,
-                },
-              },
-              `Hissedilen ${weather.current.feelsLike}°   •   En Yüksek ${weather.today.max}° / En Düşük ${weather.today.min}°`
-            )
-          ),
-          h(
-            'div',
-            { style: { display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: isStory ? 10 : 0 } },
-            RichWeatherIcon(weather.current.icon, heroIconSize, `hero_${type}`)
-          )
-        )
-      ),
-
-      // 2. ALT EDİTORYAL IZGARA (Kutu yok, ince çizgili dergi düzeni)
-      h(
-        'div',
-        {
-          style: {
-            display: 'flex',
-            flexDirection: 'column',
-            width: '100%',
-            gap: isStory ? 34 : 20,
-          },
-        },
-        // 4 Metrik Şeridi
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              flexDirection: 'row',
-              width: '100%',
-              borderTop: hairline,
-              paddingTop: isStory ? 32 : 20,
-            },
-          },
-          ...metrics.map((m, i) =>
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  flexDirection: 'column',
-                  flex: 1,
-                  borderLeft: i > 0 ? hairline : 'none',
-                  paddingLeft: i > 0 ? 22 : 0,
-                  gap: isStory ? 6 : 3,
-                },
-              },
-              h(
-                'div',
-                {
-                  style: {
-                    display: 'flex',
-                    fontSize: isStory ? 20 : 16,
-                    fontWeight: 800,
-                    letterSpacing: '1.4px',
-                    color: gold,
-                  },
-                },
-                m.lbl
-              ),
-              h(
-                'div',
-                {
-                  style: {
-                    display: 'flex',
-                    fontSize: isStory ? 34 : 26,
-                    fontWeight: 800,
-                    color: '#ffffff',
-                  },
-                },
-                m.val
-              )
-            )
-          )
-        ),
-
-        // Gün İçi Seyir (Sabah / Öğle / Akşam)
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              flexDirection: 'column',
-              width: '100%',
-              borderTop: hairline,
-              paddingTop: isStory ? 28 : 18,
-              gap: isStory ? 20 : 12,
-            },
-          },
-          h(
-            'div',
-            {
-              style: {
-                display: 'flex',
-                fontSize: isStory ? 20 : 16,
-                fontWeight: 800,
-                letterSpacing: '1.6px',
-                color: gold,
-              },
-            },
-            'GÜN İÇİ SEYİR'
-          ),
-          h(
-            'div',
-            { style: { display: 'flex', flexDirection: 'row', width: '100%' } },
-            ...weather.slots.map((slot, i) =>
-              h(
-                'div',
-                {
-                  style: {
-                    display: 'flex',
-                    flexDirection: 'row',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    flex: 1,
-                    borderLeft: i > 0 ? hairline : 'none',
-                    paddingLeft: i > 0 ? 26 : 0,
-                    paddingRight: i < 2 ? 22 : 0,
-                  },
-                },
-                h(
-                  'div',
-                  { style: { display: 'flex', flexDirection: 'column' } },
-                  h(
-                    'div',
-                    { style: { display: 'flex', fontSize: isStory ? 27 : 21, fontWeight: 800, color: '#ffffff' } },
-                    slot.label
-                  ),
-                  h(
-                    'div',
-                    { style: { display: 'flex', fontSize: isStory ? 21 : 17, fontWeight: 500, color: muted } },
-                    slot.time
-                  ),
-                  h(
-                    'div',
-                    {
-                      style: {
-                        display: 'flex',
-                        fontSize: isStory ? 50 : 38,
-                        fontWeight: 800,
-                        color: '#ffffff',
-                        marginTop: isStory ? 6 : 2,
-                      },
-                    },
-                    `${slot.temp}°`
-                  )
-                ),
-                RichWeatherIcon(slot.icon, isStory ? 74 : 58, `sl_${i}_${type}`)
-              )
-            )
-          )
-        ),
-
-        // Önümüzdeki 3 Gün
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              flexDirection: 'column',
-              width: '100%',
-              borderTop: hairline,
-              paddingTop: isStory ? 28 : 18,
-              gap: isStory ? 20 : 12,
-            },
-          },
-          h(
-            'div',
-            {
-              style: {
-                display: 'flex',
-                fontSize: isStory ? 20 : 16,
-                fontWeight: 800,
-                letterSpacing: '1.6px',
-                color: gold,
-              },
-            },
-            'ÖNÜMÜZDEKİ 3 GÜN'
-          ),
-          h(
-            'div',
-            { style: { display: 'flex', flexDirection: 'row', width: '100%' } },
-            ...weather.nextDays.map((d, i) =>
-              h(
-                'div',
-                {
-                  style: {
-                    display: 'flex',
-                    flexDirection: 'row',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    flex: 1,
-                    borderLeft: i > 0 ? hairline : 'none',
-                    paddingLeft: i > 0 ? 26 : 0,
-                    paddingRight: i < 2 ? 22 : 0,
-                  },
-                },
-                h(
-                  'div',
-                  { style: { display: 'flex', flexDirection: 'column' } },
-                  h(
-                    'div',
-                    { style: { display: 'flex', fontSize: isStory ? 27 : 21, fontWeight: 800, color: '#ffffff' } },
-                    d.dayName
-                  ),
-                  h(
-                    'div',
-                    { style: { display: 'flex', fontSize: isStory ? 21 : 17, fontWeight: 500, color: muted } },
-                    d.dateShort
-                  ),
-                  h(
-                    'div',
-                    {
-                      style: {
-                        display: 'flex',
-                        flexDirection: 'row',
-                        alignItems: 'baseline',
-                        gap: 8,
-                        marginTop: isStory ? 8 : 4,
-                      },
-                    },
-                    h(
-                      'span',
-                      { style: { fontSize: isStory ? 38 : 30, fontWeight: 800, color: gold } },
-                      `${d.max}°`
-                    ),
-                    h(
-                      'span',
-                      { style: { fontSize: isStory ? 30 : 24, fontWeight: 500, color: muted } },
-                      `/ ${d.min}°`
-                    )
-                  )
-                ),
-                RichWeatherIcon(d.icon, isStory ? 66 : 52, `nd_${i}_${type}`)
-              )
-            )
-          )
-        ),
-
-        // Günün Notu + Alt Bülten İmzası
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              flexDirection: 'column',
-              width: '100%',
-              borderTop: hairline,
-              paddingTop: isStory ? 28 : 16,
-              gap: isStory ? 24 : 14,
-            },
-          },
-          h(
-            'div',
-            {
-              style: {
-                display: 'flex',
-                fontFamily: 'PlayfairItalic',
-                fontStyle: 'italic',
-                fontSize: isStory ? 31 : 23,
-                fontWeight: 400,
-                color: gold,
-                lineHeight: 1.3,
-              },
-            },
-            weather.advice
-          ),
-          h(
-            'div',
-            {
-              style: {
-                display: 'flex',
-                fontSize: isStory ? 20 : 16,
-                fontWeight: 500,
-                color: muted,
-              },
-            },
-            "Uzunköprü'de Yaşam  •  Günlük Şehir Bülteni"
-          )
-        )
-      )
+      buildWeatherTopHero(weather, assets, isStory, { includeHeroIcon: true }),
+      buildWeatherBottomGrid(weather, isStory)
     )
   );
 
   const imageResponse = new ImageResponse(element, { width, height, fonts: assets.fonts });
   return Buffer.from(await imageResponse.arrayBuffer());
+}
+
+export async function renderWeatherVideoLayers(weather) {
+  const assets = await loadAssets();
+  const width = 1080;
+  const height = 1920;
+  const heroH = 960;
+  const padX = 78;
+  const padTop = 90;
+  const padBottom = 66;
+  const iconType = weather?.current?.icon || 'partly';
+
+  // 1. Üst köprü gölge gradyanı + alt lacivert zemin + başlık/sıcaklık (köprü ve ikon hariç şeffaf üst)
+  const headerEl = h(
+    'div',
+    {
+      style: {
+        position: 'relative',
+        width,
+        height,
+        display: 'flex',
+        flexDirection: 'column',
+        fontFamily: 'PlusJakarta',
+      },
+    },
+    h('div', {
+      style: {
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        width,
+        height: heroH,
+        backgroundImage: 'linear-gradient(180deg, rgba(8, 19, 36, 0.62) 0%, rgba(8, 19, 36, 0.44) 46%, #0a1628 100%)',
+      },
+    }),
+    h('div', {
+      style: {
+        position: 'absolute',
+        top: heroH - 2,
+        left: 0,
+        width,
+        height: height - heroH + 2,
+        backgroundColor: '#0a1628',
+      },
+    }),
+    h(
+      'div',
+      {
+        style: {
+          position: 'relative',
+          display: 'flex',
+          flexDirection: 'column',
+          width: '100%',
+          padding: `${padTop}px ${padX}px 0 ${padX}px`,
+        },
+      },
+      buildWeatherTopHero(weather, assets, true, { includeHeroIcon: false })
+    )
+  );
+
+  // 2. Alt bülten ızgarası (kayarak + görünürlükle gelecek katman)
+  const bottomEl = h(
+    'div',
+    {
+      style: {
+        width,
+        height,
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'flex-end',
+        padding: `0 ${padX}px ${padBottom}px ${padX}px`,
+        fontFamily: 'PlusJakarta',
+      },
+    },
+    buildWeatherBottomGrid(weather, true)
+  );
+
+  // 3. Yüzen ana hava ikonu (270x270 şeffaf)
+  const iconEl = h(
+    'div',
+    { style: { width: 270, height: 270, display: 'flex', alignItems: 'center', justifyContent: 'center' } },
+    RichWeatherIcon(iconType, 270, 'hero_anim')
+  );
+
+  // 4. Hava koşuluna özel kesintisiz döngüsel efekt şeridi (1080x960 şeffaf)
+  const fxShapes = [];
+  if (iconType === 'rain' || iconType === 'storm') {
+    for (let i = 0; i < 42; i++) {
+      const x1 = (i * 173 + 29) % 1060;
+      const y1 = (i * 197 + 41) % 900;
+      fxShapes.push(
+        h('line', {
+          x1: String(x1),
+          y1: String(y1),
+          x2: String(x1 - 14),
+          y2: String(y1 + 36),
+          stroke: 'rgba(147, 210, 255, 0.34)',
+          strokeWidth: i % 3 === 0 ? '2.4' : '1.6',
+          strokeLinecap: 'round',
+        })
+      );
+    }
+  } else if (iconType === 'snow') {
+    for (let i = 0; i < 36; i++) {
+      const cx = (i * 167 + 23) % 1060;
+      const cy = (i * 193 + 37) % 920;
+      fxShapes.push(
+        h('circle', {
+          cx: String(cx),
+          cy: String(cy),
+          r: String(2.5 + (i % 4) * 1.1),
+          fill: 'rgba(224, 242, 254, 0.55)',
+        })
+      );
+    }
+  } else if (iconType === 'fog' || iconType === 'cloud') {
+    for (let i = 0; i < 10; i++) {
+      const cx = (i * 211 + 80) % 1080;
+      const cy = 480 + ((i * 67) % 340);
+      fxShapes.push(
+        h('ellipse', {
+          cx: String(cx),
+          cy: String(cy),
+          rx: String(190 + (i % 3) * 55),
+          ry: String(28 + (i % 2) * 12),
+          fill: 'rgba(203, 220, 245, 0.10)',
+        })
+      );
+    }
+  } else {
+    // Güneşli / parçalı bulutlu: sıcak altın ışık tanecikleri
+    for (let i = 0; i < 28; i++) {
+      const cx = (i * 179 + 31) % 1060;
+      const cy = (i * 151 + 19) % 860;
+      fxShapes.push(
+        h('circle', {
+          cx: String(cx),
+          cy: String(cy),
+          r: String(2.2 + (i % 4) * 1.2),
+          fill: 'rgba(253, 224, 71, 0.24)',
+        })
+      );
+    }
+  }
+
+  const fxEl = h(
+    'svg',
+    { width: String(width), height: String(heroH), viewBox: `0 0 ${width} ${heroH}`, fill: 'none' },
+    ...fxShapes
+  );
+
+  const [headerRes, bottomRes, iconRes, fxRes] = await Promise.all([
+    new ImageResponse(headerEl, { width, height, fonts: assets.fonts }).arrayBuffer(),
+    new ImageResponse(bottomEl, { width, height, fonts: assets.fonts }).arrayBuffer(),
+    new ImageResponse(iconEl, { width: 270, height: 270 }).arrayBuffer(),
+    new ImageResponse(fxEl, { width, height: heroH }).arrayBuffer(),
+  ]);
+
+  return {
+    uiHeaderOverlayPng: Buffer.from(headerRes),
+    uiBottomGridPng: Buffer.from(bottomRes),
+    heroIconPng: Buffer.from(iconRes),
+    fxTilePng: Buffer.from(fxRes),
+    iconType,
+  };
 }
