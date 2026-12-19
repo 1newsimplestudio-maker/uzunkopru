@@ -251,20 +251,20 @@ function buildNov10MemorialElement(assets, specialDay, isStory) {
     ? isStory
       ? h(
           'div',
-          { style: { position: 'absolute', top: 0, left: 0, width, height: 1160, display: 'flex', overflow: 'hidden' } },
+          { style: { position: 'absolute', top: 150, left: 0, width, height: 1080, display: 'flex', overflow: 'hidden' } },
           h('img', {
             src: assets.ataturkUri,
             width,
-            height: 1160,
-            style: { width, height: 1160, objectFit: 'cover', objectPosition: '50% 12%', opacity: 0.88 },
+            height: 1080,
+            style: { width, height: 1080, objectFit: 'cover', objectPosition: '50% 0%', opacity: 0.9 },
           }),
           h('div', {
             style: {
               position: 'absolute',
               inset: 0,
               width,
-              height: 1160,
-              backgroundImage: 'linear-gradient(180deg, rgba(5, 7, 11, 0.72) 0%, rgba(5, 7, 11, 0.14) 26%, rgba(5, 7, 11, 0.25) 62%, #05070b 100%)',
+              height: 1080,
+              backgroundImage: 'linear-gradient(180deg, #05070b 0%, rgba(5, 7, 11, 0.12) 22%, rgba(5, 7, 11, 0.18) 65%, #05070b 100%)',
             },
           })
         )
@@ -442,7 +442,7 @@ function buildNov18LiberationElement(assets, specialDay, isStory) {
         justifyContent: 'space-between',
         backgroundColor: '#07162a',
         backgroundImage:
-          'radial-gradient(circle at 82% 24%, rgba(200, 30, 43, 0.36) 0%, rgba(12, 34, 63, 0) 54%), linear-gradient(160deg, #0b2342 0%, #07162a 55%, #160c18 100%)',
+          'radial-gradient(circle at 72% 28%, rgba(200, 30, 43, 0.34) 0%, rgba(7, 22, 42, 0) 46%)',
         color: '#ffffff',
         fontFamily: 'PlusJakarta',
         overflow: 'hidden',
@@ -451,11 +451,18 @@ function buildNov18LiberationElement(assets, specialDay, isStory) {
     // Top crimson-gold triumph border
     h('div', { style: { position: 'absolute', top: 0, left: 0, width: Math.round(width * 0.5), height: 8, backgroundColor: '#d62839' } }),
     h('div', { style: { position: 'absolute', top: 0, right: 0, width: Math.round(width * 0.5), height: 8, backgroundColor: gold } }),
-    // Subtle Ay-Yıldız silhouette watermark
+    // Subtle Ay-Yıldız silhouette watermark (positioned clear of logo)
     h(
       'div',
-      { style: { position: 'absolute', top: isStory ? 270 : 140, right: isStory ? 60 : 90, display: 'flex' } },
-      renderCrescentStarSvg(isStory ? 300 : 260, 'rgba(247, 207, 109, 0.14)')
+      {
+        style: {
+          position: 'absolute',
+          top: isStory ? 330 : 245,
+          right: isStory ? 390 : 120,
+          display: 'flex',
+        },
+      },
+      renderCrescentStarSvg(isStory ? 300 : 250, 'rgba(247, 207, 109, 0.16)')
     ),
     // Bottom Uzunköprü Taş Köprü dawn silhouette
     h(
