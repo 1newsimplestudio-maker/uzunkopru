@@ -49,11 +49,12 @@ function decodeEntities(str = '') {
     .trim();
 }
 
-function extractFirstCompleteSentence(text = '', maxLen = 210) {
+function extractFirstCompleteSentence(text = '', maxLen = 270) {
   const clean = text.replace(/\s+/g, ' ').trim();
   if (!clean) return '';
 
   const re = /[.!?](?:\s+|$)/g;
+  let best = '';
   let m;
   while ((m = re.exec(clean)) !== null) {
     const endIdx = m.index + 1;
@@ -64,7 +65,12 @@ function extractFirstCompleteSentence(text = '', maxLen = 210) {
     if (clean[m.index] === '.' && ABBR_END_RE.test(candidate)) continue;
     if (candidate.length < 28) continue;
 
-    if (candidate.length <= maxLen) return candidate;
+    if (candidate.length <= maxLen) {
+      best = candidate;
+      if (best.length >= 135) return best;
+      continue;
+    }
+    if (best) return best;
     const semi = candidate.indexOf(';');
     if (semi >= 45 && semi <= maxLen) {
       return candidate.slice(0, semi).trim() + '.';
@@ -72,7 +78,7 @@ function extractFirstCompleteSentence(text = '', maxLen = 210) {
     return candidate.slice(0, maxLen).replace(/[,;:\-\s]+$/, '').trim();
   }
 
-  return '';
+  return best;
 }
 
 function buildCardFields(title, desc, source, isGoogle) {
