@@ -13,6 +13,7 @@ import { promisify } from 'node:util';
 import { dedupeNewsItems, isSameNewsEvent, isClickbaitTitle, isSocialNoiseSource } from '../api/_lib/newsDedupe.js';
 import { renderNewsCardBuffer } from '../api/_lib/newsCard.js';
 import { fetchRecentPagePosts, runDailyWatchdog } from './daily-tasks.mjs';
+import { reportAutomationIssue, resolveAutomationIssue, verifyFacebookTokenHealth } from '../api/_lib/alertIssue.js';
 
 const execFileAsync = promisify(execFile);
 
@@ -1210,7 +1211,9 @@ async function fbPostMultiPhotoAlbum(photoItems, message, scheduledPublishTime =
 // 6. ANA BİRLEŞİK AKIŞ
 // =========================================================================
 async function main() {
+  const runId = process.env.GITHUB_RUN_ID || '';
   if (!dryRun && !targetQuery) {
+    await verifyFacebookTokenHealth({ pageId, token: fbToken, workflowKey: 'fb-token-health', runId });
     await runDailyWatchdog({ dryRun });
   }
 
@@ -1596,9 +1599,16 @@ async function main() {
   }
 
   console.log(`✅ Birleşik tur tamamlandı. Yayınlanan haber sayısı: ${publishedInThisRun.length}`);
+  await resolveAutomationIssue({ workflowKey: 'auto-news' });
 }
 
-main().catch((err) => {
+main().catch(async (err) => {
   console.error('❌ Hata:', err.message);
+  await reportAutomationIssue({
+    workflowKey: 'auto-news',
+    title: 'Birleşik Haber & Kurum Takibi başarısız oldu',
+    errorMessage: err.stack || err.message,
+    runId: process.env.GITHUB_RUN_ID || '',
+  });
   process.exit(1);
 });
