@@ -143,9 +143,16 @@ function countShared(setA, setB) {
   return hit;
 }
 
-export function isSameNewsEvent(a, b) {
+export function isSameNewsEvent(a, b, { maxWindowHours = 96 } = {}) {
   if (!a || !b) return false;
   if (a.link && b.link && a.link === b.link) return true;
+
+  const tsA = Number(a.timestamp || 0);
+  const tsB = Number(b.timestamp || 0);
+  // Farklı haftalardaki benzer başlıkların (ör. her hafta atılan "Belediyede Bu Hafta") birbirini kalıcı engellemesini önle
+  if (tsA > 0 && tsB > 0 && Math.abs(tsA - tsB) > maxWindowHours * 3600 * 1000) {
+    return false;
+  }
 
   const prefA = canonicalPrefix(a.title);
   const prefB = canonicalPrefix(b.title);
@@ -164,8 +171,6 @@ export function isSameNewsEvent(a, b) {
   if (shared >= 2 && overlap >= 0.45) return true;
 
   // 2. Yakın zamanlı (48 saat) haberlerde başlık <-> özet çapraz kontrolü (tık tuzağı başlıkları da yakalar)
-  const tsA = Number(a.timestamp || 0);
-  const tsB = Number(b.timestamp || 0);
   const withinWindow = !tsA || !tsB || Math.abs(tsA - tsB) <= 48 * 3600 * 1000;
   if (withinWindow) {
     const bodyA = a._bodyTokens || extractEventTokens(`${a.title} ${a.snippet || a.body || ''}`);
