@@ -24,6 +24,9 @@ on:
         default: false
         type: boolean
 
+permissions:
+  issues: write
+
 concurrency:
   group: uzunkopru-daily-weather
   cancel-in-progress: false
@@ -33,10 +36,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Depoyu indir
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Node.js ve Yerel Kart Motorunu Hazırla
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - run: npm install --prefer-offline --no-audit --no-fund
@@ -46,6 +49,7 @@ jobs:
 
       - name: Uzunköprü Hava Durumu Kartlarını Üret ve Facebook'ta Paylaş
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           MODE: ${{ github.event.inputs.mode || 'both' }}
@@ -56,7 +60,7 @@ jobs:
 
       - name: Video Önizleme Çıktısını Yükle (Yalnızca Dry-Run)
         if: github.event.inputs.dry_run == true || github.event.inputs.dry_run == 'true'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: weather-story-preview
           path: /tmp/weather-story-preview.mp4
