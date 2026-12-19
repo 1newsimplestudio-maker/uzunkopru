@@ -2286,6 +2286,75 @@
       "skipReason": "duplicate",
       "source": "Edirne Ahval",
       "publishedAt": "2026-12-19T08:06:17.268Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaUpyVWFpelJfZlprV2w4SEJCcEllZGdTTWtXanhVdGJCMEg4aFZaVnp2UWYxZXVBQlNEWEczdXpxMlJuM0tsNUR1S1lPVkp4c2tuTGZfYkRDQjJKeU1BUmt6UnlPbXp5VzJZNUZtMDhSQkItVnJ1b3JLMS1nbXNnNzZrMnFKR0o2NjRjd2V5UWp0S2VVbzdWSnVMV0hjM2xkVk1vTXJB0gGzAUFVX3lxTE5jZEk4bmN1YVcwVnJjbXVYTlF0UXBNTjBnSmx2S2pLUVJwSjR2NW9mSzhqTXJFVUdYeHRVN0x5c3RleDdnOVpiQnNYbmxPU3ZRdkd5T2pEbUx3WXlaaVRtRFNpT2pTb051aTlfZlpVaE5lcEFlYWRFbDNtTXJ3VHlZX1lIRThaeV9Ua0tWd3VETVY4blQ4WGJTNDFpUzRmbmZnMi14RVlLVXpZbTFNNXphVC1V?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaUpyVWFpelJfZlprV2w4SEJCcEllZGdTTWtXanhVdGJCMEg4aFZaVnp2UWYxZXVBQlNEWEczdXpxMlJuM0tsNUR1S1lPVkp4c2tuTGZfYkRDQjJKeU1BUmt6UnlPbXp5VzJZNUZtMDhSQkItVnJ1b3JLMS1nbXNnNzZrMnFKR0o2NjRjd2V5UWp0S2VVbzdWSnVMV0hjM2xkVk1vTXJB0gGzAUFVX3lxTE5jZEk4bmN1YVcwVnJjbXVYTlF0UXBNTjBnSmx2S2pLUVJwSjR2NW9mSzhqTXJFVUdYeHRVN0x5c3RleDdnOVpiQnNYbmxPU3ZRdkd5T2pEbUx3WXlaaVRtRFNpT2pTb051aTlfZlpVaE5lcEFlYWRFbDNtTXJ3VHlZX1lIRThaeV9Ua0tWd3VETVY4blQ4WGJTNDFpUzRmbmZnMi14RVlLVXpZbTFNNXphVC1V?oc=5",
+      "title": "Uzunköprü'de Acı Kayıp! Mehmet Yücekök Son Yolculuğuna Uğurlandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-19T09:06:21.041Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-guney-cevre-yolu-aydinlaniyor-229556",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-guney-cevre-yolu-aydinlaniyor-229556",
+      "title": "‎Edirne’de Güney Çevre Yolu Aydınlanıyor",
+      "cardTitle": "Güney Çevre Yolu'nda Aydınlatma Çalışması",
+      "snippet": "‎Edirne’de alternatif güzergah olarak yoğun şekilde kullanılan Güney Çevre Yolu’nda aydınlatma çalışmaları başladı. Uzun süredir aydınlatman",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-19T09:06:32.040Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/vergi-bataginda-edirne-turkiyenin-aynasi/203938",
+      "link": "https://edirnesonhaber.com/vergi-bataginda-edirne-turkiyenin-aynasi/203938",
+      "title": "Vergi batağında Edirne, Türkiye’nin aynası",
+      "cardTitle": "Edirne'de Vergi Borçları İki Yılda Arttı",
+      "snippet": "Gelir İdaresi Başkanlığının açıkladığı son veriler, Edirne’de vergi borçlarının ulaştığı vahim boyutu gözler önüne serdi. İki yılda yüzde 33",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-19T09:06:37.508Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/pgl-de-gozler-10-haftaya-cevrildi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pgl-de-gozler-10-haftaya-cevrildi",
+      "link": "https://hudutgazetesi.com/spor/pgl-de-gozler-10-haftaya-cevrildi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pgl-de-gozler-10-haftaya-cevrildi",
+      "title": "PGL de gözler 10. haftaya çevrildi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-19T09:06:41.786Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/vekil-aksal-duyurdu-meric-sulamasi-projesi-ile-78-bin-dekar-arazi-suya-kavusuyor/107037",
+      "link": "https://www.edirneahval.com/edirne-haberler/vekil-aksal-duyurdu-meric-sulamasi-projesi-ile-78-bin-dekar-arazi-suya-kavusuyor/107037",
+      "title": "Vekil Aksal Duyurdu: Meriç Sulaması Projesi ile 78 Bin Dekar Arazi Suya Kavuşuyor",
+      "cardTitle": "Meriç Sulama Projesi'nde 78 Bin Dekar Hedefi",
+      "snippet": "AK Parti Edirne Milletvekili Dr. Fatma Aksal, Meriç Sulaması Projesi ile 7 köyde toplam 78 bin dekar tarım arazisinin modern sulamaya kavuşa",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-19T09:06:47.231Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/kesan-daki-tiyatro-gecesinde-sanat-ve-dayanisma-bir-aradaydi-229550",
+      "link": "https://www.batiekspres.com/edirne/kesan-daki-tiyatro-gecesinde-sanat-ve-dayanisma-bir-aradaydi-229550",
+      "title": "‎Keşan'daki Tiyatro Gecesinde Sanat ve Dayanışma Bir Aradaydı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-19T09:06:50.630Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-ogrenci-yurdu-onunde-asfalt-calismasi-229547",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-ogrenci-yurdu-onunde-asfalt-calismasi-229547",
+      "title": "Edirne’de Öğrenci Yurdu Önünde Asfalt Çalışması",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-19T09:06:53.153Z"
     }
   ],
   "usedImageHashes": [
@@ -2298,5 +2367,5 @@
     "fb:935259542_1614486304038283_1953698592537668093_n.jpg",
     "fb:935262907_4617962865188779_4519652699092099235_n.jpg"
   ],
-  "lastUpdated": "2026-12-19T08:06:17.940Z"
+  "lastUpdated": "2026-12-19T09:06:53.710Z"
 }
