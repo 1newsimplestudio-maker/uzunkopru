@@ -188,10 +188,12 @@ async function main() {
     } catch {
       siteData.newsHistory = { published: [], skipped: [] };
     }
-    const sample = siteData.news[0];
+    const sample = siteData.news.find((n) => n?.cardTitle && n?.cardSubtitle && n.cardSubtitle.length >= 60) || null;
     const nPost = await renderNewsCardBuffer({
-      title: sample?.cardTitle || "Uzunköprü'de Yeni Dönem:\nTarım ve Üretim Destekleri Başlıyor",
-      subtitle: sample?.cardSubtitle || 'Üreticilere yönelik yeni hibe ve mazot desteği başvuruları bu hafta itibarıyla alınacak.',
+      title: sample ? sample.cardTitle : "Uzunköprü'de Yeni Dönem:\nTarım Destekleri Başlıyor",
+      subtitle: sample
+        ? sample.cardSubtitle
+        : "Üreticilere yönelik yeni hibe ve mazot desteği başvuruları bu hafta itibarıyla alınmaya başlanacak. İlçe Tarım Müdürlüğü ekipleri başvuru sürecinde çiftçilere yerinde rehberlik hizmeti verecek.",
       tag: 'GÜNDEM',
       accent: 'red',
       type: 'post',
