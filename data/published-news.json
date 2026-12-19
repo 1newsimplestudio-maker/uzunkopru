@@ -2527,17 +2527,41 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-19T17:06:00.930Z"
+    },
+    {
+      "key": "d36aaa70bff52785",
+      "link": "https://www.facebook.com/kesanbeltr",
+      "title": "Mali Müşavirler ve Muhasebeciler Birliği Derneği Keşan Şubesi’nin geleneksel kahvaltısında meslek mensupları ile buluştuk.",
+      "cardTitle": "Keşan'da Mali Müşavirler Kahvaltıda Buluştu",
+      "snippet": "Mali Müşavirler ve Muhasebeciler Birliği Derneği Keşan Şubesi’nin geleneksel kahvaltısında meslek mensupları ile buluştuk. Mesleki sorumlulu",
+      "visualMode": "original_photo",
+      "source": "Keşan Belediyesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-19T18:06:20.868Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/muftu-cakirdan-din-gorevlilerine-onemli-mesajlar/107043",
+      "link": "https://www.edirneahval.com/edirne-haberler/muftu-cakirdan-din-gorevlilerine-onemli-mesajlar/107043",
+      "title": "Müftü Çakır’dan Din Görevlilerine Önemli Mesajlar",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-19T18:06:23.909Z"
     }
   ],
   "usedImageHashes": [
     "61d28f6858d5a1167f5e7fc4a9e1dcfbbd4974a5",
     "6ac5156bcdd70b049bc2999c5e50a52e8fd7607a",
-    "ea80414f1c9a441bef8b89f9740b7d9426550d2c"
+    "ea80414f1c9a441bef8b89f9740b7d9426550d2c",
+    "adf48d5774947ad739bf571e401ac0efb49df626",
+    "23a9a92712f4cbee464b73e345318106d907a1ae"
   ],
   "usedImageUrls": [
     "fb:958141279_18421603450093570_1060042167144697414_n.jpg",
     "fb:935259542_1614486304038283_1953698592537668093_n.jpg",
-    "fb:935262907_4617962865188779_4519652699092099235_n.jpg"
+    "fb:935262907_4617962865188779_4519652699092099235_n.jpg",
+    "fb:958778114_1185659320525032_7455217783874752905_n.png",
+    "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-19T17:06:01.464Z"
+  "lastUpdated": "2026-12-19T18:06:24.560Z"
 }
