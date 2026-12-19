@@ -2,6 +2,7 @@
 // 1) Meta Native scheduled_publish_time ile tam saniyesinde (08:00:00, 09:00:00, 12:00:00) ön-planlama
 // 2) Hem published_posts hem scheduled_posts kontrolü ile %100 mükerrer paylaşım koruması
 // 3) Tüm iş akışlarından çağrılabilen merkezi runDailyWatchdog() telafi mekanizması
+import fs from 'node:fs';
 import { fetchUzunkopruWeather } from '../api/_lib/weather.js';
 import { renderWeatherCardBuffer } from '../api/_lib/card.js';
 import { renderAnimatedWeatherStoryBuffer, renderAnimatedPharmacyStoryBuffer } from '../api/_lib/weatherVideo.js';
@@ -10,6 +11,9 @@ import { renderPharmacyCardBuffer } from '../api/_lib/pharmacyCard.js';
 import { fetchUzunkopruGroupData, fetchUpcomingMatchDetails } from '../api/_lib/sport.js';
 import { buildUpcomingCaption } from '../api/_lib/sport.js';
 import { renderUpcomingCardBuffer, renderStandingsCardBuffer } from '../api/_lib/sportCard.js';
+import { getSpecialDayForDate, renderSpecialDayCardBuffer } from '../api/_lib/specialDays.js';
+import { renderDailyDigestCardBuffer } from '../api/_lib/newsCard.js';
+import { reportAutomationIssue, resolveAutomationIssue, verifyFacebookTokenHealth } from '../api/_lib/alertIssue.js';
 
 const GRAPH_VERSION = 'v22.0';
 const MIN_SCHEDULE_LEAD_SEC = 720; // Meta en az 10 dk (600 sn) ister; güvenli marj 12 dk (720 sn)
@@ -657,6 +661,113 @@ export async function runScheduledTask(taskName, opts = {}) {
     return { skipped: false, preScheduled: canPreSchedule };
   }
 
+  if (taskName === 'special') {
+    const targetDate = String(opts.testDate || process.env.TEST_DATE || trNow.dateIso).trim();
+    const special = getSpecialDayForDate(targetDate);
+    if (!special) {
+      console.log(`ℹ️ Bugün (${targetDate}) resmi/dini özel gün takviminde bulunmuyor, atlandı.`);
+      return { skipped: true, reason: 'not_special_day', dateIso: targetDate };
+    }
+
+    const existing = allPosts.find((p) => {
+      if (p.dateIso !== trNow.dateIso) return false;
+      const m = p.message.toLocaleLowerCase('tr-TR');
+      return m.includes(special.title.split('\n')[0].toLocaleLowerCase('tr-TR').slice(0, 14));
+    });
+    if (existing) {
+      console.log(`✅ Bugünün (${targetDate}) özel gün paylaşımı zaten yapılmış (${existing.id}).`);
+      return { skipped: true, reason: 'already_published', postId: existing.id };
+    }
+
+    console.log(`🇹🇷 Özel Gün (${targetDate}): ${special.tag} | ${special.title.replace(/\n/g, ' ')}`);
+    if (doPost) {
+      const postPng = await renderSpecialDayCardBuffer(special, 'post');
+      if (dryRun) {
+        console.log(`[DRY RUN] Özel gün gönderi kartı hazır (${postPng.length} bytes), atlandı.`);
+      } else {
+        const postRes = await fbPostPhoto(pageId, token, postPng, {
+          filename: 'ozel-gun-post.png',
+          message: special.caption,
+          published: true,
+        });
+        console.log('✅ Özel gün gönderisi yayınlandı:', postRes.post_id || postRes.id);
+      }
+    }
+    if (doStory) {
+      const storyPng = await renderSpecialDayCardBuffer(special, 'story');
+      if (dryRun) {
+        console.log(`[DRY RUN] Özel gün hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
+      } else {
+        const storyRes = await fbPublishStory(pageId, token, storyPng, 'ozel-gun-story.png');
+        console.log('✅ Özel gün hikayesi yayınlandı:', JSON.stringify(storyRes));
+      }
+    }
+    return { skipped: false, tag: special.tag };
+  }
+
+  if (taskName === 'digest') {
+    const existing = allPosts.find((p) => {
+      if (p.dateIso !== trNow.dateIso) return false;
+      const m = p.message.toLocaleLowerCase('tr-TR');
+      return m.includes('#uzunköprügününözeti') || m.includes('günün özeti | uzunköprü');
+    });
+    if (existing) {
+      console.log(`✅ Bugünün (${trNow.dateIso}) Günün Özeti bülteni zaten paylaşılmış (${existing.id}).`);
+      return { skipped: true, reason: 'already_published', postId: existing.id };
+    }
+
+    let state = { published: [] };
+    try {
+      state = JSON.parse(fs.readFileSync('data/published-news.json', 'utf8'));
+    } catch {}
+
+    const seenTitles = new Set();
+    const todaysNews = (state.published || [])
+      .filter((x) => x.cardTitle && x.cardTitle !== 'SKIPPED' && toIstanbulDateIso(x.publishedAt) === trNow.dateIso)
+      .reverse()
+      .filter((x) => {
+        const norm = String(x.cardTitle).replace(/\n/g, ' ').trim().toLocaleLowerCase('tr-TR');
+        if (!norm || seenTitles.has(norm)) return false;
+        seenTitles.add(norm);
+        return true;
+      })
+      .slice(0, 5);
+
+    if (todaysNews.length < 2) {
+      console.log(`ℹ️ Bugün (${trNow.dateIso}) özet için yeterli haber yok (${todaysNews.length} < 2), akşam özeti atlandı.`);
+      return { skipped: true, reason: 'not_enough_news_today', count: todaysNews.length };
+    }
+
+    const trMonths = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+    const trDays = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+    const [, mo, da] = trNow.dateIso.split('-').map(Number);
+    const dateText = `${da} ${trMonths[mo - 1]} ${trDays[trNow.dayOfWeek]}`;
+
+    const bulletsText = todaysNews
+      .map((x, idx) => `${idx + 1}. ${String(x.cardTitle || x.title).replace(/\n/g, ' ')} (${x.source})`)
+      .join('\n');
+    const caption =
+      `📰 GÜNÜN ÖZETİ | UZUNKÖPRÜ VE EDİRNE BÜLTENİ (${dateText})\n\n` +
+      `Bugün sayfalarımızda öne çıkan başlıca gelişmeler:\n\n` +
+      `${bulletsText}\n\n` +
+      `Herkese huzurlu bir akşam dileriz.\n\n` +
+      `#UzunköprüdeYaşam #UzunköprüGününÖzeti #Uzunköprü #Edirne #Gündem`;
+
+    const postPng = await renderDailyDigestCardBuffer({ dateText, items: todaysNews });
+    console.log(`📰 Akşam Günün Özeti (${todaysNews.length} başlık) kartı hazır: ${postPng.length} bytes`);
+    if (dryRun) {
+      console.log(`[DRY RUN] Akşam özeti atlandı.\n${caption}`);
+    } else {
+      const postRes = await fbPostPhoto(pageId, token, postPng, {
+        filename: 'gunun-ozeti-post.png',
+        message: caption,
+        published: true,
+      });
+      console.log('✅ Akşam Günün Özeti gönderisi yayınlandı:', postRes.post_id || postRes.id);
+    }
+    return { skipped: false, count: todaysNews.length };
+  }
+
   throw new Error(`Bilinmeyen görev: ${taskName}`);
 }
 
@@ -775,10 +886,28 @@ export async function dedupeTodayCards(opts = {}) {
 
 // Doğrudan CLI üzerinden çağrıldığında çalıştır
 const cliTask = process.argv[2];
-if (cliTask && ['weather', 'pharmacy', 'upcoming', 'standings', 'dedupe'].includes(cliTask)) {
+if (cliTask && ['weather', 'pharmacy', 'upcoming', 'standings', 'special', 'digest', 'dedupe'].includes(cliTask)) {
+  const workflowKey = `daily-task-${cliTask}`;
+  const runId = process.env.GITHUB_RUN_ID || '';
   const fn = cliTask === 'dedupe' || process.env.MODE === 'dedupe' ? () => dedupeTodayCards() : () => runScheduledTask(cliTask);
-  fn().catch((err) => {
+  (async () => {
+    await verifyFacebookTokenHealth({
+      pageId: process.env.FB_PAGE_ID,
+      token: process.env.FB_PAGE_ACCESS_TOKEN,
+      workflowKey: 'fb-token-health',
+      runId,
+    });
+    const res = await fn();
+    await resolveAutomationIssue({ workflowKey });
+    return res;
+  })().catch(async (err) => {
     console.error('❌ Hata:', err.message);
+    await reportAutomationIssue({
+      workflowKey,
+      title: `${cliTask} otomasyonu hata verdi`,
+      errorMessage: err.stack || err.message,
+      runId,
+    });
     process.exit(1);
   });
 }
