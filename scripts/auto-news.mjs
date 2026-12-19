@@ -165,11 +165,41 @@ function isCompetitorSelfPromoText(text = '') {
   return false;
 }
 
+const PARTISAN_SLOGAN_HASHTAG_RE =
+  /#(?:durmakyok|yoladevam|herşeyçokgüzelolacak|herseycokguzelolacak|üreticikazanacak|ureticikazanacak|halkınumudu|halkinumudu|halkınyanında|halkinyaninda|yeniparti|chpuzunköprü|chpuzunkopru|akpartiuzunköprü|akpartiuzunkopru|mhpuzunköprü|mhpuzunkopru|iyipartiuzunköprü|iyipartiuzunkopru|anahtarparti|teşekkürler|tesekkurler|istifa|müjde|mujde|oyunuzatalibiz|birliktebaşaracağız|birliktebasaracagiz)\b/gi;
+
+const NON_NEUTRAL_FIRST_PERSON_RE =
+  /\b(?:partimiz(?:in|e|i|de|den)?|teşkilatımız(?:ın|a|ı|da|dan)?|belediyemiz(?:in|e|i|de|den)?|yönetimimiz(?:in|e|i|de|den)?|başkanımız(?:ın|a|ı)?|milletvekilimiz(?:in|e|i)?|ilçe\s+başkanımız|il\s+başkanımız|katılım\s+sağladık|ziyaret\s+ettik|destek\s+vereceğiz|hesabını\s+soracağız|oyunuza\s+talibiz|durmak\s+yok\s+yola\s+devam)\b/i;
+
+const NON_NEUTRAL_LOADED_WORD_RE =
+  /\b(?:ihanet|hain(?:lik)?|alçak(?:ça)?|fiyasko|skandal(?:a|ı|lar|ları)?|beceriksiz(?:lik)?|algı\s+operasyonu|şov\s+peşinde|zillet|talan|vurdumduymaz(?:lık)?|çapsız)\b/i;
+
+function stripQuotedSpeech(text = '') {
+  return String(text || '')
+    .replace(/“[^”]{2,400}”/g, ' ')
+    .replace(/"[^"\n]{2,400}"/g, ' ');
+}
+
+function hasNonNeutralNarratorLeak(text = '') {
+  const unquoted = stripQuotedSpeech(text);
+  return NON_NEUTRAL_FIRST_PERSON_RE.test(unquoted) || NON_NEUTRAL_LOADED_WORD_RE.test(unquoted);
+}
+
+function neutralizeGeneratedText(text = '') {
+  return String(text || '')
+    .replace(/(^|[^"“])\bSayın\s+(?=[A-ZÇĞİÖŞÜ])/g, '$1')
+    .replace(PARTISAN_SLOGAN_HASHTAG_RE, '')
+    .replace(/[ \t]{2,}/g, ' ')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+}
+
 function sanitizePostText(text = '') {
   return String(text)
     .replace(BROKEN_POINTER_SENTENCE_RE, '')
     .replace(/https?:\/\/\S+/gi, '')
     .replace(COMPETITOR_HASHTAG_RE, '')
+    .replace(PARTISAN_SLOGAN_HASHTAG_RE, '')
     .replace(COMPETITOR_ATTRIBUTION_PHRASE_RE, 'açıklamalarda bulunan')
     .replace(/\bgazetemize\s+yaptığı\s+açıklamada\b/gi, 'yaptığı açıklamada')
     .replace(/\bgazetemize\s+konuşan\b/gi, 'konuşan')
@@ -917,7 +947,13 @@ function buildEditorialPrompt(item, articleText, photos, recentSummaries) {
     '4. ÖZEL MODÜL VE MÜKERRER ENGELİ:',
     '   - Hava durumu, nöbetçi eczane, Uzunköprüspor maç saati/skoru/puan durumu içeriklerini atla ("handled_by_dedicated_module").',
     '   - SON PAYLAŞILANLAR listesindeki herhangi bir olayla aynıysa -> "shouldPublish": false, "skipReason": "duplicate".',
-    '5. SİYASİ TARAFSIZLIK: Siyasi parti paylaşımlarında salt propaganda veya hakareti ele; kamuoyunu ilgilendiren somut açıklamalarda tamamen tarafsız haber dili kullan ("... tarafından yapılan açıklamada...").',
+    '5. KESİN TARAFSIZLIK VE SİYASİ HABERCİLİK İLKESİ (KRİTİK):',
+    '   - YALNIZCA 3. ŞAHIS VE NESNEL ATIF DİLİ KULLAN: Sayfanın ağzından ASLA 1. çoğul şahıs ("yaptık", "katıldık", "partimiz", "teşkilatımız", "belediyemiz", "başkanımız", "sayın") veya taraf cümlesi yazma. Daima nesnel haber dili kullan: "... tarafından yapılan açıklamada ...", "... İlçe Başkanlığı, ... ifade etti", "Belediye Başkanı ... bildirdi".',
+    '   - SIFAT, ÖVGÜ VE YERGİDEN ARINDIR: Hiçbir siyasi parti, milletvekili, belediye başkanı veya hükümet/muhalefet kanadı için editörün ağzından övücü ("vizyoner", "kıymetli", "değerli", "büyük hizmet", "tarihi yatırım", "müjde") ya da suçlayıcı ("skandal", "fiyasko", "beceriksiz", "ihanet", "algı operasyonu", "şov") sıfat kullanma.',
+    '   - ELEŞTİRİ VE İDDİALARA ZORUNLU ATIF: Siyasi tartışma, TBMM konuşması veya muhalefet/iktidar eleştirisi varsa bunu kesin gerçekmiş gibi değil, doğrudan aktaran kişiye atıfla ve dengeli ver ("... olduğunu savundu", "... ifadeleriyle eleştirdi", "... çağrısında bulundu"). Başlık ve alt başlıkta tek tarafın sloganını kendi yargın gibi yazma.',
+    '   - PROPAGANDA VE SALDIRI ELEMESİ: İçerik yalnızca rakip partiye/kişiye hakaret, hedef gösterme, doğrulanmamış ağır itham, salt seçim sloganı veya somut 5N1K bilgisi içermeyen parti propagandası / kongre çağrısı ise -> "shouldPublish": false, "skipReason": "partisan_propaganda_or_attack". Somut proje, çalıştay, meclis kararı, ekonomik veri veya kamu açıklamasıysa taraflı dili tamamen temizleyip tarafsızlaştırarak yayınla.',
+    '   - HASHTAG TARAFSIZLIĞI: Siyasi parti, lider, kampanya veya slogan etiketlerini (#YeniParti, #ÜreticiKazanacak, #DurmakYok vb.) KESİNLİKLE ekleme. Etiketler yalnızca coğrafi ve konusal olacak (#UzunköprüdeYaşam #Uzunköprü #Edirne #Gündem #Tarım vb.).',
+    '   - Çıktıda "neutralityVerified": true alanını da dön (tarafsızlık denetiminden geçemiyorsa false döndür).',
     '6. GÖRSELE MUHTAÇ HABER KRİTERİ ("requiresVisualPhoto" — ÇOK ÖNEMLİ!):',
     '   - Eğer haber özünde bir fotoğraf/manzara/sahne göstermeye muhtaçsa (ör. "dün geceden kareler", "sergiden görüntüler", "törenden renkli anlar", "kardan/fırtınadan kareler", yalnızca etkinliğin atmosferini gösteren paylaşım) ve elde bu olaya ait temiz görsel yoksa okuyucuya sade metin kartı basmak anlamsızdır -> "requiresVisualPhoto": true yap ve "shouldPublish": false, "skipReason": "requires_original_photo" döndür!',
     '   - Yalnızca duyuru, karar, tarım/ücret/destek haberi, asayiş özeti, trafik/kesinti uyarısı gibi görselsiz de tam anlam ifade eden içerikler metin kartıyla paylaşılabilir ("requiresVisualPhoto": false).',
@@ -945,7 +981,7 @@ function buildEditorialPrompt(item, articleText, photos, recentSummaries) {
     `Tam Metin:\n${articleText.slice(0, 3600)}`,
     '',
     'İSTENEN JSON FORMATI:',
-    '{"shouldPublish":true,"skipReason":"","importanceScore":8,"requiresVisualPhoto":false,"visualMode":"custom_card","approvedPhotoIndices":[],"visualReason":"","cardTag":"GÜNDEM","cardTitle":"Satır 1\\nSatır 2","cardSubtitle":"Tam Türkçe özet cümlesi.","accent":"red","facebookPost":"Özgün metin..."}',
+    '{"shouldPublish":true,"skipReason":"","neutralityVerified":true,"importanceScore":8,"requiresVisualPhoto":false,"visualMode":"custom_card","approvedPhotoIndices":[],"visualReason":"","cardTag":"GÜNDEM","cardTitle":"Satır 1\\nSatır 2","cardSubtitle":"Tam Türkçe özet cümlesi.","accent":"red","facebookPost":"Özgün metin..."}',
   ].join('\n');
 }
 
@@ -1406,6 +1442,16 @@ async function main() {
       continue;
     }
 
+    const safeCardTitle = neutralizeGeneratedText(ai.cardTitle || item.title);
+    const safeCardSubtitle = neutralizeGeneratedText(ai.cardSubtitle || '');
+    const cleanedPostText = neutralizeGeneratedText(sanitizePostText(ai.facebookPost || ''));
+    const allGenerated = `${safeCardTitle}\n${safeCardSubtitle}\n${cleanedPostText}`;
+    if (ai.neutralityVerified === false || hasNonNeutralNarratorLeak(allGenerated)) {
+      console.log(`⚖️ Tarafsızlık ilkesi ihlali tespit edildi ve engellendi: [${item.source}] ${item.title}`);
+      markSkipped(item, 'partisan_propaganda_or_attack');
+      continue;
+    }
+
     // Görsel kararı (Multimodal onay varsa ve medya değilse orijinal fotoğraf, aksi halde yeni Editöryal Haber Kartı)
     let approvedPhotos = [];
     if (!item.isMediaSource && aiResp.hadVision && ai.visualMode === 'original_photo' && cleanPhotos.length > 0) {
@@ -1424,7 +1470,6 @@ async function main() {
       continue;
     }
 
-    const cleanedPostText = sanitizePostText(ai.facebookPost || '');
     const bodyWithoutTags = cleanedPostText.replace(/#\S+/g, '').trim();
     if (bodyWithoutTags.length < 140) {
       markSkipped(item, 'too_short_after_sanitize');
@@ -1434,7 +1479,7 @@ async function main() {
     console.log(`=== YAYINA HAZIR HABER (#${publishedInThisRun.length + 1} | ${aiResp.provider}) ===`);
     console.log(`Kaynak      : ${item.source} (Önem: ${impScore}/10)`);
     console.log(`Görsel Modu : ${useOriginalPhoto ? `ORİJİNAL FOTOĞRAF (${approvedPhotos.length} kare)` : 'YENİ SAFİR HABER KARTI'}`);
-    console.log(`Kart Başlık : ${String(ai.cardTitle || '').replace(/\n/g, ' / ')}`);
+    console.log(`Kart Başlık : ${safeCardTitle.replace(/\n/g, ' / ')}`);
     console.log(`Metin       :\n${cleanedPostText}`);
 
     try {
@@ -1476,8 +1521,8 @@ async function main() {
         }
       } else {
         const postPng = await renderNewsCardBuffer({
-          title: ai.cardTitle || item.title,
-          subtitle: ai.cardSubtitle || '',
+          title: safeCardTitle,
+          subtitle: safeCardSubtitle,
           tag: ai.cardTag || 'GÜNDEM',
           accent: ai.accent || 'red',
           type: 'post',
@@ -1502,7 +1547,7 @@ async function main() {
         }
       }
 
-      const cleanTitle = String(ai.cardTitle || item.title).replace(/\n/g, ' ');
+      const cleanTitle = safeCardTitle.replace(/\n/g, ' ');
       publishedInThisRun.push({
         title: cleanTitle,
         snippet: item.body.slice(0, 180),
