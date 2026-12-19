@@ -58,3 +58,33 @@ jobs:
           FORCE: ${{ github.event.inputs.force || 'false' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: node scripts/daily-tasks.mjs special
+
+      - name: Önizleme Kartlarını Oluştur (Yalnızca Manuel Dry-Run)
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true' }}
+        run: |
+          mkdir -p /tmp/special-previews
+          node --input-type=module << 'EOF'
+          import fs from 'node:fs/promises';
+          import { getSpecialDayForDate, renderSpecialDayCardBuffer } from './api/_lib/specialDays.js';
+
+          const samples = [
+            { name: 'national-18kasim-post', date: '2026-11-18', type: 'post' },
+            { name: 'national-18kasim-story', date: '2026-11-18', type: 'story' },
+            { name: 'religious-kandil-post', date: '2027-01-22', type: 'post' },
+            { name: 'solemn-10kasim-post', date: '2026-11-10', type: 'post' },
+          ];
+          for (const s of samples) {
+            const sd = getSpecialDayForDate(s.date);
+            const buf = await renderSpecialDayCardBuffer(sd, s.type);
+            await fs.writeFile(`/tmp/special-previews/${s.name}.png`, buf);
+            console.log(`${s.name}.png -> ${buf.length} bytes`);
+          }
+          EOF
+
+      - name: Önizleme Görsellerini Yükle
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: special-day-previews
+          path: /tmp/special-previews/*.png
+          retention-days: 1
