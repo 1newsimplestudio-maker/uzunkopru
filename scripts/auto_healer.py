@@ -718,6 +718,20 @@ def main() -> int:
     wf_path = (os.getenv("FAILED_WORKFLOW_PATH") or WORKFLOW_NAME_TO_PATH.get(wf_name, "")).strip()
     sim_error = (os.getenv("SIMULATE_ERROR") or "").strip()
     dry_run = os.getenv("DRY_RUN", "false").lower() == "true"
+    test_email_only = os.getenv("TEST_EMAIL_ONLY", "false").lower() == "true"
+
+    if test_email_only:
+        sent = send_report_email(
+            subject="✅ [Aktif] Uzunköprü'de Yaşam — Otomatik Onarım E-Posta Sistemi Hazır",
+            status_badge="✅ E-Posta Bildirimi Doğrulandı",
+            workflow_name="Python Otomatik Onarım (Self-Healer)",
+            run_url=f"https://github.com/{repo}/actions",
+            root_cause_tr="Kurulum doğrulama testi çalıştırıldı (herhangi bir sistem hatası yoktur).",
+            action_taken_tr="Gmail SMTP bağlantısı doğrulandı ve otomatik hata/onarım bildirim hattı devreye alındı.",
+            verification_tr="Bundan sonra yalnızca bir iş akışı hata verdiğinde otomatik onarım sonucu e-posta ile iletilecektir.",
+            dry_run=dry_run,
+        )
+        return 0 if sent else 1
 
     gh = GitHubClient(repo, token)
     if run_id:
