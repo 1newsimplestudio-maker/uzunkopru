@@ -467,7 +467,7 @@ function buildWeatherBottomGrid(weather, isStory) {
 export async function renderWeatherCardBuffer(weather, type = 'post') {
   const assets = await loadAssets();
   const isStory = type === 'story';
-  const width = 1080;
+  const width = isStory ? 1080 : 1350;
   const height = isStory ? 1920 : 1080;
 
   const padX = isStory ? 78 : 72;
