@@ -3,8 +3,8 @@
 // 2) Hem published_posts hem scheduled_posts kontrolü ile %100 mükerrer paylaşım koruması
 // 3) Tüm iş akışlarından çağrılabilen merkezi runDailyWatchdog() telafi mekanizması
 import fs from 'node:fs';
-import { fetchUzunkopruWeather } from '../api/_lib/weather.js';
-import { renderWeatherCardBuffer } from '../api/_lib/card.js';
+import { fetchUzunkopruWeather, fetchUzunkopruWeeklyWeather } from '../api/_lib/weather.js';
+import { renderWeatherCardBuffer, renderWeeklyWeatherCardBuffer } from '../api/_lib/card.js';
 import { renderAnimatedWeatherStoryBuffer, renderAnimatedPharmacyStoryBuffer } from '../api/_lib/weatherVideo.js';
 import { fetchUzunkopruPharmacy } from '../api/_lib/pharmacy.js';
 import { renderPharmacyCardBuffer } from '../api/_lib/pharmacyCard.js';
@@ -768,6 +768,31 @@ export async function runScheduledTask(taskName, opts = {}) {
     return { skipped: false, count: todaysNews.length };
   }
 
+  if (taskName === 'weekly-weather') {
+    const existing = allPosts.find(
+      (p) => p.dateIso === trNow.dateIso && (p.message || '').toLocaleLowerCase('tr-TR').includes('#haftalıkhava')
+    );
+    if (existing && !force) {
+      console.log(`✅ Haftalık 5 günlük hava tahmini (${trNow.dateIso}) zaten paylaşılmış (${existing.id}).`);
+      return { skipped: true, reason: 'already_published', postId: existing.id };
+    }
+
+    const weekly = await fetchUzunkopruWeeklyWeather();
+    const postPng = await renderWeeklyWeatherCardBuffer(weekly);
+    console.log(`🌾 Haftalık 5 Günlük Hava & Tarım kartı hazır (${weekly.rangeText}): ${postPng.length} bytes`);
+    if (dryRun) {
+      console.log(`[DRY RUN] Haftalık hava kartı atlandı.\n${weekly.caption}`);
+    } else {
+      const postRes = await fbPostPhoto(pageId, token, postPng, {
+        filename: 'haftalik-hava-tarim-post.png',
+        message: weekly.caption,
+        published: true,
+      });
+      console.log('✅ Haftalık 5 Günlük Hava & Tarım gönderisi yayınlandı:', postRes.post_id || postRes.id);
+    }
+    return { skipped: false, rangeText: weekly.rangeText };
+  }
+
   throw new Error(`Bilinmeyen görev: ${taskName}`);
 }
 
@@ -886,7 +911,7 @@ export async function dedupeTodayCards(opts = {}) {
 
 // Doğrudan CLI üzerinden çağrıldığında çalıştır
 const cliTask = process.argv[2];
-if (cliTask && ['weather', 'pharmacy', 'upcoming', 'standings', 'special', 'digest', 'dedupe'].includes(cliTask)) {
+if (cliTask && ['weather', 'weekly-weather', 'pharmacy', 'upcoming', 'standings', 'special', 'digest', 'dedupe'].includes(cliTask)) {
   const workflowKey = `daily-task-${cliTask}`;
   const runId = process.env.GITHUB_RUN_ID || '';
   const fn = cliTask === 'dedupe' || process.env.MODE === 'dedupe' ? () => dedupeTodayCards() : () => runScheduledTask(cliTask);
