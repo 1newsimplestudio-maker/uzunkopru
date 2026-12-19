@@ -475,7 +475,7 @@ def gather_code_context(wf_path: str, log_excerpt: str) -> dict[str, str]:
     context: dict[str, str] = {}
     for rel in files[:2]:
         txt = (REPO_ROOT / rel).read_text(encoding="utf-8", errors="replace")
-        context[rel] = txt[:4500]
+        context[rel] = txt if len(txt) <= 4800 else f"{txt[:2200]}\n/* ... orta kısım kısaltıldı ... */\n{txt[-2500:]}"
     return context
 
 
