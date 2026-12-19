@@ -2471,6 +2471,24 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-19T14:06:11.148Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/uluslararasi-ogrencilerden-goc-idaresine-anlamli-ziyaret/204161",
+      "link": "https://edirnesonhaber.com/uluslararasi-ogrencilerden-goc-idaresine-anlamli-ziyaret/204161",
+      "title": "Uluslararası öğrencilerden Göç İdaresine anlamlı ziyaret",
+      "cardTitle": "SKIPPED",
+      "skipReason": "insufficient_daily_importance_or_routine_visit",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-19T15:05:56.963Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/prof-dr-batum-turkiye-de-yeni-anayasa-yapmak-su-an-mumkun-degil-229640",
+      "link": "https://www.batiekspres.com/edirne/prof-dr-batum-turkiye-de-yeni-anayasa-yapmak-su-an-mumkun-degil-229640",
+      "title": "‎Prof. Dr. Batum: “Türkiye’de Yeni Anayasa Yapmak Şu An Mümkün Değil”",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-19T15:05:59.316Z"
     }
   ],
   "usedImageHashes": [
@@ -2483,5 +2501,5 @@
     "fb:935259542_1614486304038283_1953698592537668093_n.jpg",
     "fb:935262907_4617962865188779_4519652699092099235_n.jpg"
   ],
-  "lastUpdated": "2026-12-19T14:06:11.777Z"
+  "lastUpdated": "2026-12-19T15:05:59.986Z"
 }
