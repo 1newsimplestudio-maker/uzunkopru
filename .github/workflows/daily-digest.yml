@@ -1,0 +1,47 @@
+name: Uzunkopru Aksam Gunun Ozeti (21:30)
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Bugün paylaşılmış olsa bile tekrar paylaş"
+        required: false
+        default: false
+        type: boolean
+      dry_run:
+        description: "Güvenli test (true = Facebook'a atmadan dene)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  issues: write
+
+concurrency:
+  group: uzunkopru-daily-digest
+  cancel-in-progress: false
+
+jobs:
+  publish-digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v7
+
+      - name: Son haber hafızasını eşitle
+        run: git pull --rebase origin main || true
+
+      - name: Node.js ve Yerel Kart Motorunu Hazırla
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - run: npm install --prefer-offline --no-audit --no-fund
+
+      - name: Akşam Günün Özeti Bültenini Üret ve Paylaş
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: node scripts/daily-tasks.mjs digest
