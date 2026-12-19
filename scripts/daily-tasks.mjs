@@ -4,6 +4,7 @@
 // 3) Tüm iş akışlarından çağrılabilen merkezi runDailyWatchdog() telafi mekanizması
 import { fetchUzunkopruWeather } from '../api/_lib/weather.js';
 import { renderWeatherCardBuffer } from '../api/_lib/card.js';
+import { renderAnimatedWeatherStoryBuffer } from '../api/_lib/weatherVideo.js';
 import { fetchUzunkopruPharmacy } from '../api/_lib/pharmacy.js';
 import { renderPharmacyCardBuffer } from '../api/_lib/pharmacyCard.js';
 import { fetchUzunkopruGroupData, fetchUpcomingMatchDetails } from '../api/_lib/sport.js';
@@ -275,6 +276,62 @@ async function fbPublishStory(pageId, token, pngBuffer, filename) {
   return { photoId, ...attempt.data };
 }
 
+async function fbPublishVideoStory(pageId, token, mp4Buffer) {
+  const startParams = new URLSearchParams({ upload_phase: 'start', access_token: token });
+  const startRes = await fetchWithRetry(
+    `https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/video_stories`,
+    { method: 'POST', body: startParams },
+    2
+  );
+  const startData = await startRes.json();
+  if (!startRes.ok || startData.error || !startData.video_id || !startData.upload_url) {
+    throw new Error(`Video hikaye başlatma hatası: ${startData?.error?.message || startRes.status}`);
+  }
+
+  const videoId = startData.video_id;
+  const upRes = await fetchWithRetry(
+    startData.upload_url,
+    {
+      method: 'POST',
+      headers: {
+        Authorization: `OAuth ${token}`,
+        offset: '0',
+        file_size: String(mp4Buffer.length),
+        'Content-Type': 'application/octet-stream',
+      },
+      body: mp4Buffer,
+    },
+    2
+  );
+  const upData = await upRes.json().catch(() => ({}));
+  if (!upRes.ok || upData.error) {
+    throw new Error(`Video hikaye yükleme hatası: ${upData?.error?.message || upRes.status}`);
+  }
+
+  await sleep(3500);
+
+  const finishOnce = async () => {
+    const finParams = new URLSearchParams({ upload_phase: 'finish', video_id: videoId, access_token: token });
+    const res = await fetchWithRetry(
+      `https://graph.facebook.com/${GRAPH_VERSION}/${encodeURIComponent(pageId)}/video_stories`,
+      { method: 'POST', body: finParams },
+      2
+    );
+    const data = await res.json();
+    return { ok: res.ok && !data.error, status: res.status, data };
+  };
+
+  let attempt = await finishOnce();
+  for (let r = 0; r < 2 && !attempt.ok; r++) {
+    await sleep(4000);
+    attempt = await finishOnce();
+  }
+  if (!attempt.ok) {
+    throw new Error(`Video hikaye tamamlama hatası: ${attempt.data?.error?.message || attempt.status}`);
+  }
+  return { videoId, ...attempt.data };
+}
+
 export async function runScheduledTask(taskName, opts = {}) {
   const pageId = opts.pageId || process.env.FB_PAGE_ID;
   const token = opts.token || process.env.FB_PAGE_ACCESS_TOKEN;
@@ -346,12 +403,35 @@ export async function runScheduledTask(taskName, opts = {}) {
       }
     }
     if (doStory) {
-      const storyPng = await renderWeatherCardBuffer(weather, 'story');
-      if (dryRun) {
-        console.log(`[DRY RUN] Hava durumu hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
-      } else {
-        const storyRes = await fbPublishStory(pageId, token, storyPng, 'uzunkopru-hava-story.png');
-        console.log('✅ Hava durumu hikayesi yayınlandı:', JSON.stringify(storyRes));
+      let videoDone = false;
+      try {
+        const video = await renderAnimatedWeatherStoryBuffer(weather);
+        if (dryRun) {
+          if (process.env.PREVIEW_VIDEO_OUT) {
+            const { default: fsMod } = await import('node:fs/promises');
+            await fsMod.writeFile(process.env.PREVIEW_VIDEO_OUT, video.buffer);
+          }
+          console.log(
+            `[DRY RUN] Animasyonlu hava durumu video hikayesi hazır (${video.buffer.length} bytes | ${video.durationSec} sn | Ses: ${video.audioSource}), atlandı.`
+          );
+          videoDone = true;
+        } else {
+          const videoRes = await fbPublishVideoStory(pageId, token, video.buffer);
+          console.log('✅ Animasyonlu hava durumu video hikayesi yayınlandı:', JSON.stringify(videoRes));
+          videoDone = true;
+        }
+      } catch (vidErr) {
+        console.warn('⚠️ Video hikaye oluşturulamadı/yayınlanamadı, PNG hikaye yedeğine geçiliyor:', vidErr.message);
+      }
+
+      if (!videoDone) {
+        const storyPng = await renderWeatherCardBuffer(weather, 'story');
+        if (dryRun) {
+          console.log(`[DRY RUN] Hava durumu PNG hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
+        } else {
+          const storyRes = await fbPublishStory(pageId, token, storyPng, 'uzunkopru-hava-story.png');
+          console.log('✅ Hava durumu PNG hikayesi (yedek) yayınlandı:', JSON.stringify(storyRes));
+        }
       }
     }
     return { skipped: false, preScheduled: canPreSchedule };
