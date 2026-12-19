@@ -2516,6 +2516,17 @@
       "skipReason": "requires_original_photo",
       "source": "Edirne Ahval",
       "publishedAt": "2026-12-19T16:06:12.888Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/batumdan-edirnede-yeni-anayasa-mesaji-su-anda-mumkun-degil/107052",
+      "link": "https://www.edirneahval.com/edirne-haberler/batumdan-edirnede-yeni-anayasa-mesaji-su-anda-mumkun-degil/107052",
+      "title": "Batum’dan Edirne’de Yeni Anayasa Mesajı: “Şu Anda Mümkün Değil”",
+      "cardTitle": "Edirne Barosu'ndan Anayasa Konferansı: \"Mevcut Koşullarda Mümkün Değil\"",
+      "snippet": "Edirne Barosu tarafından düzenlenen “Yeni Anayasa Tartışmaları ve Nedenleri” konulu konferansta hukukçular ve vatandaşlarla bir araya gelen ",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-19T17:06:00.930Z"
     }
   ],
   "usedImageHashes": [
@@ -2528,5 +2539,5 @@
     "fb:935259542_1614486304038283_1953698592537668093_n.jpg",
     "fb:935262907_4617962865188779_4519652699092099235_n.jpg"
   ],
-  "lastUpdated": "2026-12-19T16:06:13.427Z"
+  "lastUpdated": "2026-12-19T17:06:01.464Z"
 }
