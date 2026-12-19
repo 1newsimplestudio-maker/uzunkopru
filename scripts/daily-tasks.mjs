@@ -54,7 +54,6 @@ export async function syncMatchResultCronJob(nextMatch, opts = {}) {
     const trDt = new Date((Number(nextMatch.timestamp) + 3 * 3600) * 1000);
     const mday = trDt.getUTCDate();
     const month = trDt.getUTCMonth() + 1;
-    const wday = trDt.getUTCDay();
     const kickoffHour = trDt.getUTCHours();
 
     const startH = Math.min(20, Math.max(14, kickoffHour + 2));
@@ -73,7 +72,7 @@ export async function syncMatchResultCronJob(nextMatch, opts = {}) {
         minutes: [0, 15, 30, 45],
         mdays: [mday],
         months: [month],
-        wdays: [wday],
+        wdays: [-1],
       },
     };
   }
