@@ -2235,6 +2235,57 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-19T07:06:23.579Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbXhNckRHM1lKbnR5U284MkVRQnZPZER4QU1yRFpFUzRCWGJmNGZ6SkdsYjY4WmtvcC1qOGgwaVhPQ1dMSzNuTlZqdEgxajlzZ0pOX0c5Ym9DM3o4Y0RXTk5ZMVdWZVF6ckVxZjFqVXhNY3VtcVhtVGMtLWhmZTluM3VnN25lekxaSFHSAZcBQVVfeXFMUEtSZjJSTGRENjBlQ3JVZEFxSTVnX0R2Ql90RlE5a0xZRVFHWFJ4N0Rubk50LUJkekcwcXRvX0pMNXgtUmRSU1FEY01xcHE2TS1CZGt6MndfZnZlandIS1loc2tUWWNXNTVVOUVsQnppcDJfbTZ3YWNhWHpncHJzdFZFUlRfZ0pCZnJyRk04eGZjX0tRVGRCaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbXhNckRHM1lKbnR5U284MkVRQnZPZER4QU1yRFpFUzRCWGJmNGZ6SkdsYjY4WmtvcC1qOGgwaVhPQ1dMSzNuTlZqdEgxajlzZ0pOX0c5Ym9DM3o4Y0RXTk5ZMVdWZVF6ckVxZjFqVXhNY3VtcVhtVGMtLWhmZTluM3VnN25lekxaSFHSAZcBQVVfeXFMUEtSZjJSTGRENjBlQ3JVZEFxSTVnX0R2Ql90RlE5a0xZRVFHWFJ4N0Rubk50LUJkekcwcXRvX0pMNXgtUmRSU1FEY01xcHE2TS1CZGt6MndfZnZlandIS1loc2tUWWNXNTVVOUVsQnppcDJfbTZ3YWNhWHpncHJzdFZFUlRfZ0pCZnJyRk04eGZjX0tRVGRCaw?oc=5",
+      "title": "Uzunköprü'den Spor Arenasında Çifte Başarı!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-19T08:05:48.515Z"
+    },
+    {
+      "key": "a4c21bbc7ec58972",
+      "link": "https://www.facebook.com/edirnegazetem",
+      "title": "15 sağlık çalışanına Hastane Afet Timi eğitimi verildi",
+      "cardTitle": "Sağlık Çalışanlarına Afet Timi Eğitimi Verildi",
+      "snippet": "15 sağlık çalışanına Hastane Afet Timi eğitimi verildi Edirne'de hastanelerin afet ve acil durumlara müdahale kapasitesinin artırılması amac",
+      "visualMode": "custom_card",
+      "source": "Edirne Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-19T08:05:57.121Z"
+    },
+    {
+      "key": "e8ecb7d0486bd899",
+      "link": "https://www.facebook.com/edirneninsesi22",
+      "title": "Klimalarda Düzenli Bakım Isıtma Performansını Artırıyor",
+      "cardTitle": "Klima Bakımı Kışın Verimliliği Artırıyor",
+      "snippet": "Klimalarda Düzenli Bakım Isıtma Performansını Artırıyor https://www.edirneninsesi.com.tr/klimalarda-duzenli-bakim-isitma-performansini-artir",
+      "visualMode": "custom_card",
+      "source": "Edirne'nin Sesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-19T08:06:08.129Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-unesco-dunya-mirasi-ve-selimiye-camisi-konferansi-tezyinat-uyarisi-dikkat-cekti/107033",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-unesco-dunya-mirasi-ve-selimiye-camisi-konferansi-tezyinat-uyarisi-dikkat-cekti/107033",
+      "title": "Edirne’de “UNESCO Dünya Mirası ve Selimiye Camisi” Konferansı: Tezyinat Uyarısı Dikkat Çekti",
+      "cardTitle": "Selimiye Camisi ve Mimari Dehası Konferansta Anlatıldı",
+      "snippet": "Trakya Üniversitesi Öğretim Üyesi Dr. Esin Benian, Edirne’de düzenlenen konferansta Mimar Sinan’ın Selimiye Camisi’ndeki mimari dehasını anl",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-19T08:06:14.319Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-5-bin-813-kisi-sorgulandi-duzensiz-gocmen-ve-aranan-4-kisi-yakalandi/107035",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-5-bin-813-kisi-sorgulandi-duzensiz-gocmen-ve-aranan-4-kisi-yakalandi/107035",
+      "title": "Edirne’de 5 Bin 813 Kişi Sorgulandı: Düzensiz Göçmen ve Aranan 4 Kişi Yakalandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-19T08:06:17.268Z"
     }
   ],
   "usedImageHashes": [
@@ -2247,5 +2298,5 @@
     "fb:935259542_1614486304038283_1953698592537668093_n.jpg",
     "fb:935262907_4617962865188779_4519652699092099235_n.jpg"
   ],
-  "lastUpdated": "2026-12-19T07:06:23.817Z"
+  "lastUpdated": "2026-12-19T08:06:17.940Z"
 }
