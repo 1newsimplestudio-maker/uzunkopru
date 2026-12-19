@@ -58,7 +58,7 @@ const RSS_FEEDS = [
     category: 'institution',
     isMediaSource: false,
   },
-  { name: 'Uzunköprü Hür Gazete', url: 'https://uzunkopruhurgazete.com/feed/', isGoogle: false, scope: 'uzunkopru', category: 'media', isMediaSource: true },
+  { name: 'Uzunköprü Hür Gazete', url: 'https://uzunkopruhurgazete.com/feed/', isGoogle: false, scope: 'uzunkopru', category: 'media', isMediaSource: true, timeoutMs: 3500 },
   { name: 'Hudut Gazetesi', url: 'https://www.hudutgazetesi.com/rss', isGoogle: false, scope: 'regional', category: 'media', isMediaSource: true },
   { name: 'Edirne Haber', url: 'https://www.edirnehaber.org/rss', isGoogle: false, scope: 'regional', category: 'media', isMediaSource: true },
   { name: 'Edirne Ahval', url: 'https://www.edirneahval.com/rss', isGoogle: false, scope: 'regional', category: 'media', isMediaSource: true },
@@ -66,7 +66,7 @@ const RSS_FEEDS = [
   { name: 'Edirne Sonhaber', url: 'https://www.edirnesonhaber.com/rss', isGoogle: false, scope: 'regional', category: 'media', isMediaSource: true },
   {
     name: 'Google Haberler',
-    url: 'https://news.google.com/rss/search?q=Uzunk%C3%B6pr%C3%BC+when:1d&hl=tr&gl=TR&ceid=TR:tr',
+    url: 'https://news.google.com/rss/search?q=Uzunk%C3%B6pr%C3%BC+OR+%22TREDA%C5%9E+Uzunk%C3%B6pr%C3%BC%22+when:1d&hl=tr&gl=TR&ceid=TR:tr',
     isGoogle: true,
     scope: 'uzunkopru',
     category: 'media',
@@ -81,6 +81,7 @@ const MONITORED_PAGES = [
   { name: 'Uzunköprü İlçe Milli Eğitim Müdürlüğü', url: 'https://www.facebook.com/profile.php?id=100093362911248', category: 'education', scope: 'uzunkopru', method: 'chrome' },
   { name: 'Uzunköprü Uygulamalı Bilimler Yüksekokulu', url: 'https://www.facebook.com/uubyobvs', category: 'education', scope: 'uzunkopru', method: 'plugin' },
   { name: 'Uzunköprü Ticaret ve Sanayi Odası (UTSO)', url: 'https://www.facebook.com/UTSO22', category: 'chamber', scope: 'uzunkopru', method: 'plugin' },
+  { name: 'Uzunköprü Ziraat Odası', url: 'https://www.facebook.com/UzunkopruZiraatOdasi', category: 'chamber', scope: 'uzunkopru', method: 'plugin' },
   { name: 'Uzunköprüspor Kulübü 1970', url: 'https://www.facebook.com/profile.php?id=61550648086680', category: 'sport', scope: 'uzunkopru', method: 'plugin' },
   { name: 'Uzunköprüspor Futbol Akademisi 1970', url: 'https://www.facebook.com/22UZKOP22', category: 'sport', scope: 'uzunkopru', method: 'plugin' },
   { name: 'Hür Gazete', url: 'https://www.facebook.com/UzunkopruHurGazete', category: 'media', scope: 'uzunkopru', method: 'plugin' },
@@ -98,6 +99,7 @@ const MONITORED_PAGES = [
   { name: 'T.C. Edirne Belediye Başkanlığı', url: 'https://www.facebook.com/edirnebelediyebaskanligi', category: 'municipality', scope: 'regional', method: 'plugin' },
   { name: 'Edirne SYDV', url: 'https://www.facebook.com/edirne.sydv', category: 'institution', scope: 'province', method: 'plugin' },
   { name: 'Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü', url: 'https://www.facebook.com/EdirneAileveSosyalHizmetler', category: 'institution', scope: 'province', method: 'plugin' },
+  { name: 'Edirne İl Tarım ve Orman Müdürlüğü', url: 'https://www.facebook.com/edirnetarimorman', category: 'institution', scope: 'province', method: 'plugin' },
 
   // Komşu İlçe Belediyeleri ve Edirne Yerel Basını
   { name: 'Keşan Belediyesi', url: 'https://www.facebook.com/kesanbeltr', category: 'municipality', scope: 'regional', method: 'chrome' },
@@ -1116,11 +1118,20 @@ async function callEditorialAi(item, articleText, photos, recentSummaries) {
 // =========================================================================
 // 5. FACEBOOK YAYIN ARAÇLARI
 // =========================================================================
-async function fbPostImage(imgBuffer, mimeType, { message, published }) {
+async function fbPostImage(imgBuffer, mimeType, { message, published, scheduledPublishTime = null }) {
   const ext = mimeType === 'image/png' ? 'png' : 'jpg';
   const form = new FormData();
-  form.append('source', new Blob([imgBuffer], { type: mimeType }), `uzunkopru-${published ? 'post' : 'story'}.${ext}`);
-  form.append('published', published ? 'true' : 'false');
+  form.append(
+    'source',
+    new Blob([imgBuffer], { type: mimeType }),
+    `uzunkopru-${scheduledPublishTime ? 'sched' : published ? 'post' : 'story'}.${ext}`
+  );
+  if (scheduledPublishTime) {
+    form.append('published', 'false');
+    form.append('scheduled_publish_time', String(scheduledPublishTime));
+  } else {
+    form.append('published', published ? 'true' : 'false');
+  }
   if (message) form.append('message', message);
   form.append('access_token', fbToken);
 
@@ -1133,7 +1144,7 @@ async function fbPostImage(imgBuffer, mimeType, { message, published }) {
   return data;
 }
 
-async function fbPostMultiPhotoAlbum(photoItems, message) {
+async function fbPostMultiPhotoAlbum(photoItems, message, scheduledPublishTime = null) {
   const mediaFbIds = [];
   for (const item of photoItems) {
     const uploaded = await fbPostImage(item.buffer, item.mimeType, { published: false });
@@ -1143,6 +1154,10 @@ async function fbPostMultiPhotoAlbum(photoItems, message) {
 
   const params = new URLSearchParams();
   params.append('message', message);
+  if (scheduledPublishTime) {
+    params.append('published', 'false');
+    params.append('scheduled_publish_time', String(scheduledPublishTime));
+  }
   params.append('access_token', fbToken);
   mediaFbIds.forEach((id, idx) => params.append(`attached_media[${idx}]`, JSON.stringify({ media_fbid: id })));
 
@@ -1224,7 +1239,7 @@ async function main() {
     Promise.allSettled(
       RSS_FEEDS.map(async (feed) => {
         const r = await fetch(feed.url, {
-          signal: AbortSignal.timeout(8000),
+          signal: AbortSignal.timeout(feed.timeoutMs || 8000),
           headers: { 'User-Agent': 'Mozilla/5.0 (compatible; UzunkoprudeYasam/1.0)' },
         });
         if (!r.ok) return [];
@@ -1265,10 +1280,18 @@ async function main() {
   });
 
   const scopeRank = { uzunkopru: 0, province: 1, regional: 2 };
+  const photoQualityRank = (x) => {
+    const urls = Array.isArray(x.candidatePhotoUrls) ? x.candidatePhotoUrls : [];
+    if (x.isMediaSource || urls.length === 0) return 0;
+    if (urls.length >= 2) return 2;
+    return urls.some((u) => !/\/t15\.5256-10\//i.test(u)) ? 1 : 0;
+  };
   const deduped = dedupeNewsItems(allCombined).sort((a, b) => {
     const sr = (scopeRank[a.scope] ?? 2) - (scopeRank[b.scope] ?? 2);
     if (sr !== 0) return sr;
     if (a.isMediaSource !== b.isMediaSource) return a.isMediaSource ? 1 : -1;
+    const pr = photoQualityRank(b) - photoQualityRank(a);
+    if (pr !== 0) return pr;
     if (a.isGoogle !== b.isGoogle) return a.isGoogle ? 1 : -1;
     return b.timestamp - a.timestamp;
   });
@@ -1415,20 +1438,40 @@ async function main() {
     console.log(`Metin       :\n${cleanedPostText}`);
 
     try {
+      const spacingMinutes = 15;
+      const delayMins = publishedInThisRun.length * spacingMinutes;
+      const scheduledUnix = delayMins > 0 ? Math.floor(Date.now() / 1000) + delayMins * 60 : null;
+
       if (useOriginalPhoto) {
         if (approvedPhotos.length >= 2) {
           if (!dryRun) {
-            const alb = await fbPostMultiPhotoAlbum(approvedPhotos, cleanedPostText);
-            console.log('✅ Çoklu orijinal fotoğraf albümü yayınlandı:', alb.id);
+            const alb = await fbPostMultiPhotoAlbum(approvedPhotos, cleanedPostText, scheduledUnix);
+            console.log(
+              scheduledUnix
+                ? `⏰ Çoklu orijinal fotoğraf albümü ${delayMins} dk sonraya planlandı:`
+                : '✅ Çoklu orijinal fotoğraf albümü yayınlandı:',
+              alb.id
+            );
           } else {
-            console.log('[DRY RUN] Çoklu albüm atlandı.');
+            console.log(scheduledUnix ? `[DRY RUN] Çoklu albüm (${delayMins} dk sonraya planlanacak) atlandı.` : '[DRY RUN] Çoklu albüm atlandı.');
           }
         } else {
           if (!dryRun) {
-            const pr = await fbPostImage(approvedPhotos[0].buffer, approvedPhotos[0].mimeType, { message: cleanedPostText, published: true });
-            console.log('✅ Orijinal fotoğraflı gönderi yayınlandı:', pr.post_id || pr.id);
+            const pr = await fbPostImage(approvedPhotos[0].buffer, approvedPhotos[0].mimeType, {
+              message: cleanedPostText,
+              published: !scheduledUnix,
+              scheduledPublishTime: scheduledUnix,
+            });
+            console.log(
+              scheduledUnix
+                ? `⏰ Orijinal fotoğraflı gönderi ${delayMins} dk sonraya planlandı:`
+                : '✅ Orijinal fotoğraflı gönderi yayınlandı:',
+              pr.post_id || pr.id
+            );
           } else {
-            console.log('[DRY RUN] Orijinal fotoğraf gönderisi atlandı.');
+            console.log(
+              scheduledUnix ? `[DRY RUN] Orijinal fotoğraf gönderisi (${delayMins} dk sonraya planlanacak) atlandı.` : '[DRY RUN] Orijinal fotoğraf gönderisi atlandı.'
+            );
           }
         }
       } else {
@@ -1441,10 +1484,21 @@ async function main() {
         });
         console.log(`Haber gönderi kartı hazır: ${postPng.length} bytes`);
         if (!dryRun) {
-          const pr = await fbPostImage(postPng, 'image/png', { message: cleanedPostText, published: true });
-          console.log('✅ Haber kartı gönderisi yayınlandı:', pr.post_id || pr.id);
+          const pr = await fbPostImage(postPng, 'image/png', {
+            message: cleanedPostText,
+            published: !scheduledUnix,
+            scheduledPublishTime: scheduledUnix,
+          });
+          console.log(
+            scheduledUnix
+              ? `⏰ Haber kartı gönderisi ${delayMins} dk sonraya planlandı:`
+              : '✅ Haber kartı gönderisi yayınlandı:',
+            pr.post_id || pr.id
+          );
         } else {
-          console.log('[DRY RUN] Haber kartı gönderisi atlandı.');
+          console.log(
+            scheduledUnix ? `[DRY RUN] Haber kartı gönderisi (${delayMins} dk sonraya planlanacak) atlandı.` : '[DRY RUN] Haber kartı gönderisi atlandı.'
+          );
         }
       }
 
