@@ -51,11 +51,11 @@ jobs:
           MODE: ${{ github.event.inputs.mode || 'both' }}
           FORCE: ${{ github.event.inputs.force || 'false' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
-          PREVIEW_VIDEO_OUT: ${{ github.event.inputs.dry_run == true && '/tmp/weather-story-preview.mp4' || '' }}
+          PREVIEW_VIDEO_OUT: ${{ (github.event.inputs.dry_run == true || github.event.inputs.dry_run == 'true') && '/tmp/weather-story-preview.mp4' || '' }}
         run: node scripts/daily-tasks.mjs weather
 
       - name: Video Önizleme Çıktısını Yükle (Yalnızca Dry-Run)
-        if: github.event.inputs.dry_run == true
+        if: github.event.inputs.dry_run == true || github.event.inputs.dry_run == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: weather-story-preview
