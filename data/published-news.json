@@ -2558,6 +2558,15 @@
       "source": "Edirne Sonhaber",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-19T21:05:54.337Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMi1vTjNnejR6MGRzRlZlbmY0dnJrclByZFVpaU53ZlVJakE5TXhWcWNiVEYwWnlXSmM2d0VERmhKbmgyOGRJeEt2YlpvOXVEN01zSXhqRVdzNGZRdm1kS3ZMZTh6aERKOHk0MS0wSDE1bTA1N19aRGktRkNQbzZYMXFyVU5VNjNpdG5yYy1acUtzMmRmZmfSAaMBQVVfeXFMTkxOLWIzTFAyWEtwQXpMeW1WbWI1b1llaVF6OXBxcndYRUpDS05OUXgyTFBxdGpKTUFrOXBNdE1rNDJ1ZE9SU1NvRnp1MEZUdW96VUdILUozQ0FvM1l6RC13X05mc3J2Ujl5SmtFWjZNLXV4MmY4bmhrb183RmlrQkdoZnJnanBMNHMtQzlYaldlOGc5Zk9NN2ZPVHA5OFAyZ25Iaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMi1vTjNnejR6MGRzRlZlbmY0dnJrclByZFVpaU53ZlVJakE5TXhWcWNiVEYwWnlXSmM2d0VERmhKbmgyOGRJeEt2YlpvOXVEN01zSXhqRVdzNGZRdm1kS3ZMZTh6aERKOHk0MS0wSDE1bTA1N19aRGktRkNQbzZYMXFyVU5VNjNpdG5yYy1acUtzMmRmZmfSAaMBQVVfeXFMTkxOLWIzTFAyWEtwQXpMeW1WbWI1b1llaVF6OXBxcndYRUpDS05OUXgyTFBxdGpKTUFrOXBNdE1rNDJ1ZE9SU1NvRnp1MEZUdW96VUdILUozQ0FvM1l6RC13X05mc3J2Ujl5SmtFWjZNLXV4MmY4bmhrb183RmlrQkdoZnJnanBMNHMtQzlYaldlOGc5Zk9NN2ZPVHA5OFAyZ25Iaw?oc=5",
+      "title": "Uzunköprü'de Acı Kayıp! Şevki Koca Hayatını Kaybetti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-19T22:05:46.418Z"
     }
   ],
   "usedImageHashes": [
@@ -2574,5 +2583,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-19T21:05:55.041Z"
+  "lastUpdated": "2026-12-19T22:05:47.150Z"
 }
