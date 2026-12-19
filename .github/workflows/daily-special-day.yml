@@ -68,11 +68,30 @@ jobs:
           import { getSpecialDayForDate, renderSpecialDayCardBuffer } from './api/_lib/specialDays.js';
 
           const samples = [
-            { name: 'nov10-post', date: '2026-11-10', type: 'post' },
-            { name: 'nov10-story', date: '2026-11-10', type: 'story' },
-            { name: 'nov18-post', date: '2026-11-18', type: 'post' },
-            { name: 'nov18-story', date: '2026-11-18', type: 'story' },
+            { name: 'dec23-edirne1930-post', date: '2026-12-23', type: 'post' },
+            { name: 'oct29-cumhuriyet-post', date: '2026-10-29', type: 'post' },
+            { name: 'may14-ciftciler-post', date: '2026-05-14', type: 'post' },
+            { name: 'may29-fetih-post', date: '2026-05-29', type: 'post' },
+            { name: 'mar14-tip-post', date: '2026-03-14', type: 'post' },
+            { name: 'may09-anneler-post', date: '2027-05-09', type: 'post' },
+            { name: 'jun15-asure-post', date: '2027-06-15', type: 'post' },
           ];
+          // Verify ALL calendar entries render without errors
+          const allCheckDates = [
+            '2027-01-01','2027-03-12','2027-03-14','2027-03-18','2027-03-21','2027-04-10',
+            '2027-04-23','2027-05-01','2027-05-06','2027-05-09','2027-05-14','2027-05-19',
+            '2027-05-29','2027-06-06','2027-06-15','2027-06-20','2027-07-15','2027-08-26',
+            '2027-08-30','2027-09-19','2027-09-26','2027-10-04','2027-10-29','2027-11-10',
+            '2027-11-15','2027-11-18','2027-11-24','2027-11-25','2027-12-05','2027-12-13',
+            '2026-12-23','2027-12-27','2027-12-31','2027-01-22','2027-03-09','2027-05-16',
+          ];
+          for (const d of allCheckDates) {
+            const sd = getSpecialDayForDate(d);
+            if (!sd) throw new Error('Missing special day for ' + d);
+            const buf = await renderSpecialDayCardBuffer(sd, 'post');
+            if (!buf || buf.length < 10000) throw new Error('Invalid buffer for ' + d);
+          }
+          console.log(`ALL ${allCheckDates.length} special-day templates verified OK!`);
           for (const s of samples) {
             const sd = getSpecialDayForDate(s.date);
             const buf = await renderSpecialDayCardBuffer(sd, s.type);
