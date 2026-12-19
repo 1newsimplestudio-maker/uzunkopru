@@ -26,6 +26,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: uzunkopru-unified-news
@@ -36,20 +37,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Depoyu indir
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Son hafıza durumunu eşitle
         run: git pull --rebase origin main || true
 
       - name: Node.js ve Yerel Kart Motorunu Hazırla
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - run: npm install --prefer-offline --no-audit --no-fund
 
+      - name: Telafi Saatleri (08:00-09:59) FFmpeg Doğrulaması
+        run: |
+          TR_H=$(TZ='Europe/Istanbul' date +%H)
+          if [ "$TR_H" = "08" ] || [ "$TR_H" = "09" ]; then
+            command -v ffmpeg >/dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          fi
+
       - name: Tüm Haber & Kurum Kaynaklarını Tara, Denetle ve Paylaş
         id: news
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           CRONJOB_API_KEY: ${{ secrets.CRONJOB_API_KEY }}
