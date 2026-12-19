@@ -4,7 +4,7 @@
 // 3) Tüm iş akışlarından çağrılabilen merkezi runDailyWatchdog() telafi mekanizması
 import { fetchUzunkopruWeather } from '../api/_lib/weather.js';
 import { renderWeatherCardBuffer } from '../api/_lib/card.js';
-import { renderAnimatedWeatherStoryBuffer } from '../api/_lib/weatherVideo.js';
+import { renderAnimatedWeatherStoryBuffer, renderAnimatedPharmacyStoryBuffer } from '../api/_lib/weatherVideo.js';
 import { fetchUzunkopruPharmacy } from '../api/_lib/pharmacy.js';
 import { renderPharmacyCardBuffer } from '../api/_lib/pharmacyCard.js';
 import { fetchUzunkopruGroupData, fetchUpcomingMatchDetails } from '../api/_lib/sport.js';
@@ -332,6 +332,39 @@ async function fbPublishVideoStory(pageId, token, mp4Buffer) {
   return { videoId, ...attempt.data };
 }
 
+async function publishVideoStoryWithPngFallback({ pageId, token, dryRun, label, pngFilename, renderVideoFn, renderFallbackPngFn }) {
+  let videoDone = false;
+  try {
+    const video = await renderVideoFn();
+    if (dryRun) {
+      if (process.env.PREVIEW_VIDEO_OUT) {
+        const { default: fsMod } = await import('node:fs/promises');
+        await fsMod.writeFile(process.env.PREVIEW_VIDEO_OUT, video.buffer);
+      }
+      console.log(
+        `[DRY RUN] Animasyonlu ${label} video hikayesi hazır (${video.buffer.length} bytes | ${video.durationSec} sn | Ses: ${video.audioSource}), atlandı.`
+      );
+      videoDone = true;
+    } else {
+      const videoRes = await fbPublishVideoStory(pageId, token, video.buffer);
+      console.log(`✅ Animasyonlu ${label} video hikayesi yayınlandı:`, JSON.stringify(videoRes));
+      videoDone = true;
+    }
+  } catch (vidErr) {
+    console.warn(`⚠️ ${label} video hikaye oluşturulamadı/yayınlanamadı, PNG hikaye yedeğine geçiliyor:`, vidErr.message);
+  }
+
+  if (!videoDone) {
+    const storyPng = await renderFallbackPngFn();
+    if (dryRun) {
+      console.log(`[DRY RUN] ${label} PNG hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
+    } else {
+      const storyRes = await fbPublishStory(pageId, token, storyPng, pngFilename);
+      console.log(`✅ ${label} PNG hikayesi (yedek) yayınlandı:`, JSON.stringify(storyRes));
+    }
+  }
+}
+
 export async function runScheduledTask(taskName, opts = {}) {
   const pageId = opts.pageId || process.env.FB_PAGE_ID;
   const token = opts.token || process.env.FB_PAGE_ACCESS_TOKEN;
@@ -403,36 +436,15 @@ export async function runScheduledTask(taskName, opts = {}) {
       }
     }
     if (doStory) {
-      let videoDone = false;
-      try {
-        const video = await renderAnimatedWeatherStoryBuffer(weather);
-        if (dryRun) {
-          if (process.env.PREVIEW_VIDEO_OUT) {
-            const { default: fsMod } = await import('node:fs/promises');
-            await fsMod.writeFile(process.env.PREVIEW_VIDEO_OUT, video.buffer);
-          }
-          console.log(
-            `[DRY RUN] Animasyonlu hava durumu video hikayesi hazır (${video.buffer.length} bytes | ${video.durationSec} sn | Ses: ${video.audioSource}), atlandı.`
-          );
-          videoDone = true;
-        } else {
-          const videoRes = await fbPublishVideoStory(pageId, token, video.buffer);
-          console.log('✅ Animasyonlu hava durumu video hikayesi yayınlandı:', JSON.stringify(videoRes));
-          videoDone = true;
-        }
-      } catch (vidErr) {
-        console.warn('⚠️ Video hikaye oluşturulamadı/yayınlanamadı, PNG hikaye yedeğine geçiliyor:', vidErr.message);
-      }
-
-      if (!videoDone) {
-        const storyPng = await renderWeatherCardBuffer(weather, 'story');
-        if (dryRun) {
-          console.log(`[DRY RUN] Hava durumu PNG hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
-        } else {
-          const storyRes = await fbPublishStory(pageId, token, storyPng, 'uzunkopru-hava-story.png');
-          console.log('✅ Hava durumu PNG hikayesi (yedek) yayınlandı:', JSON.stringify(storyRes));
-        }
-      }
+      await publishVideoStoryWithPngFallback({
+        pageId,
+        token,
+        dryRun,
+        label: 'hava durumu',
+        pngFilename: 'uzunkopru-hava-story.png',
+        renderVideoFn: () => renderAnimatedWeatherStoryBuffer(weather),
+        renderFallbackPngFn: () => renderWeatherCardBuffer(weather, 'story'),
+      });
     }
     return { skipped: false, preScheduled: canPreSchedule };
   }
@@ -500,13 +512,15 @@ export async function runScheduledTask(taskName, opts = {}) {
       }
     }
     if (doStory) {
-      const storyPng = await renderPharmacyCardBuffer(p, 'story');
-      if (dryRun) {
-        console.log(`[DRY RUN] Nöbetçi eczane hikaye kartı hazır (${storyPng.length} bytes), atlandı.`);
-      } else {
-        const storyRes = await fbPublishStory(pageId, token, storyPng, 'nobetci-eczane-story.png');
-        console.log('✅ Nöbetçi eczane hikayesi yayınlandı:', JSON.stringify(storyRes));
-      }
+      await publishVideoStoryWithPngFallback({
+        pageId,
+        token,
+        dryRun,
+        label: 'nöbetçi eczane',
+        pngFilename: 'nobetci-eczane-story.png',
+        renderVideoFn: () => renderAnimatedPharmacyStoryBuffer(p),
+        renderFallbackPngFn: () => renderPharmacyCardBuffer(p, 'story'),
+      });
     }
     return { skipped: false, preScheduled: canPreSchedule };
   }
