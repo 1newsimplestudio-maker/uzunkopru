@@ -208,3 +208,100 @@ export async function fetchUzunkopruWeather(opts = {}) {
   weather.caption = buildCaption(weather);
   return weather;
 }
+
+export async function fetchUzunkopruWeeklyWeather() {
+  const url =
+    `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}` +
+    `&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max` +
+    `&timezone=${encodeURIComponent(TIMEZONE)}&forecast_days=6`;
+
+  const response = await fetch(url, {
+    headers: { 'User-Agent': 'UzunkoprudeYasam-WeatherBot/1.0' },
+  });
+  if (!response.ok) {
+    throw new Error(`Open-Meteo haftalık API hatası: HTTP ${response.status}`);
+  }
+
+  const data = await response.json();
+  const days = [1, 2, 3, 4, 5]
+    .filter((i) => data.daily?.time?.[i])
+    .map((i) => {
+      const parts = parseIsoDateParts(data.daily.time[i]);
+      const info = describeWmoCode(data.daily.weather_code[i]);
+      return {
+        iso: data.daily.time[i],
+        dayName: parts.dayName,
+        dayShort: parts.dayShort,
+        dateShort: `${parts.day} ${parts.monthName.slice(0, 3)}`,
+        dateFull: `${parts.day} ${parts.monthName}`,
+        max: Math.round(data.daily.temperature_2m_max[i]),
+        min: Math.round(data.daily.temperature_2m_min[i]),
+        rainProb: Math.round(data.daily.precipitation_probability_max?.[i] ?? 0),
+        rainMm: Number((data.daily.precipitation_sum?.[i] ?? 0).toFixed(1)),
+        windMax: Math.round(data.daily.wind_speed_10m_max?.[i] ?? 0),
+        ...info,
+      };
+    });
+
+  if (days.length === 0) throw new Error('Haftalık hava verisi boş döndü');
+
+  const minTempWeek = Math.min(...days.map((d) => d.min));
+  const maxTempWeek = Math.max(...days.map((d) => d.max));
+  const maxRainProb = Math.max(...days.map((d) => d.rainProb));
+  const maxWind = Math.max(...days.map((d) => d.windMax));
+  const rainyDaysCount = days.filter((d) => d.rainProb >= 45 || d.rainMm >= 1).length;
+
+  const frostStatus =
+    minTempWeek <= 1
+      ? { title: 'DON RİSKİ', value: `Gece ${minTempWeek}°C'ye Düşebilir`, tone: 'alert' }
+      : { title: 'DON RİSKİ', value: `Yok (En düşük ${minTempWeek}°C)`, tone: 'ok' };
+
+  const rainStatus =
+    maxRainProb >= 55 || rainyDaysCount >= 2
+      ? { title: 'YAĞIŞ DURUMU', value: `${rainyDaysCount} Gün Yağış (%${maxRainProb})`, tone: 'info' }
+      : { title: 'YAĞIŞ DURUMU', value: `Az / Parçalı (%${maxRainProb})`, tone: 'warn' };
+
+  const windStatus =
+    maxWind >= 30
+      ? { title: 'RÜZGÂR & İLAÇLAMA', value: `${maxWind} km/s (Dikkatli Olun)`, tone: 'alert' }
+      : { title: 'RÜZGÂR & İLAÇLAMA', value: `Uygun (Maks ${maxWind} km/s)`, tone: 'ok' };
+
+  const first = days[0];
+  const last = days[days.length - 1];
+  const rangeText = `${first.dateFull} – ${last.dateFull} ${parseIsoDateParts(last.iso).year}`;
+
+  const adviceLines = [];
+  if (minTempWeek <= 1) adviceLines.push('Sabah ve gece saatlerinde zirai don/ayaza karşı tedbirli olun.');
+  if (rainyDaysCount >= 2) adviceLines.push('Yağışlı günlere göre tarla ve dış mekan planlaması yapılması önerilir.');
+  if (maxWind >= 30) adviceLines.push('Kuvvetli rüzgâr saatlerinde zirai ilaçlamadan kaçınılmalıdır.');
+  if (adviceLines.length === 0) adviceLines.push('Önümüzdeki 5 gün açık ve sakin geçecek; tarla ve saha çalışmalarına elverişli.');
+
+  const rowsText = days
+    .map((d) => `${d.emoji} ${d.dayName} (${d.dateFull}): ${d.max}°C / ${d.min}°C • Yağış %${d.rainProb} • Rüzgâr ${d.windMax} km/s`)
+    .join('\n');
+
+  const caption = [
+    `🌾 UZUNKÖPRÜ 5 GÜNLÜK HAVA & TARIM TAHMİNİ (${rangeText})`,
+    '',
+    rowsText,
+    '',
+    `❄️ Don Riski: ${frostStatus.value}`,
+    `🌧️ Yağış Beklentisi: ${rainStatus.value}`,
+    `💨 Rüzgâr & İlaçlama: ${windStatus.value}`,
+    `💡 ${adviceLines[0]}`,
+    '',
+    `Tüm üreticilerimize ve hemşehrilerimize bereketli, hayırlı bir hafta dileriz! 💛`,
+    '',
+    '#UzunköprüdeYaşam #UzunköprüHavaDurumu #HaftalıkHava #Uzunköprü #Tarım #Trakya',
+  ].join('\n');
+
+  return {
+    rangeText,
+    minTempWeek,
+    maxTempWeek,
+    days,
+    badges: [frostStatus, rainStatus, windStatus],
+    advice: adviceLines[0],
+    caption,
+  };
+}
