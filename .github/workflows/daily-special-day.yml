@@ -68,10 +68,10 @@ jobs:
           import { getSpecialDayForDate, renderSpecialDayCardBuffer } from './api/_lib/specialDays.js';
 
           const samples = [
-            { name: 'national-18kasim-post', date: '2026-11-18', type: 'post' },
-            { name: 'national-18kasim-story', date: '2026-11-18', type: 'story' },
-            { name: 'religious-kandil-post', date: '2027-01-22', type: 'post' },
-            { name: 'solemn-10kasim-post', date: '2026-11-10', type: 'post' },
+            { name: 'nov10-post', date: '2026-11-10', type: 'post' },
+            { name: 'nov10-story', date: '2026-11-10', type: 'story' },
+            { name: 'nov18-post', date: '2026-11-18', type: 'post' },
+            { name: 'nov18-story', date: '2026-11-18', type: 'story' },
           ];
           for (const s of samples) {
             const sd = getSpecialDayForDate(s.date);
