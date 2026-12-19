@@ -6,6 +6,7 @@ import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { renderWeatherVideoLayers } from './card.js';
+import { renderPharmacyVideoLayers } from './pharmacyCard.js';
 
 const execFileAsync = promisify(execFile);
 const DURATION_SEC = 7;
@@ -107,8 +108,32 @@ async function resolveAudioInput(tmpDir) {
   return { path: synthPath, source: 'synthesized-morning-ambient', isTemp: true };
 }
 
-export async function renderAnimatedWeatherStoryBuffer(weather) {
+async function encodeStoryMp4(inputArgs, filterComplex, outMp4Path) {
   const ffmpegBin = process.env.FFMPEG_BIN || 'ffmpeg';
+  await execFileAsync(
+    ffmpegBin,
+    [
+      '-y',
+      ...inputArgs,
+      '-filter_complex', filterComplex,
+      '-map', '[vout]',
+      '-map', '[aout]',
+      '-t', String(DURATION_SEC),
+      '-c:v', 'libx264',
+      '-preset', 'veryfast',
+      '-crf', '21',
+      '-pix_fmt', 'yuv420p',
+      '-c:a', 'aac',
+      '-b:a', '128k',
+      '-movflags', '+faststart',
+      outMp4Path,
+    ],
+    { timeout: 60000, maxBuffer: 10 * 1024 * 1024 }
+  );
+  return fs.readFile(outMp4Path);
+}
+
+export async function renderAnimatedWeatherStoryBuffer(weather) {
   const tmpDir = await fs.mkdtemp(path.join(os.tmpdir(), 'uzk-wvid-'));
 
   try {
@@ -151,33 +176,67 @@ export async function renderAnimatedWeatherStoryBuffer(weather) {
       `[5:a]afade=t=in:st=0:d=0.6,afade=t=out:st=${(DURATION_SEC - 0.9).toFixed(1)}:d=0.9,aresample=44100[aout]`,
     ].join(';');
 
-    await execFileAsync(
-      ffmpegBin,
-      [
-        '-y',
-        '-i', bridgePath,
-        '-loop', '1', '-framerate', '30', '-t', String(DURATION_SEC), '-i', fxPath,
-        '-loop', '1', '-framerate', '30', '-t', String(DURATION_SEC), '-i', headerPath,
-        '-loop', '1', '-framerate', '30', '-t', String(DURATION_SEC), '-i', iconPath,
-        '-loop', '1', '-framerate', '30', '-t', String(DURATION_SEC), '-i', bottomPath,
-        '-stream_loop', '-1', '-i', audio.path,
-        '-filter_complex', filterComplex,
-        '-map', '[vout]',
-        '-map', '[aout]',
-        '-t', String(DURATION_SEC),
-        '-c:v', 'libx264',
-        '-preset', 'veryfast',
-        '-crf', '21',
-        '-pix_fmt', 'yuv420p',
-        '-c:a', 'aac',
-        '-b:a', '128k',
-        '-movflags', '+faststart',
-        outMp4Path,
-      ],
-      { timeout: 60000, maxBuffer: 10 * 1024 * 1024 }
-    );
+    const inputArgs = [
+      '-i', bridgePath,
+      '-loop', '1', '-framerate', '30', '-t', String(DURATION_SEC), '-i', fxPath,
+      '-loop', '1', '-framerate', '30', '-t', String(DURATION_SEC), '-i', headerPath,
+      '-loop', '1', '-framerate', '30', '-t', String(DURATION_SEC), '-i', iconPath,
+      '-loop', '1', '-framerate', '30', '-t', String(DURATION_SEC), '-i', bottomPath,
+      '-stream_loop', '-1', '-i', audio.path,
+    ];
 
-    const mp4Buf = await fs.readFile(outMp4Path);
+    const mp4Buf = await encodeStoryMp4(inputArgs, filterComplex, outMp4Path);
+    return { buffer: mp4Buf, durationSec: DURATION_SEC, audioSource: audio.source };
+  } finally {
+    await fs.rm(tmpDir, { recursive: true, force: true }).catch(() => {});
+  }
+}
+
+export async function renderAnimatedPharmacyStoryBuffer(data) {
+  const tmpDir = await fs.mkdtemp(path.join(os.tmpdir(), 'uzk-pvid-'));
+
+  try {
+    const layers = await renderPharmacyVideoLayers(data);
+    const bgPath = path.join(tmpDir, 'bg.png');
+    const wmPath = path.join(tmpDir, 'wm.png');
+    const fxPath = path.join(tmpDir, 'fx.png');
+    const framePath = path.join(tmpDir, 'frame.png');
+    const listPath = path.join(tmpDir, 'list.png');
+    const outMp4Path = path.join(tmpDir, 'pharmacy-story.mp4');
+
+    const [, , , , , audio] = await Promise.all([
+      fs.writeFile(bgPath, layers.bgPng),
+      fs.writeFile(wmPath, layers.wmPng),
+      fs.writeFile(fxPath, layers.fxPng),
+      fs.writeFile(framePath, layers.framePng),
+      fs.writeFile(listPath, layers.listPng),
+      resolveAudioInput(tmpDir),
+    ]);
+
+    const filterComplex = [
+      `[0:v]format=yuv420p[base]`,
+      `[1:v]format=rgba[wm]`,
+      `[base][wm]overlay=x='60-t*4':y='460-t*3':shortest=1[v1]`,
+      `[2:v]format=rgba,split[fx1][fx2]`,
+      `[v1][fx1]overlay=x='mod(t*18,1080)':y=0:shortest=1[v2]`,
+      `[v2][fx2]overlay=x='mod(t*18,1080)-1080':y=0:shortest=1[v3]`,
+      `[3:v]format=rgba[fr]`,
+      `[v3][fr]overlay=x=0:y=0:shortest=1[v4]`,
+      `[4:v]format=rgba,fade=t=in:st=0.25:d=0.95:alpha=1[lst]`,
+      `[v4][lst]overlay=x=0:y='if(lt(t,1.2),24*(1-t/1.2),0)':shortest=1[vout]`,
+      `[5:a]afade=t=in:st=0:d=0.6,afade=t=out:st=${(DURATION_SEC - 0.9).toFixed(1)}:d=0.9,aresample=44100[aout]`,
+    ].join(';');
+
+    const inputArgs = [
+      '-loop', '1', '-framerate', '30', '-t', String(DURATION_SEC), '-i', bgPath,
+      '-loop', '1', '-framerate', '30', '-t', String(DURATION_SEC), '-i', wmPath,
+      '-loop', '1', '-framerate', '30', '-t', String(DURATION_SEC), '-i', fxPath,
+      '-loop', '1', '-framerate', '30', '-t', String(DURATION_SEC), '-i', framePath,
+      '-loop', '1', '-framerate', '30', '-t', String(DURATION_SEC), '-i', listPath,
+      '-stream_loop', '-1', '-i', audio.path,
+    ];
+
+    const mp4Buf = await encodeStoryMp4(inputArgs, filterComplex, outMp4Path);
     return { buffer: mp4Buf, durationSec: DURATION_SEC, audioSource: audio.source };
   } finally {
     await fs.rm(tmpDir, { recursive: true, force: true }).catch(() => {});
