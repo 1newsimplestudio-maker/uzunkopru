@@ -46,51 +46,51 @@ function h(type, props, ...children) {
 }
 
 const ACCENTS = {
-  red: { badge: '#d62839', bar: '#d62839' },
-  navy: { badge: '#1d4ed8', bar: '#1d4ed8' },
-  gold: { badge: '#b45309', bar: '#d97706' },
-  green: { badge: '#15803d', bar: '#15803d' },
+  red: { badge: '#d62839', bar: '#f87171' },
+  navy: { badge: '#1d4ed8', bar: '#60a5fa' },
+  gold: { badge: '#b45309', bar: '#f5c862' },
+  green: { badge: '#15803d', bar: '#4ade80' },
 };
 
 function computeTitleSize(text, isStory) {
   const len = text.length;
   if (isStory) {
-    if (len <= 34) return 72;
-    if (len <= 58) return 64;
-    if (len <= 85) return 56;
-    if (len <= 120) return 48;
-    return 42;
+    if (len <= 34) return 76;
+    if (len <= 56) return 68;
+    if (len <= 85) return 58;
+    if (len <= 120) return 50;
+    return 44;
   }
-  if (len <= 34) return 58;
-  if (len <= 58) return 52;
-  if (len <= 85) return 46;
-  if (len <= 120) return 40;
-  return 35;
+  if (len <= 34) return 62;
+  if (len <= 56) return 55;
+  if (len <= 85) return 48;
+  if (len <= 120) return 42;
+  return 38;
 }
 
 function computeSubtitleSize(text, isStory) {
   const len = text.length;
   if (isStory) {
-    if (len <= 55) return 36;
-    if (len <= 115) return 32;
-    if (len <= 170) return 28;
-    return 25;
+    if (len <= 80) return 42;
+    if (len <= 160) return 38;
+    if (len <= 240) return 34;
+    return 30;
   }
-  if (len <= 55) return 28;
-  if (len <= 115) return 25;
-  if (len <= 170) return 22;
-  return 20;
+  if (len <= 80) return 36;
+  if (len <= 160) return 33;
+  if (len <= 240) return 30;
+  return 27;
 }
 
-function buildSapphireEditorialFrame({ assets, isStory, tagText, badgeBg, subHeader, centerContent, footerQuote }) {
+function buildSapphireEditorialFrame({ assets, isStory, tagText = '', badgeBg = '#b45309', subHeader = '', centerContent, footerQuote }) {
   const width = 1080;
   const height = isStory ? 1920 : 1080;
   const padX = 64;
-  const padTop = isStory ? 84 : 44;
-  const padBottom = isStory ? 64 : 40;
-  const logoSize = isStory ? 176 : 140;
-  const botH = isStory ? 680 : 390;
-  const gold = '#f5c862';
+  const padTop = isStory ? 76 : 42;
+  const padBottom = isStory ? 60 : 38;
+  const logoSize = isStory ? 240 : 204;
+  const botH = isStory ? 700 : 420;
+  const gold = '#f8d478';
   const topStripe = '#f0b848';
 
   return h(
@@ -103,8 +103,8 @@ function buildSapphireEditorialFrame({ assets, isStory, tagText, badgeBg, subHea
         display: 'flex',
         flexDirection: 'column',
         justifyContent: 'space-between',
-        backgroundColor: '#10304f',
-        backgroundImage: 'linear-gradient(180deg, #123456 0%, #0f2d4c 55%, #0d2642 100%)',
+        backgroundColor: '#0b2d4b',
+        backgroundImage: 'linear-gradient(180deg, #0b2d4b 0%, #09253f 56%, #071d32 100%)',
         color: '#ffffff',
         fontFamily: 'PlusJakarta',
         overflow: 'hidden',
@@ -114,7 +114,7 @@ function buildSapphireEditorialFrame({ assets, isStory, tagText, badgeBg, subHea
     h(
       'div',
       { style: { position: 'absolute', bottom: 0, left: 0, width, height: botH, display: 'flex', overflow: 'hidden' } },
-      h('img', { src: assets.bgUri, width, height: botH, style: { width, height: botH, objectFit: 'cover', opacity: 0.72 } }),
+      h('img', { src: assets.bgUri, width, height: botH, style: { width, height: botH, objectFit: 'cover', opacity: 0.65 } }),
       h('div', {
         style: {
           position: 'absolute',
@@ -122,7 +122,7 @@ function buildSapphireEditorialFrame({ assets, isStory, tagText, badgeBg, subHea
           left: 0,
           width,
           height: botH,
-          backgroundImage: 'linear-gradient(180deg, #0f2d4c 0%, rgba(15, 45, 76, 0.82) 38%, rgba(11, 32, 56, 0.56) 100%)',
+          backgroundImage: 'linear-gradient(180deg, #09253f 0%, rgba(9, 37, 63, 0.86) 35%, rgba(6, 20, 36, 0.72) 72%, rgba(5, 15, 28, 0.92) 100%)',
         },
       })
     ),
@@ -141,39 +141,49 @@ function buildSapphireEditorialFrame({ assets, isStory, tagText, badgeBg, subHea
       },
       h(
         'div',
-        { style: { display: 'flex', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', width: '100%' } },
+        { style: { display: 'flex', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', width: '100%' } },
         h(
           'div',
           { style: { display: 'flex', flexDirection: 'column', alignItems: 'flex-start', maxWidth: width - padX * 2 - logoSize - 24 } },
           h(
             'div',
-            { style: { display: 'flex', fontSize: isStory ? 21 : 18, fontWeight: 800, letterSpacing: '1.8px', color: gold, marginTop: 8 } },
-            "UZUNKÖPRÜ'DE YAŞAM  •  HABER BÜLTENİ"
+            { style: { display: 'flex', fontSize: isStory ? 34 : 30, fontWeight: 800, letterSpacing: '1.8px', color: gold } },
+            "UZUNKÖPRÜ'DE YAŞAM"
           ),
           h(
             'div',
-            {
-              style: {
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                backgroundColor: badgeBg,
-                borderRadius: 8,
-                padding: isStory ? '9px 24px' : '7px 20px',
-                fontSize: isStory ? 20 : 17,
-                fontWeight: 800,
-                letterSpacing: '1.6px',
-                color: '#ffffff',
-                marginTop: isStory ? 18 : 14,
-              },
-            },
-            tagText
+            { style: { display: 'flex', fontSize: isStory ? 23 : 20, fontWeight: 700, letterSpacing: '3.2px', color: '#d7e6f6', marginTop: 4 } },
+            'HABER BÜLTENİ'
           ),
-          h(
-            'div',
-            { style: { display: 'flex', fontSize: isStory ? 22 : 18, fontWeight: 500, color: '#c8def4', marginTop: isStory ? 14 : 11 } },
-            subHeader
-          )
+          h('div', { style: { display: 'flex', width: 112, height: 5, backgroundColor: topStripe, borderRadius: 3, marginTop: isStory ? 16 : 13 } }),
+          tagText
+            ? h(
+                'div',
+                {
+                  style: {
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    backgroundColor: badgeBg,
+                    borderRadius: 8,
+                    padding: isStory ? '9px 24px' : '7px 20px',
+                    fontSize: isStory ? 20 : 17,
+                    fontWeight: 800,
+                    letterSpacing: '1.6px',
+                    color: '#ffffff',
+                    marginTop: isStory ? 18 : 14,
+                  },
+                },
+                tagText
+              )
+            : null,
+          subHeader
+            ? h(
+                'div',
+                { style: { display: 'flex', fontSize: isStory ? 22 : 18, fontWeight: 500, color: '#c8def4', marginTop: isStory ? 14 : 11 } },
+                subHeader
+              )
+            : null
         ),
         h(
           'div',
@@ -186,11 +196,10 @@ function buildSapphireEditorialFrame({ assets, isStory, tagText, badgeBg, subHea
               height: logoSize,
               borderRadius: Math.round(logoSize / 2),
               overflow: 'hidden',
-              border: '3px solid #f0b848',
-              backgroundColor: '#0e243d',
+              backgroundColor: '#0b2d4b',
             },
           },
-          h('img', { src: assets.logoUri, width: logoSize, height: logoSize, style: { width: logoSize, height: logoSize, objectFit: 'cover' } })
+          h('img', { src: assets.logoUri, width: logoSize, height: logoSize, style: { width: logoSize, height: logoSize, objectFit: 'contain' } })
         )
       ),
       centerContent,
@@ -202,9 +211,9 @@ function buildSapphireEditorialFrame({ assets, isStory, tagText, badgeBg, subHea
             flexDirection: 'column',
             alignItems: 'center',
             width: '100%',
-            borderTop: '1.5px solid rgba(245, 200, 98, 0.38)',
-            paddingTop: isStory ? 28 : 18,
-            gap: isStory ? 24 : 14,
+            borderTop: '2px solid rgba(248, 212, 120, 0.52)',
+            paddingTop: isStory ? 28 : 20,
+            gap: isStory ? 18 : 11,
           },
         },
         h(
@@ -216,7 +225,7 @@ function buildSapphireEditorialFrame({ assets, isStory, tagText, badgeBg, subHea
               width: '100%',
               fontFamily: 'PlayfairItalic',
               fontStyle: 'italic',
-              fontSize: isStory ? 32 : 23,
+              fontSize: isStory ? 34 : 26,
               fontWeight: 400,
               color: gold,
               lineHeight: 1.35,
@@ -232,29 +241,29 @@ function buildSapphireEditorialFrame({ assets, isStory, tagText, badgeBg, subHea
               display: 'flex',
               justifyContent: 'center',
               width: '100%',
-              fontSize: isStory ? 21 : 17,
-              fontWeight: 700,
+              fontSize: isStory ? 28 : 23,
+              fontWeight: 800,
+              letterSpacing: '0.6px',
               color: '#ffffff',
               textAlign: 'center',
             },
           },
-          "Uzunköprü'de Yaşam  •  Bölge Haber Bülteni"
+          "Uzunköprü'de Yaşam © 2026"
         )
       )
     )
   );
 }
 
-export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red', type = 'post' }) {
+export async function renderNewsCardBuffer({ title, subtitle, accent = 'gold', type = 'post' }) {
   const assets = await loadAssets();
   const isStory = type === 'story';
   const width = 1080;
   const height = isStory ? 1920 : 1080;
 
-  const palette = ACCENTS[accent] || ACCENTS.red;
-  const cleanTitle = (title || 'Uzunköprü Gündem').trim().slice(0, 180);
-  const cleanSub = (subtitle || '').trim().slice(0, 260);
-  const cleanTag = (tag || 'GÜNDEM').trim().slice(0, 32).toLocaleUpperCase('tr-TR');
+  const palette = ACCENTS[accent] || ACCENTS.gold;
+  const cleanTitle = (title || 'Uzunköprü Gündem').trim().slice(0, 140);
+  const cleanSub = (subtitle || '').trim().slice(0, 360);
 
   const titleLines = cleanTitle.split(/\r?\n/).filter((l) => l.trim().length > 0);
   const subLines = cleanSub ? cleanSub.split(/\r?\n/).filter((l) => l.trim().length > 0) : [];
@@ -268,23 +277,19 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
       style: {
         display: 'flex',
         flexDirection: 'column',
+        justifyContent: 'center',
         width: '100%',
-        backgroundColor: '#fbf3e4',
-        backgroundImage: 'linear-gradient(180deg, #fffbf2 0%, #f5ebd6 100%)',
-        border: '2.5px solid rgba(240, 184, 72, 0.85)',
-        borderRadius: 22,
-        boxShadow: '4px 10px 28px rgba(6, 18, 32, 0.35)',
-        padding: isStory ? '64px 54px' : '44px 48px',
+        padding: isStory ? '18px 0' : '8px 0',
       },
     },
-    h('div', { style: { display: 'flex', width: isStory ? 92 : 82, height: 6, backgroundColor: palette.bar, marginBottom: isStory ? 28 : 22 } }),
+    h('div', { style: { display: 'flex', width: isStory ? 104 : 90, height: 6, backgroundColor: palette.bar, borderRadius: 3, marginBottom: isStory ? 28 : 22 } }),
     h(
       'div',
-      { style: { display: 'flex', flexDirection: 'column', width: '100%', gap: 6 } },
+      { style: { display: 'flex', flexDirection: 'column', width: '100%', gap: 8 } },
       ...titleLines.map((line) =>
         h(
           'div',
-          { style: { display: 'flex', fontSize: titleSize, fontWeight: 800, lineHeight: 1.15, letterSpacing: '-0.6px', color: '#0f2a46' } },
+          { style: { display: 'flex', fontSize: titleSize, fontWeight: 800, lineHeight: 1.15, letterSpacing: '-0.5px', color: '#ffffff' } },
           line
         )
       )
@@ -292,9 +297,9 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
     subLines.length > 0
       ? h(
           'div',
-          { style: { display: 'flex', flexDirection: 'column', width: '100%', marginTop: isStory ? 34 : 22, gap: 6 } },
+          { style: { display: 'flex', flexDirection: 'column', width: '100%', marginTop: isStory ? 36 : 26, gap: 10 } },
           ...subLines.map((line) =>
-            h('div', { style: { display: 'flex', fontSize: subSize, fontWeight: 500, lineHeight: 1.38, color: '#2d445c' } }, line)
+            h('div', { style: { display: 'flex', fontSize: subSize, fontWeight: 500, lineHeight: 1.46, color: '#dce9f7' } }, line)
           )
         )
       : null
@@ -303,9 +308,8 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
   const element = buildSapphireEditorialFrame({
     assets,
     isStory,
-    tagText: cleanTag,
-    badgeBg: palette.badge,
-    subHeader: 'Edirne ve Uzunköprü Gündeminden Öne Çıkanlar',
+    tagText: '',
+    subHeader: '',
     centerContent,
     footerQuote: 'Uzunköprü ve bölgemizden güvenilir, doğrulanmış gelişmeler.',
   });
