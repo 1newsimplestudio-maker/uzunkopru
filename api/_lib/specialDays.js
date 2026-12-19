@@ -212,7 +212,7 @@ const MOODS = {
 export async function renderSpecialDayCardBuffer(specialDay, type = 'post') {
   const assets = await loadAssets();
   const isStory = type === 'story';
-  const width = 1080;
+  const width = isStory ? 1080 : 1350;
   const height = isStory ? 1920 : 1080;
   const palette = MOODS[specialDay.mood] || MOODS.national;
 
