@@ -361,7 +361,7 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
   const assets = await loadAssets();
   assetsRef = assets;
   const isStory = type === 'story';
-  const width = 1080;
+  const width = isStory ? 1080 : 1350;
   const height = isStory ? 1920 : 1080;
 
   const list = (data.pharmacies || []).slice(0, 4);
@@ -376,7 +376,7 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
   const logoSize = isStory ? 268 : 212;
 
   const wmSize = isStory ? 1280 : 980;
-  const wmLeft = isStory ? 60 : 240;
+  const wmLeft = isStory ? 60 : 340;
   const wmTop = isStory ? 460 : 190;
 
   const element = h(
