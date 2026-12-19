@@ -2451,6 +2451,26 @@
       "skipReason": "too_short_stub",
       "source": "Önadım Gazetesi",
       "publishedAt": "2026-12-19T13:05:43.669Z"
+    },
+    {
+      "key": "03ec8a09325b13a4",
+      "link": "https://www.facebook.com/UzunkopruHurGazete",
+      "title": "UZUNKÖPRÜ’DE DÜŞÜK VOLTAJ VATANDAŞI CANINDAN BEZDİRDİ!",
+      "cardTitle": "Uzunköprü'de Düşük Voltaj Vatandaşı İsyan Ettirdi",
+      "snippet": "UZUNKÖPRÜ’DE DÜŞÜK VOLTAJ VATANDAŞI CANINDAN BEZDİRDİ! Uzunköprü’de çarşı merkezinde, özellikle Hayrabolu Caddesi’nde yaşanan düşük elektrik",
+      "visualMode": "custom_card",
+      "source": "Hür Gazete",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-19T14:06:08.840Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/batum-yeni-anayasa-icin-once-hukuka-uyumali/204148",
+      "link": "https://edirnesonhaber.com/batum-yeni-anayasa-icin-once-hukuka-uyumali/204148",
+      "title": "Batum, “Yeni anayasa için önce hukuka uyumalı”",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-19T14:06:11.148Z"
     }
   ],
   "usedImageHashes": [
@@ -2463,5 +2483,5 @@
     "fb:935259542_1614486304038283_1953698592537668093_n.jpg",
     "fb:935262907_4617962865188779_4519652699092099235_n.jpg"
   ],
-  "lastUpdated": "2026-12-19T13:05:44.260Z"
+  "lastUpdated": "2026-12-19T14:06:11.777Z"
 }
