@@ -2355,6 +2355,24 @@
       "skipReason": "duplicate",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-19T09:06:53.153Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0xqSGdSYUFFU2I5WFF5V2lNQzRXZXNxdllyTzNrbDVvMnlUMXg2Z1RSTkxtRWh6UTdDLTE0Q1RKUFNZVzREN3gtMlBOWGpBLThCZHFQa0d0ejNjTzdDY3RhQndhUWFLQVNLemVTVnF4YzUxaFVNNFdwUkJGVEZ0Skw5Mm9lczRyVi1pSDRpa1kybnN4b3NTMzhJSU9BOTFfRXNnMG9hbnZ3dVp2bXBzRjhEUms5WF9SLWdSUWp4TdIBzAFBVV95cUxPNHlTTk9vZTJpeEVScUNpcTVKRnNiZWN1UDFIYkg3bE45XzhySUE5ci1MYWxpb2lSVXJKd3c2ZlVUdEozd1JVc3BuUWxKMm5PTzZRLVZZbWozR3V4RndzR0ZrTnF1YW5NU21fVG5NMHBzNXo5WGlFaVpCVExSUy1nYl9lcWcxcXNzaFBKeWR1cThRTkZ2VVg0WmRjSGVSU3JWSHM2TkFUOVVneVBZR1VVVTVaWDRwX0xCYm1WYV9sbURSOVp5Vy04VmJjbUs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0xqSGdSYUFFU2I5WFF5V2lNQzRXZXNxdllyTzNrbDVvMnlUMXg2Z1RSTkxtRWh6UTdDLTE0Q1RKUFNZVzREN3gtMlBOWGpBLThCZHFQa0d0ejNjTzdDY3RhQndhUWFLQVNLemVTVnF4YzUxaFVNNFdwUkJGVEZ0Skw5Mm9lczRyVi1pSDRpa1kybnN4b3NTMzhJSU9BOTFfRXNnMG9hbnZ3dVp2bXBzRjhEUms5WF9SLWdSUWp4TdIBzAFBVV95cUxPNHlTTk9vZTJpeEVScUNpcTVKRnNiZWN1UDFIYkg3bE45XzhySUE5ci1MYWxpb2lSVXJKd3c2ZlVUdEozd1JVc3BuUWxKMm5PTzZRLVZZbWozR3V4RndzR0ZrTnF1YW5NU21fVG5NMHBzNXo5WGlFaVpCVExSUy1nYl9lcWcxcXNzaFBKeWR1cThRTkZ2VVg0WmRjSGVSU3JWSHM2TkFUOVVneVBZR1VVVTVaWDRwX0xCYm1WYV9sbURSOVp5Vy04VmJjbUs?oc=5",
+      "title": "Uzunköprü'de Bir İlk Gerçekleşiyor! 21 Aralık'ta Başlayacak Program Merak Uyandırdı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-19T10:05:45.373Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirneden-kisa-kisa-23/204057",
+      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-23/204057",
+      "title": "Edirne'den kısa kısa",
+      "cardTitle": "SKIPPED",
+      "skipReason": "incomplete_5n1k",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-19T10:05:47.701Z"
     }
   ],
   "usedImageHashes": [
@@ -2367,5 +2385,5 @@
     "fb:935259542_1614486304038283_1953698592537668093_n.jpg",
     "fb:935262907_4617962865188779_4519652699092099235_n.jpg"
   ],
-  "lastUpdated": "2026-12-19T09:06:53.710Z"
+  "lastUpdated": "2026-12-19T10:05:48.232Z"
 }
