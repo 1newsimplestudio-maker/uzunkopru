@@ -2280,9 +2280,18 @@
       "skipReason": "low_value_other_district",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-19T00:06:05.802Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/yazarlar/komsuluklar/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=komsuluklar",
+      "link": "https://hudutgazetesi.com/yazarlar/komsuluklar/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=komsuluklar",
+      "title": "KOMŞULUKLAR",
+      "cardTitle": "SKIPPED",
+      "skipReason": "low_value_other_district",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-19T03:05:58.533Z"
     }
   ],
   "usedImageHashes": [],
   "usedImageUrls": [],
-  "lastUpdated": "2026-12-19T00:06:05.802Z"
+  "lastUpdated": "2026-12-19T03:05:58.533Z"
 }
