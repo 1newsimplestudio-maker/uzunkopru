@@ -292,7 +292,7 @@ export async function fetchUzunkopruWeeklyWeather() {
     '',
     `Tüm üreticilerimize ve hemşehrilerimize bereketli, hayırlı bir hafta dileriz! 💛`,
     '',
-    '#UzunköprüdeYaşam #UzunköprüHavaDurumu #HaftalıkHava #Uzunköprü #Tarım #Trakya',
+    '#UzunköprüdeYaşam #UzunköprüHaftalıkHava #HaftalıkHava #Uzunköprü #Tarım #Trakya',
   ].join('\n');
 
   return {
