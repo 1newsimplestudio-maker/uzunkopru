@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       max_age_hours:
-        description: "Son kaç saatteki içerikler taransın (varsayılan: 12)"
+        description: "Son kaç saatteki içerikler taransın (varsayılan: 24)"
         required: false
-        default: "12"
+        default: "24"
         type: string
       max_posts:
         description: "Bu turda en fazla kaç yeni haber paylaşılsın (varsayılan: 2)"
@@ -54,7 +54,7 @@ jobs:
           GEMINI_FB_API_KEY: ${{ secrets.GEMINI_FB_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '12' }}
+          MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '24' }}
           MAX_POSTS_PER_RUN: ${{ github.event.inputs.max_posts || '2' }}
           TARGET_QUERY: ${{ github.event.inputs.target_query || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
