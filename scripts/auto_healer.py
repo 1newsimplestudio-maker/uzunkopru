@@ -504,7 +504,11 @@ Kurallar:
         st, raw = http_request(
             url,
             method="POST",
-            headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+            headers={
+                "Authorization": f"Bearer {key}",
+                "Content-Type": "application/json",
+                "User-Agent": "Uzunkopru-AutoHealer/1.0",
+            },
             payload={
                 "model": model,
                 "temperature": 0.1,
@@ -517,15 +521,20 @@ Kurallar:
             try:
                 content = json.loads(raw.decode("utf-8"))["choices"][0]["message"]["content"]
                 return json.loads(content), name
-            except Exception:
+            except Exception as exc:
+                print(f"⚠️ {name} JSON ayrıştırma uyarısı: {exc}")
                 continue
+        print(f"⚠️ {name} yanıt kodu HTTP {st}")
 
     gem_key = os.getenv("GEMINI_API_KEY") or os.getenv("GEMINI_FB_API_KEY") or ""
     if gem_key:
         st, raw = http_request(
             f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={urllib.parse.quote(gem_key)}",
             method="POST",
-            headers={"Content-Type": "application/json"},
+            headers={
+                "Content-Type": "application/json",
+                "User-Agent": "Uzunkopru-AutoHealer/1.0",
+            },
             payload={
                 "contents": [{"parts": [{"text": prompt}]}],
                 "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
@@ -536,8 +545,10 @@ Kurallar:
             try:
                 txt = json.loads(raw.decode("utf-8"))["candidates"][0]["content"]["parts"][0]["text"]
                 return json.loads(txt), "Gemini"
-            except Exception:
-                pass
+            except Exception as exc:
+                print(f"⚠️ Gemini JSON ayrıştırma uyarısı: {exc}")
+        else:
+            print(f"⚠️ Gemini yanıt kodu HTTP {st}")
 
     return None, "none"
 
@@ -768,6 +779,7 @@ def main() -> int:
     else:
         code_ctx = gather_code_context(wf_path, log_excerpt)
         ai_plan, ai_provider = call_ai_patch(wf_name, wf_path, log_excerpt, code_ctx)
+        print(f"🤖 AI Sağlayıcı: {ai_provider} | can_fix={bool((ai_plan or {}).get('can_fix'))}")
         if ai_plan and ai_plan.get("can_fix") and ai_plan.get("edits"):
             ok_patch, edited, verify_msg = apply_and_verify_patch(wf_path, ai_plan["edits"], dry_run)
             if ok_patch:
