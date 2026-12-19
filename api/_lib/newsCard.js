@@ -83,7 +83,7 @@ function computeSubtitleSize(text, isStory) {
 }
 
 function buildSapphireEditorialFrame({ assets, isStory, tagText = '', badgeBg = '#b45309', subHeader = '', centerContent, footerQuote }) {
-  const width = 1080;
+  const width = isStory ? 1080 : 1350;
   const height = isStory ? 1920 : 1080;
   const padX = 64;
   const padTop = isStory ? 76 : 42;
@@ -258,7 +258,7 @@ function buildSapphireEditorialFrame({ assets, isStory, tagText = '', badgeBg = 
 export async function renderNewsCardBuffer({ title, subtitle, accent = 'gold', type = 'post' }) {
   const assets = await loadAssets();
   const isStory = type === 'story';
-  const width = 1080;
+  const width = isStory ? 1080 : 1350;
   const height = isStory ? 1920 : 1080;
 
   const palette = ACCENTS[accent] || ACCENTS.gold;
@@ -401,6 +401,6 @@ export async function renderDailyDigestCardBuffer({ dateText, items = [] }) {
     footerQuote: "Uzunköprü ve Edirne'de günün tüm önemli gelişmeleri tek özette.",
   });
 
-  const imageResponse = new ImageResponse(element, { width: 1080, height: 1080, fonts: assets.fonts });
+  const imageResponse = new ImageResponse(element, { width: 1350, height: 1080, fonts: assets.fonts });
   return Buffer.from(await imageResponse.arrayBuffer());
 }
