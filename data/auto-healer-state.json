@@ -1,0 +1,18 @@
+{
+  "attempts": {
+    "weekly-weather": [
+      "2026-12-19T12:31:33+00:00"
+    ]
+  },
+  "history": [
+    {
+      "at": "2026-12-19T12:31:37+00:00",
+      "workflow": "Uzunkopru Haftalik 5 Gunluk Hava & Tarim (Pazar 19:00)",
+      "runId": "50487650513",
+      "category": "AI_CODE_HEAL",
+      "status": "⚠️ Otomatik Yama Testten Geçemedi",
+      "changedFiles": [],
+      "dryRun": false
+    }
+  ]
+}
