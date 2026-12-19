@@ -358,16 +358,16 @@ def classify_error(log_excerpt: str) -> str:
         return "UNRECOVERABLE_SECRET"
 
     state_markers = (
-        "unexpected token",
         "unexpected end of json",
+        "json.parse",
         "data/published-news.json",
         "data/last-published-match.json",
         "failed to push some refs",
         "non-fast-forward",
-        "conflict",
+        "could not apply",
         "merge_head",
     )
-    if any(m in low for m in state_markers):
+    if any(m in low for m in state_markers) or ("unexpected token" in low and "json" in low):
         return "STATE_OR_GIT_REPAIR"
 
     transient_markers = (
@@ -720,7 +720,7 @@ def main() -> int:
     dry_run = os.getenv("DRY_RUN", "false").lower() == "true"
 
     gh = GitHubClient(repo, token)
-    if run_id and (not wf_path or wf_name == "Bilinmeyen İş Akışı"):
+    if run_id:
         st, run_info = gh.api_json(f"/actions/runs/{run_id}")
         if st == 200 and isinstance(run_info, dict):
             wf_name = run_info.get("name") or wf_name
