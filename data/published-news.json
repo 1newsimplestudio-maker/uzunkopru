@@ -2547,6 +2547,17 @@
       "skipReason": "duplicate",
       "source": "Edirne Ahval",
       "publishedAt": "2026-12-19T18:06:23.909Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirnede-uluslararasi-ogrenciler-kuran-i-kerimi-guzel-okuma-yarismasi-duzenlendi/204212",
+      "link": "https://edirnesonhaber.com/edirnede-uluslararasi-ogrenciler-kuran-i-kerimi-guzel-okuma-yarismasi-duzenlendi/204212",
+      "title": "Edirne'de, Uluslararası Öğrenciler Kur'an-ı Kerim'i Güzel Okuma Yarışması düzenlendi",
+      "cardTitle": "Selimiye'de Uluslararası Kur'an-ı Kerim Güzel Okuma Yarışması Düzenlendi",
+      "snippet": "EDİRNE (AA) - Edirne'de, Selimiye Camisi'nde, Trakya Üniversitesinde eğitim gören uluslararası öğrencilerin katıldığı \"Uluslararası Öğrencil",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-19T21:05:54.337Z"
     }
   ],
   "usedImageHashes": [
@@ -2563,5 +2574,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-19T18:06:24.560Z"
+  "lastUpdated": "2026-12-19T21:05:55.041Z"
 }
