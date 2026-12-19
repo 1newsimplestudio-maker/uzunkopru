@@ -12,6 +12,8 @@ on:
       - "Uzunkopruspor Haftalik Puan Durumu (Pazartesi 10:00)"
       - "Uzunkopruspor Mac Sonucu Otomasyonu"
       - "Uzunkopru Arayuz (GitHub Pages)"
+      - "Uzunkopru Haftalik 5 Gunluk Hava & Tarim (Pazar 19:00)"
+      - "Uzunkopru Haftalik Performans E-Postasi (Pazar 20:00)"
       - "Ozel Yuksek Cozunurluklu Fotograf Paylasimi"
     types:
       - completed
