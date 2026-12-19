@@ -780,7 +780,7 @@ export async function renderWeeklyWeatherCardBuffer(weekly) {
       h(
         'div',
         { style: { display: 'flex', flexDirection: 'row', width: '100%', gap: 16 } },
-        ...weekly.days.map((d) =>
+        ...weekly.days.map((d, idx) =>
           h(
             'div',
             {
@@ -803,7 +803,7 @@ export async function renderWeeklyWeatherCardBuffer(weekly) {
               h('div', { style: { display: 'flex', fontSize: 24, fontWeight: 800, color: '#ffffff' } }, d.dayName),
               h('div', { style: { display: 'flex', fontSize: 17, fontWeight: 500, color: muted } }, d.dateShort)
             ),
-            renderWeatherIcon(d.icon, 78),
+            RichWeatherIcon(d.icon, 78, `wk_${idx}`),
             h('div', { style: { display: 'flex', fontSize: 17, fontWeight: 600, color: '#dce8f6', textAlign: 'center' } }, d.label),
             h(
               'div',
