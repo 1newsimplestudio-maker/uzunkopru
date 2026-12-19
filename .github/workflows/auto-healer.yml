@@ -37,6 +37,11 @@ on:
         required: false
         default: true
         type: boolean
+      test_email:
+        description: "Yalnızca e-posta bağlantısını canlı test et"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -76,6 +81,7 @@ jobs:
           FAILED_WORKFLOW_PATH: ${{ github.event.workflow_run.path || '' }}
           SIMULATE_ERROR: ${{ github.event.inputs.simulate_error || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          TEST_EMAIL_ONLY: ${{ github.event.inputs.test_email || 'false' }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
