@@ -193,6 +193,12 @@ function sourcePriority(item) {
   if (CLICKBAIT_RE.test(item.title || '')) score -= 8; // Tık tuzağı başlıkları en alta it
   if ((item.title || '').length > 130) score -= 4; // Aşırı uzun sosyal medya metin başlıklarını düşür
   if ((item.snippet || item.body || '').length > 140) score += 2;
+  const photoUrls = Array.isArray(item.candidatePhotoUrls) ? item.candidatePhotoUrls : [];
+  if (!item.isMediaSource && photoUrls.length > 0) {
+    const isVideoThumb = photoUrls.length === 1 && /\/t15\.5256-10\//i.test(photoUrls[0]);
+    if (photoUrls.length >= 2) score += 16;
+    else if (!isVideoThumb) score += 10;
+  }
   return score;
 }
 
