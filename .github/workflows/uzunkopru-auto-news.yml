@@ -38,6 +38,9 @@ jobs:
       - name: Depoyu indir
         uses: actions/checkout@v4
 
+      - name: Son hafıza durumunu eşitle
+        run: git pull --rebase origin main || true
+
       - name: Node.js ve Yerel Kart Motorunu Hazırla
         uses: actions/setup-node@v4
         with:
@@ -65,5 +68,22 @@ jobs:
         run: |
           git config user.name "Uzunkoprude Yasam Bot"
           git config user.email "bot@uzunkoprudeyasam.local"
+          cp data/published-news.json /tmp/local-published-news.json
+          git checkout -- data/published-news.json || true
+          git pull --rebase origin main || true
+          node -e '
+            const fs = require("fs");
+            const cur = JSON.parse(fs.readFileSync("data/published-news.json", "utf8"));
+            const loc = JSON.parse(fs.readFileSync("/tmp/local-published-news.json", "utf8"));
+            const byKey = new Map();
+            for (const x of [...(cur.published || []), ...(loc.published || [])]) {
+              const k = `${x.key || ""}::${x.cardTitle || ""}`;
+              byKey.set(k, x);
+            }
+            const merged = [...byKey.values()].sort((a, b) => (Date.parse(a.publishedAt || "") || 0) - (Date.parse(b.publishedAt || "") || 0)).slice(-320);
+            const hashes = [...new Set([...(cur.usedImageHashes || []), ...(loc.usedImageHashes || [])])].slice(-360);
+            const urls = [...new Set([...(cur.usedImageUrls || []), ...(loc.usedImageUrls || [])])].slice(-360);
+            fs.writeFileSync("data/published-news.json", JSON.stringify({ published: merged, usedImageHashes: hashes, usedImageUrls: urls, lastUpdated: new Date().toISOString() }, null, 2) + "\n", "utf8");
+          '
           git add data/published-news.json
-          git diff --cached --quiet || (git commit -m "chore: update unified Uzunkopru news state [skip ci]" && git pull --rebase origin main && git push)
+          git diff --cached --quiet || (git commit -m "chore: update unified Uzunkopru news state [skip ci]" && git push)
