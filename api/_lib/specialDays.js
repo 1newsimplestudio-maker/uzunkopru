@@ -218,11 +218,11 @@ function renderCrescentStarSvg(size, color = 'rgba(248, 212, 120, 0.22)') {
     'svg',
     { width: size, height: size, viewBox: '0 0 200 200', fill: 'none' },
     h('path', {
-      d: 'M105 32 A68 68 0 1 0 105 168 A54 54 0 1 1 105 32 Z',
+      d: 'M118 26 C52 26 20 68 20 100 C20 132 52 174 118 174 C76 158 56 132 56 100 C56 68 76 42 118 26 Z',
       fill: color,
     }),
     h('polygon', {
-      points: '146,72 153,93 175,93 157,106 164,127 146,114 128,127 135,106 117,93 139,93',
+      points: '132,68 140,91 164,91 145,105 152,128 132,114 112,128 119,105 100,91 124,91',
       fill: color,
     })
   );
@@ -428,7 +428,7 @@ function buildNov18LiberationElement(assets, specialDay, isStory) {
   const padTop = isStory ? 76 : 48;
   const padBottom = isStory ? 60 : 38;
   const logoSize = isStory ? 220 : 188;
-  const botH = isStory ? 840 : 520;
+  const botH = isStory ? 760 : 440;
 
   return h(
     'div',
