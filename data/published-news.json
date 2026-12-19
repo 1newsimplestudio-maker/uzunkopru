@@ -2373,6 +2373,48 @@
       "skipReason": "incomplete_5n1k",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-19T10:05:47.701Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/meric-cpal-den-masa-tenisinde-uzunkopru-sampiyonlugu-229604",
+      "link": "https://www.batiekspres.com/gundem/meric-cpal-den-masa-tenisinde-uzunkopru-sampiyonlugu-229604",
+      "title": "Meriç ÇPAL’den Masa Tenisinde Uzunköprü Şampiyonluğu",
+      "cardTitle": "Meriç ÇPAL'den Masa Tenisinde Büyük Uzunköprü Başarısı",
+      "snippet": "Meriç Çok Programlı Anadolu Lisesi Erkek Masa Tenisi Takımı, Okul Sporları kapsamında Uzunköprü’de düzenlenen liseler arası turnuvada ilçe b",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-19T11:06:31.558Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirnede-hafif-ticari-aracin-karistigi-kazada-1-kisi-yaralandi/204076",
+      "link": "https://edirnesonhaber.com/edirnede-hafif-ticari-aracin-karistigi-kazada-1-kisi-yaralandi/204076",
+      "title": "Edirne'de hafif ticari aracın karıştığı kazada 1 kişi yaralandı",
+      "cardTitle": "Edirne'de Zincirleme Kaza: 1 Yaralı",
+      "snippet": "EDİRNE (AA) - Edirne'de hafif ticari aracın kamyonete, yayaya ve park halindeki tur midibüsüne çarpması sonucu meydana gelen kazada 1 kişi y",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-19T11:06:36.359Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/kesan-belediyesi-mali-musavir-ve-muhasebecilerle-kahvaltida-bulustu-229601",
+      "link": "https://www.batiekspres.com/edirne/kesan-belediyesi-mali-musavir-ve-muhasebecilerle-kahvaltida-bulustu-229601",
+      "title": "Keşan Belediyesi, Mali Müşavir ve Muhasebecilerle Kahvaltıda Buluştu",
+      "cardTitle": "SKIPPED",
+      "skipReason": "importance_too_low",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-19T11:06:39.376Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/trakya-da-gecen-ay-4-bin-282-konut-satildi-229583",
+      "link": "https://www.batiekspres.com/gundem/trakya-da-gecen-ay-4-bin-282-konut-satildi-229583",
+      "title": "Trakya'da Geçen Ay 4 Bin 282 Konut Satıldı",
+      "cardTitle": "Trakya Genelinde Konut Satışları Kasım Ayı Verileri Açıklandı",
+      "snippet": "Edirne, Kırklareli ve Tekirdağ'da kasım ayında 4 bin 282 konut satıldı. Türkiye İstatistik Kurumu (TÜİK) 2026 yılı kasım ayına ilişkin konut",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-19T11:06:44.134Z"
     }
   ],
   "usedImageHashes": [
@@ -2385,5 +2427,5 @@
     "fb:935259542_1614486304038283_1953698592537668093_n.jpg",
     "fb:935262907_4617962865188779_4519652699092099235_n.jpg"
   ],
-  "lastUpdated": "2026-12-19T10:05:48.232Z"
+  "lastUpdated": "2026-12-19T11:06:44.772Z"
 }
