@@ -188,21 +188,21 @@ export function getSpecialDayForDate(dateIso) {
 const MOODS = {
   national: {
     bgGradient: 'linear-gradient(180deg, #0d2645 0%, #091b33 55%, #071426 100%)',
-    heroGradient: 'linear-gradient(180deg, rgba(10, 29, 53, 0.56) 0%, rgba(10, 29, 53, 0.48) 50%, #08182e 100%)',
+    heroGradient: 'linear-gradient(180deg, #091b33 0%, rgba(9, 27, 51, 0.84) 38%, rgba(7, 20, 38, 0.74) 100%)',
     accent: '#f4c55e',
     badgeBg: '#c81e2b',
     badgeText: '#ffffff',
   },
   solemn: {
     bgGradient: 'linear-gradient(180deg, #0b121c 0%, #080d14 60%, #05080d 100%)',
-    heroGradient: 'linear-gradient(180deg, rgba(8, 12, 20, 0.68) 0%, rgba(8, 12, 20, 0.62) 50%, #080d14 100%)',
+    heroGradient: 'linear-gradient(180deg, #080d14 0%, rgba(8, 13, 20, 0.88) 38%, rgba(5, 8, 13, 0.80) 100%)',
     accent: '#e2c478',
     badgeBg: '#1e293b',
     badgeText: '#f1f5f9',
   },
   religious: {
     bgGradient: 'linear-gradient(180deg, #0c2e28 0%, #09221d 55%, #061814 100%)',
-    heroGradient: 'linear-gradient(180deg, rgba(10, 40, 34, 0.56) 0%, rgba(10, 40, 34, 0.48) 50%, #09221d 100%)',
+    heroGradient: 'linear-gradient(180deg, #09221d 0%, rgba(9, 34, 29, 0.84) 38%, rgba(6, 24, 20, 0.74) 100%)',
     accent: '#f4c55e',
     badgeBg: '#145345',
     badgeText: '#fde68a',
@@ -333,8 +333,8 @@ export async function renderSpecialDayCardBuffer(specialDay, type = 'post') {
         ),
         h(
           'div',
-          { style: { display: 'flex', fontSize: isStory ? 22 : 17, fontWeight: 500, color: '#b6cae2' } },
-          "Uzunköprü'de Yaşam  •  Bölge Şehir Bülteni"
+          { style: { display: 'flex', fontSize: isStory ? 24 : 20, fontWeight: 800, color: '#ffffff' } },
+          "Uzunköprü'de Yaşam © 2026"
         )
       )
     )
