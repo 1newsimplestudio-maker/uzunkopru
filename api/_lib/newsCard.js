@@ -88,7 +88,7 @@ function buildSapphireEditorialFrame({ assets, isStory, tagText = '', badgeBg = 
   const padX = 64;
   const padTop = isStory ? 76 : 42;
   const padBottom = isStory ? 60 : 38;
-  const logoSize = isStory ? 240 : 204;
+  const logoSize = isStory ? 240 : 210;
   const botH = isStory ? 700 : 420;
   const gold = '#f8d478';
   const topStripe = '#f0b848';
@@ -147,12 +147,12 @@ function buildSapphireEditorialFrame({ assets, isStory, tagText = '', badgeBg = 
           { style: { display: 'flex', flexDirection: 'column', alignItems: 'flex-start', maxWidth: width - padX * 2 - logoSize - 24 } },
           h(
             'div',
-            { style: { display: 'flex', fontSize: isStory ? 34 : 30, fontWeight: 800, letterSpacing: '1.8px', color: gold } },
+            { style: { display: 'flex', fontSize: isStory ? 38 : 34, fontWeight: 800, letterSpacing: '1.8px', color: gold } },
             "UZUNKÖPRÜ'DE YAŞAM"
           ),
           h(
             'div',
-            { style: { display: 'flex', fontSize: isStory ? 23 : 20, fontWeight: 700, letterSpacing: '3.2px', color: '#d7e6f6', marginTop: 4 } },
+            { style: { display: 'flex', fontSize: isStory ? 25 : 22, fontWeight: 700, letterSpacing: '3.2px', color: '#d7e6f6', marginTop: 4 } },
             'HABER BÜLTENİ'
           ),
           h('div', { style: { display: 'flex', width: 112, height: 5, backgroundColor: topStripe, borderRadius: 3, marginTop: isStory ? 16 : 13 } }),
