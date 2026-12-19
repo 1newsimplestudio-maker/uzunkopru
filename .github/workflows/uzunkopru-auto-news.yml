@@ -9,9 +9,9 @@ on:
         default: "24"
         type: string
       max_posts:
-        description: "Bu turda en fazla kaç yeni haber paylaşılsın (varsayılan: 2)"
+        description: "Bu turda en fazla kaç yeni haber paylaşılsın (0 = sınırsız, kriterlerden geçen tüm haberler)"
         required: false
-        default: "2"
+        default: "0"
         type: string
       target_query:
         description: "İsteğe bağlı özel haber/kurum arama kelimesi (boş = tüm adaylar)"
@@ -55,7 +55,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '24' }}
-          MAX_POSTS_PER_RUN: ${{ github.event.inputs.max_posts || '2' }}
+          MAX_POSTS_PER_RUN: ${{ github.event.inputs.max_posts || '0' }}
           TARGET_QUERY: ${{ github.event.inputs.target_query || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: node scripts/auto-news.mjs
