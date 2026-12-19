@@ -188,7 +188,7 @@ async function main() {
     } catch {
       siteData.newsHistory = { published: [], skipped: [] };
     }
-    const sample = siteData.news.find((n) => n?.cardTitle && n?.cardSubtitle && n.cardSubtitle.length >= 60) || null;
+    const sample = siteData.news.find((n) => n?.cardTitle && n?.cardSubtitle && n.cardSubtitle.length >= 100) || null;
     const nPost = await renderNewsCardBuffer({
       title: sample ? sample.cardTitle : "Uzunköprü'de Yeni Dönem:\nTarım Destekleri Başlıyor",
       subtitle: sample
