@@ -272,7 +272,7 @@ export async function fetchUzunkopruWeeklyWeather() {
 
   const adviceLines = [];
   if (minTempWeek <= 1) adviceLines.push('Sabah ve gece saatlerinde zirai don/ayaza karşı tedbirli olun.');
-  if (rainyDaysCount >= 2) adviceLines.push('Yağışlı günlere göre tarla ve dış mekan planlaması yapılması önerilir.');
+  if (rainyDaysCount >= 1 || maxRainProb >= 55) adviceLines.push('Yağışlı günlere göre tarla ve dış mekan planlaması yapılması önerilir.');
   if (maxWind >= 30) adviceLines.push('Kuvvetli rüzgâr saatlerinde zirai ilaçlamadan kaçınılmalıdır.');
   if (adviceLines.length === 0) adviceLines.push('Önümüzdeki 5 gün açık ve sakin geçecek; tarla ve saha çalışmalarına elverişli.');
 
