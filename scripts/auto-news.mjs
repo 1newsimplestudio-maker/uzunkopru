@@ -109,7 +109,7 @@ const MONITORED_PAGES = [
 ];
 
 const BLOCKED_RE =
-  /hava\s+durumu|saatlik\s+hava|namaz\s+vakit|imsakiye|nöbetçi\s+eczaneler?\b|günlük\s+burç|haftalık\s+burç|altın\s+fiyat|döviz\s+kuru|sayısal\s+loto|şans\s+topu|süper\s+loto|uzunköprüspor.*puan\s+durumu|vefat\s+ve\s+başsağlığı|vefat\s+ilanı|vefat\s+etti|cenazesi\s+.*toprağa\s+veril|hayırlı\s+cumalar|cumamız\s+mübarek/i;
+  /hava\s+durumu|saatlik\s+hava|namaz\s+vakit|imsakiye|nöbetçi\s+eczaneler?\b|günlük\s+burç|haftalık\s+burç|altın\s+fiyat|döviz\s+kuru|sayısal\s+loto|şans\s+topu|süper\s+loto|uzunköprüspor.*puan\s+durumu|vefat\s+ve\s+başsağlığı|vefat\s+ilanı|vefat\s+etti|cenazesi\s+.*toprağa\s+veril|hayırlı\s+cumalar|cumamız\s+mübarek|uzunköprü\s+belediyesi['’]?(?:nde|nden)?\s+bu\s+hafta|belediyemizde\s+bu\s+hafta|haftalık\s+(?:çalışma|faaliyet)\s+rapor/i;
 
 // Görsele muhtaç içerik ifadeleri (fotoğraf yoksa asla düz Haber Kartı ile basılmayacak!)
 const VISUAL_DEPENDENT_RE =
@@ -903,8 +903,8 @@ function buildEditorialPrompt(item, articleText, photos, recentSummaries) {
     '1. BÖLGE DOĞRULUĞU VE OKUMAYA DEĞERLİLİK ("importanceScore": 1-10):',
     '   - DİKKAT: Edirne Merkez (Saraçlar, Margi Outlet, Balkan Pazarı, Selimiye, TÜİK Edirne verileri vb.), Uzunköprü ve köyleri (Çavuşlu, Kırcasalih vb.), Keşan, İpsala, Havsa, Meriç, Enez, Lalapaşa ve Süloğlu BİZİM KENDİ BÖLGEMİZDİR; bunlara KESİNLİKLE "other_province" DEME!',
     '   - "other_province" YALNIZCA ana olayı Tekirdağ, Çanakkale, Kırklareli, İstanbul gibi başka illerde geçen haberler için kullanılmalıdır.',
-    '   - PAYLAŞILACAKLAR (importanceScore >= 5): Uzunköprü haberleri (belediye haftalık çalışmaları, okul/sporcu başarıları, UTSO/tarım/köy projeleri, asayiş, duyuru); Edirne ve komşu ilçelerden bölge halkını ilgilendiren asayiş/emniyet uygulamaları, sis/hava/trafik uyarıları, ekonomi/emlak/esnaf/tarım verileri, çalıştay/fuar/pazar hareketliliği, üniversite panelleri ve önemli belediye duyuruları YAYINLANMALIDIR.',
-    '   - ELENECEKLER ("shouldPublish": false): Yalnızca boş tebrik ("hayırlı cumalar", "günaydın"), vefat/taziye ilanı, ticari mağaza/promosyon reklamı, içi boş protokol ziyareti veya başka il haberleri.',
+    '   - PAYLAŞILACAKLAR (importanceScore >= 5): Uzunköprü haberleri (okul/sporcu başarıları, UTSO/tarım/köy projeleri, asayiş, su/altyapı kesintisi ve önemli belediye duyuruları); Edirne ve komşu ilçelerden bölge halkını ilgilendiren asayiş/emniyet uygulamaları, sis/hava/trafik uyarıları, ekonomi/emlak/esnaf/tarım verileri, çalıştay/fuar/pazar hareketliliği, üniversite panelleri ve önemli kamu duyuruları YAYINLANMALIDIR.',
+    '   - ELENECEKLER ("shouldPublish": false): Uzunköprü Belediyesi / Ediz Martin "Bu Hafta" / haftalık çalışma-faaliyet raporu özetleri, yalnızca boş tebrik ("hayırlı cumalar", "günaydın"), vefat/taziye ilanı, ticari mağaza/promosyon reklamı, içi boş protokol ziyareti veya başka il haberleri.',
     '2. RAKİP YEREL MEDYA REKLAMI KESİN YASAĞI:',
     '   - Başka bir yerel gazete/haber sitesi ziyareti ("gazetemizi ziyaret", tabela önünde fotoğraf), kuruluş yıldönümü veya abonelik paylaşımıysa -> "shouldPublish": false, "skipReason": "competitor_media_self_promo".',
     '   - Ürettiğin metinde/etikette ASLA rakip gazete/site adı geçirme!',
