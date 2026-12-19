@@ -463,6 +463,17 @@ def gather_code_context(wf_path: str, log_excerpt: str) -> dict[str, str]:
     return context
 
 
+def _parse_json_response(raw_text: str) -> dict[str, Any]:
+    cleaned = raw_text.strip()
+    cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r"\s*```$", "", cleaned).strip()
+    if not cleaned.startswith("{"):
+        m = re.search(r"\{[\s\S]*\}", cleaned)
+        if m:
+            cleaned = m.group(0)
+    return json.loads(cleaned)
+
+
 def call_ai_patch(wf_name: str, wf_path: str, log_excerpt: str, code_ctx: dict[str, str]) -> tuple[dict[str, Any] | None, str]:
     files_blob = "\n\n".join(f"=== FILE: {k} ===\n{v}" for k, v in code_ctx.items())
     prompt = f"""Sen kıdemli bir otomasyon ve Node.js/GitHub Actions bakım mühendisisin.
@@ -494,13 +505,30 @@ Kurallar:
 - "search" alanı dosyadaki mevcut metinle birebir aynı olmalı.
 """
 
-    providers: list[tuple[str, str, str, str]] = []
-    if os.getenv("GROQ_API_KEY"):
-        providers.append(("Groq", "https://api.groq.com/openai/v1/chat/completions", os.environ["GROQ_API_KEY"], "llama-3.3-70b-versatile"))
-    if os.getenv("OPENROUTER_API_KEY"):
-        providers.append(("OpenRouter", "https://openrouter.ai/api/v1/chat/completions", os.environ["OPENROUTER_API_KEY"], "openai/gpt-4o-mini"))
+    groq_key = (os.getenv("GROQ_API_KEY") or "").strip()
+    openrouter_key = (os.getenv("OPENROUTER_API_KEY") or "").strip()
+    gemini_keys = [
+        k.strip()
+        for k in ((os.getenv("GEMINI_API_KEY") or "").split(",") + (os.getenv("GEMINI_FB_API_KEY") or "").split(","))
+        if k.strip()
+    ]
 
-    for name, url, key, model in providers:
+    providers: list[tuple[str, str, str, str, bool]] = []
+    if groq_key:
+        for m in ("openai/gpt-oss-120b", "qwen/qwen3.8-27b", "llama-3.3-70b-versatile"):
+            providers.append((f"Groq:{m}", "https://api.groq.com/openai/v1/chat/completions", groq_key, m, True))
+    if openrouter_key:
+        for m in ("google/gemma-4-31b-it:free", "google/gemma-4-26b-a4b-it:free", "openrouter/free"):
+            providers.append((f"OpenRouter:{m}", "https://openrouter.ai/api/v1/chat/completions", openrouter_key, m, False))
+
+    for name, url, key, model, use_json_mode in providers:
+        body: dict[str, Any] = {
+            "model": model,
+            "temperature": 0.1,
+            "messages": [{"role": "user", "content": prompt}],
+        }
+        if use_json_mode:
+            body["response_format"] = {"type": "json_object"}
         st, raw = http_request(
             url,
             method="POST",
@@ -509,46 +537,43 @@ Kurallar:
                 "Content-Type": "application/json",
                 "User-Agent": "Uzunkopru-AutoHealer/1.0",
             },
-            payload={
-                "model": model,
-                "temperature": 0.1,
-                "response_format": {"type": "json_object"},
-                "messages": [{"role": "user", "content": prompt}],
-            },
+            payload=body,
             timeout=45,
         )
         if st == 200:
             try:
                 content = json.loads(raw.decode("utf-8"))["choices"][0]["message"]["content"]
-                return json.loads(content), name
+                return _parse_json_response(content), name
             except Exception as exc:
                 print(f"⚠️ {name} JSON ayrıştırma uyarısı: {exc}")
                 continue
-        print(f"⚠️ {name} yanıt kodu HTTP {st}")
+        err_snip = raw.decode("utf-8", errors="replace")[:160].replace("\n", " ")
+        print(f"⚠️ {name} HTTP {st}: {err_snip}")
 
-    gem_key = os.getenv("GEMINI_API_KEY") or os.getenv("GEMINI_FB_API_KEY") or ""
-    if gem_key:
-        st, raw = http_request(
-            f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={urllib.parse.quote(gem_key)}",
-            method="POST",
-            headers={
-                "Content-Type": "application/json",
-                "User-Agent": "Uzunkopru-AutoHealer/1.0",
-            },
-            payload={
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
-            },
-            timeout=45,
-        )
-        if st == 200:
-            try:
-                txt = json.loads(raw.decode("utf-8"))["candidates"][0]["content"]["parts"][0]["text"]
-                return json.loads(txt), "Gemini"
-            except Exception as exc:
-                print(f"⚠️ Gemini JSON ayrıştırma uyarısı: {exc}")
-        else:
-            print(f"⚠️ Gemini yanıt kodu HTTP {st}")
+    for gkey in dict.fromkeys(gemini_keys):
+        for gmodel in ("gemini-2.5-flash", "gemini-3.5-flash-lite", "gemini-2.0-flash"):
+            st, raw = http_request(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{gmodel}:generateContent?key={urllib.parse.quote(gkey)}",
+                method="POST",
+                headers={
+                    "Content-Type": "application/json",
+                    "User-Agent": "Uzunkopru-AutoHealer/1.0",
+                },
+                payload={
+                    "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                    "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
+                },
+                timeout=45,
+            )
+            if st == 200:
+                try:
+                    txt = json.loads(raw.decode("utf-8"))["candidates"][0]["content"]["parts"][0]["text"]
+                    return _parse_json_response(txt), f"Gemini:{gmodel}"
+                except Exception as exc:
+                    print(f"⚠️ Gemini:{gmodel} JSON ayrıştırma uyarısı: {exc}")
+                    continue
+            err_snip = raw.decode("utf-8", errors="replace")[:160].replace("\n", " ")
+            print(f"⚠️ Gemini:{gmodel} HTTP {st}: {err_snip}")
 
     return None, "none"
 
