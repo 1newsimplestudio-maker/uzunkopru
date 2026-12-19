@@ -23,6 +23,9 @@ on:
         default: false
         type: boolean
 
+permissions:
+  issues: write
+
 concurrency:
   group: uzunkopru-sport-upcoming
   cancel-in-progress: false
@@ -32,16 +35,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Depoyu indir
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Node.js ve Yerel Kart Motorunu Hazırla
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: "22"
       - run: npm install --prefer-offline --no-audit --no-fund
 
       - name: Uzunköprüspor Sıradaki Maç Kartlarını Üret ve Facebook'ta Paylaş
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           CRONJOB_API_KEY: ${{ secrets.CRONJOB_API_KEY }}
