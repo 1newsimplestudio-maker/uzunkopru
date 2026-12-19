@@ -263,7 +263,7 @@ function ScorerColumn(teamName, scorers, align = 'left', highlight = false, comp
 
 export async function renderMatchCardBuffer(match, type = 'post') {
   const isStory = type === 'story';
-  const width = 1080;
+  const width = isStory ? 1080 : 1350;
   const height = isStory ? 1920 : 1080;
 
   const [assets, homeLogoUri, awayLogoUri] = await Promise.all([
@@ -949,7 +949,7 @@ export async function renderMatchCardBuffer(match, type = 'post') {
 
 export async function renderStandingsCardBuffer(standings, nextMatch, type = 'post') {
   const isStory = type === 'story';
-  const width = 1080;
+  const width = isStory ? 1080 : 1350;
   const height = isStory ? 1920 : 1080;
 
   const [assets, ...logoUris] = await Promise.all([
@@ -1477,7 +1477,7 @@ function MatchInfoPill(label, value, accent = '#f4d03f', compact = false) {
 
 export async function renderUpcomingCardBuffer(match, type = 'post', opts = {}) {
   const isStory = type === 'story';
-  const width = 1080;
+  const width = isStory ? 1080 : 1350;
   const height = isStory ? 1920 : 1080;
 
   const [assets, homeLogoUri, awayLogoUri] = await Promise.all([
