@@ -2489,6 +2489,33 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-19T15:05:59.316Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV0s3QUFZMWY2dzZJQ2F6eDBXQ3BNUmtwSU5lNU9PM0dPLWFMX0t0LVVZMGhUV1FCdnFuRUxpMFNEa2FFMExUd3RQbEE4blM3ZXpPMk9GZ1RkV3IwSS02STZvZFh1QjRyV0JXWEpTVjFNUW8xNktjQUVUQnpBYWFOUVQ2ZlRvNVdITjRIVWdKUDduWlc4STdGeFhmenJhWDFSNVZqajk3VWxNM181cGt5Q2p3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV0s3QUFZMWY2dzZJQ2F6eDBXQ3BNUmtwSU5lNU9PM0dPLWFMX0t0LVVZMGhUV1FCdnFuRUxpMFNEa2FFMExUd3RQbEE4blM3ZXpPMk9GZ1RkV3IwSS02STZvZFh1QjRyV0JXWEpTVjFNUW8xNktjQUVUQnpBYWFOUVQ2ZlRvNVdITjRIVWdKUDduWlc4STdGeFhmenJhWDFSNVZqajk3VWxNM181cGt5Q2p3?oc=5",
+      "title": "21.12.2026 Edirne Uzunköprü'de Elektrik Verilemeyecektir",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "guncelkesintiler.com",
+      "publishedAt": "2026-12-19T16:06:05.205Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/akalin-butcenin-her-100-lirasinin-15-lirasi-faize-gidiyor/107049",
+      "link": "https://www.edirneahval.com/edirne-haberler/akalin-butcenin-her-100-lirasinin-15-lirasi-faize-gidiyor/107049",
+      "title": "Akalın: “Bütçenin Her 100 Lirasının 15 Lirası Faize Gidiyor”",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-19T16:06:10.367Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnenin-ufku-yeniden-tarihle-bulustu-uc-ihtisamli-eser-tek-karede/107051",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnenin-ufku-yeniden-tarihle-bulustu-uc-ihtisamli-eser-tek-karede/107051",
+      "title": "Edirne’nin Ufku Yeniden Tarihle Buluştu: Üç İhtişamlı Eser Tek Karede!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-19T16:06:12.888Z"
     }
   ],
   "usedImageHashes": [
@@ -2501,5 +2528,5 @@
     "fb:935259542_1614486304038283_1953698592537668093_n.jpg",
     "fb:935262907_4617962865188779_4519652699092099235_n.jpg"
   ],
-  "lastUpdated": "2026-12-19T15:05:59.986Z"
+  "lastUpdated": "2026-12-19T16:06:13.427Z"
 }
