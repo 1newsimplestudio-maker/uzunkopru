@@ -691,3 +691,191 @@ export async function renderWeatherVideoLayers(weather) {
     iconType,
   };
 }
+
+export async function renderWeeklyWeatherCardBuffer(weekly) {
+  const assets = await loadAssets();
+  const width = 1350;
+  const height = 1080;
+  const padX = 64;
+  const padTop = 46;
+  const padBottom = 38;
+  const gold = '#f4c55e';
+  const muted = '#b6cae2';
+
+  const toneColors = {
+    ok: { bg: 'rgba(22, 163, 74, 0.16)', border: 'rgba(74, 222, 128, 0.45)', title: '#86efac' },
+    info: { bg: 'rgba(37, 99, 235, 0.16)', border: 'rgba(96, 165, 250, 0.45)', title: '#93c5fd' },
+    warn: { bg: 'rgba(217, 119, 6, 0.16)', border: 'rgba(251, 191, 36, 0.45)', title: '#fcd34d' },
+    alert: { bg: 'rgba(220, 38, 38, 0.18)', border: 'rgba(248, 113, 113, 0.50)', title: '#fca5a5' },
+  };
+
+  const element = h(
+    'div',
+    {
+      style: {
+        position: 'relative',
+        width,
+        height,
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'space-between',
+        backgroundColor: '#09182c',
+        fontFamily: 'PlusJakarta',
+        color: '#ffffff',
+        overflow: 'hidden',
+      },
+    },
+    h(
+      'div',
+      { style: { position: 'absolute', bottom: 0, left: 0, width, height: 480, display: 'flex', overflow: 'hidden' } },
+      h('img', { src: assets.bridgeUri, width, height: 480, style: { width, height: 480, objectFit: 'cover', opacity: 0.42 } }),
+      h('div', {
+        style: {
+          position: 'absolute',
+          inset: 0,
+          width,
+          height: 480,
+          backgroundImage: 'linear-gradient(180deg, #09182c 0%, rgba(9, 24, 44, 0.86) 44%, rgba(7, 18, 34, 0.90) 100%)',
+        },
+      })
+    ),
+    h('div', { style: { position: 'absolute', top: 0, left: 0, width, height: 7, backgroundColor: gold } }),
+    h(
+      'div',
+      {
+        style: {
+          position: 'relative',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          width: '100%',
+          height: '100%',
+          padding: `${padTop}px ${padX}px ${padBottom}px ${padX}px`,
+        },
+      },
+      h(
+        'div',
+        { style: { display: 'flex', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', width: '100%' } },
+        h(
+          'div',
+          { style: { display: 'flex', flexDirection: 'column', gap: 6 } },
+          h(
+            'div',
+            { style: { display: 'flex', fontSize: 21, fontWeight: 800, letterSpacing: '2.2px', color: gold } },
+            'UZUNKÖPRÜ  •  5 GÜNLÜK HAVA & TARIM TAHMİNİ'
+          ),
+          h(
+            'div',
+            { style: { display: 'flex', fontSize: 42, fontWeight: 800, color: '#ffffff', lineHeight: 1.1 } },
+            weekly.rangeText
+          ),
+          h(
+            'div',
+            { style: { display: 'flex', fontSize: 22, fontWeight: 500, color: muted } },
+            `Hafta Boyu Sıcaklık Bandı: ${weekly.minTempWeek}°C – ${weekly.maxTempWeek}°C`
+          )
+        ),
+        h('img', { src: assets.logoWhiteUri, width: 158, height: 158, style: { width: 158, height: 158 } })
+      ),
+      h(
+        'div',
+        { style: { display: 'flex', flexDirection: 'row', width: '100%', gap: 16 } },
+        ...weekly.days.map((d) =>
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                flex: 1,
+                flexDirection: 'column',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                backgroundColor: 'rgba(13, 33, 60, 0.86)',
+                border: '1.5px solid rgba(255, 255, 255, 0.14)',
+                borderRadius: 20,
+                padding: '26px 14px',
+                gap: 14,
+              },
+            },
+            h(
+              'div',
+              { style: { display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 3 } },
+              h('div', { style: { display: 'flex', fontSize: 24, fontWeight: 800, color: '#ffffff' } }, d.dayName),
+              h('div', { style: { display: 'flex', fontSize: 17, fontWeight: 500, color: muted } }, d.dateShort)
+            ),
+            renderWeatherIcon(d.icon, 78),
+            h('div', { style: { display: 'flex', fontSize: 17, fontWeight: 600, color: '#dce8f6', textAlign: 'center' } }, d.label),
+            h(
+              'div',
+              { style: { display: 'flex', flexDirection: 'row', alignItems: 'baseline', gap: 10 } },
+              h('div', { style: { display: 'flex', fontSize: 42, fontWeight: 800, color: '#ffffff' } }, `${d.max}°`),
+              h('div', { style: { display: 'flex', fontSize: 24, fontWeight: 700, color: '#7dd3fc' } }, `${d.min}°`)
+            ),
+            h(
+              'div',
+              {
+                style: {
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  width: '100%',
+                  borderTop: '1px solid rgba(255,255,255,0.12)',
+                  paddingTop: 12,
+                  gap: 4,
+                  fontSize: 16,
+                  fontWeight: 600,
+                  color: muted,
+                },
+              },
+              h('div', { style: { display: 'flex' } }, `Yağış: %${d.rainProb}`),
+              h('div', { style: { display: 'flex' } }, `Rüzgâr: ${d.windMax} km/s`)
+            )
+          )
+        )
+      ),
+      h(
+        'div',
+        { style: { display: 'flex', flexDirection: 'row', width: '100%', gap: 16 } },
+        ...weekly.badges.map((b) => {
+          const tc = toneColors[b.tone] || toneColors.ok;
+          return h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                flex: 1,
+                flexDirection: 'column',
+                backgroundColor: tc.bg,
+                border: `1.5px solid ${tc.border}`,
+                borderRadius: 16,
+                padding: '16px 20px',
+                gap: 6,
+              },
+            },
+            h('div', { style: { display: 'flex', fontSize: 15, fontWeight: 800, letterSpacing: '1.2px', color: tc.title } }, b.title),
+            h('div', { style: { display: 'flex', fontSize: 21, fontWeight: 700, color: '#ffffff' } }, b.value)
+          );
+        })
+      ),
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flexDirection: 'row',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            width: '100%',
+            borderTop: '1.5px solid rgba(244, 197, 94, 0.35)',
+            paddingTop: 14,
+          },
+        },
+        h('div', { style: { display: 'flex', fontFamily: 'PlayfairItalic', fontStyle: 'italic', fontSize: 23, color: gold } }, weekly.advice),
+        h('div', { style: { display: 'flex', fontSize: 20, fontWeight: 800, color: '#ffffff' } }, "Uzunköprü'de Yaşam © 2026")
+      )
+    )
+  );
+
+  const imageResponse = new ImageResponse(element, { width, height, fonts: assets.fonts });
+  return Buffer.from(await imageResponse.arrayBuffer());
+}
