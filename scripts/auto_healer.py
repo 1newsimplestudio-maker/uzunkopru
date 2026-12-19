@@ -111,6 +111,20 @@ WORKFLOW_SMOKE_MAP: dict[str, dict[str, Any]] = {
         "smoke_cmd": ["node", "scripts/build-pages.mjs"],
         "candidate_files": ["scripts/build-pages.mjs"],
     },
+    ".github/workflows/weekly-weather.yml": {
+        "key": "weekly-weather",
+        "dispatch_workflow": "weekly-weather.yml",
+        "dispatch_inputs": {"dry_run": "true"},
+        "smoke_cmd": ["node", "scripts/daily-tasks.mjs", "weekly-weather"],
+        "candidate_files": ["scripts/daily-tasks.mjs", "api/_lib/weather.js", "api/_lib/card.js"],
+    },
+    ".github/workflows/weekly-insights.yml": {
+        "key": "weekly-insights",
+        "dispatch_workflow": "weekly-insights.yml",
+        "dispatch_inputs": {"dry_run": "true"},
+        "smoke_cmd": ["python3", "scripts/weekly_insights.py"],
+        "candidate_files": ["scripts/weekly_insights.py"],
+    },
 }
 
 WORKFLOW_NAME_TO_PATH = {
@@ -123,6 +137,8 @@ WORKFLOW_NAME_TO_PATH = {
     "Uzunkopruspor Haftalik Puan Durumu (Pazartesi 10:00)": ".github/workflows/uzunkopruspor-standings.yml",
     "Uzunkopruspor Mac Sonucu Otomasyonu": ".github/workflows/uzunkopruspor-match.yml",
     "Uzunkopru Arayuz (GitHub Pages)": ".github/workflows/deploy-pages.yml",
+    "Uzunkopru Haftalik 5 Gunluk Hava & Tarim (Pazar 19:00)": ".github/workflows/weekly-weather.yml",
+    "Uzunkopru Haftalik Performans E-Postasi (Pazar 20:00)": ".github/workflows/weekly-insights.yml",
     "Ozel Yuksek Cozunurluklu Fotograf Paylasimi": ".github/workflows/custom-photo-publish.yml",
 }
 
