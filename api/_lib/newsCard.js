@@ -82,23 +82,9 @@ function computeSubtitleSize(text, isStory) {
   return 20;
 }
 
-export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red', type = 'post' }) {
-  const assets = await loadAssets();
-  const isStory = type === 'story';
+function buildSapphireEditorialFrame({ assets, isStory, tagText, badgeBg, subHeader, centerContent, footerQuote }) {
   const width = 1080;
   const height = isStory ? 1920 : 1080;
-
-  const palette = ACCENTS[accent] || ACCENTS.red;
-  const cleanTitle = (title || 'Uzunköprü Gündem').trim().slice(0, 180);
-  const cleanSub = (subtitle || '').trim().slice(0, 260);
-  const cleanTag = (tag || 'GÜNDEM').trim().slice(0, 32).toLocaleUpperCase('tr-TR');
-
-  const titleLines = cleanTitle.split(/\r?\n/).filter((l) => l.trim().length > 0);
-  const subLines = cleanSub ? cleanSub.split(/\r?\n/).filter((l) => l.trim().length > 0) : [];
-
-  const titleSize = computeTitleSize(cleanTitle, isStory);
-  const subSize = computeSubtitleSize(cleanSub, isStory);
-
   const padX = 64;
   const padTop = isStory ? 84 : 44;
   const padBottom = isStory ? 64 : 40;
@@ -107,7 +93,7 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
   const gold = '#f5c862';
   const topStripe = '#f0b848';
 
-  const element = h(
+  return h(
     'div',
     {
       style: {
@@ -124,38 +110,11 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
         overflow: 'hidden',
       },
     },
-    // En üst altın vurgu şeridi
-    h('div', {
-      style: {
-        position: 'absolute',
-        top: 0,
-        left: 0,
-        width,
-        height: 8,
-        backgroundColor: topStripe,
-      },
-    }),
-
-    // Altta orijinal gün doğumu Uzunköprü Taş Köprü silueti
+    h('div', { style: { position: 'absolute', top: 0, left: 0, width, height: 8, backgroundColor: topStripe } }),
     h(
       'div',
-      {
-        style: {
-          position: 'absolute',
-          bottom: 0,
-          left: 0,
-          width,
-          height: botH,
-          display: 'flex',
-          overflow: 'hidden',
-        },
-      },
-      h('img', {
-        src: assets.bgUri,
-        width,
-        height: botH,
-        style: { width, height: botH, objectFit: 'cover', opacity: 0.72 },
-      }),
+      { style: { position: 'absolute', bottom: 0, left: 0, width, height: botH, display: 'flex', overflow: 'hidden' } },
+      h('img', { src: assets.bgUri, width, height: botH, style: { width, height: botH, objectFit: 'cover', opacity: 0.72 } }),
       h('div', {
         style: {
           position: 'absolute',
@@ -163,13 +122,10 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
           left: 0,
           width,
           height: botH,
-          backgroundImage:
-            'linear-gradient(180deg, #0f2d4c 0%, rgba(15, 45, 76, 0.82) 38%, rgba(11, 32, 56, 0.56) 100%)',
+          backgroundImage: 'linear-gradient(180deg, #0f2d4c 0%, rgba(15, 45, 76, 0.82) 38%, rgba(11, 32, 56, 0.56) 100%)',
         },
       })
     ),
-
-    // ANA İÇERİK
     h(
       'div',
       {
@@ -183,34 +139,15 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
           padding: `${padTop}px ${padX}px ${padBottom}px ${padX}px`,
         },
       },
-
-      // 1. ÜST BÜLTEN BAŞLIĞI + ORİJİNAL RENKLİ LOGO
       h(
         'div',
-        {
-          style: {
-            display: 'flex',
-            flexDirection: 'row',
-            justifyContent: 'space-between',
-            alignItems: 'flex-start',
-            width: '100%',
-          },
-        },
+        { style: { display: 'flex', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', width: '100%' } },
         h(
           'div',
           { style: { display: 'flex', flexDirection: 'column', alignItems: 'flex-start', maxWidth: width - padX * 2 - logoSize - 24 } },
           h(
             'div',
-            {
-              style: {
-                display: 'flex',
-                fontSize: isStory ? 21 : 18,
-                fontWeight: 800,
-                letterSpacing: '1.8px',
-                color: gold,
-                marginTop: 8,
-              },
-            },
+            { style: { display: 'flex', fontSize: isStory ? 21 : 18, fontWeight: 800, letterSpacing: '1.8px', color: gold, marginTop: 8 } },
             "UZUNKÖPRÜ'DE YAŞAM  •  HABER BÜLTENİ"
           ),
           h(
@@ -220,7 +157,7 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                backgroundColor: palette.badge,
+                backgroundColor: badgeBg,
                 borderRadius: 8,
                 padding: isStory ? '9px 24px' : '7px 20px',
                 fontSize: isStory ? 20 : 17,
@@ -230,20 +167,12 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
                 marginTop: isStory ? 18 : 14,
               },
             },
-            cleanTag
+            tagText
           ),
           h(
             'div',
-            {
-              style: {
-                display: 'flex',
-                fontSize: isStory ? 22 : 18,
-                fontWeight: 500,
-                color: '#c8def4',
-                marginTop: isStory ? 14 : 11,
-              },
-            },
-            'Edirne ve Uzunköprü Gündeminden Öne Çıkanlar'
+            { style: { display: 'flex', fontSize: isStory ? 22 : 18, fontWeight: 500, color: '#c8def4', marginTop: isStory ? 14 : 11 } },
+            subHeader
           )
         ),
         h(
@@ -261,104 +190,10 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
               backgroundColor: '#0e243d',
             },
           },
-          h('img', {
-            src: assets.logoUri,
-            width: logoSize,
-            height: logoSize,
-            style: { width: logoSize, height: logoSize, objectFit: 'cover' },
-          })
+          h('img', { src: assets.logoUri, width: logoSize, height: logoSize, style: { width: logoSize, height: logoSize, objectFit: 'cover' } })
         )
       ),
-
-      // 2. GÜNEŞLİ KREM MANŞET KUTUSU
-      h(
-        'div',
-        {
-          style: {
-            display: 'flex',
-            flexDirection: 'column',
-            width: '100%',
-            backgroundColor: '#fbf3e4',
-            backgroundImage: 'linear-gradient(180deg, #fffbf2 0%, #f5ebd6 100%)',
-            border: '2.5px solid rgba(240, 184, 72, 0.85)',
-            borderRadius: 22,
-            boxShadow: '4px 10px 28px rgba(6, 18, 32, 0.35)',
-            padding: isStory ? '64px 54px' : '44px 48px',
-          },
-        },
-        // Kısa editöryal vurgu çizgisi
-        h('div', {
-          style: {
-            display: 'flex',
-            width: isStory ? 92 : 82,
-            height: 6,
-            backgroundColor: palette.bar,
-            marginBottom: isStory ? 28 : 22,
-          },
-        }),
-
-        // Büyük manşet başlık
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              flexDirection: 'column',
-              width: '100%',
-              gap: 6,
-            },
-          },
-          ...titleLines.map((line) =>
-            h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  fontSize: titleSize,
-                  fontWeight: 800,
-                  lineHeight: 1.15,
-                  letterSpacing: '-0.6px',
-                  color: '#0f2a46',
-                },
-              },
-              line
-            )
-          )
-        ),
-
-        // Alt başlık özeti
-        subLines.length > 0
-          ? h(
-              'div',
-              {
-                style: {
-                  display: 'flex',
-                  flexDirection: 'column',
-                  width: '100%',
-                  marginTop: isStory ? 34 : 22,
-                  gap: 6,
-                },
-              },
-              ...subLines.map((line) =>
-                h(
-                  'div',
-                  {
-                    style: {
-                      display: 'flex',
-                      fontSize: subSize,
-                      fontWeight: 500,
-                      lineHeight: 1.38,
-                      color: '#2d445c',
-                    },
-                  },
-                  line
-                )
-              )
-            )
-          : null
-      ),
-
-      // 3. ORTALANMIŞ İTALİK CÜMLE & BÜLTEN İMZASI
+      centerContent,
       h(
         'div',
         {
@@ -388,7 +223,7 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
               textAlign: 'center',
             },
           },
-          'Uzunköprü ve bölgemizden güvenilir, doğrulanmış gelişmeler.'
+          footerQuote
         ),
         h(
           'div',
@@ -408,7 +243,160 @@ export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red
       )
     )
   );
+}
+
+export async function renderNewsCardBuffer({ title, subtitle, tag, accent = 'red', type = 'post' }) {
+  const assets = await loadAssets();
+  const isStory = type === 'story';
+  const width = 1080;
+  const height = isStory ? 1920 : 1080;
+
+  const palette = ACCENTS[accent] || ACCENTS.red;
+  const cleanTitle = (title || 'Uzunköprü Gündem').trim().slice(0, 180);
+  const cleanSub = (subtitle || '').trim().slice(0, 260);
+  const cleanTag = (tag || 'GÜNDEM').trim().slice(0, 32).toLocaleUpperCase('tr-TR');
+
+  const titleLines = cleanTitle.split(/\r?\n/).filter((l) => l.trim().length > 0);
+  const subLines = cleanSub ? cleanSub.split(/\r?\n/).filter((l) => l.trim().length > 0) : [];
+
+  const titleSize = computeTitleSize(cleanTitle, isStory);
+  const subSize = computeSubtitleSize(cleanSub, isStory);
+
+  const centerContent = h(
+    'div',
+    {
+      style: {
+        display: 'flex',
+        flexDirection: 'column',
+        width: '100%',
+        backgroundColor: '#fbf3e4',
+        backgroundImage: 'linear-gradient(180deg, #fffbf2 0%, #f5ebd6 100%)',
+        border: '2.5px solid rgba(240, 184, 72, 0.85)',
+        borderRadius: 22,
+        boxShadow: '4px 10px 28px rgba(6, 18, 32, 0.35)',
+        padding: isStory ? '64px 54px' : '44px 48px',
+      },
+    },
+    h('div', { style: { display: 'flex', width: isStory ? 92 : 82, height: 6, backgroundColor: palette.bar, marginBottom: isStory ? 28 : 22 } }),
+    h(
+      'div',
+      { style: { display: 'flex', flexDirection: 'column', width: '100%', gap: 6 } },
+      ...titleLines.map((line) =>
+        h(
+          'div',
+          { style: { display: 'flex', fontSize: titleSize, fontWeight: 800, lineHeight: 1.15, letterSpacing: '-0.6px', color: '#0f2a46' } },
+          line
+        )
+      )
+    ),
+    subLines.length > 0
+      ? h(
+          'div',
+          { style: { display: 'flex', flexDirection: 'column', width: '100%', marginTop: isStory ? 34 : 22, gap: 6 } },
+          ...subLines.map((line) =>
+            h('div', { style: { display: 'flex', fontSize: subSize, fontWeight: 500, lineHeight: 1.38, color: '#2d445c' } }, line)
+          )
+        )
+      : null
+  );
+
+  const element = buildSapphireEditorialFrame({
+    assets,
+    isStory,
+    tagText: cleanTag,
+    badgeBg: palette.badge,
+    subHeader: 'Edirne ve Uzunköprü Gündeminden Öne Çıkanlar',
+    centerContent,
+    footerQuote: 'Uzunköprü ve bölgemizden güvenilir, doğrulanmış gelişmeler.',
+  });
 
   const imageResponse = new ImageResponse(element, { width, height, fonts: assets.fonts });
+  return Buffer.from(await imageResponse.arrayBuffer());
+}
+
+export async function renderDailyDigestCardBuffer({ dateText, items = [] }) {
+  const assets = await loadAssets();
+  const list = items.slice(0, 5);
+  const titleFontSize = list.length >= 5 ? 25 : list.length === 4 ? 27 : 30;
+  const sourceFontSize = list.length >= 5 ? 17 : 19;
+  const rowGap = list.length >= 5 ? 16 : 22;
+
+  const centerContent = h(
+    'div',
+    {
+      style: {
+        display: 'flex',
+        flexDirection: 'column',
+        width: '100%',
+        backgroundColor: '#fbf3e4',
+        backgroundImage: 'linear-gradient(180deg, #fffbf2 0%, #f5ebd6 100%)',
+        border: '2.5px solid rgba(240, 184, 72, 0.85)',
+        borderRadius: 22,
+        boxShadow: '4px 10px 28px rgba(6, 18, 32, 0.35)',
+        padding: '34px 44px',
+        gap: rowGap,
+      },
+    },
+    ...list.map((entry, idx) =>
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flexDirection: 'row',
+            alignItems: 'flex-start',
+            gap: 18,
+            paddingTop: idx > 0 ? rowGap - 4 : 0,
+            borderTop: idx > 0 ? '1px solid rgba(15, 42, 70, 0.14)' : 'none',
+          },
+        },
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              minWidth: 38,
+              height: 38,
+              borderRadius: 10,
+              backgroundColor: '#123456',
+              color: '#f5c862',
+              fontSize: 20,
+              fontWeight: 800,
+              marginTop: 2,
+            },
+          },
+          String(idx + 1)
+        ),
+        h(
+          'div',
+          { style: { display: 'flex', flexDirection: 'column', flex: 1, gap: 3 } },
+          h(
+            'div',
+            { style: { display: 'flex', fontSize: titleFontSize, fontWeight: 800, color: '#0f2a46', lineHeight: 1.2 } },
+            String(entry.cardTitle || entry.title || '').replace(/\n/g, ' ').slice(0, 105)
+          ),
+          h(
+            'div',
+            { style: { display: 'flex', fontSize: sourceFontSize, fontWeight: 500, color: '#52677d' } },
+            entry.source || 'Bölge Gündemi'
+          )
+        )
+      )
+    )
+  );
+
+  const element = buildSapphireEditorialFrame({
+    assets,
+    isStory: false,
+    tagText: 'GÜNÜN ÖZETİ',
+    badgeBg: '#b45309',
+    subHeader: `${dateText} • Günün Öne Çıkan Başlıkları`,
+    centerContent,
+    footerQuote: "Uzunköprü ve Edirne'de günün tüm önemli gelişmeleri tek özette.",
+  });
+
+  const imageResponse = new ImageResponse(element, { width: 1080, height: 1080, fonts: assets.fonts });
   return Buffer.from(await imageResponse.arrayBuffer());
 }
