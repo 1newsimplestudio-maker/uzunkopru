@@ -41,7 +41,8 @@ const groqKey = String(process.env.GROQ_API_KEY || '').trim();
 
 const dryRun = process.env.DRY_RUN === 'true';
 const maxAgeHours = Math.max(1, Number(process.env.MAX_AGE_HOURS || 24));
-const maxPostsPerRun = Math.max(1, Math.min(10, Number(process.env.MAX_POSTS_PER_RUN || 2)));
+const rawMaxPosts = Number(process.env.MAX_POSTS_PER_RUN ?? 0);
+const maxPostsPerRun = Number.isFinite(rawMaxPosts) && rawMaxPosts > 0 ? rawMaxPosts : Infinity;
 const maxAlbumPhotos = 6;
 const targetQuery = (process.env.TARGET_QUERY || '').trim().toLocaleLowerCase('tr-TR');
 
@@ -1290,7 +1291,9 @@ async function main() {
     }
   }
 
-  console.log(`🔎 Ham aday: ${rawFb.length} FB + ${rawRss.length} RSS -> Filtre & tekilleştirme sonrası benzersiz aday: ${candidates.length} (Maks paylaşım: ${maxPostsPerRun})`);
+  console.log(
+    `🔎 Ham aday: ${rawFb.length} FB + ${rawRss.length} RSS -> Filtre & tekilleştirme sonrası benzersiz aday: ${candidates.length} (Maks paylaşım: ${Number.isFinite(maxPostsPerRun) ? maxPostsPerRun : 'Sınırsız'})`
+  );
 
   let stateDirty = false;
   const publishedInThisRun = [];
@@ -1309,7 +1312,7 @@ async function main() {
     stateDirty = true;
   };
 
-  for (const item of candidates.slice(0, 24)) {
+  for (const item of candidates) {
     if (publishedInThisRun.length >= maxPostsPerRun) break;
     if (publishedInThisRun.some((p) => isSameNewsEvent(item, p))) {
       markSkipped(item, 'duplicate_in_same_run');
