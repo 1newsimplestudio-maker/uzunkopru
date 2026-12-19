@@ -1,0 +1,60 @@
+name: Uzunkopru Ozel Gun & Bayramlar (08:30)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Paylaşım türü (both / post / story)"
+        required: false
+        default: "both"
+        type: choice
+        options:
+          - both
+          - post
+          - story
+      test_date:
+        description: "İsteğe bağlı test tarihi YYYY-MM-DD (ör. 2026-11-18)"
+        required: false
+        default: ""
+        type: string
+      force:
+        description: "Bugün paylaşılmış olsa bile tekrar paylaş"
+        required: false
+        default: false
+        type: boolean
+      dry_run:
+        description: "Güvenli test (true = Facebook'a atmadan dene)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  issues: write
+
+concurrency:
+  group: uzunkopru-daily-special
+  cancel-in-progress: false
+
+jobs:
+  publish-special:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v7
+
+      - name: Node.js ve Yerel Kart Motorunu Hazırla
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - run: npm install --prefer-offline --no-audit --no-fund
+
+      - name: Özel Gün Kontrolü ve Paylaşım
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          MODE: ${{ github.event.inputs.mode || 'both' }}
+          TEST_DATE: ${{ github.event.inputs.test_date || '' }}
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: node scripts/daily-tasks.mjs special
