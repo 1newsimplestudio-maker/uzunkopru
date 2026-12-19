@@ -20,10 +20,10 @@ const GRAPH_VERSION = 'v22.0';
 const STATE_FILE = 'data/published-news.json';
 const LEGACY_FB_STATE_FILE = 'data/published-fb-pages.json';
 
-const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-2.5-flash-lite'];
-const OPENROUTER_VISION_MODELS = ['google/gemma-3-27b-it:free'];
-const OPENROUTER_TEXT_MODELS = ['openrouter/free'];
-const GROQ_MODELS = ['llama-3.3-70b-versatile'];
+const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash-lite'];
+const OPENROUTER_VISION_MODELS = ['nvidia/nemotron-3.5-super-vl:free', 'google/gemma-4-31b-it:free'];
+const OPENROUTER_TEXT_MODELS = ['google/gemma-4-31b-it:free', 'google/gemma-4-26b-a4b-it:free', 'openrouter/free'];
+const GROQ_MODELS = ['openai/gpt-oss-120b', 'qwen/qwen3.8-27b'];
 
 const TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
 const TR_DAYS = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
@@ -40,7 +40,7 @@ const openRouterKey = String(process.env.OPENROUTER_API_KEY || '').trim();
 const groqKey = String(process.env.GROQ_API_KEY || '').trim();
 
 const dryRun = process.env.DRY_RUN === 'true';
-const maxAgeHours = Math.max(1, Number(process.env.MAX_AGE_HOURS || 12));
+const maxAgeHours = Math.max(1, Number(process.env.MAX_AGE_HOURS || 24));
 const maxPostsPerRun = Math.max(1, Math.min(10, Number(process.env.MAX_POSTS_PER_RUN || 2)));
 const maxAlbumPhotos = 6;
 const targetQuery = (process.env.TARGET_QUERY || '').trim().toLocaleLowerCase('tr-TR');
@@ -900,10 +900,11 @@ function buildEditorialPrompt(item, articleText, photos, recentSummaries) {
     `• İçerik tarihi: ${pubStr}`,
     '',
     'EDİTORYAL VE KALİTE KURALLARI:',
-    '1. OKUMAYA DEĞERLİLİK VE BÖLGE FİLTRESİ ("importanceScore": 1-10):',
-    '   - Haberin ANA OLAYI başka bir ildeyse (Çanakkale, Tekirdağ, İstanbul vb.) -> "shouldPublish": false, "skipReason": "other_province".',
-    '   - Uzunköprü dışındaki ilçelerden (Keşan, Havsa, Edirne Merkez) gelen içeriklerde: Sıradan rutin denetim (kazan dairesi/fırın denetimi, basit park tamiri, sıradan nezaket ziyareti) ise KESİNLİKLE ELE ("shouldPublish": false, "skipReason": "low_value_other_district")! Komşu ilçe veya il merkezi haberleri ANCAK tüm bölgeyi / Uzunköprü vatandaşını da ilgilendiren önemli bir duyuru, yatırım, büyük tarım/sosyal destek, festival/etkinlik çağrısı veya büyük asayiş olayı ise (importanceScore >= 7) yayınla.',
-    '   - Uzunköprü içi gelişmelerde dahi boş "teşekkür / hayırlı cumalar / vefat ilanı / ticari reklam" içeriklerini ele.',
+    '1. BÖLGE DOĞRULUĞU VE OKUMAYA DEĞERLİLİK ("importanceScore": 1-10):',
+    '   - DİKKAT: Edirne Merkez (Saraçlar, Margi Outlet, Balkan Pazarı, Selimiye, TÜİK Edirne verileri vb.), Uzunköprü ve köyleri (Çavuşlu, Kırcasalih vb.), Keşan, İpsala, Havsa, Meriç, Enez, Lalapaşa ve Süloğlu BİZİM KENDİ BÖLGEMİZDİR; bunlara KESİNLİKLE "other_province" DEME!',
+    '   - "other_province" YALNIZCA ana olayı Tekirdağ, Çanakkale, Kırklareli, İstanbul gibi başka illerde geçen haberler için kullanılmalıdır.',
+    '   - PAYLAŞILACAKLAR (importanceScore >= 5): Uzunköprü haberleri (belediye haftalık çalışmaları, okul/sporcu başarıları, UTSO/tarım/köy projeleri, asayiş, duyuru); Edirne ve komşu ilçelerden bölge halkını ilgilendiren asayiş/emniyet uygulamaları, sis/hava/trafik uyarıları, ekonomi/emlak/esnaf/tarım verileri, çalıştay/fuar/pazar hareketliliği, üniversite panelleri ve önemli belediye duyuruları YAYINLANMALIDIR.',
+    '   - ELENECEKLER ("shouldPublish": false): Yalnızca boş tebrik ("hayırlı cumalar", "günaydın"), vefat/taziye ilanı, ticari mağaza/promosyon reklamı, içi boş protokol ziyareti veya başka il haberleri.',
     '2. RAKİP YEREL MEDYA REKLAMI KESİN YASAĞI:',
     '   - Başka bir yerel gazete/haber sitesi ziyareti ("gazetemizi ziyaret", tabela önünde fotoğraf), kuruluş yıldönümü veya abonelik paylaşımıysa -> "shouldPublish": false, "skipReason": "competitor_media_self_promo".',
     '   - Ürettiğin metinde/etikette ASLA rakip gazete/site adı geçirme!',
@@ -1175,17 +1176,23 @@ async function main() {
 
   const liveFbPosts = !dryRun && pageId && fbToken ? await fetchRecentPagePosts(pageId, fbToken, 25) : [];
 
-  // Ortak olay dedupe referans havuzu (son 14 gün haberleri + canlı Facebook gönderileri)
+  // Ortak olay dedupe referans havuzu (son 5 gün içindeki gerçek paylaşımlar + canlı Facebook gönderileri; eski SKIPPED kayıtlarıyla bulanık eşleşme yapılmaz)
+  const fiveDaysAgoMs = nowMs - 5 * 86400000;
   const historyEvents = [
-    ...state.published.map((p) => ({
-      title: p.cardTitle && p.cardTitle !== 'SKIPPED' ? p.cardTitle : p.title,
-      snippet: `${p.title || ''} ${p.snippet || ''}`,
-      link: p.link,
-      timestamp: Date.parse(p.publishedAt || '') || 0,
-    })),
+    ...state.published
+      .filter((p) => {
+        if (p.cardTitle === 'SKIPPED') return false;
+        const ts = Date.parse(p.publishedAt || '') || 0;
+        return ts >= fiveDaysAgoMs;
+      })
+      .map((p) => ({
+        title: p.cardTitle || p.title,
+        snippet: `${p.title || ''} ${p.snippet || ''}`,
+        link: p.link,
+        timestamp: Date.parse(p.publishedAt || '') || 0,
+      })),
     ...legacyFbItems
-      .filter((x) => x.status === 'PUBLISHED' || x.skipReason === 'competitor_media_self_promo')
-      .slice(-80)
+      .filter((x) => x.status === 'PUBLISHED' && (Date.parse(x.checkedAt || '') || 0) >= fiveDaysAgoMs)
       .map((x) => ({
         title: x.cardTitle || x.snippet || '',
         snippet: x.snippet || '',
@@ -1237,6 +1244,7 @@ async function main() {
   });
   for (const page of fallbackToChrome) {
     const found = await fetchViaHeadlessChrome(page, chromeBin);
+    console.log(`[Chrome] ${page.name}: ${found.length} gönderi`);
     rawFb.push(...found);
   }
 
@@ -1301,7 +1309,7 @@ async function main() {
     stateDirty = true;
   };
 
-  for (const item of candidates.slice(0, 12)) {
+  for (const item of candidates.slice(0, 24)) {
     if (publishedInThisRun.length >= maxPostsPerRun) break;
     if (publishedInThisRun.some((p) => isSameNewsEvent(item, p))) {
       markSkipped(item, 'duplicate_in_same_run');
@@ -1315,10 +1323,11 @@ async function main() {
       continue;
     }
 
-    const minBodyLen = item.category === 'institution' || item.category === 'municipality' ? 190 : 240;
+    const minBodyLen = item.scope === 'uzunkopru' && !item.isGoogle ? 120 : 210;
     const strippedBody = articleText.replace(item.title, '').trim();
-    if (articleText.length < minBodyLen || strippedBody.length < 120) {
+    if (articleText.length < minBodyLen || strippedBody.length < 75) {
       console.log(`⏭️ Yetersiz 5N1K detayı (<${minBodyLen} kr): [${item.source}] ${item.title}`);
+      if (!dryRun && item.isGoogle) markSkipped(item, 'too_short_stub');
       continue;
     }
 
@@ -1357,9 +1366,9 @@ async function main() {
       continue;
     }
 
-    // Uzunköprü dışı küçük/rutin içerik elemesi
-    const impScore = Number(ai.importanceScore || 7);
-    if (item.scope !== 'uzunkopru' && impScore < 7) {
+    // Uzunköprü dışı küçük/rutin içerik elemesi (sadece < 5 olan dolgu içerikler elenir)
+    const impScore = Number(ai.importanceScore || 6);
+    if (item.scope !== 'uzunkopru' && impScore < 5) {
       console.log(`⏭️ Uzunköprü dışı düşük önem (${impScore}/10) elendi: [${item.source}] ${item.title}`);
       markSkipped(item, 'low_value_other_district');
       continue;
