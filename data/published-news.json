@@ -2415,6 +2415,33 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-19T11:06:44.134Z"
+    },
+    {
+      "key": "7c65c47e171d46b9",
+      "link": "https://www.facebook.com/ChpUzunkopru",
+      "title": "19 Aralık 1978 Maraş Katliamı’nı unutmadık, unutturmayacağız…",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "CHP Uzunköprü İlçe Başkanlığı",
+      "publishedAt": "2026-12-19T12:05:52.501Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdWVoRnVXZjE1cm01MzZqa2U4aUJlWnlPbHZWV19nNk1FNnJaTjlGWGlreWRPaDZaR3JEQWs2T2NZUTFSdE9LVGxUSVZQWHVOWGJnLU1DVnFrU1BxdmloZ2pfdkIyaGcyQlpmczViY0lDME8taXE3dW9zMFh1QU90WmstelgxSk4tNl9oSFZBQU90cWhOLVp5VDd0MHZHOHlKRWhpUtIBsgFBVV95cUxPaHBxWk5Jc0VGYnFicmpCLUwzWHB2SElGejZlQ2toUEJKZXhOczZCVFNoVnRqR3c2TmNqcHgzMTZXWC0zQm9vMDhXTjFMeVZ2eDZfdWR3WEpITTdFWnNpakhBdW5GUEdDNFR5T0hDVEpRTDV4d2VadUFpWmlCbjZDenR3UzVkbXM3MzBmRUx3VnBhVEJvSEwtRWI0SmZNM2tQTG1iZnlVd2VQNXMtOG1PcVl3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdWVoRnVXZjE1cm01MzZqa2U4aUJlWnlPbHZWV19nNk1FNnJaTjlGWGlreWRPaDZaR3JEQWs2T2NZUTFSdE9LVGxUSVZQWHVOWGJnLU1DVnFrU1BxdmloZ2pfdkIyaGcyQlpmczViY0lDME8taXE3dW9zMFh1QU90WmstelgxSk4tNl9oSFZBQU90cWhOLVp5VDd0MHZHOHlKRWhpUtIBsgFBVV95cUxPaHBxWk5Jc0VGYnFicmpCLUwzWHB2SElGejZlQ2toUEJKZXhOczZCVFNoVnRqR3c2TmNqcHgzMTZXWC0zQm9vMDhXTjFMeVZ2eDZfdWR3WEpITTdFWnNpakhBdW5GUEdDNFR5T0hDVEpRTDV4d2VadUFpWmlCbjZDenR3UzVkbXM3MzBmRUx3VnBhVEJvSEwtRWI0SmZNM2tQTG1iZnlVd2VQNXMtOG1PcVl3?oc=5",
+      "title": "Uzunköprü Halk Eğitimi Merkezi'nden Gönüllere Dokunan Etkinlik",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-19T12:05:52.501Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirneli-gozlukcuden-sisli-havadaki-kazalara-karsi-cam-onerisi-229607",
+      "link": "https://www.batiekspres.com/edirne/edirneli-gozlukcuden-sisli-havadaki-kazalara-karsi-cam-onerisi-229607",
+      "title": "‎Edirneli Gözlükçüden Sisli Havadaki Kazalara Karşı Cam Önerisi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-19T12:05:55.241Z"
     }
   ],
   "usedImageHashes": [
@@ -2427,5 +2454,5 @@
     "fb:935259542_1614486304038283_1953698592537668093_n.jpg",
     "fb:935262907_4617962865188779_4519652699092099235_n.jpg"
   ],
-  "lastUpdated": "2026-12-19T11:06:44.772Z"
+  "lastUpdated": "2026-12-19T12:05:55.838Z"
 }
