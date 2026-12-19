@@ -457,9 +457,9 @@ def gather_code_context(wf_path: str, log_excerpt: str) -> dict[str, str]:
             break
 
     context: dict[str, str] = {}
-    for rel in files[:3]:
+    for rel in files[:2]:
         txt = (REPO_ROOT / rel).read_text(encoding="utf-8", errors="replace")
-        context[rel] = txt[:14000]
+        context[rel] = txt[:4500]
     return context
 
 
@@ -481,10 +481,10 @@ Görev: Aşağıdaki başarısız otomasyon logunu incele ve mümkünse tek bir 
 
 İş Akışı: {wf_name} ({wf_path})
 Hata Logu:
-{log_excerpt[:6000]}
+{log_excerpt[:3500]}
 
 İlgili Dosyalar:
-{files_blob[:24000]}
+{files_blob[:9500]}
 
 SADECE geçerli bir JSON nesnesi döndür (markdown veya açıklama ekleme):
 {{
