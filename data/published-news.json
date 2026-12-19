@@ -2271,9 +2271,18 @@
       "source": "Edirne Postası",
       "provider": "gemini:gemini-2.5-flash",
       "publishedAt": "2026-12-18T19:06:15.022Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirnede-gorus-azaldi/203866",
+      "link": "https://edirnesonhaber.com/edirnede-gorus-azaldi/203866",
+      "title": "Edirne’de görüş azaldı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "low_value_other_district",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-19T00:06:05.802Z"
     }
   ],
   "usedImageHashes": [],
   "usedImageUrls": [],
-  "lastUpdated": "2026-12-18T19:06:15.022Z"
+  "lastUpdated": "2026-12-19T00:06:05.802Z"
 }
