@@ -244,8 +244,122 @@ function PharmacyItemBlock(p, { isStory, count, badgeText }) {
   );
 }
 
+function buildPharmacyHeaderBlock({ isStory, eSize, logoSize, dateParts, count }) {
+  return h(
+    'div',
+    { style: { position: 'relative', display: 'flex', flexDirection: 'column', width: '100%' } },
+    h(
+      'div',
+      {
+        style: {
+          display: 'flex',
+          flexDirection: 'row',
+          justifyContent: 'space-between',
+          alignItems: 'flex-start',
+          width: '100%',
+        },
+      },
+      DoubleEBadge(eSize),
+      h('img', {
+        src: assetsRef?.logoWhiteUri,
+        width: logoSize,
+        height: logoSize,
+        style: { width: logoSize, height: logoSize, marginTop: -8 },
+      })
+    ),
+    h(
+      'div',
+      { style: { display: 'flex', flexDirection: 'column', marginTop: isStory ? 44 : 26, gap: isStory ? 4 : 2 } },
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flexDirection: 'row',
+            alignItems: 'baseline',
+            gap: 14,
+            fontSize: isStory ? 54 : 42,
+            color: '#ffffff',
+            lineHeight: 1.08,
+          },
+        },
+        h('span', { style: { fontWeight: 800 } }, dateParts.dayMonth),
+        h('span', { style: { fontWeight: 500 } }, dateParts.year)
+      ),
+      h('div', { style: { display: 'flex', fontSize: isStory ? 54 : 42, fontWeight: 800, color: '#ffffff', lineHeight: 1.08 } }, dateParts.dayName)
+    ),
+    h(
+      'div',
+      { style: { display: 'flex', flexDirection: 'column', marginTop: isStory ? 84 : count > 1 ? 36 : 50, gap: 2 } },
+      h('div', { style: { display: 'flex', fontSize: isStory ? 44 : 34, fontWeight: 500, color: '#ffffff', lineHeight: 1.12 } }, 'UZUNKÖPRÜ'),
+      h('div', { style: { display: 'flex', fontSize: isStory ? 56 : 44, fontWeight: 800, color: '#ffffff', lineHeight: 1.1 } }, 'NÖBETÇİ ECZANELER')
+    )
+  );
+}
+
+let assetsRef = null;
+
+function buildPharmacyListBlock(list, { isStory, count, badgeText }) {
+  return h(
+    'div',
+    {
+      style: {
+        display: 'flex',
+        flexDirection: 'column',
+        marginTop: isStory ? (count === 1 ? 92 : 64) : count === 1 ? 52 : 30,
+        gap: isStory ? (count === 2 ? 56 : 42) : count === 2 ? 28 : 20,
+        width: '100%',
+      },
+    },
+    ...list.map((p) => PharmacyItemBlock(p, { isStory, count, badgeText })),
+    count > 1
+      ? h(
+          'div',
+          { style: { display: 'flex', marginTop: isStory ? 6 : 2 } },
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                backgroundColor: '#ffffff',
+                color: '#a80c16',
+                padding: isStory ? '9px 20px' : '7px 16px',
+                fontSize: isStory ? 25 : 20,
+                fontWeight: 800,
+                letterSpacing: '0.6px',
+              },
+            },
+            badgeText
+          )
+        )
+      : null
+  );
+}
+
+function buildPharmacyFooterBlock(isStory) {
+  return h(
+    'div',
+    { style: { position: 'relative', display: 'flex', justifyContent: 'flex-end', width: '100%' } },
+    h(
+      'div',
+      {
+        style: {
+          display: 'flex',
+          fontFamily: 'PlayfairItalic',
+          fontStyle: 'italic',
+          fontSize: isStory ? 44 : 35,
+          fontWeight: 400,
+          color: '#ffffff',
+        },
+      },
+      'Acil şifalar dileriz.'
+    )
+  );
+}
+
 export async function renderPharmacyCardBuffer(data, type = 'post') {
   const assets = await loadAssets();
+  assetsRef = assets;
   const isStory = type === 'story';
   const width = 1080;
   const height = isStory ? 1920 : 1080;
@@ -281,198 +395,122 @@ export async function renderPharmacyCardBuffer(data, type = 'post') {
         overflow: 'hidden',
       },
     },
-    // Arka plan koyu kırmızı Uzunköprü Taş Köprü & Güneş filigranı
     h('img', {
       src: assets.wmUri,
       width: wmSize,
       height: wmSize,
-      style: {
-        position: 'absolute',
-        left: wmLeft,
-        top: wmTop,
-        width: wmSize,
-        height: wmSize,
-      },
+      style: { position: 'absolute', left: wmLeft, top: wmTop, width: wmSize, height: wmSize },
     }),
-
-    // ÜST BÖLÜM: Sol [E] + Tarih + Başlık | Sağ Beyaz Uzunköprü'de Yaşam Logosu
     h(
       'div',
-      {
-        style: {
-          position: 'relative',
-          display: 'flex',
-          flexDirection: 'column',
-          width: '100%',
-        },
-      },
-      // Üst satır: [ E ] ve Beyaz Logo
-      h(
-        'div',
-        {
-          style: {
-            display: 'flex',
-            flexDirection: 'row',
-            justifyContent: 'space-between',
-            alignItems: 'flex-start',
-            width: '100%',
-          },
-        },
-        DoubleEBadge(eSize),
-        h('img', {
-          src: assets.logoWhiteUri,
-          width: logoSize,
-          height: logoSize,
-          style: { width: logoSize, height: logoSize, marginTop: -8 },
-        })
-      ),
-
-      // Tarih Bloğu
-      h(
-        'div',
-        {
-          style: {
-            display: 'flex',
-            flexDirection: 'column',
-            marginTop: isStory ? 44 : 26,
-            gap: isStory ? 4 : 2,
-          },
-        },
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              flexDirection: 'row',
-              alignItems: 'baseline',
-              gap: 14,
-              fontSize: isStory ? 54 : 42,
-              color: '#ffffff',
-              lineHeight: 1.08,
-            },
-          },
-          h('span', { style: { fontWeight: 800 } }, dateParts.dayMonth),
-          h('span', { style: { fontWeight: 500 } }, dateParts.year)
-        ),
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              fontSize: isStory ? 54 : 42,
-              fontWeight: 800,
-              color: '#ffffff',
-              lineHeight: 1.08,
-            },
-          },
-          dateParts.dayName
-        )
-      ),
-
-      // Başlık: UZUNKÖPRÜ / NÖBETÇİ ECZANELER
-      h(
-        'div',
-        {
-          style: {
-            display: 'flex',
-            flexDirection: 'column',
-            marginTop: isStory ? 84 : count > 1 ? 36 : 50,
-            gap: 2,
-          },
-        },
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              fontSize: isStory ? 44 : 34,
-              fontWeight: 500,
-              color: '#ffffff',
-              lineHeight: 1.12,
-            },
-          },
-          'UZUNKÖPRÜ'
-        ),
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              fontSize: isStory ? 56 : 44,
-              fontWeight: 800,
-              color: '#ffffff',
-              lineHeight: 1.1,
-            },
-          },
-          'NÖBETÇİ ECZANELER'
-        )
-      ),
-
-      // Eczane Listesi
-      h(
-        'div',
-        {
-          style: {
-            display: 'flex',
-            flexDirection: 'column',
-            marginTop: isStory ? (count === 1 ? 92 : 64) : count === 1 ? 52 : 30,
-            gap: isStory ? (count === 2 ? 56 : 42) : count === 2 ? 28 : 20,
-            width: '100%',
-          },
-        },
-        ...list.map((p) => PharmacyItemBlock(p, { isStory, count, badgeText })),
-        count > 1
-          ? h(
-              'div',
-              { style: { display: 'flex', marginTop: isStory ? 6 : 2 } },
-              h(
-                'div',
-                {
-                  style: {
-                    display: 'flex',
-                    backgroundColor: '#ffffff',
-                    color: '#a80c16',
-                    padding: isStory ? '9px 20px' : '7px 16px',
-                    fontSize: isStory ? 25 : 20,
-                    fontWeight: 800,
-                    letterSpacing: '0.6px',
-                  },
-                },
-                badgeText
-              )
-            )
-          : null
-      )
+      { style: { position: 'relative', display: 'flex', flexDirection: 'column', width: '100%' } },
+      buildPharmacyHeaderBlock({ isStory, eSize, logoSize, dateParts, count }),
+      buildPharmacyListBlock(list, { isStory, count, badgeText })
     ),
-
-    // ALT SAĞ İMZA: Acil şifalar dileriz.
-    h(
-      'div',
-      {
-        style: {
-          position: 'relative',
-          display: 'flex',
-          justifyContent: 'flex-end',
-          width: '100%',
-        },
-      },
-      h(
-        'div',
-        {
-          style: {
-            display: 'flex',
-            fontFamily: 'PlayfairItalic',
-            fontStyle: 'italic',
-            fontSize: isStory ? 44 : 35,
-            fontWeight: 400,
-            color: '#ffffff',
-          },
-        },
-        'Acil şifalar dileriz.'
-      )
-    )
+    buildPharmacyFooterBlock(isStory)
   );
 
   const imageResponse = new ImageResponse(element, { width, height, fonts: assets.fonts });
   return Buffer.from(await imageResponse.arrayBuffer());
+}
+
+export async function renderPharmacyVideoLayers(data) {
+  const assets = await loadAssets();
+  assetsRef = assets;
+  const width = 1080;
+  const height = 1920;
+
+  const list = (data.pharmacies || []).slice(0, 4);
+  const count = Math.max(1, list.length);
+  const dateParts = parseDateParts(data);
+  const badgeText = data.badgeText || "ERTESİ GÜN 09:00'A KADAR AÇIK";
+
+  const padX = 96;
+  const padTop = 118;
+  const padBottom = 120;
+  const eSize = 204;
+  const logoSize = 268;
+
+  // 1. Kırmızı degrade arka plan (tam 1080x1920)
+  const bgEl = h('div', {
+    style: {
+      width,
+      height,
+      backgroundImage: 'linear-gradient(180deg, #c0121c 0%, #940912 100%)',
+    },
+  });
+
+  // 2. Hareketli köprü filigran katmanı (1280x1280 şeffaf)
+  const wmEl = h(
+    'div',
+    { style: { width: 1280, height: 1280, display: 'flex' } },
+    h('img', { src: assets.wmUri, width: 1280, height: 1280, style: { width: 1280, height: 1280 } })
+  );
+
+  // 3. Üst sabit başlık + logo + tarih + alt imza (şeffaf zemin)
+  const frameEl = h(
+    'div',
+    {
+      style: {
+        width,
+        height,
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'space-between',
+        padding: `${padTop}px ${padX}px ${padBottom}px ${padX}px`,
+        fontFamily: 'PlusJakarta',
+      },
+    },
+    buildPharmacyHeaderBlock({ isStory: true, eSize, logoSize, dateParts, count }),
+    buildPharmacyFooterBlock(true)
+  );
+
+  // 4. Aşağıdan süzülerek beliren eczane listesi katmanı (şeffaf zemin)
+  const listEl = h(
+    'div',
+    {
+      style: {
+        width,
+        height,
+        display: 'flex',
+        flexDirection: 'column',
+        padding: `${padTop}px ${padX}px ${padBottom}px ${padX}px`,
+        fontFamily: 'PlusJakarta',
+      },
+    },
+    h('div', { style: { display: 'flex', opacity: 0 } }, buildPharmacyHeaderBlock({ isStory: true, eSize, logoSize, dateParts, count })),
+    buildPharmacyListBlock(list, { isStory: true, count, badgeText })
+  );
+
+  // 5. Yumuşak beyaz ışık kürecikleri efekti
+  const sparkleShapes = [];
+  for (let i = 0; i < 18; i++) {
+    const cx = (i * 193 + 47) % 1040;
+    const cy = (i * 179 + 61) % 1860;
+    sparkleShapes.push(
+      h('circle', {
+        cx: String(cx),
+        cy: String(cy),
+        r: String(2.2 + (i % 4) * 1.1),
+        fill: 'rgba(255, 255, 255, 0.16)',
+      })
+    );
+  }
+  const fxEl = h('svg', { width: String(width), height: String(height), viewBox: `0 0 ${width} ${height}`, fill: 'none' }, ...sparkleShapes);
+
+  const [bgRes, wmRes, frameRes, listRes, fxRes] = await Promise.all([
+    new ImageResponse(bgEl, { width, height }).arrayBuffer(),
+    new ImageResponse(wmEl, { width: 1280, height: 1280 }).arrayBuffer(),
+    new ImageResponse(frameEl, { width, height, fonts: assets.fonts }).arrayBuffer(),
+    new ImageResponse(listEl, { width, height, fonts: assets.fonts }).arrayBuffer(),
+    new ImageResponse(fxEl, { width, height }).arrayBuffer(),
+  ]);
+
+  return {
+    bgPng: Buffer.from(bgRes),
+    wmPng: Buffer.from(wmRes),
+    framePng: Buffer.from(frameRes),
+    listPng: Buffer.from(listRes),
+    fxPng: Buffer.from(fxRes),
+  };
 }
