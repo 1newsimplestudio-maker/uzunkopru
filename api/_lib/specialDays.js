@@ -12,7 +12,7 @@ function toArrayBuffer(buf) {
 async function loadAssets() {
   if (cachedAssets) return cachedAssets;
   const base = path.join(process.cwd(), 'assets');
-  const [f500, f700, f800, fItalic, logoWhiteBuf, logoHdBuf, bridgeBuf, ataturkBuf, edirne1930Buf] = await Promise.all([
+  const [f500, f700, f800, fItalic, logoWhiteBuf, logoHdBuf, bridgeBuf, ataturkBuf] = await Promise.all([
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-500.ttf')),
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-700.ttf')),
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-800.ttf')),
@@ -21,7 +21,6 @@ async function loadAssets() {
     fs.readFile(path.join(base, 'img', 'logo-hd.jpg')),
     fs.readFile(path.join(base, 'img', 'bridge-bg.jpg')),
     fs.readFile(path.join(base, 'img', 'ataturk-10kasim.jpg')).catch(() => null),
-    fs.readFile(path.join(base, 'posts', 'ataturk-edirne-1930-hd.jpg')).catch(() => null),
   ]);
   cachedAssets = {
     fonts: [
@@ -34,7 +33,6 @@ async function loadAssets() {
     logoHdUri: `data:image/jpeg;base64,${logoHdBuf.toString('base64')}`,
     bridgeUri: `data:image/jpeg;base64,${bridgeBuf.toString('base64')}`,
     ataturkUri: ataturkBuf ? `data:image/jpeg;base64,${ataturkBuf.toString('base64')}` : null,
-    edirne1930Uri: edirne1930Buf ? `data:image/jpeg;base64,${edirne1930Buf.toString('base64')}` : null,
   };
   return cachedAssets;
 }
@@ -588,16 +586,6 @@ const FIXED_SPECIAL_DAYS = {
     yearSeal: '',
     hashtags: '#UzunköprüdeYaşam #YerliMalıHaftası #YerliÜretim #Uzunköprü',
   }),
-  '12-23': makeFixedEntry({
-    tag: '23 ARALIK 1930 • EDİRNE HATIRASI',
-    title: 'Atatürk’ün Edirne’ye\nGelişi Kutlu Olsun',
-    subtitle: '23 Aralık 1930’da serhat şehrimiz Edirne’yi teşrif ederek halkımızla kucaklaşan Gazi Mustafa Kemal Atatürk’ü sevgi, saygı ve özlemle anıyoruz.',
-    quote: 'Tarihî 1930 Edirne ziyareti hatırasıyla, sonsuz saygıyla.',
-    palette: 'solemn',
-    motif: 'crescent-star',
-    yearSeal: '1930',
-    hashtags: '#UzunköprüdeYaşam #23Aralık #AtatürkEdirnede #Edirne #Uzunköprü',
-  }),
   '12-27': makeFixedEntry({
     tag: '27 ARALIK 1936 • MEHMET AKİF ERSOY',
     title: 'Millî Şairimiz Mehmet Akif\nErsoy’u Rahmetle Anıyoruz',
@@ -872,154 +860,6 @@ function buildNov10MemorialElement(assets, specialDay, isStory) {
   );
 }
 
-function buildDec23EdirneElement(assets, specialDay, isStory) {
-  const width = isStory ? 1080 : 1350;
-  const height = isStory ? 1920 : 1080;
-  const gold = '#f2cc78';
-  const padX = isStory ? 68 : 68;
-  const padTop = isStory ? 74 : 46;
-  const padBottom = isStory ? 58 : 38;
-  const logoSize = isStory ? 196 : 164;
-
-  const photoBox = assets.edirne1930Uri
-    ? h(
-        'div',
-        {
-          style: {
-            position: 'relative',
-            width: '100%',
-            height: isStory ? 620 : 410,
-            borderRadius: 20,
-            overflow: 'hidden',
-            border: '2px solid rgba(242, 204, 120, 0.58)',
-            display: 'flex',
-          },
-        },
-        h('img', {
-          src: assets.edirne1930Uri,
-          width: width - padX * 2,
-          height: isStory ? 620 : 410,
-          style: { width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 24%' },
-        }),
-        h('div', {
-          style: {
-            position: 'absolute',
-            inset: 0,
-            backgroundImage: 'linear-gradient(180deg, rgba(10,16,28,0) 62%, rgba(10,16,28,0.82) 100%)',
-          },
-        }),
-        h(
-          'div',
-          {
-            style: {
-              position: 'absolute',
-              bottom: 14,
-              left: 20,
-              display: 'flex',
-              fontSize: isStory ? 18 : 15,
-              fontWeight: 700,
-              letterSpacing: '1.2px',
-              color: gold,
-            },
-          },
-          'ARŞİV FOTOĞRAFI  •  EDİRNE  •  23 ARALIK 1930'
-        )
-      )
-    : null;
-
-  return h(
-    'div',
-    {
-      style: {
-        position: 'relative',
-        width,
-        height,
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        backgroundColor: '#0c1628',
-        backgroundImage: 'radial-gradient(circle at 80% 18%, rgba(242, 204, 120, 0.18) 0%, rgba(12, 22, 40, 0) 50%)',
-        color: '#ffffff',
-        fontFamily: 'PlusJakarta',
-        padding: `${padTop}px ${padX}px ${padBottom}px ${padX}px`,
-        overflow: 'hidden',
-      },
-    },
-    h('div', { style: { position: 'absolute', top: 0, left: 0, width, height: 8, backgroundColor: gold } }),
-    h(
-      'div',
-      { style: { display: 'flex', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', width: '100%' } },
-      h(
-        'div',
-        { style: { display: 'flex', flexDirection: 'column', gap: 10 } },
-        h('div', { style: { display: 'flex', fontSize: isStory ? 28 : 24, fontWeight: 800, letterSpacing: '1.8px', color: gold } }, "UZUNKÖPRÜ'DE YAŞAM"),
-        h(
-          'div',
-          {
-            style: {
-              display: 'flex',
-              backgroundColor: 'rgba(242, 204, 120, 0.16)',
-              border: '1.5px solid rgba(242, 204, 120, 0.50)',
-              color: gold,
-              borderRadius: 999,
-              padding: isStory ? '9px 24px' : '7px 20px',
-              fontSize: isStory ? 20 : 17,
-              fontWeight: 800,
-              letterSpacing: '1.6px',
-            },
-          },
-          specialDay.tag
-        )
-      ),
-      h(
-        'div',
-        {
-          style: {
-            display: 'flex',
-            width: logoSize,
-            height: logoSize,
-            borderRadius: Math.round(logoSize / 2),
-            overflow: 'hidden',
-            border: '2px solid rgba(242, 204, 120, 0.48)',
-            backgroundColor: '#0b2d4b',
-          },
-        },
-        h('img', { src: assets.logoHdUri, width: logoSize, height: logoSize, style: { width: logoSize, height: logoSize, objectFit: 'contain' } })
-      )
-    ),
-    photoBox,
-    h(
-      'div',
-      { style: { display: 'flex', flexDirection: 'column', gap: isStory ? 18 : 10, width: '100%' } },
-      h(
-        'div',
-        { style: { display: 'flex', flexDirection: 'column', gap: 2 } },
-        ...String(specialDay.title || '')
-          .split('\n')
-          .map((ln) => h('div', { style: { display: 'flex', fontSize: isStory ? 54 : 44, fontWeight: 800, color: '#ffffff', lineHeight: 1.12 } }, ln))
-      ),
-      h('div', { style: { display: 'flex', fontSize: isStory ? 28 : 22, fontWeight: 500, color: '#dbe7f5', lineHeight: 1.45 } }, specialDay.subtitle)
-    ),
-    h(
-      'div',
-      {
-        style: {
-          display: 'flex',
-          flexDirection: isStory ? 'column' : 'row',
-          justifyContent: 'space-between',
-          alignItems: isStory ? 'flex-start' : 'flex-end',
-          width: '100%',
-          borderTop: '1.5px solid rgba(242, 204, 120, 0.42)',
-          paddingTop: isStory ? 20 : 14,
-          gap: 10,
-        },
-      },
-      h('div', { style: { display: 'flex', fontFamily: 'PlayfairItalic', fontStyle: 'italic', fontSize: isStory ? 28 : 23, color: gold } }, specialDay.quote),
-      h('div', { style: { display: 'flex', fontSize: isStory ? 22 : 19, fontWeight: 800, color: '#ffffff' } }, "Uzunköprü'de Yaşam © 2026")
-    )
-  );
-}
-
 function buildBespokeThemedElement(assets, specialDay, isStory) {
   const width = isStory ? 1080 : 1350;
   const height = isStory ? 1920 : 1080;
@@ -1218,14 +1058,10 @@ export async function renderSpecialDayCardBuffer(specialDay, type = 'post') {
   const height = isStory ? 1920 : 1080;
 
   const mmdd = String(specialDay.dateIso || '').slice(5, 10);
-  let element;
-  if (mmdd === '11-10') {
-    element = buildNov10MemorialElement(assets, specialDay, isStory);
-  } else if (mmdd === '12-23') {
-    element = buildDec23EdirneElement(assets, specialDay, isStory);
-  } else {
-    element = buildBespokeThemedElement(assets, specialDay, isStory);
-  }
+  const element =
+    mmdd === '11-10'
+      ? buildNov10MemorialElement(assets, specialDay, isStory)
+      : buildBespokeThemedElement(assets, specialDay, isStory);
 
   const imageResponse = new ImageResponse(element, { width, height, fonts: assets.fonts });
   return Buffer.from(await imageResponse.arrayBuffer());
