@@ -12,13 +12,15 @@ function toArrayBuffer(buf) {
 async function loadAssets() {
   if (cachedAssets) return cachedAssets;
   const base = path.join(process.cwd(), 'assets');
-  const [f500, f700, f800, fItalic, logoWhiteBuf, bridgeBuf] = await Promise.all([
+  const [f500, f700, f800, fItalic, logoWhiteBuf, logoHdBuf, bridgeBuf, ataturkBuf] = await Promise.all([
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-500.ttf')),
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-700.ttf')),
     fs.readFile(path.join(base, 'fonts', 'PlusJakartaSans-800.ttf')),
     fs.readFile(path.join(base, 'fonts', 'PlayfairDisplay-Italic.woff')),
     fs.readFile(path.join(base, 'img', 'logo-white.png')),
+    fs.readFile(path.join(base, 'img', 'logo-hd.jpg')),
     fs.readFile(path.join(base, 'img', 'bridge-bg.jpg')),
+    fs.readFile(path.join(base, 'img', 'ataturk-10kasim.jpg')).catch(() => null),
   ]);
   cachedAssets = {
     fonts: [
@@ -28,7 +30,9 @@ async function loadAssets() {
       { name: 'PlayfairItalic', data: toArrayBuffer(fItalic), weight: 400, style: 'italic' },
     ],
     logoWhiteUri: `data:image/png;base64,${logoWhiteBuf.toString('base64')}`,
+    logoHdUri: `data:image/jpeg;base64,${logoHdBuf.toString('base64')}`,
     bridgeUri: `data:image/jpeg;base64,${bridgeBuf.toString('base64')}`,
+    ataturkUri: ataturkBuf ? `data:image/jpeg;base64,${ataturkBuf.toString('base64')}` : null,
   };
   return cachedAssets;
 }
@@ -209,11 +213,440 @@ const MOODS = {
   },
 };
 
+function renderCrescentStarSvg(size, color = 'rgba(248, 212, 120, 0.22)') {
+  return h(
+    'svg',
+    { width: size, height: size, viewBox: '0 0 200 200', fill: 'none' },
+    h('path', {
+      d: 'M105 32 A68 68 0 1 0 105 168 A54 54 0 1 1 105 32 Z',
+      fill: color,
+    }),
+    h('polygon', {
+      points: '146,72 153,93 175,93 157,106 164,127 146,114 128,127 135,106 117,93 139,93',
+      fill: color,
+    })
+  );
+}
+
+function renderLaurelDividerSvg(widthPx = 280, color = '#f5c862') {
+  return h(
+    'svg',
+    { width: widthPx, height: 32, viewBox: '0 0 280 32', fill: 'none' },
+    h('line', { x1: 6, y1: 16, x2: 112, y2: 16, stroke: color, strokeWidth: 2, strokeOpacity: 0.7 }),
+    h('line', { x1: 168, y1: 16, x2: 274, y2: 16, stroke: color, strokeWidth: 2, strokeOpacity: 0.7 }),
+    h('polygon', { points: '140,4 144,12 152,12 146,17 148,25 140,20 132,25 134,17 128,12 136,12', fill: color })
+  );
+}
+
+function buildNov10MemorialElement(assets, specialDay, isStory) {
+  const width = isStory ? 1080 : 1350;
+  const height = isStory ? 1920 : 1080;
+  const gold = '#e5c579';
+  const padX = isStory ? 74 : 72;
+  const padTop = isStory ? 78 : 54;
+  const padBottom = isStory ? 64 : 44;
+  const logoSize = isStory ? 148 : 112;
+
+  const portraitLayer = assets.ataturkUri
+    ? isStory
+      ? h(
+          'div',
+          { style: { position: 'absolute', top: 0, left: 0, width, height: 1160, display: 'flex', overflow: 'hidden' } },
+          h('img', {
+            src: assets.ataturkUri,
+            width,
+            height: 1160,
+            style: { width, height: 1160, objectFit: 'cover', objectPosition: '50% 12%', opacity: 0.88 },
+          }),
+          h('div', {
+            style: {
+              position: 'absolute',
+              inset: 0,
+              width,
+              height: 1160,
+              backgroundImage: 'linear-gradient(180deg, rgba(5, 7, 11, 0.72) 0%, rgba(5, 7, 11, 0.14) 26%, rgba(5, 7, 11, 0.25) 62%, #05070b 100%)',
+            },
+          })
+        )
+      : h(
+          'div',
+          { style: { position: 'absolute', top: 0, right: 0, width: 780, height, display: 'flex', overflow: 'hidden' } },
+          h('img', {
+            src: assets.ataturkUri,
+            width: 780,
+            height,
+            style: { width: 780, height, objectFit: 'cover', objectPosition: '50% 12%', opacity: 0.9 },
+          }),
+          h('div', {
+            style: {
+              position: 'absolute',
+              inset: 0,
+              width: 780,
+              height,
+              backgroundImage: 'linear-gradient(90deg, #05070b 0%, rgba(5, 7, 11, 0.82) 22%, rgba(5, 7, 11, 0.22) 58%, rgba(5, 7, 11, 0.32) 100%)',
+            },
+          }),
+          h('div', {
+            style: {
+              position: 'absolute',
+              inset: 0,
+              width: 780,
+              height,
+              backgroundImage: 'linear-gradient(180deg, rgba(5, 7, 11, 0.35) 0%, rgba(5, 7, 11, 0) 35%, rgba(5, 7, 11, 0.86) 86%, #05070b 100%)',
+            },
+          })
+        )
+    : null;
+
+  return h(
+    'div',
+    {
+      style: {
+        position: 'relative',
+        width,
+        height,
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'space-between',
+        backgroundColor: '#05070b',
+        backgroundImage: 'radial-gradient(circle at 74% 38%, rgba(229, 197, 121, 0.14) 0%, rgba(5, 7, 11, 0) 58%)',
+        color: '#ffffff',
+        fontFamily: 'PlusJakarta',
+        overflow: 'hidden',
+      },
+    },
+    portraitLayer,
+    h('div', { style: { position: 'absolute', top: 0, left: 0, width, height: 6, backgroundColor: gold } }),
+    h(
+      'div',
+      {
+        style: {
+          position: 'relative',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          width: '100%',
+          height: '100%',
+          padding: `${padTop}px ${padX}px ${padBottom}px ${padX}px`,
+        },
+      },
+      h(
+        'div',
+        { style: { display: 'flex', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', width: '100%' } },
+        h(
+          'div',
+          { style: { display: 'flex', flexDirection: 'column', gap: 10 } },
+          h(
+            'div',
+            { style: { display: 'flex', fontSize: isStory ? 24 : 20, fontWeight: 800, letterSpacing: '2.2px', color: gold } },
+            "UZUNKÖPRÜ'DE YAŞAM"
+          ),
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                alignItems: 'center',
+                backgroundColor: 'rgba(229, 197, 121, 0.14)',
+                border: '1.5px solid rgba(229, 197, 121, 0.48)',
+                borderRadius: 999,
+                padding: isStory ? '8px 22px' : '7px 20px',
+                fontSize: isStory ? 21 : 17,
+                fontWeight: 800,
+                letterSpacing: '1.8px',
+                color: gold,
+              },
+            },
+            '10 KASIM  •  09:05'
+          )
+        ),
+        h('img', { src: assets.logoWhiteUri, width: logoSize, height: logoSize, style: { width: logoSize, height: logoSize, opacity: 0.94 } })
+      ),
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flexDirection: 'column',
+            maxWidth: isStory ? '100%' : 650,
+            marginTop: isStory ? 620 : 0,
+            gap: isStory ? 22 : 16,
+          },
+        },
+        h(
+          'div',
+          { style: { display: 'flex', fontSize: isStory ? 74 : 62, fontWeight: 800, letterSpacing: '2px', color: gold, lineHeight: 1.0 } },
+          '1881 – 193∞'
+        ),
+        h('div', { style: { display: 'flex', width: 118, height: 5, backgroundColor: gold, borderRadius: 3 } }),
+        h(
+          'div',
+          { style: { display: 'flex', flexDirection: 'column', gap: 4 } },
+          h('div', { style: { display: 'flex', fontSize: isStory ? 66 : 56, fontWeight: 800, color: '#ffffff', lineHeight: 1.12 } }, 'Saygı, Özlem ve'),
+          h('div', { style: { display: 'flex', fontSize: isStory ? 66 : 56, fontWeight: 800, color: '#ffffff', lineHeight: 1.12 } }, 'Minnetle Anıyoruz')
+        ),
+        h(
+          'div',
+          { style: { display: 'flex', fontSize: isStory ? 30 : 24, fontWeight: 500, color: '#d7e0ea', lineHeight: 1.48, marginTop: 4 } },
+          specialDay.subtitle
+        )
+      ),
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flexDirection: isStory ? 'column' : 'row',
+            justifyContent: 'space-between',
+            alignItems: isStory ? 'flex-start' : 'flex-end',
+            width: '100%',
+            borderTop: '1.5px solid rgba(229, 197, 121, 0.34)',
+            paddingTop: isStory ? 24 : 18,
+            gap: 14,
+          },
+        },
+        h(
+          'div',
+          { style: { display: 'flex', fontFamily: 'PlayfairItalic', fontStyle: 'italic', fontSize: isStory ? 30 : 25, color: gold } },
+          specialDay.quote
+        ),
+        h(
+          'div',
+          { style: { display: 'flex', fontSize: isStory ? 22 : 19, fontWeight: 800, color: '#ffffff' } },
+          "Uzunköprü'de Yaşam © 2026"
+        )
+      )
+    )
+  );
+}
+
+function buildNov18LiberationElement(assets, specialDay, isStory) {
+  const width = isStory ? 1080 : 1350;
+  const height = isStory ? 1920 : 1080;
+  const gold = '#f7cf6d';
+  const padX = isStory ? 74 : 74;
+  const padTop = isStory ? 76 : 48;
+  const padBottom = isStory ? 60 : 38;
+  const logoSize = isStory ? 220 : 188;
+  const botH = isStory ? 840 : 520;
+
+  return h(
+    'div',
+    {
+      style: {
+        position: 'relative',
+        width,
+        height,
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'space-between',
+        backgroundColor: '#07162a',
+        backgroundImage:
+          'radial-gradient(circle at 82% 24%, rgba(200, 30, 43, 0.36) 0%, rgba(12, 34, 63, 0) 54%), linear-gradient(160deg, #0b2342 0%, #07162a 55%, #160c18 100%)',
+        color: '#ffffff',
+        fontFamily: 'PlusJakarta',
+        overflow: 'hidden',
+      },
+    },
+    // Top crimson-gold triumph border
+    h('div', { style: { position: 'absolute', top: 0, left: 0, width: Math.round(width * 0.5), height: 8, backgroundColor: '#d62839' } }),
+    h('div', { style: { position: 'absolute', top: 0, right: 0, width: Math.round(width * 0.5), height: 8, backgroundColor: gold } }),
+    // Subtle Ay-Yıldız silhouette watermark
+    h(
+      'div',
+      { style: { position: 'absolute', top: isStory ? 270 : 140, right: isStory ? 60 : 90, display: 'flex' } },
+      renderCrescentStarSvg(isStory ? 300 : 260, 'rgba(247, 207, 109, 0.14)')
+    ),
+    // Bottom Uzunköprü Taş Köprü dawn silhouette
+    h(
+      'div',
+      { style: { position: 'absolute', bottom: 0, left: 0, width, height: botH, display: 'flex', overflow: 'hidden' } },
+      h('img', { src: assets.bridgeUri, width, height: botH, style: { width, height: botH, objectFit: 'cover', opacity: 0.78 } }),
+      h('div', {
+        style: {
+          position: 'absolute',
+          inset: 0,
+          width,
+          height: botH,
+          backgroundImage:
+            'linear-gradient(180deg, #07162a 0%, rgba(7, 22, 42, 0.78) 32%, rgba(88, 22, 34, 0.34) 68%, rgba(5, 13, 25, 0.88) 100%)',
+        },
+      })
+    ),
+    h(
+      'div',
+      {
+        style: {
+          position: 'relative',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          width: '100%',
+          height: '100%',
+          padding: `${padTop}px ${padX}px ${padBottom}px ${padX}px`,
+        },
+      },
+      h(
+        'div',
+        { style: { display: 'flex', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', width: '100%' } },
+        h(
+          'div',
+          { style: { display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 12 } },
+          h(
+            'div',
+            { style: { display: 'flex', fontSize: isStory ? 32 : 28, fontWeight: 800, letterSpacing: '1.8px', color: gold } },
+            "UZUNKÖPRÜ'DE YAŞAM"
+          ),
+          h(
+            'div',
+            {
+              style: {
+                display: 'flex',
+                alignItems: 'center',
+                backgroundColor: '#c81e2b',
+                color: '#ffffff',
+                borderRadius: 999,
+                padding: isStory ? '10px 26px' : '8px 22px',
+                fontSize: isStory ? 21 : 18,
+                fontWeight: 800,
+                letterSpacing: '1.8px',
+              },
+            },
+            '18 KASIM 1922  •  KURTULUŞ BAYRAMI'
+          )
+        ),
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              width: logoSize,
+              height: logoSize,
+              borderRadius: Math.round(logoSize / 2),
+              overflow: 'hidden',
+              backgroundColor: '#0b2d4b',
+            },
+          },
+          h('img', { src: assets.logoHdUri, width: logoSize, height: logoSize, style: { width: logoSize, height: logoSize, objectFit: 'contain' } })
+        )
+      ),
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: isStory ? 'center' : 'flex-start',
+            textAlign: isStory ? 'center' : 'left',
+            width: '100%',
+            gap: isStory ? 22 : 14,
+            marginBottom: isStory ? 60 : 10,
+          },
+        },
+        h(
+          'div',
+          { style: { display: 'flex', fontSize: isStory ? 92 : 82, fontWeight: 800, color: gold, letterSpacing: '2px', lineHeight: 0.95 } },
+          '18 KASIM'
+        ),
+        h(
+          'div',
+          { style: { display: 'flex', flexDirection: 'column', gap: 2, alignItems: isStory ? 'center' : 'flex-start' } },
+          h(
+            'div',
+            { style: { display: 'flex', fontSize: isStory ? 58 : 52, fontWeight: 800, color: '#ffffff', lineHeight: 1.12 } },
+            "UZUNKÖPRÜ'NÜN KURTULUŞ"
+          ),
+          h(
+            'div',
+            { style: { display: 'flex', fontSize: isStory ? 58 : 52, fontWeight: 800, color: '#ffffff', lineHeight: 1.12 } },
+            'GÜNÜ KUTLU OLSUN'
+          )
+        ),
+        h('div', { style: { display: 'flex', marginTop: 4 } }, renderLaurelDividerSvg(isStory ? 320 : 280, gold)),
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              fontSize: isStory ? 31 : 26,
+              fontWeight: 500,
+              color: '#e5eef9',
+              lineHeight: 1.46,
+              maxWidth: isStory ? '100%' : 960,
+            },
+          },
+          specialDay.subtitle
+        )
+      ),
+      h(
+        'div',
+        {
+          style: {
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            width: '100%',
+            borderTop: '2px solid rgba(247, 207, 109, 0.50)',
+            paddingTop: isStory ? 24 : 16,
+            gap: isStory ? 16 : 8,
+          },
+        },
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              justifyContent: 'center',
+              width: '100%',
+              fontFamily: 'PlayfairItalic',
+              fontStyle: 'italic',
+              fontSize: isStory ? 34 : 26,
+              color: gold,
+              textAlign: 'center',
+            },
+          },
+          specialDay.quote
+        ),
+        h(
+          'div',
+          {
+            style: {
+              display: 'flex',
+              justifyContent: 'center',
+              width: '100%',
+              fontSize: isStory ? 26 : 22,
+              fontWeight: 800,
+              color: '#ffffff',
+              textAlign: 'center',
+            },
+          },
+          "Uzunköprü'de Yaşam © 2026"
+        )
+      )
+    )
+  );
+}
+
 export async function renderSpecialDayCardBuffer(specialDay, type = 'post') {
   const assets = await loadAssets();
   const isStory = type === 'story';
   const width = isStory ? 1080 : 1350;
   const height = isStory ? 1920 : 1080;
+
+  const mmdd = String(specialDay.dateIso || '').slice(5, 10);
+  if (mmdd === '11-10') {
+    const el10 = buildNov10MemorialElement(assets, specialDay, isStory);
+    const img10 = new ImageResponse(el10, { width, height, fonts: assets.fonts });
+    return Buffer.from(await img10.arrayBuffer());
+  }
+  if (mmdd === '11-18') {
+    const el18 = buildNov18LiberationElement(assets, specialDay, isStory);
+    const img18 = new ImageResponse(el18, { width, height, fonts: assets.fonts });
+    return Buffer.from(await img18.arrayBuffer());
+  }
+
   const palette = MOODS[specialDay.mood] || MOODS.national;
 
   const padX = isStory ? 84 : 72;
