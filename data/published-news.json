@@ -2833,6 +2833,26 @@
       "skipReason": "handled_by_dedicated_module",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-20T15:05:57.490Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0ZlTW9wcTg1SVNBWDNhYm4zV2ZCOWpkYzAxVzZGM1NGeFdaemUtZnJhWGtkZlJVM2dPeFh6TmhYRTJMR2VvMkZ4RkY2RWRkOV9aSU5NSWhVa0VaNExZelpQbHlrTTM3TEV3MjFtLUlFejg0NmhMVXUxa2s3dng2eW5VV21PU3dLMjkyNXQ1aXVZVndRYVpWVjhSRmdiOThlTVQ3c2QtbUpqYlFsc2fSAbsBQVVfeXFMUGRfSWZER29pYWJRMEdzeWdMRjFMTFRzTkI3NEYzdlE5c29xbGNUeXRGVWRMZF9PZFpid2VUNmhqR3JTU19CN3UySmVCN0YzLTJlTGI2RFRZQW83R2Z3NFdyMlAwdXJ0bnhkTEY0QzRlUlZ4V21panRUTTJuN3ZrZWdkR01rTl91bGZ1S09rYnBxX0t4UTNzSnZNcDBxR1p6R2xsWFhwS3RDcHYxOTBIOUppVmNsNC1RZy1sSQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0ZlTW9wcTg1SVNBWDNhYm4zV2ZCOWpkYzAxVzZGM1NGeFdaemUtZnJhWGtkZlJVM2dPeFh6TmhYRTJMR2VvMkZ4RkY2RWRkOV9aSU5NSWhVa0VaNExZelpQbHlrTTM3TEV3MjFtLUlFejg0NmhMVXUxa2s3dng2eW5VV21PU3dLMjkyNXQ1aXVZVndRYVpWVjhSRmdiOThlTVQ3c2QtbUpqYlFsc2fSAbsBQVVfeXFMUGRfSWZER29pYWJRMEdzeWdMRjFMTFRzTkI3NEYzdlE5c29xbGNUeXRGVWRMZF9PZFpid2VUNmhqR3JTU19CN3UySmVCN0YzLTJlTGI2RFRZQW83R2Z3NFdyMlAwdXJ0bnhkTEY0QzRlUlZ4V21panRUTTJuN3ZrZWdkR01rTl91bGZ1S09rYnBxX0t4UTNzSnZNcDBxR1p6R2xsWFhwS3RDcHYxOTBIOUppVmNsNC1RZy1sSQ?oc=5",
+      "title": "Uzunköprü'de Acı Kayıp Eski Pazarcı Karabacak Recep Hayatını Kaybetti!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-20T22:06:11.827Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/acele/204165",
+      "link": "https://edirnesonhaber.com/acele/204165",
+      "title": "Acele",
+      "cardTitle": "Fatih Mahallesi'ndeki Metruk Alan Vatandaşları Tedirgin Ediyor",
+      "snippet": "Camları kırık, Kapıları sökülmüş, Çatısı kara yamalarla dolu, Pembe zemini çatlamış, moloz yığınları köşe bucak dağılmış, Etrafında ne duvar",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-20T22:06:21.656Z"
     }
   ],
   "usedImageHashes": [
@@ -2849,5 +2869,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-20T15:05:58.189Z"
+  "lastUpdated": "2026-12-20T22:06:22.197Z"
 }
