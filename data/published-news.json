@@ -2589,6 +2589,15 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-20T06:06:21.722Z"
+    },
+    {
+      "key": "ee87699d89fdc4db",
+      "link": "https://www.facebook.com/profile.php?id=61581123808995",
+      "title": "BELEDİYEDEN KAPSAMLI BAKIM ATAĞI",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Uzunköprü Gazetesi",
+      "publishedAt": "2026-12-20T07:06:14.781Z"
     }
   ],
   "usedImageHashes": [
@@ -2605,5 +2614,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-20T06:06:22.427Z"
+  "lastUpdated": "2026-12-20T07:06:15.318Z"
 }
