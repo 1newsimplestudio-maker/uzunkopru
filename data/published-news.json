@@ -2567,6 +2567,17 @@
       "skipReason": "too_short_stub",
       "source": "Önadım Gazetesi",
       "publishedAt": "2026-12-19T22:05:46.418Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-cami-gorevlileriyle-istisare-toplantisi-gerceklestirildi-229529",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-cami-gorevlileriyle-istisare-toplantisi-gerceklestirildi-229529",
+      "title": "Edirne'de Cami Görevlileriyle İstişare Toplantısı Gerçekleştirildi",
+      "cardTitle": "Edirne'de Müftülükten İstişare Toplantısı",
+      "snippet": "Edirne İl Müftülüğünce, cami görevlilerine yönelik istişare toplantısı düzenlendi. Müftülükten yapılan açıklamaya göre, İl Müftüsü Burhan Ça",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-20T05:06:53.047Z"
     }
   ],
   "usedImageHashes": [
@@ -2583,5 +2594,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-19T22:05:47.150Z"
+  "lastUpdated": "2026-12-20T05:06:53.518Z"
 }
