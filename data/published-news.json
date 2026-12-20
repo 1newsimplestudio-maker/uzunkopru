@@ -2753,6 +2753,46 @@
       "skipReason": "requires_original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-20T11:05:58.959Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1YzcEs1TU9PcTJKaWF5Rk5iNXZwVFo3cFdta2FmRXZSZHhjZEs2ajZxTnpXdmFsZm1fTFZyZE5zdXFKeF9mYWVHcGVmcDRMV3Bxdk1Cdld1VzJaUmZPdkQySS02TDNuQkN1YjlGQVhCOEQ2VVBDc1JrZ1AyWkRiTWM3bnRVYWFkRDJtQ2RhRQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1YzcEs1TU9PcTJKaWF5Rk5iNXZwVFo3cFdta2FmRXZSZHhjZEs2ajZxTnpXdmFsZm1fTFZyZE5zdXFKeF9mYWVHcGVmcDRMV3Bxdk1Cdld1VzJaUmZPdkQySS02TDNuQkN1YjlGQVhCOEQ2VVBDc1JrZ1AyWkRiTWM3bnRVYWFkRDJtQ2RhRQ?oc=5",
+      "title": "Uzunköprü'de Çöken Ahırın Enkazında Kalan Kişi Ağır Yaralandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Zafer Gazetesi",
+      "publishedAt": "2026-12-20T12:06:09.433Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/ilce-muftusu-mahmut-ates-ten-resat-bayindir-a-ziyaret-229814",
+      "link": "https://www.batiekspres.com/gundem/ilce-muftusu-mahmut-ates-ten-resat-bayindir-a-ziyaret-229814",
+      "title": "İlçe Müftüsü Mahmut Ateş’ten Reşat Bayındır’a Ziyaret",
+      "cardTitle": "SKIPPED",
+      "skipReason": "protocol_or_empty_visit",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-20T12:06:13.749Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/istanbuldaki-yoneticiligi-birakip-lalapasaya-dondu-umit-dirikin-edirnedeki-koyunculuk-basarisi/107068",
+      "link": "https://www.edirneahval.com/edirne-haberler/istanbuldaki-yoneticiligi-birakip-lalapasaya-dondu-umit-dirikin-edirnedeki-koyunculuk-basarisi/107068",
+      "title": "İstanbul’daki Yöneticiliği Bırakıp Lalapaşa’ya Döndü: Ümit Dirik’in Edirne’deki Koyunculuk Başarısı",
+      "cardTitle": "İstanbul'u Bırakıp Köyüne Döndü Koyunculukta Büyük Başarı Yakaladı",
+      "snippet": "Boğaziçi Üniversitesi mezunu Ümit Dirik, İstanbul’daki yöneticilik kariyerini bırakıp memleketi Edirne Lalapaşa’da başladığı hayvancılıkta 5",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-20T12:06:22.948Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/edirneli-ascilik-ogrencilerinden-yarismada-buyuk-basari-229808",
+      "link": "https://www.batiekspres.com/gundem/edirneli-ascilik-ogrencilerinden-yarismada-buyuk-basari-229808",
+      "title": "Edirneli Aşçılık Öğrencilerinden Yarışmada Büyük Başarı",
+      "cardTitle": "Edirneli Aşçılık Öğrencilerinden Yarışmada Büyük Başarı",
+      "snippet": "Edirne Mesleki Eğitim Merkezi Yiyecek ve İçecek Hizmetleri Alanı Aşçılık öğrencileri Kerem Engin ve Doruk Satar, katıldıkları yarışmada elde",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-20T12:06:27.800Z"
     }
   ],
   "usedImageHashes": [
@@ -2769,5 +2809,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-20T11:05:59.507Z"
+  "lastUpdated": "2026-12-20T12:06:28.268Z"
 }
