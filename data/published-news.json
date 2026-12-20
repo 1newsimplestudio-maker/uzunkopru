@@ -2804,6 +2804,26 @@
       "source": "Edirne Sonhaber",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-20T13:06:09.572Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-aralik-ayinin-en-sicak-gununde-millet-bahcesi-ne-akin-229835",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-aralik-ayinin-en-sicak-gununde-millet-bahcesi-ne-akin-229835",
+      "title": "‎Edirne’de Aralık Ayının En Sıcak Gününde Millet Bahçesi’ne Akın",
+      "cardTitle": "Aralık Ayının En Sıcak Gününde Millet Bahçesi'ne Yoğun İlgi",
+      "snippet": "‎Edirne’de termometrelerin 17 dereceyi göstererek Aralık ayının şu ana kadarki en yüksek sıcaklığına ulaştığı hafta sonunda vatandaşlar, Söğ",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-20T14:06:02.298Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirnespor-evinde-maglup-2-1-229832",
+      "link": "https://www.batiekspres.com/edirne/edirnespor-evinde-maglup-2-1-229832",
+      "title": "‎Edirnespor Evinde Mağlup: 2-1",
+      "cardTitle": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-20T14:06:11.128Z"
     }
   ],
   "usedImageHashes": [
@@ -2820,5 +2840,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-20T13:06:10.203Z"
+  "lastUpdated": "2026-12-20T14:06:11.804Z"
 }
