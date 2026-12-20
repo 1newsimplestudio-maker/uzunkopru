@@ -2793,6 +2793,17 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-20T12:06:27.800Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirnede-coken-ahirin-enkazinda-kalan-kisi-agir-yaralandi/204344",
+      "link": "https://edirnesonhaber.com/edirnede-coken-ahirin-enkazinda-kalan-kisi-agir-yaralandi/204344",
+      "title": "Edirne'de çöken ahırın enkazında kalan kişi ağır yaralandı",
+      "cardTitle": "Uzunköprü'de Ahır Çöktü 1 Kişi Ağır Yaralandı",
+      "snippet": "EDİRNE (AA) - Edirne'nin Uzunköprü ilçesinde çöken ahırın enkazında kalan kişi ağır yaralandı.",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-20T13:06:09.572Z"
     }
   ],
   "usedImageHashes": [
@@ -2809,5 +2820,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-20T12:06:28.268Z"
+  "lastUpdated": "2026-12-20T13:06:10.203Z"
 }
