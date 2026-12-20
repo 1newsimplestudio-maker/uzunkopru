@@ -2824,6 +2824,15 @@
       "skipReason": "handled_by_dedicated_module",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-20T14:06:11.128Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/edirnespor-evinde-maglup-3/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnespor-evinde-maglup-3",
+      "link": "https://hudutgazetesi.com/spor/edirnespor-evinde-maglup-3/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnespor-evinde-maglup-3",
+      "title": "Edirnespor evinde mağlup!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-20T15:05:57.490Z"
     }
   ],
   "usedImageHashes": [
@@ -2840,5 +2849,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-20T14:06:11.804Z"
+  "lastUpdated": "2026-12-20T15:05:58.189Z"
 }
