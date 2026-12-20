@@ -2724,6 +2724,35 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-20T10:06:35.396Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUtnOWE2SXZteEQxelVCQzBqRXhwaHhyWk5qSzRULTlhemVNM3VESUt0X2xSNjNiYmxwaGhZdy1fQUpXVVZ4NUl1RFZlZTFmSVI0WTUxM0ctSERmZFVKTlJJVVBKQl9pZUZxVmwxbGxVVmNES29yaXlVaS1oNDlqNnhnUlh0dU1ZTVlMOFlIZE5oNVZ6Q2fSAZsBQVVfeXFMUHJBXzRUMXQ3SEl4UVcwRC1SRWxRWXZaTDdtU1NmaEJRUjhDdXBlNkZQYWhVZGc5QzRtTC1heWI4ZHBIUFFUN1FvUS00NnJKbTB4NjEzMG9nTU12XzVGTWt3VkRtbkYxbHlfcDdLY1dkbFRUOTVla195QzBFVXN4bGxrYzRkMDlDSzd5OWxjWmtQRnRBRDA5MXI3Qjg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUtnOWE2SXZteEQxelVCQzBqRXhwaHhyWk5qSzRULTlhemVNM3VESUt0X2xSNjNiYmxwaGhZdy1fQUpXVVZ4NUl1RFZlZTFmSVI0WTUxM0ctSERmZFVKTlJJVVBKQl9pZUZxVmwxbGxVVmNES29yaXlVaS1oNDlqNnhnUlh0dU1ZTVlMOFlIZE5oNVZ6Q2fSAZsBQVVfeXFMUHJBXzRUMXQ3SEl4UVcwRC1SRWxRWXZaTDdtU1NmaEJRUjhDdXBlNkZQYWhVZGc5QzRtTC1heWI4ZHBIUFFUN1FvUS00NnJKbTB4NjEzMG9nTU12XzVGTWt3VkRtbkYxbHlfcDdLY1dkbFRUOTVla195QzBFVXN4bGxrYzRkMDlDSzd5OWxjWmtQRnRBRDA5MXI3Qjg?oc=5",
+      "title": "UZUNKÖPRÜ'DE 40 POLİSLE ŞOK UYGULAMA: 489 KİŞİ SORGULANDI",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Edirne Haber Gazetesi",
+      "publishedAt": "2026-12-20T11:05:48.593Z"
+    },
+    {
+      "key": "c2e183af3b853ab2",
+      "link": "https://www.facebook.com/edirnebelediyebaskanligi",
+      "title": "ATATÜRK HEYKELLERİ SERGİSİ EDİRNE’DE!",
+      "cardTitle": "ATATÜRK HEYKELLERİ SERGİSİ EDİRNE'DE AÇILIYOR",
+      "snippet": "ATATÜRK HEYKELLERİ SERGİSİ EDİRNE’DE! Gazi Mustafa Kemal Atatürk’ün Edirne’ye gelişinin 96. yıl dönümünde, “Atatürk Heykelleri: Cesaret ve İ",
+      "visualMode": "custom_card",
+      "source": "T.C. Edirne Belediye Başkanlığı",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-20T11:05:58.774Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/minikler-yilbasi-kapi-suslerini-elleriyle-hazirladi-229793",
+      "link": "https://www.batiekspres.com/edirne/minikler-yilbasi-kapi-suslerini-elleriyle-hazirladi-229793",
+      "title": "‎Minikler Yılbaşı Kapı Süslerini Elleriyle Hazırladı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-20T11:05:58.959Z"
     }
   ],
   "usedImageHashes": [
@@ -2740,5 +2769,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-20T10:06:36.277Z"
+  "lastUpdated": "2026-12-20T11:05:59.507Z"
 }
