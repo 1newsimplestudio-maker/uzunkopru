@@ -2578,6 +2578,17 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-20T05:06:53.047Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-hayvan-nakli-yapanlara-yonelik-egitim-duzenlendi-229499",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-hayvan-nakli-yapanlara-yonelik-egitim-duzenlendi-229499",
+      "title": "Edirne'de Hayvan Nakli Yapanlara Yönelik Eğitim Düzenlendi",
+      "cardTitle": "Hayvan Nakli Yapanlara Eğitim Verildi",
+      "snippet": "Edirne'de canlı hayvan ticareti yapan satıcılar ile hayvan nakliyesinde görev alan sürücü, bakıcı ve nakliyecilere yönelik eğitim gerçekleşt",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-20T06:06:21.722Z"
     }
   ],
   "usedImageHashes": [
@@ -2594,5 +2605,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-20T05:06:53.518Z"
+  "lastUpdated": "2026-12-20T06:06:22.427Z"
 }
