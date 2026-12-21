@@ -2973,6 +2973,57 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-21T10:06:05.175Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/iyi-seneler-beyaa-gulumsetti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iyi-seneler-beyaa-gulumsetti",
+      "link": "https://hudutgazetesi.com/guncel/iyi-seneler-beyaa-gulumsetti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iyi-seneler-beyaa-gulumsetti",
+      "title": "“İYİ SENELER BEYAA” gülümsetti",
+      "cardTitle": "Edirne'de Yılbaşı Hazırlıkları 'Beyaa' Söylemiyle Renklendi",
+      "snippet": "Edirne Belediyesi Kültür Müdürlüğü sorumluluğunda hizmet veren Anıt Kafe, yeni yıl öncesinde süslenmeye başladı. Kafenin camına asılan “İYİ ",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T11:06:17.722Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-40-yildir-suren-iki-kadastro-davasi-karara-baglandi-229973",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-40-yildir-suren-iki-kadastro-davasi-karara-baglandi-229973",
+      "title": "Edirne'de 40 Yıldır Süren İki Kadastro Davası Karara Bağlandı",
+      "cardTitle": "Edirne'de 40 Yıllık Kadastro Davaları Sonuca Bağlandı",
+      "snippet": "\"Sıfır Kadastro Dosyası\" ve \"Sıfır Gecikmeli Yargı\" hedefleri doğrultusunda yürütülen çalışmalar kapsamında Edirne Kadastro Mahkemesinde top",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T11:06:23.701Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/rafet-el-romandan-memleketi-edirneye-ozel-tanitim/204444",
+      "link": "https://edirnesonhaber.com/rafet-el-romandan-memleketi-edirneye-ozel-tanitim/204444",
+      "title": "Rafet El Roman’dan memleketi Edirne’ye özel tanıtım",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-21T11:06:34.117Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-tiyatroda-yeni-bir-donem-basladi/107083",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-tiyatroda-yeni-bir-donem-basladi/107083",
+      "title": "Edirne’de Tiyatroda Yeni Bir Dönem Başladı!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-21T11:06:34.625Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/edirneden-galatasaray-a-takimina/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirneden-galatasaray-a-takimina",
+      "link": "https://hudutgazetesi.com/spor/edirneden-galatasaray-a-takimina/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirneden-galatasaray-a-takimina",
+      "title": "Edirne’den Galatasaray A Takımı’na!",
+      "cardTitle": "Edirneli Genç Futbolcu Galatasaray A Takımı'nda",
+      "snippet": "Olgay GÜLER Edirne Birlik Spor Kulübü’nden, 2023 yılında Galatasaray Spor Kulübü’ne transfer olan Yağız Kaan Bilgili, sarı kırmızılıların A ",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T11:06:43.305Z"
     }
   ],
   "usedImageHashes": [
@@ -2989,5 +3040,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-21T10:06:05.893Z"
+  "lastUpdated": "2026-12-21T11:06:43.837Z"
 }
