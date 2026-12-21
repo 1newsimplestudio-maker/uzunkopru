@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/tcdd-edirneye-kpss-sartsiz-3-surekli-isci-alacak/203272",
-      "title": "TCDD Edirne’ye KPSS şartsız 3 sürekli işçi alacak",
-      "cardTitle": "TCDD EDİRNE'YE KPSS ŞARTSIZ 3 SÜREKLİ İŞÇİ ALACAK",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-16T11:16:19.489Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-286-bilirkisi-yemin-etti-228968",
       "title": "Edirne'de 286 Bilirkişi Yemin Etti",
       "cardTitle": "EDİRNE GENELİNDE 286 BİLİRKİŞİ YEMİN EDEREK BAŞLADI",
@@ -3138,6 +3130,17 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-21T21:06:24.285Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-yanginda-yurekleri-isitan-bayrak-hassasiyeti-230081",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-yanginda-yurekleri-isitan-bayrak-hassasiyeti-230081",
+      "title": "Edirne’de Yangında Yürekleri Isıtan Bayrak Hassasiyeti",
+      "cardTitle": "Yangın Yerinde Türk Bayrağına Hassasiyet Gösterildi",
+      "snippet": "Edirne’de bir kümeste çıkan yangına müdahale eden itfaiye ekipleri, duvardaki Türk bayrağını öperek güvenli yere aldıktan sonra alevleri sön",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T23:05:55.680Z"
     }
   ],
   "usedImageHashes": [
@@ -3156,5 +3159,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-21T21:06:25.133Z"
+  "lastUpdated": "2026-12-21T23:05:56.201Z"
 }
