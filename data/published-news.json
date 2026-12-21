@@ -1,54 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/asayis/kesan-da-koruyucu-annenin-e-nabiz-hesabindaki-bilgileri-degistirildi-228614",
-      "title": "Keşan’da Koruyucu Annenin E-Nabız Hesabındaki Bilgileri Değiştirildi",
-      "cardTitle": "KEŞAN'DA KORUYUCU ANNENİN E-NABIZ ŞOKU",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-15T08:16:11.144Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/trakya-universitesi-nde-projeler-sergiyle-tanitildi-228638",
-      "title": "‎Trakya Üniversitesi’nde Projeler Sergiyle Tanıtıldı",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE PROJE SERGİSİ AÇILDI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-15T09:16:07.869Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/edirne-deki-3-tumulus-icin-karar-228653",
-      "title": "Edirne’deki 3 Tümülüs İçin Karar",
-      "cardTitle": "LALAPAŞA'DAKİ 3 TÜMÜLÜS İÇİN ARKEOLOJİK SİT ALANI KARARI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-15T10:16:22.048Z"
-    },
-    {
-      "link": "https://edirnesonhaber.com/yoresel-urun-pazarina-konteyner-tepkisi/202980",
-      "title": "Yöresel Ürün Pazarı’na konteyner tepkisi",
-      "cardTitle": "İPSALA'DA YÖRESEL ÜRÜN PAZARI PROJESİNE KONTEYNER TEPKİSİ",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-15T11:15:59.729Z"
-    },
-    {
-      "link": "https://hudutgazetesi.com/saglik/kesanda-organ-bagisi-egitimi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kesanda-organ-bagisi-egitimi",
-      "title": "Keşan'da organ bağışı eğitimi",
-      "cardTitle": "KEŞAN'DA ORGAN BAĞIŞI HALK EĞİTİMİ DÜZENLENECEK",
-      "visualMode": "original_photo",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-15T12:16:10.117Z"
-    },
-    {
-      "link": "https://hudutgazetesi.com/guncel/edirnede-arac-sayisi-218-bini-asti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnede-arac-sayisi-218-bini-asti",
-      "title": "Edirne’de araç sayısı 218 bini aştı",
-      "cardTitle": "EDİRNE'DE ARAÇ SAYISI 218 BİNİ AŞTI",
-      "visualMode": "original_photo",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-15T13:16:12.730Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/eybaldan-ihtiyac-sahiplerine-el-emegi-destek/203026",
       "title": "EYBAL’dan ihtiyaç sahiplerine el emeği destek",
       "cardTitle": "YILDIRIM BEYAZIT ANADOLU LİSESİ'NDEN KIZILAY'A ANLAMLI DESTEK",
@@ -3110,6 +3062,68 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-21T14:06:40.348Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbGxlMDRncGhZYTFEV1hKTmJrZzR5WnplZC1LNk9CUHg1TXUzbTQwWmVGak5RbTR5OEhiSGloR1kzdTU0eVp6WlQ1UmhOVWg4T2E4UDBGUUlSM3RvcV9aaE93UGdBSnBRbE94U0s2MDA5NXdkSlNieTdsa0VaS2ExSWM3ZnAtUkhfVldHNGtZVDlvUEZtQ25sS3FzTEp0UG9SanlENEQ1dkZVTVJVeGJTbExOZEcyV1dKWGk3cg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbGxlMDRncGhZYTFEV1hKTmJrZzR5WnplZC1LNk9CUHg1TXUzbTQwWmVGak5RbTR5OEhiSGloR1kzdTU0eVp6WlQ1UmhOVWg4T2E4UDBGUUlSM3RvcV9aaE93UGdBSnBRbE94U0s2MDA5NXdkSlNieTdsa0VaS2ExSWM3ZnAtUkhfVldHNGtZVDlvUEZtQ25sS3FzTEp0UG9SanlENEQ1dkZVTVJVeGJTbExOZEcyV1dKWGk3cg?oc=5",
+      "title": "Uzunköprü'de 8 Milyar Liralık Yatırıma Rağmen Ergene Nehri Kirliliği Devam Ediyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "ajansturkhaber.com",
+      "publishedAt": "2026-12-21T15:06:05.031Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc1pjczJhY1hhTUpEdWtBVWRza2w0cnhiMUFBYUxCYmJVMjNmM29KZ1FDdHJUTnRoSENRTGNEcTBCVlN1a3RrZnR1aVR4Tm9oUE1IdnE0WHd6T0d5cnBEaXhoUVp1Q2lkbkFrQ0NLZzJWZEg3QS1aUlBYTUh4ai1seFN5YzV3dVBpVDJzc2JHUkRabjY1cnczeVpR0gGnAUFVX3lxTFA3bmIwZDRxUW5CZnVONkw3MXAwTDBhQmVLZWtGbXEzSnBDRENNVEY5OHhzZWphdFo1SW9Fc2owR19iMVp3Z1BqYy1PMGVxalRfd0lZY2Z0dklHTjRBQTE1aXFvMVhyM1dDWlM0WmVrdlhoS3Q3V1lkT1k4YXg1SXdnM1UzSmlsZUd4bjc2Ym5MS2ttSXU1X0tjeUhpYjcxOF8zZ01jRmk4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc1pjczJhY1hhTUpEdWtBVWRza2w0cnhiMUFBYUxCYmJVMjNmM29KZ1FDdHJUTnRoSENRTGNEcTBCVlN1a3RrZnR1aVR4Tm9oUE1IdnE0WHd6T0d5cnBEaXhoUVp1Q2lkbkFrQ0NLZzJWZEg3QS1aUlBYTUh4ai1seFN5YzV3dVBpVDJzc2JHUkRabjY1cnczeVpR0gGnAUFVX3lxTFA3bmIwZDRxUW5CZnVONkw3MXAwTDBhQmVLZWtGbXEzSnBDRENNVEY5OHhzZWphdFo1SW9Fc2owR19iMVp3Z1BqYy1PMGVxalRfd0lZY2Z0dklHTjRBQTE1aXFvMVhyM1dDWlM0WmVrdlhoS3Q3V1lkT1k4YXg1SXdnM1UzSmlsZUd4bjc2Ym5MS2ttSXU1X0tjeUhpYjcxOF8zZ01jRmk4?oc=5",
+      "title": "Uzunköprü'de Acı Kayıp! \"Terzi Mustafa\" Hayatını Kaybetti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-21T15:06:05.031Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/bulgaristan-dan-edirne-ye-hafta-ici-de-alisveris-turu-230066",
+      "link": "https://www.batiekspres.com/edirne/bulgaristan-dan-edirne-ye-hafta-ici-de-alisveris-turu-230066",
+      "title": "Bulgaristan’dan Edirne’ye Hafta İçi de Alışveriş Turu",
+      "cardTitle": "Bulgaristan'dan Edirne'ye Hafta İçi Alışveriş Akını",
+      "snippet": "Edirne’de bir AVM önünde görülen Bulgaristan plakalı tur araçları dikkat çekerken, Bulgar ziyaretçilerin hafta içi de alışveriş için kenti t",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T15:06:19.398Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/ataturkun-edirneye-gelisinin-96-yili-baskan-gencandan-cumhuriyet-ve-miras-vurgusu/107073",
+      "link": "https://www.edirneahval.com/edirne-haberler/ataturkun-edirneye-gelisinin-96-yili-baskan-gencandan-cumhuriyet-ve-miras-vurgusu/107073",
+      "title": "Atatürk’ün Edirne’ye Gelişinin 96. Yılı: Başkan Gencan’dan Cumhuriyet ve Miras Vurgusu",
+      "cardTitle": "Atatürk'ün Edirne'ye Gelişinin 96. Yıl Dönümü Kutlandı",
+      "snippet": "Edirne Belediye Başkanı Filiz Gencan, Gazi Mustafa Kemal Atatürk’ün Edirne’ye gelişinin 96. yıl dönümü dolayısıyla mesaj yayımladı; tarihi b",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-2.5-flash",
+      "publishedAt": "2026-12-21T15:06:34.201Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/kesan-ilce-milli-egitim-muduru-kemik-ten-okul-ziyareti-230063",
+      "link": "https://www.batiekspres.com/gundem/kesan-ilce-milli-egitim-muduru-kemik-ten-okul-ziyareti-230063",
+      "title": "Keşan İlçe Milli Eğitim Müdürü Kemik'ten Okul Ziyareti",
+      "cardTitle": "Keşan'da Okul Ziyareti Gerçekleştirildi",
+      "snippet": "Keşan İlçe Milli Eğitim Müdürü Sercan Kemik, İlhami Ertem Mesleki ve Teknik Anadolu Lisesini ziyaret etti. İlçe Milli Eğitim Müdürlüğünden y",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T15:06:41.399Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/sarosun-su-altindaki-tarihi-hazineleri-dalis-tutkunlarini-buyuluyor/107095",
+      "link": "https://www.edirneahval.com/edirne-haberler/sarosun-su-altindaki-tarihi-hazineleri-dalis-tutkunlarini-buyuluyor/107095",
+      "title": "Saros’un Su Altındaki Tarihi Hazineleri Dalış Tutkunlarını Büyülüyor!",
+      "cardTitle": "Saros'un Su Altı Hazineleri Dalış Tutkunlarını Bekliyor",
+      "snippet": "Saros’un Su Altındaki Tarihi Hazineleri Dalış Tutkunlarını Büyülüyor!",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T15:06:48.526Z"
     }
   ],
   "usedImageHashes": [
@@ -3128,5 +3142,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-21T14:06:40.992Z"
+  "lastUpdated": "2026-12-21T15:06:49.309Z"
 }
