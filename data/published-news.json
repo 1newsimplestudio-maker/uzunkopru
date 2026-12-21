@@ -1,30 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-kavsaklardaki-sus-havuzlarinin-suyu-kesildi-228509",
-      "title": "Edirne’de Kavşaklardaki Süs Havuzlarının Suyu Kesildi",
-      "cardTitle": "EDİRNE'DE KAVŞAKLARDAKİ SÜS HAVUZLARININ SUYU KESİLDİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-14T16:16:06.947Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/et-donerde-tespit-edildi-tavuk-doner-satislarini-da-dusurdu-228494",
-      "title": "Et Dönerde Tespit Edildi, Tavuk Döner Satışlarını da Düşürdü",
-      "cardTitle": "EDİRNE'DE DÖNER SEKTÖRÜNDE TAŞŞİŞ ENDİŞESİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-14T17:16:10.316Z"
-    },
-    {
-      "link": "https://edirnesonhaber.com/edirnede-aile-ve-sosyal-hizmetler-il-mudurlugunden-farkindalik-egitimi/202816",
-      "title": "Edirne'de Aile ve Sosyal Hizmetler İl Müdürlüğünden farkındalık eğitimi",
-      "cardTitle": "EDİRNE'DE EBEVEYNLİK VE ŞİDDETLE MÜCADELE EĞİTİMLERİ SÜRÜYOR",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-14T20:16:04.276Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/efod-dan-hayattan-kesitler-sergisi-228521",
       "title": "EFOD’dan “Hayattan Kesitler” Sergisi",
       "cardTitle": "EFOD'DAN \"HAYATTAN KESİTLER\" FOTOĞRAF SERGİSİ AÇILDI",
@@ -3073,6 +3049,57 @@
       "skipReason": "insufficient_importance_or_fluff",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-21T12:06:17.756Z"
+    },
+    {
+      "key": "10915cd90e1764ed",
+      "link": "https://www.facebook.com/UTSO22",
+      "title": "Cumhuriyet Halk Partisi (CHP) Edirne İl Başkanı Özlem Becan, CHP Uzunköprü İlçe Başkanı Derya Bıçkı ve il-ilçe yönetim kurulu üyeleri, Yönet",
+      "cardTitle": "UTSO'ya Siyasi Heyetten Kurumsal Ziyaret Gerçekleşti",
+      "snippet": "Cumhuriyet Halk Partisi (CHP) Edirne İl Başkanı Özlem Becan, CHP Uzunköprü İlçe Başkanı Derya Bıçkı ve il-ilçe yönetim kurulu üyeleri, Yönet",
+      "visualMode": "original_photo",
+      "source": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T13:05:56.430Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFkyeFNrc2ZWRzZjczdNamlhZXAweTJOUklwaEZscVRlS0doaXcxcHJFdF8tZHoxdi1WT0Jfbjloa20zOVpSVktfdG4zM1ZUTEwzcHR2TnA5OWtsMF9EdFNXZkcxSllFNzhDR2FELTZ6NEI4cUJNSWdsaU9lbGJPRjY0d0NwLXh5UnQtcEVVOWozYXhpVHlqaVJKN1JvTjVxU1U3QW5BSEZzRTBZRmFxT3d2T3lUMFU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFkyeFNrc2ZWRzZjczdNamlhZXAweTJOUklwaEZscVRlS0doaXcxcHJFdF8tZHoxdi1WT0Jfbjloa20zOVpSVktfdG4zM1ZUTEwzcHR2TnA5OWtsMF9EdFNXZkcxSllFNzhDR2FELTZ6NEI4cUJNSWdsaU9lbGJPRjY0d0NwLXh5UnQtcEVVOWozYXhpVHlqaVJKN1JvTjVxU1U3QW5BSEZzRTBZRmFxT3d2T3lUMFU?oc=5",
+      "title": "Ergene Havzası'ndaki 8 milyar TL yatırıma rağmen Uzunköprü'de kirlilik sürüyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Yorumla.Net",
+      "publishedAt": "2026-12-21T13:05:56.430Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/baskan-ozcan-700-evler-toki-site-yonetimini-agirladi-230027",
+      "link": "https://www.batiekspres.com/gundem/baskan-ozcan-700-evler-toki-site-yonetimini-agirladi-230027",
+      "title": "Başkan Özcan, 700 Evler TOKİ Site Yönetimini Ağırladı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "trivial_protocol_visit",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-21T13:06:00.542Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-pazari-nda-narenciye-bollugu-230021",
+      "link": "https://www.batiekspres.com/edirne/edirne-pazari-nda-narenciye-bollugu-230021",
+      "title": "Edirne Pazarı’nda Narenciye Bolluğu",
+      "cardTitle": "Edirne Pazarı'nda Narenciye Bolluğu Fiyatlar Dikkat Çekti",
+      "snippet": "Edirne’de bugün kurulan Pazartesi Pazarı’nda narenciye bolluğu dikkat çekti. Kış mevsiminde vitamin deposu olarak bilinen portakal ve mandal",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T13:06:11.463Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/edirne-de-afetlere-hazirlik-ve-kurumlar-arasi-koordinasyon-toplantisi-yapildi-230018",
+      "link": "https://www.batiekspres.com/gundem/edirne-de-afetlere-hazirlik-ve-kurumlar-arasi-koordinasyon-toplantisi-yapildi-230018",
+      "title": "Edirne'de Afetlere Hazırlık ve Kurumlar Arası Koordinasyon Toplantısı Yapıldı",
+      "cardTitle": "Edirne'de Afet Koordinasyon Toplantısı Gerçekleştirildi",
+      "snippet": "Edirne'de afetlere hazırlık ve kurumlar arası koordinasyon toplantısı gerçekleştirildi. Edirne Belediyesinden yapılan açıklamaya göre, Beled",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T13:06:16.501Z"
     }
   ],
   "usedImageHashes": [
@@ -3080,14 +3107,16 @@
     "6ac5156bcdd70b049bc2999c5e50a52e8fd7607a",
     "ea80414f1c9a441bef8b89f9740b7d9426550d2c",
     "adf48d5774947ad739bf571e401ac0efb49df626",
-    "23a9a92712f4cbee464b73e345318106d907a1ae"
+    "23a9a92712f4cbee464b73e345318106d907a1ae",
+    "9d8b0acd445c7575b3aae7fb63eae5c27047507d"
   ],
   "usedImageUrls": [
     "fb:958141279_18421603450093570_1060042167144697414_n.jpg",
     "fb:935259542_1614486304038283_1953698592537668093_n.jpg",
     "fb:935262907_4617962865188779_4519652699092099235_n.jpg",
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
-    "fb:958141712_1559834372648766_7273455380957778467_n.png"
+    "fb:958141712_1559834372648766_7273455380957778467_n.png",
+    "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-21T12:06:18.328Z"
+  "lastUpdated": "2026-12-21T13:06:17.085Z"
 }
