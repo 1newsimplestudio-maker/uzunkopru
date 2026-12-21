@@ -2895,6 +2895,15 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-21T05:06:18.003Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1EtcXZ2TGptdXVsbmNWS3NJbWF5R2RsOVZrQ3Z1RW4tTGVZSzd2TUNQRmZaR092YnNFZEQyLVBqSlUzV0pUcHE4TWxxbmozRTZmdjJmal93dS1POHluT29TSDVuejdPTnhLS1RNQmxoY2dDMHRCcm5nQVpKVUdOMzhiODkteWRRV1hqbUdjWnhDWmxiYnlqWElMUUREU1BvX1RnN25YM1TSAbYBQVVfeXFMT2xHWVN2dC10N0Q5RzhleHZYeEZZdko1eEdQaTVYeVFvam1FamRlUWtNakZXQ2o2WVQxZnJPOVUyLTg5UWtzNFdrLWVYclFncS1Oa3A1VTd1aURNb1gtbEdYbTd3OHM4cTIyTDM4SUZqR1djak9ZMlRJQ25MVjBTS01fRmZGcXdOZWdTOUtZQk9xV1ZvY1JqdDRBNXhQcDVBb0JXUUFtWTVxLWoxWlN3UG42RHRNRWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1EtcXZ2TGptdXVsbmNWS3NJbWF5R2RsOVZrQ3Z1RW4tTGVZSzd2TUNQRmZaR092YnNFZEQyLVBqSlUzV0pUcHE4TWxxbmozRTZmdjJmal93dS1POHluT29TSDVuejdPTnhLS1RNQmxoY2dDMHRCcm5nQVpKVUdOMzhiODkteWRRV1hqbUdjWnhDWmxiYnlqWElMUUREU1BvX1RnN25YM1TSAbYBQVVfeXFMT2xHWVN2dC10N0Q5RzhleHZYeEZZdko1eEdQaTVYeVFvam1FamRlUWtNakZXQ2o2WVQxZnJPOVUyLTg5UWtzNFdrLWVYclFncS1Oa3A1VTd1aURNb1gtbEdYbTd3OHM4cTIyTDM4SUZqR1djak9ZMlRJQ25MVjBTS01fRmZGcXdOZWdTOUtZQk9xV1ZvY1JqdDRBNXhQcDVBb0JXUUFtWTVxLWoxWlN3UG42RHRNRWc?oc=5",
+      "title": "Uzunköprü'de Öğrencilere Tarih ve Değerler Bilinci Kazandırılıyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-21T06:06:07.313Z"
     }
   ],
   "usedImageHashes": [
@@ -2911,5 +2920,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-21T05:06:18.703Z"
+  "lastUpdated": "2026-12-21T06:06:08.704Z"
 }
