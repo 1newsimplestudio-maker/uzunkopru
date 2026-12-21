@@ -4,7 +4,7 @@
       "2026-12-19T12:31:33+00:00"
     ],
     "deploy-pages": [
-      "2026-12-20T18:41:54+00:00"
+      "2026-12-21T18:42:05+00:00"
     ]
   },
   "history": [
@@ -21,6 +21,15 @@
       "at": "2026-12-20T18:41:57+00:00",
       "workflow": "Uzunkopru Arayuz (GitHub Pages)",
       "runId": "50664544616",
+      "category": "AI_CODE_HEAL",
+      "status": "ℹ️ Teşhis Raporu (Otomatik Kod Yaması Yok)",
+      "changedFiles": [],
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-21T18:42:07+00:00",
+      "workflow": "Uzunkopru Arayuz (GitHub Pages)",
+      "runId": "50871741146",
       "category": "AI_CODE_HEAL",
       "status": "ℹ️ Teşhis Raporu (Otomatik Kod Yaması Yok)",
       "changedFiles": [],
