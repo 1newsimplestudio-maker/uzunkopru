@@ -1,22 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/eybaldan-ihtiyac-sahiplerine-el-emegi-destek/203026",
-      "title": "EYBAL’dan ihtiyaç sahiplerine el emeği destek",
-      "cardTitle": "YILDIRIM BEYAZIT ANADOLU LİSESİ'NDEN KIZILAY'A ANLAMLI DESTEK",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-15T14:16:23.614Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-parktaki-tel-citler-calindi-228749",
-      "title": "Edirne’de Parktaki Tel Çitler Çalındı",
-      "cardTitle": "EDİRNE'DE PARKIN ÇİTLERİ ÇALINDI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-15T15:16:14.233Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-kanser-hastasi-icin-mahkemeden-kritik-karar-228746",
       "title": "‎Edirne'de Kanser Hastası İçin Mahkemeden Kritik Karar",
       "cardTitle": "EDİRNE'DE KANSER HASTASI İÇİN MAHKEMEDEN EMSAL KARAR",
@@ -3124,6 +3108,24 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-21T15:06:48.526Z"
+    },
+    {
+      "key": "246262bf500a482e",
+      "link": "https://www.facebook.com/uzunkoprubel",
+      "title": "İşimiz Gücümüz Uzunköprü. 🚧",
+      "cardTitle": "SKIPPED",
+      "skipReason": "UZUNKÖPRÜ BELEDİYESİ FAALİYET RAPORU",
+      "source": "Uzunköprü Belediyesi",
+      "publishedAt": "2026-12-21T16:06:19.480Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTUlkMXV2WFQ0QUxvc3VrTzVKNU1XU2lzTUFFRXlacGk2a0prLUpnYld0Zks0RURsRHF3dDRiblVwZkdnSFpta0pQQ29JaVB2U01LSi1NdGs5czd4Q3lSODFBN2tJd3d4SHdHNEEyMTExbGU3RHlrMnJGMmtxalR0TUgxNVlRbmhJMmV2TXhOMDdXT0I4SXlFS0RoYjBTcU13Mm5nRmQtemJibmhCeEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTUlkMXV2WFQ0QUxvc3VrTzVKNU1XU2lzTUFFRXlacGk2a0prLUpnYld0Zks0RURsRHF3dDRiblVwZkdnSFpta0pQQ29JaVB2U01LSi1NdGs5czd4Q3lSODFBN2tJd3d4SHdHNEEyMTExbGU3RHlrMnJGMmtxalR0TUgxNVlRbmhJMmV2TXhOMDdXT0I4SXlFS0RoYjBTcU13Mm5nRmQtemJibmhCeEE?oc=5",
+      "title": "Edirne’de 10 bin safran soğanı toprakla buluştu",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "DHA | Demirören Haber Ajansı",
+      "publishedAt": "2026-12-21T16:06:19.480Z"
     }
   ],
   "usedImageHashes": [
@@ -3142,5 +3144,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-21T15:06:49.309Z"
+  "lastUpdated": "2026-12-21T16:06:20.141Z"
 }
