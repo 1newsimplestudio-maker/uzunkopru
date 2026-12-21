@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/balkan-onkoloji-hastanesi-nin-ek-binasi-gun-sayiyor-228725",
-      "title": "Balkan Onkoloji Hastanesi’nin Ek Binası Gün Sayıyor",
-      "cardTitle": "BALKAN ONKOLOJİ HASTANESİ EK BİNASINDA SONA GELİNDİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-15T19:16:06.150Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/orlak-gunluk-26-bin-ziyaretci-agirliyoruz-228689",
       "title": "‎Orlak: “Günlük 26 Bin Ziyaretçi Ağırlıyoruz”",
       "cardTitle": "EDİRNE'DE KAPALI AVM'LERDE YOĞUNLUK ARTTI",
@@ -3128,6 +3120,15 @@
       "skipReason": "too_short_stub",
       "source": "gazetegundem.tr",
       "publishedAt": "2026-12-21T17:06:00.154Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdURfYlV2Mkh4UGNlVXZiTk9MUWZjXzdEU3NFeTZSQmV2ZXVGajNEdjVSN202VkFsdVNIZmo1RnpaTGN4T0U1N0Zudzd2akdYQjUxYmE1VDdDa3pXWVZMUm8tZ29tWUx5YjZmOVRvUjJOakRwUEZGeHQ3NHlBVU5IODRuaTRfZ2hqWlRoOGdadHpKUUhJTjROOVhvRjJZTE9jVXRoSjZoN1RQbEtDekdaN1JfeWk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdURfYlV2Mkh4UGNlVXZiTk9MUWZjXzdEU3NFeTZSQmV2ZXVGajNEdjVSN202VkFsdVNIZmo1RnpaTGN4T0U1N0Zudzd2akdYQjUxYmE1VDdDa3pXWVZMUm8tZ29tWUx5YjZmOVRvUjJOakRwUEZGeHQ3NHlBVU5IODRuaTRfZ2hqWlRoOGdadHpKUUhJTjROOVhvRjJZTE9jVXRoSjZoN1RQbEtDekdaN1JfeWk?oc=5",
+      "title": "Edirne’de 10 bin safran soğanı toprakla buluştu",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Milliyet",
+      "publishedAt": "2026-12-21T19:05:53.335Z"
     }
   ],
   "usedImageHashes": [
@@ -3146,5 +3147,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-21T17:06:00.854Z"
+  "lastUpdated": "2026-12-21T19:05:53.938Z"
 }
