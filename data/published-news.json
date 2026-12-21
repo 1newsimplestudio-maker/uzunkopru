@@ -2944,6 +2944,35 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-21T09:05:56.406Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNUXNqbXpxaldoSE5ERWpfVDYtQ3U1aEljUkRpX0tzZDZLMlEtUHprZ25oQkVBMXhVX0RJTmdpbTFzc2w4R1hSajJrLUwyczhQWG1XWnEyUENieEc0ZzhxSVBGc0hTRTgxdjdmQzdwLUk1NzA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNUXNqbXpxaldoSE5ERWpfVDYtQ3U1aEljUkRpX0tzZDZLMlEtUHprZ25oQkVBMXhVX0RJTmdpbTFzc2w4R1hSajJrLUwyczhQWG1XWnEyUENieEc0ZzhxSVBGc0hTRTgxdjdmQzdwLUk1NzA?oc=5",
+      "title": "Uzunköprü’de Ergene Alarmı sürüyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Keşan Postası",
+      "publishedAt": "2026-12-21T10:05:51.032Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/balkanli-edirne-cumhuriyetin-kazanimlarini-yureginde-tasiyor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=balkanli-edirne-cumhuriyetin-kazanimlarini-yureginde-tasiyor",
+      "link": "https://hudutgazetesi.com/guncel/balkanli-edirne-cumhuriyetin-kazanimlarini-yureginde-tasiyor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=balkanli-edirne-cumhuriyetin-kazanimlarini-yureginde-tasiyor",
+      "title": "Balkanlı: Edirne Cumhuriyet’in kazanımlarını yüreğinde taşıyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-21T10:05:56.347Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/tema-vakfi-edirne-il-temsilciliginden-ogrencilere-iklim-ve-biyolojik-cesitlilik-etkinligi/107080",
+      "link": "https://www.edirneahval.com/edirne-haberler/tema-vakfi-edirne-il-temsilciliginden-ogrencilere-iklim-ve-biyolojik-cesitlilik-etkinligi/107080",
+      "title": "TEMA Vakfı Edirne İl Temsilciliği’nden Öğrencilere İklim Ve Biyolojik Çeşitlilik Etkinliği",
+      "cardTitle": "TEMA Vakfı'ndan Öğrencilere İklim ve Doğa Eğitimi",
+      "snippet": "TEMA Vakfı Edirne İl Temsilcisi Şirin Çoğal, Özel Edirne Meriç Koleji Ortaokulu öğrencilerine biyolojik çeşitlilik, ekosistemlerin korunması",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T10:06:05.175Z"
     }
   ],
   "usedImageHashes": [
@@ -2960,5 +2989,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-21T09:05:57.061Z"
+  "lastUpdated": "2026-12-21T10:06:05.893Z"
 }
