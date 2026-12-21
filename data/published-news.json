@@ -3024,6 +3024,55 @@
       "source": "Hudut Gazetesi",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-21T11:06:43.305Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/uzunkopru-belediyesi-nden-pazar-esnafina-sicak-corba-ikrami-229979",
+      "link": "https://www.batiekspres.com/gundem/uzunkopru-belediyesi-nden-pazar-esnafina-sicak-corba-ikrami-229979",
+      "title": "Uzunköprü Belediyesi’nden Pazar Esnafına Sıcak Çorba İkramı",
+      "cardTitle": "Pazar Esnafına Sıcak Çorba İkramı",
+      "snippet": "Uzunköprü Belediyesi, sabahın erken saatlerinde Pazartesi Pazarı’nda tezgâh açan esnafa sıcak çorba ikramında bulundu. Belediye Başkanı Ediz",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T12:06:08.604Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaktrVy1tSUdjV05zSlpZN0ZyQmtpZm14dUpwQkRzUlM3MTBIRnRQQmpOS09aaGZmU0lzbzJ6ZWZhcHpmT0VEbzR5WGtKQXpwMzN3MEk3eGY5MExvN0hHY0N0TG5RWk9XYXJHVzc1OC1JNVpROWlEOF9wYTNnZDJIMGxBSk5xZGR5T2RiYzcwWXBVM25VZmxDaEc5T3ZTTmVW?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaktrVy1tSUdjV05zSlpZN0ZyQmtpZm14dUpwQkRzUlM3MTBIRnRQQmpOS09aaGZmU0lzbzJ6ZWZhcHpmT0VEbzR5WGtKQXpwMzN3MEk3eGY5MExvN0hHY0N0TG5RWk9XYXJHVzc1OC1JNVpROWlEOF9wYTNnZDJIMGxBSk5xZGR5T2RiYzcwWXBVM25VZmxDaEc5T3ZTTmVW?oc=5",
+      "title": "Uzunköprü'de 8 milyar TL'lik yatırıma rağmen kirlilik endişesi sürüyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Ereğli Önder Gazetesi",
+      "publishedAt": "2026-12-21T12:06:08.604Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWJ3TmVheUxRZXZCb2MzNGZVNnZYQ2h4bC1iNF94MEU0UVAydDFhLXVuNUF4T3ZoNlNuUW5aS1dRb0JsZm9FUXdIRUxnQnpCU1htVEJJRzB2WTJKY28wenl0X2UtTVozTTRWLUFIaVUxeGlDQUJHMnNpOWxIZUQxQTNkVXUwYTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWJ3TmVheUxRZXZCb2MzNGZVNnZYQ2h4bC1iNF94MEU0UVAydDFhLXVuNUF4T3ZoNlNuUW5aS1dRb0JsZm9FUXdIRUxnQnpCU1htVEJJRzB2WTJKY28wenl0X2UtTVozTTRWLUFIaVUxeGlDQUJHMnNpOWxIZUQxQTNkVXUwYTQ?oc=5",
+      "title": "Uzunköprü'de ahırın altında kalan üretici hayatını kaybetti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Türkinform",
+      "publishedAt": "2026-12-21T12:06:08.604Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/edirnenin-guney-icin-kuvvetli-yagis/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnenin-guney-icin-kuvvetli-yagis",
+      "link": "https://hudutgazetesi.com/guncel/edirnenin-guney-icin-kuvvetli-yagis/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnenin-guney-icin-kuvvetli-yagis",
+      "title": "Edirne’nin güney için kuvvetli yağış!",
+      "cardTitle": "Güney İlçeler İçin Kuvvetli Yağış Uyarısı",
+      "snippet": "Olgay GÜLER Meteoroloji Genel Müdürlüğü (MGM), Edirne’nin güneyi için kuvvetli yağış uyarısında bulundu. MGM İstanbul Tahmin ve Erken Uyarı ",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T12:06:15.316Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-en-uzun-geceyi-calisarak-gecirecekler-229988",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-en-uzun-geceyi-calisarak-gecirecekler-229988",
+      "title": "Edirne’de En Uzun Geceyi Çalışarak Geçirecekler",
+      "cardTitle": "SKIPPED",
+      "skipReason": "insufficient_importance_or_fluff",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-21T12:06:17.756Z"
     }
   ],
   "usedImageHashes": [
@@ -3040,5 +3089,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-21T11:06:43.837Z"
+  "lastUpdated": "2026-12-21T12:06:18.328Z"
 }
