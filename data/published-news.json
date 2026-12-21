@@ -1,38 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/efod-dan-hayattan-kesitler-sergisi-228521",
-      "title": "EFOD’dan “Hayattan Kesitler” Sergisi",
-      "cardTitle": "EFOD'DAN \"HAYATTAN KESİTLER\" FOTOĞRAF SERGİSİ AÇILDI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-14T21:16:06.476Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-yilbasi-sepetleri-2027-ye-hazir-228488",
-      "title": "Edirne’de Yılbaşı Sepetleri 2027’ye Hazır",
-      "cardTitle": "EDİRNE'DE YILBAŞI SEPETLERİ RAFLARDAKİ YERİNİ ALDI: FİYATLAR 1.799 TL'DEN BAŞLIYOR",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-14T23:15:12.084Z"
-    },
-    {
-      "link": "https://hudutgazetesi.com/siyaset/edirnenin-vekillerinin-meclis-karnesi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnenin-vekillerinin-meclis-karnesi",
-      "title": "Edirne’nin vekillerinin Meclis karnesi",
-      "cardTitle": "EDİRNE MİLLETVEKİLLERİNİN MECLİS KARNESİ",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-15T04:16:15.509Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/gundem/uzunkoprulu-ogrenciler-okul-sporlarinda-il-birincisi-oldu-228563",
-      "title": "Uzunköprülü Öğrenciler Okul Sporlarında İl Birincisi Oldu",
-      "cardTitle": "UZUNKÖPRÜLÜ ÖĞRENCİLERDEN SPORDA BÜYÜK BAŞARI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-15T07:16:03.485Z"
-    },
-    {
       "link": "https://www.batiekspres.com/asayis/kesan-da-koruyucu-annenin-e-nabiz-hesabindaki-bilgileri-degistirildi-228614",
       "title": "Keşan’da Koruyucu Annenin E-Nabız Hesabındaki Bilgileri Değiştirildi",
       "cardTitle": "KEŞAN'DA KORUYUCU ANNENİN E-NABIZ ŞOKU",
@@ -3100,6 +3068,48 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-21T13:06:16.501Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdjJKVHEybC1vMEpRVUJhV3V6akc5YVBwbTVWcEV2QW5YSGN2UVA2WmNpV29ycFZPWGJxSUlscVZQNmVnZnRfOVdJdHlSRkVnZXlSaVlTeDB4ZlNKLXpzaVJ6RGJtdmphWm9uZ2x3bjVzVHhGb1Z6bjFWcHpPdEd1R0RncXZXY1F0WldESWxGSnN3YVl3dkVkQUZLemszejRxdTlpNERmV1FtWXpmOHE4ZFNPRXVZelZFUnJaS2lIQ2g3ZDZEcW9YTTV5NHlGUWM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdjJKVHEybC1vMEpRVUJhV3V6akc5YVBwbTVWcEV2QW5YSGN2UVA2WmNpV29ycFZPWGJxSUlscVZQNmVnZnRfOVdJdHlSRkVnZXlSaVlTeDB4ZlNKLXpzaVJ6RGJtdmphWm9uZ2x3bjVzVHhGb1Z6bjFWcHpPdEd1R0RncXZXY1F0WldESWxGSnN3YVl3dkVkQUZLemszejRxdTlpNERmV1FtWXpmOHE4ZFNPRXVZelZFUnJaS2lIQ2g3ZDZEcW9YTTV5NHlGUWM?oc=5",
+      "title": "Uzunköprü'de Ergene Nehri kirliliği endişesi: 8 milyar liralık yatırıma rağmen şikâyetler sürüyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Tirebolu Haber",
+      "publishedAt": "2026-12-21T14:05:59.686Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/7-yazilim-projesiyle-11-milyon-tl-tasarruf/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=7-yazilim-projesiyle-11-milyon-tl-tasarruf",
+      "link": "https://hudutgazetesi.com/guncel/7-yazilim-projesiyle-11-milyon-tl-tasarruf/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=7-yazilim-projesiyle-11-milyon-tl-tasarruf",
+      "title": "7 yazılım projesiyle 11 milyon TL tasarruf",
+      "cardTitle": "Edirne Belediyesi'nden Yazılım Projeleriyle Büyük Tasarruf",
+      "snippet": "Edirne Belediyesi, dijital dönüşüm çalışmalarını kendi imkanlarıyla sürdürüyor. Mali Hizmetler Müdürlüğüne bağlı Bilgi İşlem Biriminde görev",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T14:06:09.285Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-uc-tarimsal-orgute-birinci-derece-belgesi-verildi-230000",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-uc-tarimsal-orgute-birinci-derece-belgesi-verildi-230000",
+      "title": "Edirne’de Üç Tarımsal Örgüte Birinci Derece Belgesi Verildi",
+      "cardTitle": "Edirne'de Tarımsal Örgütlere Belge Verildi",
+      "snippet": "Tarım ve Orman Bakanlığı tarafından yürütülen 2026 yılı tarımsal örgüt derecelendirme çalışmaları sonucunda, Edirne’de üç tarımsal örgüt Bir",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T14:06:25.715Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/akalindan-tarimda-alarm-uyarisi-ciftcinin-borcu-416-milyar-lira-artti/107094",
+      "link": "https://www.edirneahval.com/edirne-haberler/akalindan-tarimda-alarm-uyarisi-ciftcinin-borcu-416-milyar-lira-artti/107094",
+      "title": "Akalın’dan Tarımda Alarm Uyarısı: Çiftçinin Borcu 416 Milyar Lira Arttı!",
+      "cardTitle": "TBMM'de Trakya Tarımı: Çiftçi Borçları Arttı",
+      "snippet": "İYİ Parti Edirne Milletvekili Prof. Dr. Mehmet Akalın, TBMM Genel Kurulu’nda tarım sektörünün sorunlarını gündeme taşıdı. Trakya’da çiftçile",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T14:06:40.348Z"
     }
   ],
   "usedImageHashes": [
@@ -3118,5 +3128,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-21T13:06:17.085Z"
+  "lastUpdated": "2026-12-21T14:06:40.992Z"
 }
