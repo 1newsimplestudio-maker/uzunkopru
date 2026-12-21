@@ -2875,6 +2875,26 @@
       "source": "Hudut Gazetesi",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-21T04:06:38.427Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/u-liglerinde-8-mac-oynandi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=u-liglerinde-8-mac-oynandi",
+      "link": "https://hudutgazetesi.com/spor/u-liglerinde-8-mac-oynandi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=u-liglerinde-8-mac-oynandi",
+      "title": "U Liglerinde 8 maç oynandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-21T05:06:09.491Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/beklenen-onkoloji-hastanesi-icin-harekete-gecildi-229754",
+      "link": "https://www.batiekspres.com/edirne/beklenen-onkoloji-hastanesi-icin-harekete-gecildi-229754",
+      "title": "Beklenen Onkoloji Hastanesi İçin Harekete Geçildi",
+      "cardTitle": "Onkoloji Hastanesi İçin İhale Süreci Başladı",
+      "snippet": "TÜ Hamdi Çeker Onkoloji Hastanesi ek binasının teknik altyapı imalatları ve çevre düzenlemesi için ihale süreci başlatıldı. Edirne’de uzun s",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T05:06:18.003Z"
     }
   ],
   "usedImageHashes": [
@@ -2891,5 +2911,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-21T04:06:39.023Z"
+  "lastUpdated": "2026-12-21T05:06:18.703Z"
 }
