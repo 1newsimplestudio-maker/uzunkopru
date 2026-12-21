@@ -2853,6 +2853,28 @@
       "source": "Edirne Sonhaber",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-20T22:06:21.656Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/edirneli-girisimciden-internette-yerlilik-cagrisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirneli-girisimciden-internette-yerlilik-cagrisi",
+      "link": "https://hudutgazetesi.com/guncel/edirneli-girisimciden-internette-yerlilik-cagrisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirneli-girisimciden-internette-yerlilik-cagrisi",
+      "title": "Edirneli girişimciden 'internette yerlilik' çağrısı!",
+      "cardTitle": "Edirneli Girişimciden Çağrı: İnternette '.tr' Vurgusu",
+      "snippet": "Olgay GÜLER Edirneli girişimci ve marka danışmanı Eren Açar, Yerli Malı Haftası kapsamında, Türkiye'deki müşterilere hizmet veren işletmeler",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T04:06:31.322Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/otel-ve-restoranlarda-yilbasi-hareketliligi-2/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=otel-ve-restoranlarda-yilbasi-hareketliligi-2",
+      "link": "https://hudutgazetesi.com/guncel/otel-ve-restoranlarda-yilbasi-hareketliligi-2/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=otel-ve-restoranlarda-yilbasi-hareketliligi-2",
+      "title": "Otel ve restoranlarda 'yılbaşı' hareketliliği",
+      "cardTitle": "Edirne'de Yılbaşı Yoğunluğu Otel ve Restoranlar Doluyor",
+      "snippet": "Olgay GÜLER Edirne'de, Bulgaristan ve Yunanistan'dan gelen turistler için yılbaşı öncesi otel ve eğlence mekanlarında rezervasyon hareketlil",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-21T04:06:38.427Z"
     }
   ],
   "usedImageHashes": [
@@ -2869,5 +2891,5 @@
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png"
   ],
-  "lastUpdated": "2026-12-20T22:06:22.197Z"
+  "lastUpdated": "2026-12-21T04:06:39.023Z"
 }
