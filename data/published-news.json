@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "6c77855ffcd147dd",
-      "link": "",
-      "title": "SANAYİNİN ELİF USTA'SI ÖN YARGILARI KAYNAK MAKİNESİNİN BAŞINDA AŞIYOR Tekirdağ'ın Hayrabolu ilçesind",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "SANAYİNİN ELİF USTA'SI ÖN YARGILARI KAYNAK MAKİNESİNİN BAŞINDA AŞIYOR Tekirdağ'ın Hayrabolu ilçesind",
-      "source": "İlkhaber Gazetesi",
-      "publishedAt": "2026-12-17T08:09:00.498Z"
-    },
-    {
       "key": "c272a8c0881c6f97",
       "link": "",
       "title": "KAN BAĞIŞI KAMPANYASINA 67 ÜNİTE KAN TOPLANDI Türk Kızılay Uzunköprü Temsilciliği'nin \"Birbirimize C",
@@ -3159,6 +3149,17 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-22T15:06:27.337Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/200-bin-avroluk-rusvet-davasinda-tahliye-230306",
+      "link": "https://www.batiekspres.com/edirne/200-bin-avroluk-rusvet-davasinda-tahliye-230306",
+      "title": "200 Bin Avroluk Rüşvet Davasında Tahliye",
+      "cardTitle": "Rüşvet Davasında Tahliye Kararı",
+      "snippet": "Edirne Belediyesi İmar Komisyonu Üyesi E. Y.’nin, rüşvet almaya teşebbüs suçlamasıyla tutuklu yargılandığı davanın ilk duruşması görüldü. Üç",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T16:06:10.521Z"
     }
   ],
   "usedImageHashes": [
@@ -3177,5 +3178,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T15:06:29.425Z"
+  "lastUpdated": "2026-12-22T16:06:11.242Z"
 }
