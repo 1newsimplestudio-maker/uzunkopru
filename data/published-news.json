@@ -1,66 +1,6 @@
 {
   "published": [
     {
-      "key": "77f33f100a39b604",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/plastik-posete-yuzde-30-zam-geldi/52122/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "https://www.edirnegazetesi.com.tr/plastik-posete-yuzde-30-zam-geldi/52122/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T07:07:05.212Z"
-    },
-    {
-      "key": "8d84be5dae8fc239",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/kesan-da-cevre-yolu-guzergahinda-34-gecekondu-tespit-edildi/52120/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "https://www.edirnegazetesi.com.tr/kesan-da-cevre-yolu-guzergahinda-34-gecekondu-tespit-edildi/52120/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T07:07:12.539Z"
-    },
-    {
-      "key": "5fce2aab926f6c67",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/edirne-de-500-yillik-helva-sohbeti-gelenegi-genclerle-yasatildi/52",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-500-yillik-helva-sohbeti-gelenegi-genclerle-yasatildi/52",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T07:07:22.762Z"
-    },
-    {
-      "key": "273bb21b0717a2ac",
-      "link": "",
-      "title": "Gazetemizin 17 Aralık 2026 Perşembe Sayısı https://uzunkopruhurgazete.com/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "Gazetemizin 17 Aralık 2026 Perşembe Sayısı https://uzunkopruhurgazete.com/",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-17T07:36:19.790Z"
-    },
-    {
-      "key": "6ef4f7bfc939b056",
-      "link": "",
-      "title": "İPSALA'DA SU ÜRÜNLERİNE SIKI DENETİM",
-      "cardTitle": "İPSALA'DA SU ÜRÜNLERİNE SIKI DENETİM",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/ipsala-da-su-urunlerine-siki-denetim/52124/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T07:36:42.050Z"
-    },
-    {
-      "key": "1fce5e8cec3498b4",
-      "link": "",
-      "title": "İPSALA'DA SU ÜRÜNLERİ DENETİMLERİ SÜRÜYOR",
-      "cardTitle": "İPSALA'DA SU ÜRÜNLERİ DENETİMLERİ SÜRÜYOR",
-      "skipReason": null,
-      "snippet": "Balık Tezgahlarında Mevzuat Kontrolü https://www.edirneninsesi.com.tr/balik-tezgahlarinda-mevzuat-kontrolu/45923/",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T07:37:12.738Z"
-    },
-    {
       "key": "4778eb6bd151263f",
       "link": "",
       "title": "Uzunköprü OSB'de Yol Haritası Belirlendi",
@@ -3159,6 +3099,68 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-2.5-flash",
       "publishedAt": "2026-12-22T12:06:38.922Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/surlarla-birlikte-plastik-atiklar-da-ortaya-cikti-230276",
+      "link": "https://www.batiekspres.com/edirne/surlarla-birlikte-plastik-atiklar-da-ortaya-cikti-230276",
+      "title": "Surlarla Birlikte Plastik Atıklar da Ortaya Çıktı",
+      "cardTitle": "Tarihi Surlar Temizlendi Çöpler Ortaya Çıktı",
+      "snippet": "Edirne’nin Zindanaltı mevkisindeki Roma surları, ağaçlardan yeniden arındırılırken; tarihi alanda surlar ile birlikte insan eliyle atılmış p",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T13:06:04.348Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/saglik-bakanligi-temizlik-personeli-aliminda-edirneye-33-kadro/204720",
+      "link": "https://edirnesonhaber.com/saglik-bakanligi-temizlik-personeli-aliminda-edirneye-33-kadro/204720",
+      "title": "Sağlık Bakanlığı temizlik personeli alımında Edirne’ye 33 kadro",
+      "cardTitle": "Sağlık Bakanlığı Alımlarında Edirne'ye 33 Kadro",
+      "snippet": "Sağlık Bakanlığı, taşra teşkilatında görevlendirilmek üzere toplam 8 bin 939 sürekli işçi alımı yapacağını duyurdu. Türkiye genelinde gerçek",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T13:06:10.128Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/ipsalada-kadin-ureticiden-ziraat-odasi-baskanligi-hedefi/107114",
+      "link": "https://www.edirneahval.com/edirne-haberler/ipsalada-kadin-ureticiden-ziraat-odasi-baskanligi-hedefi/107114",
+      "title": "İpsala’da Kadın Üreticiden Ziraat Odası Başkanlığı Hedefi!",
+      "cardTitle": "İpsala'da Kadın Girişimci Ziraat Odası Hedefini Açıkladı",
+      "snippet": "İpsala’da Kadın Üreticiden Ziraat Odası Başkanlığı Hedefi!",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T13:06:15.776Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/lalapasa-da-kaldirim-yenileme-calismalari-tamamlandi-230270",
+      "link": "https://www.batiekspres.com/edirne/lalapasa-da-kaldirim-yenileme-calismalari-tamamlandi-230270",
+      "title": "Lalapaşa’da Kaldırım Yenileme Çalışmaları Tamamlandı",
+      "cardTitle": "Lalapaşa'da Kaldırımlar Yenilendi",
+      "snippet": "Lalapaşa Belediye Başkanı Zafer Sezgin Geldi, Türkiye Çevre Ajansı tarafından belediyeye sağlanan 2 milyon TL hibe desteğiyle ilçenin ana ca",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T13:06:25.032Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/unlu-avukat-ozkan-edirne-adliyesi-ndeydi-230267",
+      "link": "https://www.batiekspres.com/edirne/unlu-avukat-ozkan-edirne-adliyesi-ndeydi-230267",
+      "title": "Ünlü Avukat Özkan Edirne Adliyesi’ndeydi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "incomplete_5n1k",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-22T13:06:33.232Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/dernek-baskani-ertek-ten-etso-baskani-irmak-a-ziyaret-230264",
+      "link": "https://www.batiekspres.com/gundem/dernek-baskani-ertek-ten-etso-baskani-irmak-a-ziyaret-230264",
+      "title": "Dernek Başkanı Ertek’ten ETSO Başkanı Irmak’a Ziyaret",
+      "cardTitle": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-22T13:06:35.921Z"
     }
   ],
   "usedImageHashes": [
@@ -3177,5 +3179,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T12:06:39.453Z"
+  "lastUpdated": "2026-12-22T13:06:36.893Z"
 }
