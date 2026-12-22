@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "39aa6284dd706bb7",
-      "link": "",
-      "title": "TIP ÖĞRENCİLERİNE SİBER BİLİNÇ SEMİNERİ",
-      "cardTitle": "TIP ÖĞRENCİLERİNE SİBER BİLİNÇ SEMİNERİ",
-      "skipReason": null,
-      "snippet": "TRAKYA ÜNİVERSİTESİ TIP FAKÜLTESİ ÖĞRENCİLERİ YASA DIŞI BAHİS VE SANAL KUMARLA MÜCADELE KONUSUNDA BİLGİLENDİRİLDİ Trakya",
-      "source": "Trakya Üniversitesi",
-      "publishedAt": "2026-12-17T08:36:21.228Z"
-    },
-    {
       "key": "fe8eeb2783d1ebdf",
       "link": "",
       "title": "Zorlu Kış Şartlarında Veterinerlerden Örnek Mücadele https://www.edirneninsesi.com.tr/zorlu-kis-sart",
@@ -3160,6 +3150,15 @@
       "skipReason": "requires_original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-22T19:05:56.865Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeTlwSWJMRTJRM1lNTWdQajFtMVlOa0R4M3gyb2Rob2V0TmJzZTBfUXkwU2gzVVhZTWVNNkFtZmE3QThlSUJ1MUtSeVJjSWE4Q0U3eEYzSGZNY0trcHZOTnhleHNpVFA5NE81S0xDTTB0UDdhVmFKMDVfUmw4cVNvajZRZlB5SDlNUjZjcDVuU3NmR3AwemNGVnpGZmNzV29DR01NMXhLVENxRERS0gG6AUFVX3lxTE02Qnl2OVpRRVNXeDVvLUZVUHhrYjRJNFZNSzJpUmNPUl9nVWQxQ0ZGNEZsSEdXZGM1ZGNMQjlWLWVCN2ZLQjg4OExMRUIwWGVjRlBvRGR6T0NpVjdRcFVKOGE1S0FKNm1SeDkxV1RDTGJ4UGVYQU5mN3A3Vm5PdHprYTRoM2l1Z2NTdUxocHpDV016R1RzUkY0eHgtLXQ0X2h1UnVwdlRrR3MzZEgyMF85SldnT0IwZEgzUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeTlwSWJMRTJRM1lNTWdQajFtMVlOa0R4M3gyb2Rob2V0TmJzZTBfUXkwU2gzVVhZTWVNNkFtZmE3QThlSUJ1MUtSeVJjSWE4Q0U3eEYzSGZNY0trcHZOTnhleHNpVFA5NE81S0xDTTB0UDdhVmFKMDVfUmw4cVNvajZRZlB5SDlNUjZjcDVuU3NmR3AwemNGVnpGZmNzV29DR01NMXhLVENxRERS0gG6AUFVX3lxTE02Qnl2OVpRRVNXeDVvLUZVUHhrYjRJNFZNSzJpUmNPUl9nVWQxQ0ZGNEZsSEdXZGM1ZGNMQjlWLWVCN2ZLQjg4OExMRUIwWGVjRlBvRGR6T0NpVjdRcFVKOGE1S0FKNm1SeDkxV1RDTGJ4UGVYQU5mN3A3Vm5PdHprYTRoM2l1Z2NTdUxocHpDV016R1RzUkY0eHgtLXQ0X2h1UnVwdlRrR3MzZEgyMF85SldnT0IwZEgzUQ?oc=5",
+      "title": "Uzunköprü'nün Milli Gururu Furkan Arda'nın Hedefi Dünya Şampiyonluğu",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-22T22:05:52.775Z"
     }
   ],
   "usedImageHashes": [
@@ -3178,5 +3177,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T19:05:57.591Z"
+  "lastUpdated": "2026-12-22T22:05:53.469Z"
 }
