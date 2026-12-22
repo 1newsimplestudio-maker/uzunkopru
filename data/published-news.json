@@ -1,86 +1,6 @@
 {
   "published": [
     {
-      "key": "4778eb6bd151263f",
-      "link": "",
-      "title": "Uzunköprü OSB'de Yol Haritası Belirlendi",
-      "cardTitle": "Uzunköprü OSB'de Yol Haritası Belirlendi",
-      "skipReason": null,
-      "snippet": "VALİ KARAKAYA'NIN BAŞKANLIĞINDA UZUNKÖPRÜ OSB’DE YOL HARİTASI BELİRLENDİ Uzunköprü Atatürk Organize Sanayi Bölgesi (OSB)",
-      "source": "Uzunköprü Gazetesi",
-      "publishedAt": "2026-12-17T08:06:20.705Z"
-    },
-    {
-      "key": "0c99fdd9c8bc7ace",
-      "link": "",
-      "title": "Karaağaç'ta Yol Bakım Çalışmaları Sürüyor",
-      "cardTitle": "Karaağaç'ta Yol Bakım Çalışmaları Sürüyor",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/karaagac-ta-yol-bakim-ve-onarim-calismalari-suruyor/52127/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T08:07:06.884Z"
-    },
-    {
-      "key": "8e32c9514082d8ef",
-      "link": "",
-      "title": "MURADİYE MEVLEVİHANESİ'NDE ŞEBIARUS KONSERİ",
-      "cardTitle": "MURADİYE MEVLEVİHANESİ'NDE ŞEBIARUS KONSERİ",
-      "skipReason": null,
-      "snippet": "MEVLANA'NIN 753. VUSLAT YIL DÖNÜMÜ İÇİN TASAVVUF MUSİKİSİ KONSERİ Edirne'de Hazreti Mevlana'nın 753. vuslat yıl dönümü d",
-      "source": "İlkhaber Gazetesi",
-      "publishedAt": "2026-12-17T08:07:38.356Z"
-    },
-    {
-      "key": "b888180eb1f9e7f1",
-      "link": "",
-      "title": "UZUNKÖPRÜ'DEN ÇİFTE ALTIN GURURU Kemal Unakıtan Anadolu İmam Hatip Lisesi öğrencisi Sabri Özdemir, B",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "UZUNKÖPRÜ'DEN ÇİFTE ALTIN GURURU Kemal Unakıtan Anadolu İmam Hatip Lisesi öğrencisi Sabri Özdemir, B",
-      "source": "Uzunköprü Gazetesi",
-      "publishedAt": "2026-12-17T08:07:45.810Z"
-    },
-    {
-      "key": "868f6d5e0ee549fc",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/komsuyu-ege-ye-kacirdik/52126/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/komsuyu-ege-ye-kacirdik/52126/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T08:07:53.777Z"
-    },
-    {
-      "key": "d658ca4eb1c10bf5",
-      "link": "",
-      "title": "OTOMOBİL AĞAÇLIK ALANA DEVRİLDİ: ARAÇTA SIKIŞANLARI İTFAİYE KURTARDI Kırklareli'nin Vize ilçesinde a",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "OTOMOBİL AĞAÇLIK ALANA DEVRİLDİ: ARAÇTA SIKIŞANLARI İTFAİYE KURTARDI Kırklareli'nin Vize ilçesinde a",
-      "source": "İlkhaber Gazetesi",
-      "publishedAt": "2026-12-17T08:08:02.545Z"
-    },
-    {
-      "key": "b88665ca6b8e7ce5",
-      "link": "",
-      "title": "UZUNKÖPRÜ BELEDİYE BAŞKANI MARTİN, TEMİZLİK İŞÇİLERİYLE KAHVALTIDA BULUŞTU Uzunköprü Belediye Başkan",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "UZUNKÖPRÜ BELEDİYE BAŞKANI MARTİN, TEMİZLİK İŞÇİLERİYLE KAHVALTIDA BULUŞTU Uzunköprü Belediye Başkan",
-      "source": "Uzunköprü Gazetesi",
-      "publishedAt": "2026-12-17T08:08:12.394Z"
-    },
-    {
-      "key": "4d7421bdb83b2438",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/gencan-su-arizasina-yonelik-calismalari-yerinde-inceledi/52125/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/gencan-su-arizasina-yonelik-calismalari-yerinde-inceledi/52125/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T08:08:27.015Z"
-    },
-    {
       "key": "fb18a74e09d9a70b",
       "link": "",
       "title": "EDİRNE'DE KIŞ TEDBİRLERİ KOORDİNASYON TOPLANTISI YAPILDI Edirne'de kış mevsiminde alınacak tedbirler",
@@ -3161,6 +3081,84 @@
       "skipReason": "competitor_media_self_promo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-22T13:06:35.921Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-kardan-adam-atolyesi-230294",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-kardan-adam-atolyesi-230294",
+      "title": "Edirne’de Kardan Adam Atölyesi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-22T14:05:56.300Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/trakyada-yilbasi-oncesi-gida-satisi-yapan-isletmelere-yonelik-denetimler-artirildi/204750",
+      "link": "https://edirnesonhaber.com/trakyada-yilbasi-oncesi-gida-satisi-yapan-isletmelere-yonelik-denetimler-artirildi/204750",
+      "title": "Trakya'da yılbaşı öncesi gıda satışı yapan işletmelere yönelik denetimler artırıldı",
+      "cardTitle": "Trakya Gençliğinde Yılbaşı Öncesi Gıda Denetimleri Artırıldı",
+      "snippet": "EDİRNE (AA) - Trakya'da yılbaşı öncesi gıda satışı yapan iş yerlerine yönelik denetimler sıkılaştırıldı.",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-2.5-flash",
+      "publishedAt": "2026-12-22T14:06:09.150Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-cks-icin-son-gun-uyarisi-31-aralikta-sona-eriyor/107119",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-cks-icin-son-gun-uyarisi-31-aralikta-sona-eriyor/107119",
+      "title": "Edirne’de ÇKS İçin Son Gün Uyarısı: 31 Aralık’ta Sona Eriyor!",
+      "cardTitle": "ÇKS Başvuruları İçin Son Gün Uyarısı",
+      "snippet": "Edirne Tarım ve Orman Müdürü Köse'den Edirne Ziraat Odasına ziyaret",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T14:06:19.822Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/kirklareli-nde-osmanli-mirasi-hizirbey-camisi-restore-ediliyor-230288",
+      "link": "https://www.batiekspres.com/gundem/kirklareli-nde-osmanli-mirasi-hizirbey-camisi-restore-ediliyor-230288",
+      "title": "Kırklareli'nde Osmanlı Mirası Hızırbey Camisi Restore Ediliyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-22T14:06:32.226Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/trakya-universitesi-canakkalede-aday-ogrencilere-tanitildi/204746",
+      "link": "https://edirnesonhaber.com/trakya-universitesi-canakkalede-aday-ogrencilere-tanitildi/204746",
+      "title": "Trakya Üniversitesi Çanakkale'de aday öğrencilere tanıtıldı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-22T14:06:34.649Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirne-valisi-karakaya-sarikamis-sehitlerini-andi/107118",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirne-valisi-karakaya-sarikamis-sehitlerini-andi/107118",
+      "title": "Edirne Valisi Karakaya, Sarıkamış Şehitlerini Andı",
+      "cardTitle": "Sarıkamış Şehitleri İçin Anma Mesajı",
+      "snippet": "Edirne Valisi Ahmet Karakaya, Sarıkamış Harekatı'nın 112. yıl dönümü dolayısıyla mesaj yayımladı.",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T14:06:44.035Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/vali-karakaya-ya-hayirli-olsun-ziyaretleri-suruyor-230231",
+      "link": "https://www.batiekspres.com/gundem/vali-karakaya-ya-hayirli-olsun-ziyaretleri-suruyor-230231",
+      "title": "Vali Karakaya’ya Hayırlı Olsun Ziyaretleri Sürüyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "protocol_visit",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-22T14:06:57.462Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/unlu-avukat-rahmi-ozkan-edirnede/107117",
+      "link": "https://www.edirneahval.com/edirne-haberler/unlu-avukat-rahmi-ozkan-edirnede/107117",
+      "title": "Ünlü Avukat Rahmi Özkan Edirne’de",
+      "cardTitle": "SKIPPED",
+      "skipReason": "incomplete_5n1k",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-22T14:07:00.279Z"
     }
   ],
   "usedImageHashes": [
@@ -3179,5 +3177,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T13:06:36.893Z"
+  "lastUpdated": "2026-12-22T14:07:01.190Z"
 }
