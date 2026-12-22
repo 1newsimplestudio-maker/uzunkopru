@@ -1,54 +1,6 @@
 {
   "published": [
     {
-      "key": "805d093570289184",
-      "link": "",
-      "title": "EDİRNE'DE ASIRLIK GELENEK YENİDEN YAŞatILDI",
-      "cardTitle": "EDİRNE'DE ASIRLIK GELENEK YENİDEN YAŞatILDI",
-      "skipReason": null,
-      "snippet": "Edirne’de Osmanlı döneminden günümüze kadar ulaşan ve 500 yılı aşkın geçmişiyle kentin kültürel mirasları arasında yer a",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-16T17:07:28.909Z"
-    },
-    {
-      "key": "ab20f2c7eff4adaa",
-      "link": "",
-      "title": "Edirne’de ilk kez oynanan U19 Futsal Milli Takım karşılaşmasında Türkiye, Yunanistan’ı 7-1 mağlup et",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne’de ilk kez oynanan U19 Futsal Milli Takım karşılaşmasında Türkiye, Yunanistan’ı 7-1 mağlup et",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-16T17:07:45.347Z"
-    },
-    {
-      "key": "27da750c20b0ce1b",
-      "link": "",
-      "title": "Vali Karakaya'ya Kurumsal Ziyaretler",
-      "cardTitle": "Vali Karakaya'ya Kurumsal Ziyaretler",
-      "skipReason": null,
-      "snippet": "Valimiz Ahmet Karakaya’ya; 📌 Adalet ve Kalkınma Partisi (AK Parti) Edirne İl Başkanı Belgin İba ve İl Başkan Vekili Ayd",
-      "source": "Edirne Valiliği",
-      "publishedAt": "2026-12-16T17:36:28.218Z"
-    },
-    {
-      "key": "924a510389a9a5c8",
-      "link": "",
-      "title": "Valimiz Ahmet Karakaya, 📌 Edirne Cumhuriyet Başsavcısı Tuğan Sarıca, 📌 Adli Yargı Adalet Komisyonu",
-      "cardTitle": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Valimiz Ahmet Karakaya, 📌 Edirne Cumhuriyet Başsavcısı Tuğan Sarıca, 📌 Adli Yargı Adalet Komisyonu",
-      "source": "Edirne Valiliği",
-      "publishedAt": "2026-12-16T17:36:39.425Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/gundem/avrupa-dan-cevre-odulu-trakya-nin-kuslari-icin-uluslararasi-basari-228974",
-      "title": "Avrupa'dan Çevre Ödülü: Trakya'nın Kuşları İçin Uluslararası Başarı",
-      "cardTitle": "TRAKYA'NIN KUŞLARI İÇİN AVRUPA'DAN ÇEVRE ÖDÜLÜ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-16T18:16:22.015Z"
-    },
-    {
       "key": "d1d334d07ff1b80b",
       "link": "",
       "title": "Terkos Gölü’nde günlerdir umutla beklenen arama çalışmalarından acı haber geldi. Kırkpınar Yağlı Gür",
@@ -3148,6 +3100,59 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-22T07:06:08.567Z"
+    },
+    {
+      "key": "c89ba8e53063798b",
+      "link": "https://www.facebook.com/profile.php?id=100093362911248",
+      "title": "17–20 Aralık 2026 tarihlerinde Antalya’da düzenlenen müsabakalarda gösterdiği üstün başarı sonucunda Yıldızlar 200 Metre Kelebek kategorisin",
+      "cardTitle": "Yunus Emre Ortaokulu Öğrencisi Millî Takım'a Seçildi",
+      "snippet": "17–20 Aralık 2026 tarihlerinde Antalya’da düzenlenen müsabakalarda gösterdiği üstün başarı sonucunda Yıldızlar 200 Metre Kelebek kategorisin",
+      "visualMode": "custom_card",
+      "source": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T08:06:24.343Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-gune-yagmurla-basladi-230150",
+      "link": "https://www.batiekspres.com/edirne/edirne-gune-yagmurla-basladi-230150",
+      "title": "Edirne Güne Yağmurla Başladı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-22T08:06:27.120Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-minikler-yerli-urunlerle-semt-pazari-kurdu/107104",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-minikler-yerli-urunlerle-semt-pazari-kurdu/107104",
+      "title": "Edirne’de Minikler Yerli Ürünlerle Semt Pazarı Kurdu",
+      "cardTitle": "Miniklerden Yerli Malı Pazarı Etkinliği",
+      "snippet": "Edirne'de Meliha Çankaflı Anaokulu öğrencileri, Tutum, Yatırım ve Türk Malları Haftası kapsamında açık hava sınıfında yerli ürünlerden oluşa",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T08:06:32.077Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/kesanda-suru-yonetimi-kursu-basladi/107102",
+      "link": "https://www.edirneahval.com/edirne-haberler/kesanda-suru-yonetimi-kursu-basladi/107102",
+      "title": "Keşan'da \"Sürü Yönetimi Kursu\" Başladı",
+      "cardTitle": "Keşan'da Sürü Yönetimi Kursu Başladı",
+      "snippet": "Edirne'nin Keşan ilçesinde, Halk Eğitimi Merkezi bünyesinde açılan \"Sürü Yönetimi Kursu\"nda eğitimler başladı.",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T08:06:38.519Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-113-yillik-agit-yeniden-hayat-buldu/107101",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-113-yillik-agit-yeniden-hayat-buldu/107101",
+      "title": "Edirne’de 113 Yıllık Ağıt Yeniden Hayat Buldu",
+      "cardTitle": "113 Yıllık Ağıt Yeniden Hayat Buldu",
+      "snippet": "TÜBİTAK yarışmasında bölge finallerine kalan projeyle 113 yıllık ağıda yeniden hayat verildi",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T08:06:48.079Z"
     }
   ],
   "usedImageHashes": [
@@ -3166,5 +3171,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T07:06:09.082Z"
+  "lastUpdated": "2026-12-22T08:06:48.593Z"
 }
