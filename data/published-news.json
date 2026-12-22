@@ -1,22 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-buyuk-sinagogu-nun-komsusu-konak-yukseliyor-228980",
-      "title": "Edirne Büyük Sinagogu’nun Komşusu Konak Yükseliyor",
-      "cardTitle": "EDİRNE KALEİÇİ'NDE TARİHİ KONAK YENİDEN YÜKSELİYOR",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-16T13:16:17.587Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-ucuz-balik-tezgahina-yogun-ilgi-228986",
-      "title": "Edirne’de Ucuz Balık Tezgahına Yoğun İlgi",
-      "cardTitle": "EDİRNE'DE İSTAVRİT 50 TL'DEN SATIŞA ÇIKTI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-16T14:16:16.479Z"
-    },
-    {
       "key": "937d901588178d8b",
       "link": "",
       "title": "BAŞKAN EDİZ MARTİN'DEN MENDERES İLKOKULU'NA ZİYARET",
@@ -3144,6 +3128,26 @@
       "source": "Hudut Gazetesi",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-22T03:06:12.879Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/bilge-sevdik-oryantiringte-turkiye-birincisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bilge-sevdik-oryantiringte-turkiye-birincisi",
+      "link": "https://hudutgazetesi.com/spor/bilge-sevdik-oryantiringte-turkiye-birincisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bilge-sevdik-oryantiringte-turkiye-birincisi",
+      "title": "Bilge Sevdik Oryantiringte Türkiye birincisi",
+      "cardTitle": "Bilge Sevdik'ten Büyük Başarı Türkiye Şampiyonu Oldu",
+      "snippet": "Edirne Gençlik ve Spor İl Müdürlüğü sporcuları, Türkiye Oryantiring Şampiyonası 2. Kademe Yarışlarını başarı ile tamamladı. Bilge Sevdik, K2",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T04:06:12.227Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/salda-zirve-mucadelesi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=salda-zirve-mucadelesi",
+      "link": "https://hudutgazetesi.com/spor/salda-zirve-mucadelesi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=salda-zirve-mucadelesi",
+      "title": "SAL’da zirve mücadelesi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-22T04:06:16.931Z"
     }
   ],
   "usedImageHashes": [
@@ -3162,5 +3166,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T03:06:13.608Z"
+  "lastUpdated": "2026-12-22T04:06:17.692Z"
 }
