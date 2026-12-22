@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "fb18a74e09d9a70b",
-      "link": "",
-      "title": "EDİRNE'DE KIŞ TEDBİRLERİ KOORDİNASYON TOPLANTISI YAPILDI Edirne'de kış mevsiminde alınacak tedbirler",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "EDİRNE'DE KIŞ TEDBİRLERİ KOORDİNASYON TOPLANTISI YAPILDI Edirne'de kış mevsiminde alınacak tedbirler",
-      "source": "İlkhaber Gazetesi",
-      "publishedAt": "2026-12-17T08:08:38.190Z"
-    },
-    {
-      "key": "78e7800c5793d40c",
-      "link": "",
-      "title": "UTSO YÖNETİMİNDEN VALİ KARAKAYA'YA ZİYARET Uzunköprü Ticaret ve Sanayi Odası (TSO) Yönetim Kurulu Ba",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "UTSO YÖNETİMİNDEN VALİ KARAKAYA'YA ZİYARET Uzunköprü Ticaret ve Sanayi Odası (TSO) Yönetim Kurulu Ba",
-      "source": "Uzunköprü Gazetesi",
-      "publishedAt": "2026-12-17T08:08:49.351Z"
-    },
-    {
       "key": "6c77855ffcd147dd",
       "link": "",
       "title": "SANAYİNİN ELİF USTA'SI ÖN YARGILARI KAYNAK MAKİNESİNİN BAŞINDA AŞIYOR Tekirdağ'ın Hayrabolu ilçesind",
@@ -3159,6 +3139,26 @@
       "skipReason": "incomplete_5n1k",
       "source": "Edirne Ahval",
       "publishedAt": "2026-12-22T14:07:00.279Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVlFRXJHNlZpWHE5VXpZek9TMXFpRDZvSkh3YzFkYjB0c04tRUJ5aE5PU1FGSElycWtPQWRsNm4yQ05mV0lBLURtazVVOEhpNG5kbWFqQ2VvREFCeFE0cmtSV1VSc3NGQzZBdHppYXBHc1haU25hQ3h3cmIwTEVZYjMxcmpuVy1yX2FYVklnRFdmekFVSkM5LWxIYVFBYm5YaG8xX3U3QzI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVlFRXJHNlZpWHE5VXpZek9TMXFpRDZvSkh3YzFkYjB0c04tRUJ5aE5PU1FGSElycWtPQWRsNm4yQ05mV0lBLURtazVVOEhpNG5kbWFqQ2VvREFCeFE0cmtSV1VSc3NGQzZBdHppYXBHc1haU25hQ3h3cmIwTEVZYjMxcmpuVy1yX2FYVklnRFdmekFVSkM5LWxIYVFBYm5YaG8xX3U3QzI?oc=5",
+      "title": "24.12.2026 : Uzunköprü, Edirne Elektrik Arıza Detayı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "guncelkesintiler.com",
+      "publishedAt": "2026-12-22T15:06:14.775Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/havelsan-eski-genel-muduru-sadik-yamac-tan-milli-teknoloji-atolyesine-ziyaret-230300",
+      "link": "https://www.batiekspres.com/gundem/havelsan-eski-genel-muduru-sadik-yamac-tan-milli-teknoloji-atolyesine-ziyaret-230300",
+      "title": "HAVELSAN Eski Genel Müdürü Sadık Yamaç’tan Milli Teknoloji Atölyesine Ziyaret",
+      "cardTitle": "Milli Teknoloji Atölyesi'ne Önemli Ziyaret",
+      "snippet": "HAVELSAN eski Genel Müdürü, makine yüksek mühendisi Sadık Yamaç, Trakya Üniversitesi Milli Teknoloji Atölyesini ziyaret ederek öğrencilerle ",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T15:06:27.337Z"
     }
   ],
   "usedImageHashes": [
@@ -3177,5 +3177,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T14:07:01.190Z"
+  "lastUpdated": "2026-12-22T15:06:29.425Z"
 }
