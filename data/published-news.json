@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "key": "036af302bc92deb4",
-      "link": "",
-      "title": "BAŞKAN GENCAN'DAN ENİZ MERT'E GEÇMİŞ OLSUN ZİYARETİ",
-      "cardTitle": "BAŞKAN GENCAN'DAN ENİZ MERT'E GEÇMİŞ OLSUN ZİYARETİ",
-      "skipReason": null,
-      "snippet": "BAŞKAN GENCAN’DAN KÜÇÜK ENİZ MERT’E GEÇMİŞ OLSUN ZİYERETİ… Edirne Belediye Başkanı Filiz Gencan, kulağından ikinci kez a",
-      "source": "Edirne Postası",
-      "publishedAt": "2026-12-16T19:37:21.952Z"
-    },
-    {
-      "key": "c52225ac42062226",
-      "link": "",
-      "title": "Edirne’de Hazreti Mevlana’nın 753. vuslat yıl dönümü dolayısıyla gerçekleştirilen Şebiarus etkinlikl",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Edirne’de Hazreti Mevlana’nın 753. vuslat yıl dönümü dolayısıyla gerçekleştirilen Şebiarus etkinlikl",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-16T19:37:32.401Z"
-    },
-    {
-      "key": "cfa6e6ca345119a2",
-      "link": "",
-      "title": "MARTİN’DEN, TEMİZLİK İŞLERİ MÜDÜRLÜĞÜNE TEŞEKKÜR KAHVALTISI… Uzunköprü Belediye Başkanı Ediz Martin,",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "MARTİN’DEN, TEMİZLİK İŞLERİ MÜDÜRLÜĞÜNE TEŞEKKÜR KAHVALTISI… Uzunköprü Belediye Başkanı Ediz Martin,",
-      "source": "Edirne Postası",
-      "publishedAt": "2026-12-16T19:37:39.716Z"
-    },
-    {
       "key": "47cb3af07f6a90de",
       "link": "",
       "title": "ERGENE NEHRİ'NDE KİRLİLİK SÜRÜYOR",
@@ -3152,6 +3122,35 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-22T09:06:29.141Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGNYU1NuY3pvS0E1SzRSd3gxTDFyVHlaTnlpNDhUbE91VW1LeTJBN0dDUFg2a21LTnU0VkRFTFlablZwelpLVy1JVGxIemtTMDdNdU5nRERKV2lkMUxWaklGcEZWUHhKSXFUTjZFVUxJMm1oWXZsWXIyLWxFSXBfRzl4OFZwMWNoZFpVeG40STJiWWNUbFEwX3VWVXU0S0I1cVVFU1dGZDlValU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGNYU1NuY3pvS0E1SzRSd3gxTDFyVHlaTnlpNDhUbE91VW1LeTJBN0dDUFg2a21LTnU0VkRFTFlablZwelpLVy1JVGxIemtTMDdNdU5nRERKV2lkMUxWaklGcEZWUHhKSXFUTjZFVUxJMm1oWXZsWXIyLWxFSXBfRzl4OFZwMWNoZFpVeG40STJiWWNUbFEwX3VWVXU0S0I1cVVFU1dGZDlValU?oc=5",
+      "title": "Becan, Uzunköprü’de Üretici ve Esnafın Sorunlarını Dinledi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-22T10:06:01.264Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTGktM1VNb2c4dzZEb0hqRXhXcWFOOHlaa2laeElHcEliVks4QmNlYTZzNTJSU2o2Z3NsSjRBdUMyVk96MGlpcFBQN1BYRTR2d05XdGZ3Zlp4bW1VZncwR1pUQ2w5b3Jkb2ZOWVFYWHJFcnA1V01lUDZ1ZHFuYk1QUmZEQkE0WXlxVGhoTmZaV1pfb3ZYRGZYR3czZXhfVzU0M0ZrejFvTTJQT3VZRm05OVRkY1dMVVBOaUlpbHNiMGg1WHFiTkF6UEstNA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTGktM1VNb2c4dzZEb0hqRXhXcWFOOHlaa2laeElHcEliVks4QmNlYTZzNTJSU2o2Z3NsSjRBdUMyVk96MGlpcFBQN1BYRTR2d05XdGZ3Zlp4bW1VZncwR1pUQ2w5b3Jkb2ZOWVFYWHJFcnA1V01lUDZ1ZHFuYk1QUmZEQkE0WXlxVGhoTmZaV1pfb3ZYRGZYR3czZXhfVzU0M0ZrejFvTTJQT3VZRm05OVRkY1dMVVBOaUlpbHNiMGg1WHFiTkF6UEstNA?oc=5",
+      "title": "Edirne elektrik kesintisi 22-23-24-25 Aralık TREDAŞ (Keşan, İpsala, Uzunköprü, Enez)",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Türkiye Gazetesi",
+      "publishedAt": "2026-12-22T10:06:01.264Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/edirne-de-10-bin-safran-sogani-toprakla-bulusturuldu-230201",
+      "link": "https://www.batiekspres.com/gundem/edirne-de-10-bin-safran-sogani-toprakla-bulusturuldu-230201",
+      "title": "Edirne'de 10 Bin Safran Soğanı Toprakla Buluşturuldu",
+      "cardTitle": "Edirne'de 10 Bin Safran Soğanı Toprakla Buluştu",
+      "snippet": "Edirne'nin Uzunköprü ilçesine bağlı Karapınar köyünde kapalı alanda safran üretimine yönelik çalışma başlatıldı. Üretici Remzi Can Pencik ta",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T10:06:21.778Z"
     }
   ],
   "usedImageHashes": [
@@ -3170,5 +3169,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T09:06:29.985Z"
+  "lastUpdated": "2026-12-22T10:06:22.393Z"
 }
