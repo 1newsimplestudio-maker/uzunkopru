@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "fe8eeb2783d1ebdf",
-      "link": "",
-      "title": "Zorlu Kış Şartlarında Veterinerlerden Örnek Mücadele https://www.edirneninsesi.com.tr/zorlu-kis-sart",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Zorlu Kış Şartlarında Veterinerlerden Örnek Mücadele https://www.edirneninsesi.com.tr/zorlu-kis-sart",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T08:36:30.204Z"
-    },
-    {
       "key": "195d349c5431dcc3",
       "link": "",
       "title": "Edirne'de Toplanan Atık Yağ Miktarı 31 Tonu Aştı",
@@ -3159,6 +3149,15 @@
       "skipReason": "too_short_stub",
       "source": "Önadım Gazetesi",
       "publishedAt": "2026-12-22T22:05:52.775Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3A1TF9YRktKcXZVWmE3S2JzVjJCajVLc0xuQ3JjY0dxNnZUS1dTc3Y2R01COXJkbUttMThYb0dLYk5CZ214eXYwT091eDVjS0Rid0hueGo2b0ZZc3NhOExoa3d0cE1JajNFRUlRN1FYSDFkeGkzSW84YjhDQjlyZGR1R0xUMTZWdEhqRUJGeTIxNjRYYUI0ZHJBUFNEZ9IBqwFBVV95cUxPdkZHU3BuMGxSdGtTVnluc1NhQzk2WXZydmFhc0dDN2lLS0oyMDVvaVZTSTcwbGFPcEtjdjNMY2ljamYxUFVsWEdxeEpZYW9wVHFYXzVBd3BiNDVtblk2U0J3NFlrZlA1QjZRY21yZExQc0drXzdiWGNsTXc3TE5rN2Nnd2t5dDN4VXdMS0R2cWxFSzRsZDRRSXlDSFBENl9fbWlEeUd0NHJ3NHM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3A1TF9YRktKcXZVWmE3S2JzVjJCajVLc0xuQ3JjY0dxNnZUS1dTc3Y2R01COXJkbUttMThYb0dLYk5CZ214eXYwT091eDVjS0Rid0hueGo2b0ZZc3NhOExoa3d0cE1JajNFRUlRN1FYSDFkeGkzSW84YjhDQjlyZGR1R0xUMTZWdEhqRUJGeTIxNjRYYUI0ZHJBUFNEZ9IBqwFBVV95cUxPdkZHU3BuMGxSdGtTVnluc1NhQzk2WXZydmFhc0dDN2lLS0oyMDVvaVZTSTcwbGFPcEtjdjNMY2ljamYxUFVsWEdxeEpZYW9wVHFYXzVBd3BiNDVtblk2U0J3NFlrZlA1QjZRY21yZExQc0drXzdiWGNsTXc3TE5rN2Nnd2t5dDN4VXdMS0R2cWxFSzRsZDRRSXlDSFBENl9fbWlEeUd0NHJ3NHM?oc=5",
+      "title": "Uzunköprü'de Bir Kayıp Daha! Gülharman Ailesi'nin Acı Günü!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-22T23:05:58.085Z"
     }
   ],
   "usedImageHashes": [
@@ -3177,5 +3176,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T22:05:53.469Z"
+  "lastUpdated": "2026-12-22T23:05:58.607Z"
 }
