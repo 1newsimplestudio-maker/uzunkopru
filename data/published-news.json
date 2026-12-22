@@ -1,56 +1,6 @@
 {
   "published": [
     {
-      "key": "d1d334d07ff1b80b",
-      "link": "",
-      "title": "Terkos Gölü’nde günlerdir umutla beklenen arama çalışmalarından acı haber geldi. Kırkpınar Yağlı Gür",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Terkos Gölü’nde günlerdir umutla beklenen arama çalışmalarından acı haber geldi. Kırkpınar Yağlı Gür",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-16T18:35:53.690Z"
-    },
-    {
-      "key": "f772136f611b69a5",
-      "link": "",
-      "title": "Öğrencilere Gıda ve Hijyen Eğitimi Verildi",
-      "cardTitle": "Öğrencilere Gıda ve Hijyen Eğitimi Verildi",
-      "skipReason": null,
-      "snippet": "ÖĞRENCİLER GIDA EĞİTİMİ ALDI… Edirne İl Tarım ve Orman Müdürlüğü, okullarda gıda güvenilirliği, hijyen ve israfın önlenm",
-      "source": "Edirne Postası",
-      "publishedAt": "2026-12-16T19:06:29.269Z"
-    },
-    {
-      "key": "64de05f3c013d036",
-      "link": "",
-      "title": "Edirne Belediye Başkanı Filiz Gencan,Babademirtaş Mahalle Muhtarı Çetin Yalınkılıç ile birlikte İsta",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Edirne Belediye Başkanı Filiz Gencan,Babademirtaş Mahalle Muhtarı Çetin Yalınkılıç ile birlikte İsta",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-16T19:06:34.015Z"
-    },
-    {
-      "key": "daa12a3a3ca950b2",
-      "link": "",
-      "title": "Kış Tedbirleri Koordinasyon Toplantısı, Edirne Valisi Ahmet Karakaya başkanlığında gerçekleştirildi.",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Kış Tedbirleri Koordinasyon Toplantısı, Edirne Valisi Ahmet Karakaya başkanlığında gerçekleştirildi.",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-16T19:06:43.844Z"
-    },
-    {
-      "key": "743d828fee6d4ea3",
-      "link": "",
-      "title": "Adalet ve Kalkınma Partisi (AK Parti) Edirne İl Başkanı Belgin İba ve İl Başkan Vekili Aydoğan Akınc",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Adalet ve Kalkınma Partisi (AK Parti) Edirne İl Başkanı Belgin İba ve İl Başkan Vekili Aydoğan Akınc",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-16T19:37:01.063Z"
-    },
-    {
       "key": "036af302bc92deb4",
       "link": "",
       "title": "BAŞKAN GENCAN'DAN ENİZ MERT'E GEÇMİŞ OLSUN ZİYARETİ",
@@ -3153,6 +3103,55 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-22T08:06:48.079Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/becan-uzunkoprude-uretici-ve-esnafin-sorunlarini-dinledi/107105",
+      "link": "https://www.edirneahval.com/edirne-haberler/becan-uzunkoprude-uretici-ve-esnafin-sorunlarini-dinledi/107105",
+      "title": "Becan, Uzunköprü’de Üretici ve Esnafın Sorunlarını Dinledi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-22T09:06:06.910Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT1NBTEZtNkQwY2ZxV20zd2xkR01sTHRGUlF1MTRVbEYyMFRDVlF6Q25Ld0o5S2UySVlnMURoUzZXS0tUZ2JzazFEbHBaSy1NaU1wcDFMWlVNOUNFLUp2Y01QcVhsY2I5eGN4Wkh1NkdTbXFscXdjaWRkS2ZsbjJsNC1QdHlqVjhtcmtUWmRrMFgtcTRmSlFlMNIBpgFBVV95cUxOMFRFSTRaV2pBWnJ3ZFhQZGstOFVqaWl6UHNNYllzY3EzaVYyd2Y5UlpNQndzR3R0eDlJSWV3S3Y3LUdVV29LTVVtT3BFaVVlb0lLZkNnZXd3TzJpbXM2MEQ4Y3Bldm9TZUxyWlAtaHFnMlhCOFpSbXM2bkZUbTFQaTFfc0ExWEZtSllzbF81eVFLQUFnaGRGYmJtMnBWdFNGRzZiekZ3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT1NBTEZtNkQwY2ZxV20zd2xkR01sTHRGUlF1MTRVbEYyMFRDVlF6Q25Ld0o5S2UySVlnMURoUzZXS0tUZ2JzazFEbHBaSy1NaU1wcDFMWlVNOUNFLUp2Y01QcVhsY2I5eGN4Wkh1NkdTbXFscXdjaWRkS2ZsbjJsNC1QdHlqVjhtcmtUWmRrMFgtcTRmSlFlMNIBpgFBVV95cUxOMFRFSTRaV2pBWnJ3ZFhQZGstOFVqaWl6UHNNYllzY3EzaVYyd2Y5UlpNQndzR3R0eDlJSWV3S3Y3LUdVV29LTVVtT3BFaVVlb0lLZkNnZXd3TzJpbXM2MEQ4Y3Bldm9TZUxyWlAtaHFnMlhCOFpSbXM2bkZUbTFQaTFfc0ExWEZtSllzbF81eVFLQUFnaGRGYmJtMnBWdFNGRzZiekZ3?oc=5",
+      "title": "Uzunköprü'de Acı Vefat! Kıymet Biçer Hayatını Kaybetti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-22T09:06:06.910Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/yeni-parti-edirne-den-uyelik-kampanyasi-230192",
+      "link": "https://www.batiekspres.com/edirne/yeni-parti-edirne-den-uyelik-kampanyasi-230192",
+      "title": "YENİ Parti Edirne’den Üyelik Kampanyası",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-22T09:06:12.307Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/siyaset/edirne-sahipsiz-degildir/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-sahipsiz-degildir",
+      "link": "https://hudutgazetesi.com/siyaset/edirne-sahipsiz-degildir/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-sahipsiz-degildir",
+      "title": "Edirne sahipsiz değildir!",
+      "cardTitle": "Bölgede Enerji Projeleri Endişe Yaratıyor",
+      "snippet": "Edirne 21. Dönem Milletvekili Şadan Şimşek, Edirne'nin geleceğini doğrudan ilgilendiren büyük bir tehditle karşı karşıya olduğunu söyledi. E",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T09:06:22.435Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/sultan-2-selim-in-muhru-edirne-de-ziyaretcilerle-bulusuyor-230189",
+      "link": "https://www.batiekspres.com/edirne/sultan-2-selim-in-muhru-edirne-de-ziyaretcilerle-bulusuyor-230189",
+      "title": "Sultan 2. Selim'in Mührü Edirne'de Ziyaretçilerle Buluşuyor",
+      "cardTitle": "Sultan 2. Selim'in Mührü Edirne'de Sergileniyor",
+      "snippet": "Osmanlı mimarisinin zirvesi kabul edilen Selimiye Camisi'nin kuruluşuna ilişkin vakfiyeler ile Sultan 2. Selim'in mührünü taşıyan tarihi ese",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T09:06:29.141Z"
     }
   ],
   "usedImageHashes": [
@@ -3171,5 +3170,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T08:06:48.593Z"
+  "lastUpdated": "2026-12-22T09:06:29.985Z"
 }
