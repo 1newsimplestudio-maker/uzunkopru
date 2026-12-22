@@ -1,24 +1,6 @@
 {
   "published": [
     {
-      "key": "c272a8c0881c6f97",
-      "link": "",
-      "title": "KAN BAĞIŞI KAMPANYASINA 67 ÜNİTE KAN TOPLANDI Türk Kızılay Uzunköprü Temsilciliği'nin \"Birbirimize C",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "KAN BAĞIŞI KAMPANYASINA 67 ÜNİTE KAN TOPLANDI Türk Kızılay Uzunköprü Temsilciliği'nin \"Birbirimize C",
-      "source": "Uzunköprü Gazetesi",
-      "publishedAt": "2026-12-17T08:09:12.828Z"
-    },
-    {
-      "link": "https://hudutgazetesi.com/spor/millilerimiz-costu-costurdu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=millilerimiz-costu-costurdu",
-      "title": "Millilerimiz coştu, coşturdu!",
-      "cardTitle": "EDİRNE'DE FUTSAL MİLLİ MAÇI: TÜRKİYE 7-1 YUNANİSTAN",
-      "visualMode": "original_photo",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-17T08:16:10.705Z"
-    },
-    {
       "key": "39aa6284dd706bb7",
       "link": "",
       "title": "TIP ÖĞRENCİLERİNE SİBER BİLİNÇ SEMİNERİ",
@@ -3160,6 +3142,24 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-22T16:06:10.521Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQzBreFpMN05ybjY5azRqd0NxZHlXVWhvYVBCLTFkbHlTcUZnN0tHX3dwYnlBekdxRnV2SWg5ZTI4MzNETnpfT0Eydmc0NlZFTEVvOVdlY2pXZjFicUhGMi1adDIxUjgwQ29tZlBNbkFTT0NIR2ZLdTJPU2x5MjhWb2FEMEVFbHJLY2Y3UXpxLXd2Nm9qUFFOd1FxTjFvXzFpWXRtOHlpZFlXeXNw0gG6AUFVX3lxTE0xUW5uQVZCNWRoa3ZsU3NSTERHU3BrQ1Azbk9fcEZ2NEE2dENpQ0JIMllzQ1hmR0JjZVd2bnV2WWJ2MmZhX1dDWWg1TDN4V2Zta0ZKLU9hbVZtcTZkeE5zSU92U2dwYUNQYlE5RF9EMjIwWF8xS1VYTEgwVW1sZmVzRTVEV19vZWRuUndxYWNaYzA2WWo5OUxIMkNUQ2o4dUNXMmU5U3NKRzZTQzRoWXFIQzFDOHRCYmNnQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQzBreFpMN05ybjY5azRqd0NxZHlXVWhvYVBCLTFkbHlTcUZnN0tHX3dwYnlBekdxRnV2SWg5ZTI4MzNETnpfT0Eydmc0NlZFTEVvOVdlY2pXZjFicUhGMi1adDIxUjgwQ29tZlBNbkFTT0NIR2ZLdTJPU2x5MjhWb2FEMEVFbHJLY2Y3UXpxLXd2Nm9qUFFOd1FxTjFvXzFpWXRtOHlpZFlXeXNw0gG6AUFVX3lxTE0xUW5uQVZCNWRoa3ZsU3NSTERHU3BrQ1Azbk9fcEZ2NEE2dENpQ0JIMllzQ1hmR0JjZVd2bnV2WWJ2MmZhX1dDWWg1TDN4V2Zta0ZKLU9hbVZtcTZkeE5zSU92U2dwYUNQYlE5RF9EMjIwWF8xS1VYTEgwVW1sZmVzRTVEV19vZWRuUndxYWNaYzA2WWo5OUxIMkNUQ2o4dUNXMmU5U3NKRzZTQzRoWXFIQzFDOHRCYmNnQQ?oc=5",
+      "title": "Uzunköprü Acı Kayıp! Eski Şoför Günay Aksoy Son Yolculuğuna Uğurlandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-22T19:05:53.918Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-ozel-bireyler-yeni-yili-davul-zurna-esliginde-karsiladi-230321",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-ozel-bireyler-yeni-yili-davul-zurna-esliginde-karsiladi-230321",
+      "title": "Edirne’de Özel Bireyler Yeni Yılı Davul Zurna Eşliğinde Karşıladı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-22T19:05:56.865Z"
     }
   ],
   "usedImageHashes": [
@@ -3178,5 +3178,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T16:06:11.242Z"
+  "lastUpdated": "2026-12-22T19:05:57.591Z"
 }
