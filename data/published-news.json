@@ -1,48 +1,6 @@
 {
   "published": [
     {
-      "key": "47cb3af07f6a90de",
-      "link": "",
-      "title": "ERGENE NEHRİ'NDE KİRLİLİK SÜRÜYOR",
-      "cardTitle": "ERGENE NEHRİ'NDE KİRLİLİK SÜRÜYOR",
-      "skipReason": null,
-      "snippet": "ERGENE NEHRİNİN KURTARILMASI İÇİN 8 MİLYAR LİRA HARCANDI… Trakya’nın can damarı Ergene Nehri’ni kurtarmak için bugüne ka",
-      "source": "Edirne Postası",
-      "publishedAt": "2026-12-16T19:38:13.824Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-gelecegin-sanatcilari-sahnedeydi-229010",
-      "title": "Edirne’de Geleceğin Sanatçıları Sahnedeydi",
-      "cardTitle": "TÜ DEVLET KONSERVATUVARI’NDA YIL SONU KONSERİ COŞKUSU",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-16T20:16:11.545Z"
-    },
-    {
-      "link": "https://hudutgazetesi.com/guncel/yarim-milyonu-askin-ceza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yarim-milyonu-askin-ceza",
-      "title": "Yarım milyonu aşkın ceza!",
-      "cardTitle": "UZUNKÖPRÜ'DE SAHTE PLAKALI KAMYONA YARIM MİLYON LİRA CEZA KESİLDİ",
-      "visualMode": "original_photo",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-17T03:16:15.082Z"
-    },
-    {
-      "link": "https://hudutgazetesi.com/spor/12-dabo-basketbolcu-tarama-programi-edirnede-gerceklestirildi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=12-dabo-basketbolcu-tarama-programi-edirnede-gerceklestirildi",
-      "title": "12 DABO Basketbolcu Tarama Programı Edirne’de gerçekleştirildi",
-      "cardTitle": "EDİRNE'DE 12 DABO BASKETBOLCU TARAMASI GERÇEKLEŞTİRİLDİ",
-      "visualMode": "original_photo",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-17T04:16:17.140Z"
-    },
-    {
-      "link": "https://hudutgazetesi.com/spor/mehmet-akif-ersoy-anma-satranc-turnuvasi-26-27-aralikta/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=mehmet-akif-ersoy-anma-satranc-turnuvasi-26-27-aralikta",
-      "title": "Mehmet Akif Ersoy Anma Satranç Turnuvası 26-27 Aralık'ta",
-      "cardTitle": "UZUNKÖPRÜ'DE SATRANÇ TURNUVASI PROTOKOLÜ İMZALANDI",
-      "visualMode": "original_photo",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-17T05:16:05.785Z"
-    },
-    {
       "key": "964eb2763ab2e30b",
       "link": "",
       "title": "KIZILAY'DAN KURTULUŞ MAHALLESİ'NE TEŞEKKÜR",
@@ -3151,6 +3109,57 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-22T10:06:21.778Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbUQtQlliNFB4M0FJeUZOdTJhWHpZTVNwSWN5Y1BZeVZDQlNfLVhfOTAteWkyUFdjei1aZXNKRlNWVE9VQmZteVNTM1J3SE5LUkl0dkNSbVhhb0drVnZydkRkQlUtOE0xR0VCbW1ObTNLS1U0VHJ0YlBHZW00UkRSZDhhdzI0U21vWVNNMGZCX1Vfb0htckhHQ3RDZEozWkZ2MUFZ0gGwAUFVX3lxTFBQQ21Ld1VpOG15VVNMbTh2T3dPZ0JEV3A4XzAzYlVCV21zQ05pc241LVdQV2pZRHdoRUt5S1lZNGJ0T2tfUnpqZDBKUTZRRng2bGJzNVBPX1l4OHdNdktUZk8yWWp4bUdYa0hMS3Q1QVNIel9fUGRyeHFab01OMEhjaEJuZmUzZFNNZmFVelZFZUlSQVpoSWNQT3JmbDcwQmNILUZRaEZOekV1eVo5Qko0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbUQtQlliNFB4M0FJeUZOdTJhWHpZTVNwSWN5Y1BZeVZDQlNfLVhfOTAteWkyUFdjei1aZXNKRlNWVE9VQmZteVNTM1J3SE5LUkl0dkNSbVhhb0drVnZydkRkQlUtOE0xR0VCbW1ObTNLS1U0VHJ0YlBHZW00UkRSZDhhdzI0U21vWVNNMGZCX1Vfb0htckhHQ3RDZEozWkZ2MUFZ0gGwAUFVX3lxTFBQQ21Ld1VpOG15VVNMbTh2T3dPZ0JEV3A4XzAzYlVCV21zQ05pc241LVdQV2pZRHdoRUt5S1lZNGJ0T2tfUnpqZDBKUTZRRng2bGJzNVBPX1l4OHdNdktUZk8yWWp4bUdYa0hMS3Q1QVNIel9fUGRyeHFab01OMEhjaEJuZmUzZFNNZmFVelZFZUlSQVpoSWNQT3JmbDcwQmNILUZRaEZOekV1eVo5Qko0?oc=5",
+      "title": "UTSO Başkanı Akalın'dan Uzunköprü İş Dünyası İçin Vize Talebi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-22T11:05:54.301Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-yeni-yil-sanatla-karsilanacak-230213",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-yeni-yil-sanatla-karsilanacak-230213",
+      "title": "Edirne’de Yeni Yıl Sanatla Karşılanacak",
+      "cardTitle": "Edirne'de Yeni Yıl Sanatla Karşılanacak",
+      "snippet": "Sanat Dernekleri Platformu (SADER) tarafından Edirne’de düzenlenecek “Yeni Yıla Sanatla Merhaba” Sanat Edebiyat Günleri, 28 Aralık’ta kapıla",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T11:06:09.774Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/erikli-sahilinde-larvasit-ve-uckunla-mucadele-calismasi/204614",
+      "link": "https://edirnesonhaber.com/erikli-sahilinde-larvasit-ve-uckunla-mucadele-calismasi/204614",
+      "title": "Erikli Sahili'nde larvasit ve uçkunla mücadele çalışması",
+      "cardTitle": "Keşan'da Haşereye Karşı İlaçlama Çalışmaları",
+      "snippet": "EDİRNE (AA) - Keşan Belediyesi, haşere ve kemirgenle mücadele çalışmaları kapsamında mücavir alanlardan Erikli Sahili'nde ilaçlama yapıyor.",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T11:06:18.564Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/siyaset/yeni-partide-uye-kampanyasi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yeni-partide-uye-kampanyasi",
+      "link": "https://hudutgazetesi.com/siyaset/yeni-partide-uye-kampanyasi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yeni-partide-uye-kampanyasi",
+      "title": "Yeni Parti’de üye kampanyası!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-22T11:06:26.763Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-ogrencilere-kislik-mont-yardimi-230210",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-ogrencilere-kislik-mont-yardimi-230210",
+      "title": "Edirne’de Öğrencilere Kışlık Mont Yardımı",
+      "cardTitle": "Edirne'de Öğrenciler İçin Mont Alımı Gerçekleşti",
+      "snippet": "Edirne İl Tarım ve Orman Müdürlüğü, 9-13 yaş aralığındaki ilköğretim öğrencilerine dağıtılmak üzere 30 adet kışlık mont aldı. Edirne İl Tarı",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T11:06:32.287Z"
     }
   ],
   "usedImageHashes": [
@@ -3169,5 +3178,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T10:06:22.393Z"
+  "lastUpdated": "2026-12-22T11:06:32.822Z"
 }
