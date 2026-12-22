@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "bbbea075f43c2473",
-      "link": "",
-      "title": "BAŞKAN EDİZ MARTİN TEMİZLİK PERSONELİYLE BULUŞTU",
-      "cardTitle": "BAŞKAN EDİZ MARTİN TEMİZLİK PERSONELİYLE BULUŞTU",
-      "skipReason": null,
-      "snippet": "Güne, sabahın ilk ışıklarıyla birlikte şehrimizin temizliği ve güzelliği için emek veren Temizlik İşleri Müdürlüğümüzün ",
-      "source": "Ediz Martin (Uzunköprü Belediye Başkanı)",
-      "publishedAt": "2026-12-16T16:36:28.916Z"
-    },
-    {
-      "key": "ca86a3357d9741e1",
-      "link": "",
-      "title": "EDİRNE'DE KIŞ TEDBİRLERİ KOORDİNASYON TOPLANTISI",
-      "cardTitle": "EDİRNE'DE KIŞ TEDBİRLERİ KOORDİNASYON TOPLANTISI",
-      "skipReason": null,
-      "snippet": "Kış Tedbirleri Koordinasyon Toplantısı, Valimiz Ahmet Karakaya başkanlığında gerçekleştirildi. Valimiz Ahmet Karakaya; t",
-      "source": "Edirne Valiliği",
-      "publishedAt": "2026-12-16T17:06:55.610Z"
-    },
-    {
       "key": "805d093570289184",
       "link": "",
       "title": "EDİRNE'DE ASIRLIK GELENEK YENİDEN YAŞatILDI",
@@ -3148,6 +3128,26 @@
       "skipReason": "too_short_stub",
       "source": "Önadım Gazetesi",
       "publishedAt": "2026-12-22T06:06:42.327Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/uzunkopru-de-kultur-turizmi-ve-kulturel-miras-egitimi-230117",
+      "link": "https://www.batiekspres.com/gundem/uzunkopru-de-kultur-turizmi-ve-kulturel-miras-egitimi-230117",
+      "title": "Uzunköprü’de Kültür Turizmi ve Kültürel Miras Eğitimi",
+      "cardTitle": "Uzunköprü'de Kültür Turizmi Eğitim Programı Başladı",
+      "snippet": "Uzunköprü Belediye Başkanı Ediz Martin, CULTHRA Projesi kapsamında düzenlenen 7 günlük kültür turizmi ve kültürel miras eğitim programına ka",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T07:06:05.889Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/vali-karakaya-ya-hayirli-olsun-ziyaretleri-suruyor-230096",
+      "link": "https://www.batiekspres.com/gundem/vali-karakaya-ya-hayirli-olsun-ziyaretleri-suruyor-230096",
+      "title": "Vali Karakaya’ya Hayırlı Olsun Ziyaretleri Sürüyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-22T07:06:08.567Z"
     }
   ],
   "usedImageHashes": [
@@ -3166,5 +3166,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T06:06:42.986Z"
+  "lastUpdated": "2026-12-22T07:06:09.082Z"
 }
