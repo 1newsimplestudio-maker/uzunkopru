@@ -1,56 +1,6 @@
 {
   "published": [
     {
-      "key": "964eb2763ab2e30b",
-      "link": "",
-      "title": "KIZILAY'DAN KURTULUŞ MAHALLESİ'NE TEŞEKKÜR",
-      "cardTitle": "KIZILAY'DAN KURTULUŞ MAHALLESİ'NE TEŞEKKÜR",
-      "skipReason": null,
-      "snippet": "Kızılay'dan Kurtuluş Mahallesi'ne Teşekkür https://www.edirneninsesi.com.tr/kizilay-dan-kurtulus-mahallesi-ne-tesekkur/4",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T06:36:03.297Z"
-    },
-    {
-      "key": "c44ad67b8ffab090",
-      "link": "",
-      "title": "EDİRNE'DE ŞEBSİARUS ETKİNLİKLERİ",
-      "cardTitle": "EDİRNE'DE ŞEBSİARUS ETKİNLİKLERİ",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-sebiarus-dolayisiyla-tasavvuf-musikisi-konseri-duzenlendi/52117/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T06:36:24.713Z"
-    },
-    {
-      "key": "23ffdce7207959c0",
-      "link": "",
-      "title": "Edirne’nin Babademirtaş Mahallesi’nde su çilesi yedinci gününe girdi. Günlerdir musluklarından su ak",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne’nin Babademirtaş Mahallesi’nde su çilesi yedinci gününe girdi. Günlerdir musluklarından su ak",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T06:36:29.579Z"
-    },
-    {
-      "key": "a180045142568cf6",
-      "link": "",
-      "title": "Vali Karakaya'dan Acil Durum Merkezlerine Ziyaret https://www.edirneninsesi.com.tr/vali-karakaya-dan",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Vali Karakaya'dan Acil Durum Merkezlerine Ziyaret https://www.edirneninsesi.com.tr/vali-karakaya-dan",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T07:06:46.659Z"
-    },
-    {
-      "key": "09765a496edc02b6",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/kafe-ve-restoranlarda-yeni-bahsis-sistemi-gundemde/52123/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "https://www.edirnegazetesi.com.tr/kafe-ve-restoranlarda-yeni-bahsis-sistemi-gundemde/52123/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T07:06:57.694Z"
-    },
-    {
       "key": "77f33f100a39b604",
       "link": "",
       "title": "https://www.edirnegazetesi.com.tr/plastik-posete-yuzde-30-zam-geldi/52122/",
@@ -3160,6 +3110,55 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-22T11:06:32.287Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqYWdRVTl1RkJFaElhdWMxRE1ESGhvX2x5T3Yxb0VvQTNCUXB6YTNjQ3FBbE81cVIwVUd1VTFSVXh3STgwRlRxdUI2WGhQM2hTVTV0WnBRazFDSDNvRHNFbjNiSkNYMGEyWmNNNVktQ0U4dDg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqYWdRVTl1RkJFaElhdWMxRE1ESGhvX2x5T3Yxb0VvQTNCUXB6YTNjQ3FBbE81cVIwVUd1VTFSVXh3STgwRlRxdUI2WGhQM2hTVTV0WnBRazFDSDNvRHNFbjNiSkNYMGEyWmNNNVktQ0U4dDg?oc=5",
+      "title": "CHP Uzunköprü’nün nabzını tuttu",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-22T12:06:01.022Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWdhcElNeG9CdVJrazNJMTQ0TzJrR2g5MGlwR2pUWHRLb09FeVllYUpGdXNTcHNNS1VIUWhVdnFVNTZhb1FXYkMzWUFaWm9YeGw1VTdiVUN6d2tjZzRyVmVMQTZTTE5sWXZNakU3elVTTEtVWVhTN0FyUzJYM1NXem43QlpSaXRERVBlUkZkenhSb1pIdnRhb1pfZDRMVy00M2hZWEZXa19Qd1ZGN1AzRXN3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWdhcElNeG9CdVJrazNJMTQ0TzJrR2g5MGlwR2pUWHRLb09FeVllYUpGdXNTcHNNS1VIUWhVdnFVNTZhb1FXYkMzWUFaWm9YeGw1VTdiVUN6d2tjZzRyVmVMQTZTTE5sWXZNakU3elVTTEtVWVhTN0FyUzJYM1NXem43QlpSaXRERVBlUkZkenhSb1pIdnRhb1pfZDRMVy00M2hZWEZXa19Qd1ZGN1AzRXN3?oc=5",
+      "title": "Uzunköprü'de 8 milyar TL'lik yatırıma rağmen kirlilik endişesi sürüyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "yeniufuk.com.tr",
+      "publishedAt": "2026-12-22T12:06:01.022Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/vali-masatli-dan-malkara-belediyesine-ziyaret-230240",
+      "link": "https://www.batiekspres.com/gundem/vali-masatli-dan-malkara-belediyesine-ziyaret-230240",
+      "title": "Vali Masatlı’dan Malkara Belediyesine Ziyaret",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-22T12:06:10.680Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-turkce-egitim-bayrami-coskusu-balkanlarla-kultur-koprusu/107112",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-turkce-egitim-bayrami-coskusu-balkanlarla-kultur-koprusu/107112",
+      "title": "Edirne’de Türkçe Eğitim Bayramı Coşkusu: Balkanlarla Kültür Köprüsü",
+      "cardTitle": "Edirne’de Türkçe Eğitim Bayramı Balkanlar Kültür Buluşması",
+      "snippet": "Balkanların Türkçe Sevdası Edirne’de Buluştu",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T12:06:21.177Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/doa-uygulamasinda-limit-artisi-talebi-230216",
+      "link": "https://www.batiekspres.com/edirne/doa-uygulamasinda-limit-artisi-talebi-230216",
+      "title": "DOA Uygulamasında Limit Artışı Talebi",
+      "cardTitle": "DOA Sisteminde Limit Artışı Talebi Gündemde",
+      "snippet": "Edirne’de marketler ve muhtarlıklar başta olmak üzere birçok iade noktasının oluşturulduğu DOA uygulamasında 200 adetlik limit yetmiyor. Edi",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-2.5-flash",
+      "publishedAt": "2026-12-22T12:06:38.922Z"
     }
   ],
   "usedImageHashes": [
@@ -3178,5 +3177,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T11:06:32.822Z"
+  "lastUpdated": "2026-12-22T12:06:39.453Z"
 }
