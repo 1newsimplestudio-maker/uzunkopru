@@ -1,14 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-286-bilirkisi-yemin-etti-228968",
-      "title": "Edirne'de 286 Bilirkişi Yemin Etti",
-      "cardTitle": "EDİRNE GENELİNDE 286 BİLİRKİŞİ YEMİN EDEREK BAŞLADI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-16T12:16:13.636Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-buyuk-sinagogu-nun-komsusu-konak-yukseliyor-228980",
       "title": "Edirne Büyük Sinagogu’nun Komşusu Konak Yükseliyor",
       "cardTitle": "EDİRNE KALEİÇİ'NDE TARİHİ KONAK YENİDEN YÜKSELİYOR",
@@ -3141,6 +3133,17 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-21T23:05:55.680Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/yazarlar/gulcavus-ormani/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=gulcavus-ormani",
+      "link": "https://hudutgazetesi.com/yazarlar/gulcavus-ormani/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=gulcavus-ormani",
+      "title": "GÜLÇAVUŞ ORMANI",
+      "cardTitle": "Gülçavuş Ormanı'nda Yeniden Fidan Dikimi",
+      "snippet": "Sahille arası 4 kilometredir Gülçavuş köyünün. Sahile inerken yolun sol tarafı boydan boya Büyüevren köyüne kadar orman vasfını taşır. 1980’",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-22T03:06:12.879Z"
     }
   ],
   "usedImageHashes": [
@@ -3159,5 +3162,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-21T23:05:56.201Z"
+  "lastUpdated": "2026-12-22T03:06:13.608Z"
 }
