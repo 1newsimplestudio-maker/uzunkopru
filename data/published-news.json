@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "4beb635797fd3937",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/veteriner-hekimlerin-karla-kapli-koylerde-zorlu-mesaisi/52130/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/veteriner-hekimlerin-karla-kapli-koylerde-zorlu-mesaisi/52130/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T09:06:27.187Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/edirne-de-garaj-indirim-gunleri-ne-ilgi-suruyor-229151",
       "title": "‎Edirne’de Garaj İndirim Günleri’ne İlgi Sürüyor",
       "cardTitle": "EDİRNE'DE GARAJ İNDİRİM GÜNLERİ YOĞUN İLGİ GÖRÜYOR",
@@ -3154,6 +3144,17 @@
       "skipReason": "too_short_stub",
       "source": "Milli Gazete",
       "publishedAt": "2026-12-23T05:06:15.708Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/vali-karakaya-turkiye-yagli-gures-ligi-2026-sezonu-odul-toreni-ne-katildi-230342",
+      "link": "https://www.batiekspres.com/gundem/vali-karakaya-turkiye-yagli-gures-ligi-2026-sezonu-odul-toreni-ne-katildi-230342",
+      "title": "Vali Karakaya, Türkiye Yağlı Güreş Ligi 2026 Sezonu Ödül Töreni’ne Katıldı",
+      "cardTitle": "Yağlı Güreş Ligi Ödülleri Edirne'de Verildi",
+      "snippet": "Edirne Valisi Ahmet Karakaya, İstanbul’da düzenlenen Türkiye Yağlı Güreş Ligi 2026 Sezonu Ödül Töreni’ne katılarak geleneksel Türk güreşinin",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T06:06:56.989Z"
     }
   ],
   "usedImageHashes": [
@@ -3172,5 +3173,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T05:06:16.319Z"
+  "lastUpdated": "2026-12-23T06:06:57.854Z"
 }
