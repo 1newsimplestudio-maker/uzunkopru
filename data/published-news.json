@@ -1,76 +1,6 @@
 {
   "published": [
     {
-      "key": "e2ffb03d7872b4a1",
-      "link": "",
-      "title": "OSMAN AYDIN'dan SERT YANIT",
-      "cardTitle": "OSMAN AYDIN'dan SERT YANIT",
-      "skipReason": null,
-      "snippet": "AYDIN:MEMLEKET YANGIN YERİ, SEN NEYLE UĞRAŞIYORSUN?” Haberin detayı: https://uzunkopruhurgazete.com/aydinmemleket-yangin",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-17T11:39:40.943Z"
-    },
-    {
-      "key": "ef804095bdad1396",
-      "link": "",
-      "title": "BOKS RINGİNDE ŞAMPİYONLUK GURURU",
-      "cardTitle": "BOKS RINGİNDE ŞAMPİYONLUK GURURU",
-      "skipReason": null,
-      "snippet": "🥇 Boks Ringinde Şampiyonluk Gururu! 🥊🇹🇷 Edirne’de düzenlenen Okul Sporları Boks Turnuvası Genç Erkekler B kategorisi",
-      "source": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "publishedAt": "2026-12-17T12:06:14.978Z"
-    },
-    {
-      "key": "90b3ea267d99b02b",
-      "link": "",
-      "title": "TRAKYA ÜNİVERSİTESİ'NDE GEÇMİŞTEN GÜNÜMÜZE KAMPÜS DEĞİŞİMİ",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE GEÇMİŞTEN GÜNÜMÜZE KAMPÜS DEĞİŞİMİ",
-      "skipReason": null,
-      "snippet": "Değişen manzaralar, değişmeyen hatıralar… 🎞️ Dersliklerimizden laboratuvarlarımıza, kültür merkezimizden yerleşkelerimi",
-      "source": "Trakya Üniversitesi",
-      "publishedAt": "2026-12-17T12:06:42.844Z"
-    },
-    {
-      "key": "58ff0127b4ed2233",
-      "link": "",
-      "title": "HAVSA HAYVAN PAZARI GEÇİCİ SÜREYLE KAPATILDI",
-      "cardTitle": "HAVSA HAYVAN PAZARI GEÇİCİ SÜREYLE KAPATILDI",
-      "skipReason": null,
-      "snippet": "KAMUOYUNA DUYURU Belediyemiz tarafından işletilmekte olan Hayvan Pazarı'nda, 12 Aralık 2026 tarihinde görevini yerine ge",
-      "source": "Havsa Belediyesi",
-      "publishedAt": "2026-12-17T12:07:04.981Z"
-    },
-    {
-      "key": "7158d5dea6f7e4f9",
-      "link": "",
-      "title": "EDİRNE EMNİYETİNDE BAŞARI ÖDÜLÜ",
-      "cardTitle": "EDİRNE EMNİYETİNDE BAŞARI ÖDÜLÜ",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-emniyet-muduru-ayhan-dan-basarili-polislere-hediye/52139/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T12:07:27.217Z"
-    },
-    {
-      "key": "81e8b8dde77ae6ba",
-      "link": "",
-      "title": "Edirne'de 5 İş Yeri İçin Kilit Değiştirme İddiası",
-      "cardTitle": "SKIPPED",
-      "skipReason": "incomplete_5n1k_low_quality",
-      "snippet": "Edirne'de 5 İş Yeri İçin Kilit Değiştirme İddiası",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T12:07:34.499Z"
-    },
-    {
-      "key": "0afd908e57a61b1d",
-      "link": "",
-      "title": "Gazeteci Mehmet Karagöz Anıldı Edirne Gazetecileri Derneği’nin Kurucu Başkanı Mehmet Karagöz, ölümün",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Gazeteci Mehmet Karagöz Anıldı Edirne Gazetecileri Derneği’nin Kurucu Başkanı Mehmet Karagöz, ölümün",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T12:07:39.613Z"
-    },
-    {
       "key": "046a8cbcea3788b8",
       "link": "",
       "title": "KAPIKULE'DE KAÇAK KUM MİDYESİ OPERASYONU",
@@ -3159,6 +3089,81 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-23T12:06:29.165Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWNNTWZFUUxzYTE1UWM2bVI2SFF2V2RwZVNXRkZjS0FsUHhFUEVleFRMTHNMYXowNzlOUjFzVGdUNncta1kyUVZIZnRURi1SY2ozVHJ3LXlCQVZOcERlaDlxekJXY09nLWZlMTNKUzdzcHZRMTJ6eDREM29ZQVhxblBVWWxVaE5Yd3U5S0U2dmh1TTVUd3lBcEV6dEh1NDjSAawBQVVfeXFMTld2T29JUXRvSHNtZFdIazFzNlJkSTF3blY4MWJ0ZHd4ck83YmpxZjhOQ3F3ek5yTGlWV1lqZGpsd3Y1SE9INEo3cURlZUpDM1VtSWZBUmlXb185eTY1NkcyeEl0UE9QNkRxUmhyWlNrb01ORlZUYS1UTWNsMkVHa2gydTRvS0NXdGdnenRfX1BsbVhzeFlBQW9mYzdWQllFNjF3MXpfeTZaaHJUcA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWNNTWZFUUxzYTE1UWM2bVI2SFF2V2RwZVNXRkZjS0FsUHhFUEVleFRMTHNMYXowNzlOUjFzVGdUNncta1kyUVZIZnRURi1SY2ozVHJ3LXlCQVZOcERlaDlxekJXY09nLWZlMTNKUzdzcHZRMTJ6eDREM29ZQVhxblBVWWxVaE5Yd3U5S0U2dmh1TTVUd3lBcEV6dEh1NDjSAawBQVVfeXFMTld2T29JUXRvSHNtZFdIazFzNlJkSTF3blY4MWJ0ZHd4ck83YmpxZjhOQ3F3ek5yTGlWV1lqZGpsd3Y1SE9INEo3cURlZUpDM1VtSWZBUmlXb185eTY1NkcyeEl0UE9QNkRxUmhyWlNrb01ORlZUYS1UTWNsMkVHa2gydTRvS0NXdGdnenRfX1BsbVhzeFlBQW9mYzdWQllFNjF3MXpfeTZaaHJUcA?oc=5",
+      "title": "Uzunköprüde Acı Kayıp! Rıfat Eren Son Yolculuğuna Uğurlandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-23T13:05:51.007Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-teoride-ve-pratikte-kemalizm-soylesisi-230504",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-teoride-ve-pratikte-kemalizm-soylesisi-230504",
+      "title": "Edirne’de “Teoride ve Pratikte Kemalizm” Söyleşisi",
+      "cardTitle": "Kemalizm Söyleşisi Edirne'de Gerçekleşti",
+      "snippet": "Edirne’de Av. Fatih Altun ve Av. Dr. Ulaş Çam’ın sunumlarıyla TAKSAV İl Temsilciliği’nde “Teoride ve Pratikte Kemalizm” konulu söyleşi düzen",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T13:05:59.259Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesi-duyurdu-sifir-atik-marketlere-yil-sonu-molasi/107144",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesi-duyurdu-sifir-atik-marketlere-yil-sonu-molasi/107144",
+      "title": "Edirne Belediyesi Duyurdu: Sıfır Atık Marketlere Yıl Sonu Molası",
+      "cardTitle": "Sıfır Atık Marketlerde Yıl Sonu Molası",
+      "snippet": "Edirne Belediyesi Sıfır Atık Marketleri, teknik çalışmalar nedeniyle 29-31 Aralık tarihlerinde hizmet veremeyecek. Marketler 2 Ocak’ta yenid",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T13:06:06.224Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/belediye-ekipleri-duraklari-tek-tek-temizliyor-230483",
+      "link": "https://www.batiekspres.com/gundem/belediye-ekipleri-duraklari-tek-tek-temizliyor-230483",
+      "title": "Belediye Ekipleri, Durakları Tek Tek Temizliyor",
+      "cardTitle": "Keşan'da Durak Temizliği Sürdürülüyor",
+      "snippet": "Keşan Belediyesi Zabıta Müdürlüğü ve Temizlik İşleri Müdürlüğü işbirliğinde ilçe merkezinde duraklara gelişigüzel asılan afiş ve pankartlar ",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T13:06:11.761Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirneli-hayirsever-kuran-kursuna-6-daire-ve-2-dukkan-bagisladi/107143",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirneli-hayirsever-kuran-kursuna-6-daire-ve-2-dukkan-bagisladi/107143",
+      "title": "Edirneli Hayırsever Kur'an Kursuna 6 Daire Ve 2 Dükkan Bağışladı",
+      "cardTitle": "Hayırseverden Kur'an Kursuna Büyük Bağış",
+      "snippet": "Edirne'de hayırsever Erdoğan Abalı, yapımı tamamlanan yatılı hafızlık Kur'an kursu yararına kullanılmak üzere 6 daire ve 2 dükkanını Türkiye",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T13:06:17.270Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-elektrik-trafolari-yenileniyor-230477",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-elektrik-trafolari-yenileniyor-230477",
+      "title": "Edirne’de Elektrik Trafoları Yenileniyor",
+      "cardTitle": "Edirne'de Elektrik Altyapısı Trafolar Yenileniyor",
+      "snippet": "Edirne’de elektrik dağıtım firması, bir süredir devam eden abone hattı yenileme çalışmalarının ardından kentin birçok noktasında trafoları d",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T13:06:26.020Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/ogrenciler-cocuklarin-ihtiyaclari-icin-kollari-sivadi-230468",
+      "link": "https://www.batiekspres.com/edirne/ogrenciler-cocuklarin-ihtiyaclari-icin-kollari-sivadi-230468",
+      "title": "Öğrenciler Çocukların İhtiyaçları İçin Kolları Sıvadı",
+      "cardTitle": "Üniversitelilerden Umut Projesi Kan Bağışı ve Çocuklar İçin",
+      "snippet": "Edirne’de Trakya Üniversitesi Tıp Fakültesi öğrencileri, çocukların ihtiyaçlarına dikkat çekmek ve kan bağışının önemini anlatmak amacıyla b",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T13:06:31.827Z"
     }
   ],
   "usedImageHashes": [
@@ -3177,5 +3182,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T12:06:29.951Z"
+  "lastUpdated": "2026-12-23T13:06:32.294Z"
 }
