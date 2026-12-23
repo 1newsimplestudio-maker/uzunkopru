@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "2dfac86336dafe60",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/havsa-hayvan-pazari-1-hafta-kapatiliyor/52140/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "https://www.edirnegazetesi.com.tr/havsa-hayvan-pazari-1-hafta-kapatiliyor/52140/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T12:37:45.768Z"
-    },
-    {
       "key": "512d2fedf5ef0889",
       "link": "",
       "title": "HAVSA HAYVAN PAZARI BİR HAFTA KAPALI KALACAK Havsa Belediyesi, Hayvan Pazarı’nda görevli belediye pe",
@@ -3164,6 +3154,17 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-23T15:06:20.675Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-isci-servisi-tarlaya-uctu-yaralilar-var-230540",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-isci-servisi-tarlaya-uctu-yaralilar-var-230540",
+      "title": "‎Edirne’de İşçi Servisi Tarlaya Uçtu: Yaralılar Var",
+      "cardTitle": "Edirne'de İşçi Servisi Tarlaya Uçtu",
+      "snippet": "‎Edirne’de eski Kırklareli Kavşağı’na yakın bölgede işçi servisinin tarlaya uçması sonucu ilk belirlemelere göre 8 kişi yaralandı. ‎Edirne’d",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T16:06:26.493Z"
     }
   ],
   "usedImageHashes": [
@@ -3182,5 +3183,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T15:06:21.255Z"
+  "lastUpdated": "2026-12-23T16:06:27.211Z"
 }
