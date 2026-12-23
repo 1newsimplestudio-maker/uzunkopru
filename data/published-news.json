@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "e700cf3e05a85be1",
-      "link": "",
-      "title": "SELİM BEKAR YAZDI:UZUNKÖPRÜ’NÜN SESİ HÜR TV, GÜNDEMİ İSE VATANDAŞ OLMALI! Haberin detayı: https://uz",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "SELİM BEKAR YAZDI:UZUNKÖPRÜ’NÜN SESİ HÜR TV, GÜNDEMİ İSE VATANDAŞ OLMALI! Haberin detayı: https://uz",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-17T11:38:22.491Z"
-    },
-    {
-      "key": "f8689f4aa9330801",
-      "link": "",
-      "title": "KASABALI YAZDI:ÖKÜZÜN ÖNDE GİDENLERİ VARDIR BİR NEDENLERİ Haberin detayı: https://uzunkopruhurgazete",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "KASABALI YAZDI:ÖKÜZÜN ÖNDE GİDENLERİ VARDIR BİR NEDENLERİ Haberin detayı: https://uzunkopruhurgazete",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-17T11:38:57.071Z"
-    },
-    {
       "key": "e2ffb03d7872b4a1",
       "link": "",
       "title": "OSMAN AYDIN'dan SERT YANIT",
@@ -3157,6 +3137,28 @@
       "skipReason": "duplicate",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-23T11:06:17.594Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/esnafin-belini-faiz-buktu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=esnafin-belini-faiz-buktu",
+      "link": "https://hudutgazetesi.com/guncel/esnafin-belini-faiz-buktu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=esnafin-belini-faiz-buktu",
+      "title": "Esnafın belini faiz büktü!",
+      "cardTitle": "ETSO Başkanı Sezai Irmak: Yüksek Faiz Esnafın Belini Büktü",
+      "snippet": "Olgay GÜLER Edirne Ticaret ve Sanayi Odası (ETSO) Yönetim Kurulu Başkanı Sezai Irmak, 2026’nın işveren açısından ekonomik olarak iyi geçmedi",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T12:06:19.086Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/etsoda-dijital-donusum-7-24-ucretsiz-e-belge-ve-online-aidat-odeme-cepte/107137",
+      "link": "https://www.edirneahval.com/edirne-haberler/etsoda-dijital-donusum-7-24-ucretsiz-e-belge-ve-online-aidat-odeme-cepte/107137",
+      "title": "ETSO'da Dijital Dönüşüm: 7/24 Ücretsiz E-Belge ve Online Aidat Ödeme Cepte",
+      "cardTitle": "ETSO'dan Dijital Dönüşüm Adımı 7/24 E-Belge Dönemi Başladı",
+      "snippet": "Edirne Ticaret ve Sanayi Odası (ETSO), dijital dönüşüm kapsamında geliştirdiği mobil uygulamasını üyelerinin hizmetine sundu. 7/24 ücretsiz ",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T12:06:29.165Z"
     }
   ],
   "usedImageHashes": [
@@ -3175,5 +3177,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T11:06:18.099Z"
+  "lastUpdated": "2026-12-23T12:06:29.951Z"
 }
