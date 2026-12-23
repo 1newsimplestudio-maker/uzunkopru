@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "80bcc0345aacd248",
-      "link": "",
-      "title": "31 TON ATIK YAĞ TOPLANDI… Edirne Belediyesi, çevrenin ve su kaynaklarının korunması amacıyla bitkise",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "31 TON ATIK YAĞ TOPLANDI… Edirne Belediyesi, çevrenin ve su kaynaklarının korunması amacıyla bitkise",
-      "source": "Edirne Postası",
-      "publishedAt": "2026-12-17T09:06:20.749Z"
-    },
-    {
       "key": "4beb635797fd3937",
       "link": "",
       "title": "https://www.edirnegazetesi.com.tr/veteriner-hekimlerin-karla-kapli-koylerde-zorlu-mesaisi/52130/",
@@ -3155,6 +3145,15 @@
       "source": "Hudut Gazetesi",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-23T04:06:10.222Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUXM5ZTZPdERFSWdLTm5Fc29TdnlYQkNpaGNpM1BpRVRNNTRyNjlpdThSSzZNRjdDbkdBX1R4SDBkWkxxdmpTOXh6Q2lBajhYenZIQnY1cjJ2dUt1WXdydVpOVmN3REszTXNjdTdkQWVUM1FfTXlYTVRDV1phTVFQRHdhNDlrQ0tyOU9kQ1hEa0NPSHlfTmJmNHYtbVVzVWVtbmJhX1R1anoxQWdZWnRoN2Q1bFpDZWVFcTl1SGl3RXlJR204ZlIxaQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUXM5ZTZPdERFSWdLTm5Fc29TdnlYQkNpaGNpM1BpRVRNNTRyNjlpdThSSzZNRjdDbkdBX1R4SDBkWkxxdmpTOXh6Q2lBajhYenZIQnY1cjJ2dUt1WXdydVpOVmN3REszTXNjdTdkQWVUM1FfTXlYTVRDV1phTVFQRHdhNDlrQ0tyOU9kQ1hEa0NPSHlfTmJmNHYtbVVzVWVtbmJhX1R1anoxQWdZWnRoN2Q1bFpDZWVFcTl1SGl3RXlJR204ZlIxaQ?oc=5",
+      "title": "Edirne elektrik kesintisi 22-25 Aralık 2026: TREDAŞ Keşan, İpsala, Enez ve Uzunköprü kesinti saatleri",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Milli Gazete",
+      "publishedAt": "2026-12-23T05:06:15.708Z"
     }
   ],
   "usedImageHashes": [
@@ -3173,5 +3172,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T04:06:10.868Z"
+  "lastUpdated": "2026-12-23T05:06:16.319Z"
 }
