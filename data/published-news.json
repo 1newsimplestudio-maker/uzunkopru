@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "key": "d411d557eacb94ee",
-      "link": "",
-      "title": "BERKİN ELVAN PARKI YENİLENİYOR",
-      "cardTitle": "BERKİN ELVAN PARKI YENİLENİYOR",
-      "skipReason": null,
-      "snippet": "BERKİN ELVAN PARKI’NDA YENİLEME ÇALIŞMALARIMIZ DEVAM EDİYOR Keşan Belediyesi Park ve Bahçeler Müdürlüğü ekiplerimiz tara",
-      "source": "Keşan Belediyesi",
-      "publishedAt": "2026-12-17T12:36:50.885Z"
-    },
-    {
-      "key": "7691c90bb54d9481",
-      "link": "",
-      "title": "İPSALA SINIRINDA GENİŞLETME ÇALIŞMASI",
-      "cardTitle": "İPSALA SINIRINDA GENİŞLETME ÇALIŞMASI",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/kipi-gumruk-kapisi-genisletme-calismalari-suruyor/52141/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T12:37:11.685Z"
-    },
-    {
-      "key": "a3e145890739d244",
-      "link": "",
-      "title": "İpsala'da Muayene Randevusu Tuzağıyla Dolandırıldı",
-      "cardTitle": "İpsala'da Muayene Randevusu Tuzağıyla Dolandırıldı",
-      "skipReason": null,
-      "snippet": "İnternetten Muayene Randevusu Tuzağına Düştü https://www.edirneninsesi.com.tr/internetten-muayene-randevusu-tuzagina-dus",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T12:37:37.514Z"
-    },
-    {
       "key": "2dfac86336dafe60",
       "link": "",
       "title": "https://www.edirnegazetesi.com.tr/havsa-hayvan-pazari-1-hafta-kapatiliyor/52140/",
@@ -3165,6 +3135,35 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-23T14:06:39.932Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/uzunkopru-de-yol-kaldirim-ve-altyapi-calismalari-suruyor-230420",
+      "link": "https://www.batiekspres.com/gundem/uzunkopru-de-yol-kaldirim-ve-altyapi-calismalari-suruyor-230420",
+      "title": "Uzunköprü’de Yol, Kaldırım ve Altyapı Çalışmaları Sürüyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-23T15:06:06.752Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/umraniye-belediyesi-aktif-yas-al-merkezlerinde-mum-yapimi-atolyesi-duzenledi/205003",
+      "link": "https://edirnesonhaber.com/umraniye-belediyesi-aktif-yas-al-merkezlerinde-mum-yapimi-atolyesi-duzenledi/205003",
+      "title": "Ümraniye Belediyesi, Aktif Yaş Al Merkezleri'nde mum yapımı atölyesi düzenledi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-23T15:06:09.266Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/altinyazi-da-armut-uretimi-yapan-calik-ailesinden-il-muduru-kose-ye-ziyaret-230486",
+      "link": "https://www.batiekspres.com/gundem/altinyazi-da-armut-uretimi-yapan-calik-ailesinden-il-muduru-kose-ye-ziyaret-230486",
+      "title": "Altınyazı’da Armut Üretimi Yapan Çalık Ailesinden İl Müdürü Köse’ye Ziyaret",
+      "cardTitle": "Altınyazı'dan İl Müdürlüğü'ne Armut Üretimi Ziyareti",
+      "snippet": "Uzunköprü ilçesine bağlı Altınyazı köyünde armut üreticiliği yapan Naci Çalık ve oğlu Görkem Çalık, Edirne İl Tarım ve Orman Müdürü İslam Kö",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T15:06:20.675Z"
     }
   ],
   "usedImageHashes": [
@@ -3183,5 +3182,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T14:06:40.412Z"
+  "lastUpdated": "2026-12-23T15:06:21.255Z"
 }
