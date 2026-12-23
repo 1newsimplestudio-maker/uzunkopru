@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "b71162070780dcf1",
-      "link": "",
-      "title": "KEŞAN'DA KAZAN DAİRESİ VE KÖMÜR DENETİMİ",
-      "cardTitle": "KEŞAN'DA KAZAN DAİRESİ VE KÖMÜR DENETİMİ",
-      "skipReason": null,
-      "snippet": "DAHA TEMİZ BİR KEŞAN İÇİN DENETİMLERİMİZ DEVAM EDİYOR Keşan Belediyesi İklim Değişikliği ve Sıfır Atık Müdürlüğü ekipler",
-      "source": "Keşan Belediyesi",
-      "publishedAt": "2026-12-17T13:06:38.673Z"
-    },
-    {
       "key": "52244efd95d39647",
       "link": "",
       "title": "GAYTANCIOĞLU: ÇELTİKÇİNİN SORUNU AĞIRLAŞTI",
@@ -3164,6 +3154,15 @@
       "skipReason": "too_short_stub",
       "source": "Son Dakika",
       "publishedAt": "2026-12-23T17:06:06.812Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY01faHR3T3BOZVhUQWtLLS1MUGFLWHN3NkVkLTlWSmNMTUE5T25JaWxEMnJBaHdYVGFtQTU4WEstVHl1Y241TUtScS00WHM0LTgyMTlicFJpOTlzd2Z5MzlSTVhrQzR0bVNVNDlPa2FFMW4wdmptV3dCRmMtVU56UTJDSkNRZ0RrVDlwYS13c1YzUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY01faHR3T3BOZVhUQWtLLS1MUGFLWHN3NkVkLTlWSmNMTUE5T25JaWxEMnJBaHdYVGFtQTU4WEstVHl1Y241TUtScS00WHM0LTgyMTlicFJpOTlzd2Z5MzlSTVhrQzR0bVNVNDlPa2FFMW4wdmptV3dCRmMtVU56UTJDSkNRZ0RrVDlwYS13c1YzUQ?oc=5",
+      "title": "Haberi Yapay Zeka ile Özetinden Okuyun - Edirne'de Tarım İşçileri Ölümden Döndü: 14 Yaralı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Habokado",
+      "publishedAt": "2026-12-23T18:05:58.327Z"
     }
   ],
   "usedImageHashes": [
@@ -3182,5 +3181,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T17:06:07.708Z"
+  "lastUpdated": "2026-12-23T18:05:58.941Z"
 }
