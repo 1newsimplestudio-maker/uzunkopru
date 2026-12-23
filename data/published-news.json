@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "key": "bccbe65e2e77608f",
-      "link": "",
-      "title": "USTA YAZAR AHMET ÜMİT TED EDİRNE KOLEJİ'NDE OKURLARIYLA BULUŞUYOR",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "USTA YAZAR AHMET ÜMİT TED EDİRNE KOLEJİ'NDE OKURLARIYLA BULUŞUYOR",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T11:36:59.730Z"
-    },
-    {
-      "key": "8679d62039c72116",
-      "link": "",
-      "title": "ÇİFTÇİNİN ÜRÜNÜNE %14,GİRDİLERİNE %56’YA VARAN ZAM! Haberin detayı: https://uzunkopruhurgazete.com/c",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "ÇİFTÇİNİN ÜRÜNÜNE %14,GİRDİLERİNE %56’YA VARAN ZAM! Haberin detayı: https://uzunkopruhurgazete.com/c",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-17T11:37:24.312Z"
-    },
-    {
-      "key": "7e497a165b4eef6c",
-      "link": "",
-      "title": "Bulaşık Tabletini Isıran Çocuk Hastaneye Kaldırıldı",
-      "cardTitle": "Bulaşık Tabletini Isıran Çocuk Hastaneye Kaldırıldı",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/bulasik-tabletini-isiran-cocuk-hastaneye-goturuldu/52136/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T11:37:58.005Z"
-    },
-    {
       "key": "e700cf3e05a85be1",
       "link": "",
       "title": "SELİM BEKAR YAZDI:UZUNKÖPRÜ’NÜN SESİ HÜR TV, GÜNDEMİ İSE VATANDAŞ OLMALI! Haberin detayı: https://uz",
@@ -3158,6 +3128,35 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-23T10:06:11.845Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/etsodan-mobil-uygulama-hizmeti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=etsodan-mobil-uygulama-hizmeti",
+      "link": "https://hudutgazetesi.com/guncel/etsodan-mobil-uygulama-hizmeti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=etsodan-mobil-uygulama-hizmeti",
+      "title": "ETSO’dan mobil uygulama hizmeti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-23T11:06:01.147Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-riskli-apartmanlarda-tahliye-sureci-basladi-230450",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-riskli-apartmanlarda-tahliye-sureci-basladi-230450",
+      "title": "Edirne’de Riskli Apartmanlarda Tahliye Süreci Başladı",
+      "cardTitle": "Edirne'de Riskli Binalar İçin Tahliye Süreci",
+      "snippet": "Edirne’nin Kocasinan Mahallesi’nde karot analizi sonucu riskli yapı olduğu belirlenen 3 apartman için tahliye kararı verildi. Edirne’nin Koc",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T11:06:15.440Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/asgari-ucret-sadece-bir-kisinin-degil-ailenin-gecimini-esas-almali/204905",
+      "link": "https://edirnesonhaber.com/asgari-ucret-sadece-bir-kisinin-degil-ailenin-gecimini-esas-almali/204905",
+      "title": "“Asgari ücret sadece bir kişinin değil, ailenin geçimini esas almalı”",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-23T11:06:17.594Z"
     }
   ],
   "usedImageHashes": [
@@ -3176,5 +3175,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T10:06:12.370Z"
+  "lastUpdated": "2026-12-23T11:06:18.099Z"
 }
