@@ -1,32 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-garaj-indirim-gunleri-ne-ilgi-suruyor-229151",
-      "title": "‎Edirne’de Garaj İndirim Günleri’ne İlgi Sürüyor",
-      "cardTitle": "EDİRNE'DE GARAJ İNDİRİM GÜNLERİ YOĞUN İLGİ GÖRÜYOR",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-17T09:16:09.084Z"
-    },
-    {
-      "key": "ef1df06a24158932",
-      "link": "",
-      "title": "TRAKYA ÜNİVERSİTESİ'NDE İNOVASYON ÇALIŞTAYI",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE İNOVASYON ÇALIŞTAYI",
-      "skipReason": null,
-      "snippet": "TRAKYA ÜNİVERSİTESİNDE AVIAT-STEM İNOVASYON ÇALIŞTAYI TAMAMLANDI Trakya Üniversitesinde, Avrupa Birliği destekli EIT Hig",
-      "source": "Trakya Üniversitesi",
-      "publishedAt": "2026-12-17T09:36:24.028Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/yeni-yilda-50cc-alti-motorlara-sigorta-zorunlulugu-geliyor-229157",
-      "title": "Yeni Yılda 50cc Altı Motorlara Sigorta Zorunluluğu Geliyor",
-      "cardTitle": "50CC ALTI MOTORLARA SİGORTA ZORUNLULUĞU",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-17T10:16:10.677Z"
-    },
-    {
       "key": "319312a020a5cc44",
       "link": "",
       "title": "DURMAZ:BAŞVURULARINIZI SON GÜNE BIRAKMAYIN Haberin detayı: https://uzunkopruhurgazete.com/durmazbasv",
@@ -3155,6 +3129,35 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-23T06:06:56.989Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3lxVE1fa05BM3RZWHllRGt6Q3JILTF2bGNoei15c24xS1pwcFppakJPeklWbFYwX2dKZVVNWDRNd3BGNHh4ZUg5ZC1pV3FIVHhPUEs0Q2k5S0R5R1A4dEFheldYS0FxMi1Za056M3ZUMUdnUUVSMVRjMEI4RUFPUDVkWU1ZYXYxRnllanFwR181cUVxbGw5UWk3MNIBlwFBVV95cUxPaU43X05IWlJIaUlfZnlPVW43YnJpU0VFa2xiN3ZmVlBWdFo1MExid0dodUtIYVpZb3YxdzlBc3VsVDJKR3dPcHF0T3JaVUJMQzJyR3BoRklwdEJJYXg0NFh1SV9Dckw1VnJLU3dwUjhDX2RpSGpEVFZhYUU3Uzhmd1F5aHBKcnRmT1ZCTjVnMk9NUVBfZGEw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3lxVE1fa05BM3RZWHllRGt6Q3JILTF2bGNoei15c24xS1pwcFppakJPeklWbFYwX2dKZVVNWDRNd3BGNHh4ZUg5ZC1pV3FIVHhPUEs0Q2k5S0R5R1A4dEFheldYS0FxMi1Za056M3ZUMUdnUUVSMVRjMEI4RUFPUDVkWU1ZYXYxRnllanFwR181cUVxbGw5UWk3MNIBlwFBVV95cUxPaU43X05IWlJIaUlfZnlPVW43YnJpU0VFa2xiN3ZmVlBWdFo1MExid0dodUtIYVpZb3YxdzlBc3VsVDJKR3dPcHF0T3JaVUJMQzJyR3BoRklwdEJJYXg0NFh1SV9Dckw1VnJLU3dwUjhDX2RpSGpEVFZhYUU3Uzhmd1F5aHBKcnRmT1ZCTjVnMk9NUVBfZGEw?oc=5",
+      "title": "Uzunköprü'de belediye ekipleri yol ve kaldırım tamir etti, kanal arızalarını giderdi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Haberler",
+      "publishedAt": "2026-12-23T07:06:23.266Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesi-abdurrahman-mahallesinde-tahsilat-veznesi-acti/107124",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesi-abdurrahman-mahallesinde-tahsilat-veznesi-acti/107124",
+      "title": "Edirne Belediyesi Abdurrahman Mahallesi'nde Tahsilat Veznesi Açtı",
+      "cardTitle": "Abdurrahman Mahallesi'nde Yeni Tahsilat Veznesi Hizmete Girdi",
+      "snippet": "Edirne Belediyesi, Ayşekadın semtindeki Abdurrahman Mahallesi'nde tahsilat veznesi açtı. Vatandaş ve esnaf emlak, çevre temizlik, ilan-rekla",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T07:06:31.241Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/luleburgazli-genc-flutcu-ece-cinar-dan-uluslararasi-basari-230243",
+      "link": "https://www.batiekspres.com/gundem/luleburgazli-genc-flutcu-ece-cinar-dan-uluslararasi-basari-230243",
+      "title": "Lüleburgazlı Genç Flütçü Ece Çınar’dan Uluslararası Başarı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-23T07:06:33.757Z"
     }
   ],
   "usedImageHashes": [
@@ -3173,5 +3176,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T06:06:57.854Z"
+  "lastUpdated": "2026-12-23T07:06:34.406Z"
 }
