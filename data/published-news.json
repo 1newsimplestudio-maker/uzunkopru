@@ -1,56 +1,6 @@
 {
   "published": [
     {
-      "key": "f35b97c43d60f83b",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/baskan-geldi-pazarda-nabiz-tuttu/52133/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "https://www.edirnegazetesi.com.tr/baskan-geldi-pazarda-nabiz-tuttu/52133/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T11:07:10.035Z"
-    },
-    {
-      "key": "c9b6c5f1b7a517f4",
-      "link": "",
-      "title": "DEPOLARDA 18 BİN 400 TON ÜRÜN EKSİK! Haberin detayı: https://uzunkopruhurgazete.com/depolarda-18-bin",
-      "cardTitle": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "DEPOLARDA 18 BİN 400 TON ÜRÜN EKSİK! Haberin detayı: https://uzunkopruhurgazete.com/depolarda-18-bin",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-17T11:07:24.035Z"
-    },
-    {
-      "key": "fe01a555c359df38",
-      "link": "",
-      "title": "Edirne'den Kırklareli'ne Dostluk ve Dayanışma Ziyareti",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Edirne'den Kırklareli'ne Dostluk ve Dayanışma Ziyareti",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T11:07:29.437Z"
-    },
-    {
-      "key": "bb14c6c74beec5b6",
-      "link": "",
-      "title": "Selimiye Meydanı'ndaki Yeni Edirne Yazısı Yenilendi",
-      "cardTitle": "Selimiye Meydanı'ndaki Yeni Edirne Yazısı Yenilendi",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/simdi-daha-guzel/52132/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T11:07:57.745Z"
-    },
-    {
-      "key": "89d435f318449eac",
-      "link": "",
-      "title": "DERBİDE KAZANAN EDİRNESPOR Haberin detayı: https://uzunkopruhurgazete.com/derbide-kazanan-edirnespor",
-      "cardTitle": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "DERBİDE KAZANAN EDİRNESPOR Haberin detayı: https://uzunkopruhurgazete.com/derbide-kazanan-edirnespor",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-17T11:08:11.748Z"
-    },
-    {
       "link": "https://www.batiekspres.com/edirne/tu-ogretim-gorevlisi-uzunkopru-ye-son-gorev-229175",
       "title": "‎TÜ Öğretim Görevlisi Uzunköprü’ye Son Görev",
       "cardTitle": "TÜ ÖĞRETİM GÖREVLİSİ ŞÜKRÜ GÜRKAN UZUNKÖPRÜ SON YOLCULUĞUNA UĞURLANDI",
@@ -3155,6 +3105,55 @@
       "skipReason": "other_province",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-23T08:06:23.260Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0Vsc0RLR29iMVRFMjZDcGRhczB1OE42RjNFdERHR1lCYlc0OUJfMHpEcW4wRy1pOWMweGl1bHN2QmJUVlJ0TXZSNjlQZEMydHJGdDlQaVZ5LW5WenctclJIQjROYUFzOVFxRjdOdG5pVkVpR1JoakVNMWtXdmI5T2JWRXhEX1Q4OTQwRjRfc09GbWNFYTFKVWdPNlA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0Vsc0RLR29iMVRFMjZDcGRhczB1OE42RjNFdERHR1lCYlc0OUJfMHpEcW4wRy1pOWMweGl1bHN2QmJUVlJ0TXZSNjlQZEMydHJGdDlQaVZ5LW5WenctclJIQjROYUFzOVFxRjdOdG5pVkVpR1JoakVNMWtXdmI5T2JWRXhEX1Q4OTQwRjRfc09GbWNFYTFKVWdPNlA?oc=5",
+      "title": "Uzunköprü'de belediye yol ve kaldırım onarımını tamamladı, kanal arızalarını giderdi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Son Dakika",
+      "publishedAt": "2026-12-23T09:06:28.194Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/tugva-edirne-temsilciligi-istanbuldaki-filistine-destek-yuruyusune-katilmak-isteyenlere-ulasim-imkani-sunacak/204871",
+      "link": "https://edirnesonhaber.com/tugva-edirne-temsilciligi-istanbuldaki-filistine-destek-yuruyusune-katilmak-isteyenlere-ulasim-imkani-sunacak/204871",
+      "title": "TÜGVA Edirne Temsilciliği İstanbul'daki Filistin’e Destek Yürüyüşü’ne katılmak isteyenlere ulaşım imkanı sunacak",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-23T09:06:30.761Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-hasan-sezai-turbesi-ve-yesilce-camisinin-halilari-yenilendi/107129",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-hasan-sezai-turbesi-ve-yesilce-camisinin-halilari-yenilendi/107129",
+      "title": "Edirne'de Hasan Sezai Türbesi Ve Yeşilce Camisi'nin Halıları Yenilendi",
+      "cardTitle": "Tarihi Yapıların Halıları Yenilendi Vakıf Şartları Yerine Getirildi",
+      "snippet": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğünün yürüttüğü 1001 Hayır Hizmeti Projesi kapsamında Edirne'deki Hasan Sezai Türbesi ile Y",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T09:06:41.827Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/erdogandan-koca-yusuf-cagrisi-kabri-yeni-kirkpinar-er-meydanina-getirilsin/107128",
+      "link": "https://www.edirneahval.com/edirne-haberler/erdogandan-koca-yusuf-cagrisi-kabri-yeni-kirkpinar-er-meydanina-getirilsin/107128",
+      "title": "Erdoğan’dan Koca Yusuf Çağrısı: \"Kabri Yeni Kırkpınar Er Meydanı'na Getirilsin\"",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-23T09:06:49.527Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnenin-sakli-doga-hazinesi-tavuk-ormani/107131",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnenin-sakli-doga-hazinesi-tavuk-ormani/107131",
+      "title": "Edirne’nin Saklı Doğa Hazinesi: Tavuk Ormanı",
+      "cardTitle": "Tarihi Tavuk Ormanı Doğal Zenginliğiyle Öne Çıkıyor",
+      "snippet": "Osmanlı padişahlarının av sahası Tavuk Ormanı'nda 150'yi aşkın bitki türü bulunuyor",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T09:06:58.957Z"
     }
   ],
   "usedImageHashes": [
@@ -3173,5 +3172,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T08:06:23.736Z"
+  "lastUpdated": "2026-12-23T09:06:59.634Z"
 }
