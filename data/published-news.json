@@ -1,44 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/edirne/tu-ogretim-gorevlisi-uzunkopru-ye-son-gorev-229175",
-      "title": "‎TÜ Öğretim Görevlisi Uzunköprü’ye Son Görev",
-      "cardTitle": "TÜ ÖĞRETİM GÖREVLİSİ ŞÜKRÜ GÜRKAN UZUNKÖPRÜ SON YOLCULUĞUNA UĞURLANDI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-17T11:16:06.555Z"
-    },
-    {
-      "key": "35f4d098121ccf96",
-      "link": "",
-      "title": "Bilek Güreşinde İl Üçüncülüğü Gururu",
-      "cardTitle": "Bilek Güreşinde İl Üçüncülüğü Gururu",
-      "skipReason": null,
-      "snippet": "🥉 Bilek Güreşinde Bir Gurur Daha! 💪🇹🇷 Edirne’de düzenlenen Okul Sporları Bilek Güreşi Turnuvası Genç Erkekler B kate",
-      "source": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "publishedAt": "2026-12-17T11:36:01.009Z"
-    },
-    {
-      "key": "2720ce1e832691e7",
-      "link": "",
-      "title": "KÖYLÜ SU ZAMMINA TEPKİLİ:SUYUN TONU 50 TL OLDU! Haberin detayı: https://uzunkopruhurgazete.com/koylu",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "KÖYLÜ SU ZAMMINA TEPKİLİ:SUYUN TONU 50 TL OLDU! Haberin detayı: https://uzunkopruhurgazete.com/koylu",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-17T11:36:26.668Z"
-    },
-    {
-      "key": "2b8822059237f6ef",
-      "link": "",
-      "title": "EDİRNE'DE İLGİNÇ HIRSIZLIK: BİSİKLETİ DEĞİL PARÇALARINI ÇALDILAR",
-      "cardTitle": "EDİRNE'DE İLGİNÇ HIRSIZLIK: BİSİKLETİ DEĞİL PARÇALARINI ÇALDILAR",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/bisikleti-degil-parcalarini-caldilar/52137/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T11:36:49.061Z"
-    },
-    {
       "key": "bccbe65e2e77608f",
       "link": "",
       "title": "USTA YAZAR AHMET ÜMİT TED EDİRNE KOLEJİ'NDE OKURLARIYLA BULUŞUYOR",
@@ -3154,6 +3116,48 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-23T09:06:58.957Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0Vsc0RLR29iMVRFMjZDcGRhczB1OE42RjNFdERHR1lCYlc0OUJfMHpEcW4wRy1pOWMweGl1bHN2QmJUVlJ0TXZSNjlQZEMydHJGdDlQaVZ5LW5WenctclJIQjROYUFzOVFxRjdOdG5pVkVpR1JoakVNMWtXdmI5T2JWRXhEX1Q4OTQwRjRfc09GbWNFYTFKVWdPNlDSAZgBQVVfeXFMUEFVTWNsQTVBX0liLWloX2UxenYxSFdYWTRKckMwOEE1Q21qLWgxdGZxdnp2RjdfM1AyVlp2d0NuUVhobXVJZm94YTB1Q0hnWXViZWwtdnVDNmdMWEJFalNFaHdzNm55TW93N0tncEVYYmdycVZOQUFZbDlEUC1VdUJ2eEd6cG55ZEc2UU9vUThSNHhtTFBIYUo?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0Vsc0RLR29iMVRFMjZDcGRhczB1OE42RjNFdERHR1lCYlc0OUJfMHpEcW4wRy1pOWMweGl1bHN2QmJUVlJ0TXZSNjlQZEMydHJGdDlQaVZ5LW5WenctclJIQjROYUFzOVFxRjdOdG5pVkVpR1JoakVNMWtXdmI5T2JWRXhEX1Q4OTQwRjRfc09GbWNFYTFKVWdPNlDSAZgBQVVfeXFMUEFVTWNsQTVBX0liLWloX2UxenYxSFdYWTRKckMwOEE1Q21qLWgxdGZxdnp2RjdfM1AyVlp2d0NuUVhobXVJZm94YTB1Q0hnWXViZWwtdnVDNmdMWEJFalNFaHdzNm55TW93N0tncEVYYmdycVZOQUFZbDlEUC1VdUJ2eEd6cG55ZEc2UU9vUThSNHhtTFBIYUo?oc=5",
+      "title": "Uzunköprü'de belediye yol ve kaldırım onarımını tamamladı, kanal arızalarını giderdi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Son Dakika",
+      "publishedAt": "2026-12-23T10:05:50.846Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/2027-asgari-ucreti-emekcileri-acliga-mahkum-etti/204900",
+      "link": "https://edirnesonhaber.com/2027-asgari-ucreti-emekcileri-acliga-mahkum-etti/204900",
+      "title": "\"2027 asgari ücreti emekçileri açlığa mahkum etti\"",
+      "cardTitle": "2027 Yılı Asgari Ücreti Tepki Çekti",
+      "snippet": "2027 yılı için 36 bin 521 TL olarak belirlenen asgari ücrete tepki gösteren Eğitim-İş Edirne Şube Başkanı Nedim Zobar, açıklanan rakamın mil",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T10:05:58.960Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/kesanspora-besteli-destek/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kesanspora-besteli-destek",
+      "link": "https://hudutgazetesi.com/guncel/kesanspora-besteli-destek/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kesanspora-besteli-destek",
+      "title": "Keşanspor’a besteli destek",
+      "cardTitle": "Keşanspor İçin Beste Yaptı Kliple Taçlandırdı",
+      "snippet": "Sonay CAN Keşan’ın Yörük Mahallesi’nde ikamet eden, evli ve iki kız çocuğu babası, tekstil işçisi Şakir Çelik, şu sıralar Keşanspor için yap",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T10:06:04.491Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirneden-filistine-destek-yuruyusune-ucretsiz-ulasim/107133",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirneden-filistine-destek-yuruyusune-ucretsiz-ulasim/107133",
+      "title": "Edirne’den Filistin’e Destek Yürüyüşüne Ücretsiz Ulaşım",
+      "cardTitle": "Edirne'den İstanbul'a Ücretsiz Ulaşım Desteği",
+      "snippet": "TÜGVA Edirne Temsilciliği İstanbul'daki Filistin’e Destek Yürüyüşü’ne katılmak isteyenlere ulaşım imkanı sunacak",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T10:06:11.845Z"
     }
   ],
   "usedImageHashes": [
@@ -3172,5 +3176,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T09:06:59.634Z"
+  "lastUpdated": "2026-12-23T10:06:12.370Z"
 }
