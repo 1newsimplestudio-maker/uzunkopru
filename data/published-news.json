@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "c8b4bb213d0db8bc",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/denizde-erkek-cesedi-bulundu/52131/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/denizde-erkek-cesedi-bulundu/52131/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T09:06:02.438Z"
-    },
-    {
-      "key": "fcd95587eeee28d2",
-      "link": "",
-      "title": "Kırklareli'nde görev yapan veteriner hekimler, yoğun kar yağışının etkili olduğu kırsal bölgelerdeki",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Kırklareli'nde görev yapan veteriner hekimler, yoğun kar yağışının etkili olduğu kırsal bölgelerdeki",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T09:06:10.589Z"
-    },
-    {
       "key": "80bcc0345aacd248",
       "link": "",
       "title": "31 TON ATIK YAĞ TOPLANDI… Edirne Belediyesi, çevrenin ve su kaynaklarının korunması amacıyla bitkise",
@@ -3155,6 +3135,26 @@
       "skipReason": "too_short_stub",
       "source": "Önadım Gazetesi",
       "publishedAt": "2026-12-23T03:05:50.387Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/dervis-mehmetler-degil-kubilaylar-kazanacak/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=dervis-mehmetler-degil-kubilaylar-kazanacak",
+      "link": "https://hudutgazetesi.com/guncel/dervis-mehmetler-degil-kubilaylar-kazanacak/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=dervis-mehmetler-degil-kubilaylar-kazanacak",
+      "title": "‘Derviş Mehmetler değil, Kubilaylar kazanacak’",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-23T04:06:00.889Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/1096-dekar-suni-mera-tesisi-tamam/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=1096-dekar-suni-mera-tesisi-tamam",
+      "link": "https://hudutgazetesi.com/guncel/1096-dekar-suni-mera-tesisi-tamam/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=1096-dekar-suni-mera-tesisi-tamam",
+      "title": "1096 dekar suni mera tesisi tamam!",
+      "cardTitle": "Edirne'de Suni Mera Çalışmaları Tamamlandı",
+      "snippet": "Olgay GÜLER Tarım ve Orman İl Müdürlüğü’nün kent genelinde başlattığı mera ıslahı ve amenajman çalışmaları kapsamında 7 ilçeye bağlı 12 köyd",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T04:06:10.222Z"
     }
   ],
   "usedImageHashes": [
@@ -3173,5 +3173,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T03:05:51.023Z"
+  "lastUpdated": "2026-12-23T04:06:10.868Z"
 }
