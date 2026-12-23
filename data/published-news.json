@@ -1,56 +1,6 @@
 {
   "published": [
     {
-      "key": "319312a020a5cc44",
-      "link": "",
-      "title": "DURMAZ:BAŞVURULARINIZI SON GÜNE BIRAKMAYIN Haberin detayı: https://uzunkopruhurgazete.com/durmazbasv",
-      "cardTitle": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "DURMAZ:BAŞVURULARINIZI SON GÜNE BIRAKMAYIN Haberin detayı: https://uzunkopruhurgazete.com/durmazbasv",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-17T11:06:12.775Z"
-    },
-    {
-      "key": "842c5ebd924d178f",
-      "link": "",
-      "title": "YÜZ YILLIK HASRET SON BULUYOR",
-      "cardTitle": "YÜZ YILLIK HASRET SON BULUYOR",
-      "skipReason": null,
-      "snippet": "Yüz Yıllık Hasretin Düğün Gecesi: Muradiye'de Yeniden Şeb-i Arus https://www.edirneninsesi.com.tr/yuz-yillik-hasretin-du",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T11:06:35.442Z"
-    },
-    {
-      "key": "56b8acabafc75b63",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/edirne-den-kirklareli-ne-esnaf-dayanismasi/52134/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-den-kirklareli-ne-esnaf-dayanismasi/52134/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T11:06:41.649Z"
-    },
-    {
-      "key": "3b5f2255482a7a66",
-      "link": "",
-      "title": "PLAKALARDA TEK TİP KALIP ZORUNLULUĞU Haberin detayı: https://uzunkopruhurgazete.com/plakalarda-tek-t",
-      "cardTitle": "SKIPPED",
-      "skipReason": "external_link_unreachable_stub",
-      "snippet": "PLAKALARDA TEK TİP KALIP ZORUNLULUĞU Haberin detayı: https://uzunkopruhurgazete.com/plakalarda-tek-t",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-17T11:06:55.650Z"
-    },
-    {
-      "key": "f4798d07059b3247",
-      "link": "",
-      "title": "Trakya Basın Kulübü Ve AA'dan Mesleki Dayanışma Buluşması",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Trakya Basın Kulübü Ve AA'dan Mesleki Dayanışma Buluşması",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T11:07:02.565Z"
-    },
-    {
       "key": "f35b97c43d60f83b",
       "link": "",
       "title": "https://www.edirnegazetesi.com.tr/baskan-geldi-pazarda-nabiz-tuttu/52133/",
@@ -3158,6 +3108,53 @@
       "skipReason": "other_province",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-23T07:06:33.757Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamJfTzdtcnBtRzZEZzFmRXhIRW1iTFdBbkh3WjVrLVFYU2JMYTNXR2xDV2xuaGtzbGdMcFNkQllVWnBEZHpDbFc1UmZNWmxFSGFsQUx1RVgxcnNFdWY2UGFURTdhZ0MtMGxHS0NqZkIwOFBWcUdzRkRINVM3SHBWdC04cDZDX2x1Q2lTelRmRFphdFdiQkV4aUJnZzdza24xMTUtQzQ2OS1semxlOTF5TGx3YTRqdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamJfTzdtcnBtRzZEZzFmRXhIRW1iTFdBbkh3WjVrLVFYU2JMYTNXR2xDV2xuaGtzbGdMcFNkQllVWnBEZHpDbFc1UmZNWmxFSGFsQUx1RVgxcnNFdWY2UGFURTdhZ0MtMGxHS0NqZkIwOFBWcUdzRkRINVM3SHBWdC04cDZDX2x1Q2lTelRmRFphdFdiQkV4aUJnZzdza24xMTUtQzQ2OS1semxlOTF5TGx3YTRqdw?oc=5",
+      "title": "Uzunköprü'de belediye yol ve kaldırım onarımını tamamladı, kanal arızalarını giderdi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Radyo Durak 92.0",
+      "publishedAt": "2026-12-23T08:05:57.280Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirneden-kisa-kisa-26/204809",
+      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-26/204809",
+      "title": "Edirne'den kısa kısa",
+      "cardTitle": "SKIPPED",
+      "skipReason": "incomplete_5n1k",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-23T08:06:04.024Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/turk-kizilay-edirne-subesinden-askerlere-saglikli-yasam-semineri-230408",
+      "link": "https://www.batiekspres.com/gundem/turk-kizilay-edirne-subesinden-askerlere-saglikli-yasam-semineri-230408",
+      "title": "Türk Kızılay Edirne Şubesinden Askerlere \"Sağlıklı Yaşam\" Semineri",
+      "cardTitle": "Askerlere Yönelik Sağlıklı Yaşam Semineri",
+      "snippet": "Türk Kızılay Edirne Şubesi tarafından 54'üncü Mekanize Piyade Tugay Komutanlığına bağlı General Kocaman Kışlası'nda görev yapan askerlere yö",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T08:06:15.317Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirnede-hasan-sezai-turbesi-ve-yesilce-camisinin-halilari-yenilendi/204788",
+      "link": "https://edirnesonhaber.com/edirnede-hasan-sezai-turbesi-ve-yesilce-camisinin-halilari-yenilendi/204788",
+      "title": "Edirne'de Hasan Sezai Türbesi ve Yeşilce Camisi'nin halıları yenilendi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "not_enough_local_relevance",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-23T08:06:20.639Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/kirklareli-belediye-baskani-bulut-tan-edirne-de-ziyaretler-230375",
+      "link": "https://www.batiekspres.com/gundem/kirklareli-belediye-baskani-bulut-tan-edirne-de-ziyaretler-230375",
+      "title": "Kırklareli Belediye Başkanı Bulut'tan Edirne'de Ziyaretler",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-23T08:06:23.260Z"
     }
   ],
   "usedImageHashes": [
@@ -3176,5 +3173,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T07:06:34.406Z"
+  "lastUpdated": "2026-12-23T08:06:23.736Z"
 }
