@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "d488740572a2dd5e",
-      "link": "",
-      "title": "TRAKYA ÜNİVERSİTESİ'NDE BALKARLARDA TÜRKSOLOJİ",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE BALKARLARDA TÜRKSOLOJİ",
-      "skipReason": null,
-      "snippet": "TRAKYA ÜNİVERSİTESİNDE “BALKANLARDA TÜRKOLOJİ” PANELİ GERÇEKLEŞTİRİLDİ Trakya Üniversitesi Sosyal Bilimler Enstitüsü Bal",
-      "source": "Trakya Üniversitesi",
-      "publishedAt": "2026-12-17T13:36:35.406Z"
-    },
-    {
       "key": "11bca9549a3d6bc0",
       "link": "",
       "title": "KAPIKULE'DE UYUŞTURUCU OPERASYONU: 5 GÖZALTI",
@@ -3159,6 +3149,15 @@
       "skipReason": "too_short_stub",
       "source": "Önadım Gazetesi",
       "publishedAt": "2026-12-23T21:06:05.243Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/dr-alkan-musikide-edirne-uzun-yillar-istanbul-u-besledi-230552",
+      "link": "https://www.batiekspres.com/edirne/dr-alkan-musikide-edirne-uzun-yillar-istanbul-u-besledi-230552",
+      "title": "Dr. Alkan: “Musikide Edirne Uzun Yıllar İstanbul’u Besledi”",
+      "cardTitle": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-23T22:06:06.821Z"
     }
   ],
   "usedImageHashes": [
@@ -3177,5 +3176,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T21:06:06.073Z"
+  "lastUpdated": "2026-12-23T22:06:07.721Z"
 }
