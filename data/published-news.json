@@ -1,34 +1,6 @@
 {
   "published": [
     {
-      "key": "046a8cbcea3788b8",
-      "link": "",
-      "title": "KAPIKULE'DE KAÇAK KUM MİDYESİ OPERASYONU",
-      "cardTitle": "KAPIKULE'DE KAÇAK KUM MİDYESİ OPERASYONU",
-      "skipReason": null,
-      "snippet": "Kum Midyesi Kaçakçılığına 2 Milyon Liralık Ceza https://www.edirneninsesi.com.tr/kum-midyesi-kacakciligina-2-milyon-lira",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T12:08:09.347Z"
-    },
-    {
-      "link": "https://edirnesonhaber.com/baskan-gencan-babademirtasta-evlere-konuk-oldu/203499",
-      "title": "Başkan Gencan, Babademirtaş’ta evlere konuk oldu",
-      "cardTitle": "EDİRNE BELEDİYE BAŞKANI BABADEMİRTAŞ MAHALLESİ'NDE",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-17T12:16:26.543Z"
-    },
-    {
-      "key": "ef727e89213b99ff",
-      "link": "",
-      "title": "MENDERES İLKOKULU'NDA EĞİTİM BULUŞMASI",
-      "cardTitle": "MENDERES İLKOKULU'NDA EĞİTİM BULUŞMASI",
-      "skipReason": null,
-      "snippet": "İlçe Millî Eğitim Müdürümüz Sayın Erdem Mısırlı ve Şube Müdürümüz Sayın Asım Emrah Çolak Menderes İlkokulu’nu ziyaret ed",
-      "source": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "publishedAt": "2026-12-17T12:36:30.425Z"
-    },
-    {
       "key": "d411d557eacb94ee",
       "link": "",
       "title": "BERKİN ELVAN PARKI YENİLENİYOR",
@@ -3164,6 +3136,35 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-23T13:06:31.827Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/asayis/esinin-kardesinden-sikayetci-oldu-230522",
+      "link": "https://www.batiekspres.com/asayis/esinin-kardesinden-sikayetci-oldu-230522",
+      "title": "‎Eşinin Kardeşinden Şikayetçi Oldu",
+      "cardTitle": "SKIPPED",
+      "skipReason": "incomplete_5n1k",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-23T14:06:14.497Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/asayis/internetten-cicek-siparisi-vermek-isterken-dolandirildi-230519",
+      "link": "https://www.batiekspres.com/asayis/internetten-cicek-siparisi-vermek-isterken-dolandirildi-230519",
+      "title": "‎İnternetten Çiçek Siparişi Vermek İsterken Dolandırıldı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-23T14:06:20.337Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/asayis/kesan-da-dolandiricilik-iddiasi-230516",
+      "link": "https://www.batiekspres.com/asayis/kesan-da-dolandiricilik-iddiasi-230516",
+      "title": "‎Keşan’da Dolandırıcılık İddiası",
+      "cardTitle": "Keşan'da Dolandırıcılık Olayı Şikayetçi Olundu",
+      "snippet": "‎Edirne’nin Keşan ilçesinde dolandırıldığını belirten kişi, polis merkezine giderek şikayetçi oldu. ‎Edirne’nin Keşan ilçesinde meydana gele",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-23T14:06:39.932Z"
     }
   ],
   "usedImageHashes": [
@@ -3182,5 +3183,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T13:06:32.294Z"
+  "lastUpdated": "2026-12-23T14:06:40.412Z"
 }
