@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "25cb2d95d8558118",
-      "link": "",
-      "title": "UZUNKÖPRÜLÜ ÖĞRENCİLERDEN SPORDA ÇİFTE GURUR",
-      "cardTitle": "UZUNKÖPRÜLÜ ÖĞRENCİLERDEN SPORDA ÇİFTE GURUR",
-      "skipReason": null,
-      "snippet": "🏆 Sporda Çifte Gurur! Hüseyin Çorum Mesleki ve Teknik Anadolu Lisesi öğrencilerimiz, elde ettikleri önemli derecelerle ",
-      "source": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "publishedAt": "2026-12-17T13:36:13.236Z"
-    },
-    {
       "key": "d488740572a2dd5e",
       "link": "",
       "title": "TRAKYA ÜNİVERSİTESİ'NDE BALKARLARDA TÜRKSOLOJİ",
@@ -3160,6 +3150,15 @@
       "skipReason": "too_short_stub",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-23T19:06:17.540Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFJHNURYMlN4QnU5MTF2d2FzZW9MWVQwRkNrU3J0eHdHN1lHMUltQk1KTGVvYmt0M2pNc1pLVXNUVTQxRG5CUm9Ba0VxNnpWM0oyVVJIQmhIUm5IZUJkaE5YR1pfcjNIczNiSXhsTkpCdE9FdmpWN3U5WFRDZXVUR0hpVlotRl9MR1dmVFdNUWhmLTk0Z3JoRkJwOHlOd9IBqwFBVV95cUxPVmFqRC1aU25VdjlOek40cFBsS2w3eXUzQ1A4YkV2N1hVbi02Mm4xVklWREc0UWN3cEQtYURWaG52b3dMSENxVUZaUkJwcjBXMFQ4MkItU0RYSEhHbW9xQkFHM21DTE5meXVQb3UwSTBaNXBscjdtYnlEQ1loSmUyMlgzNnlFbmFudkxuWXdBTkhOLW5iTnV2ZVNZb1FBRmV0d2VOOXh1MHBWMkE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFJHNURYMlN4QnU5MTF2d2FzZW9MWVQwRkNrU3J0eHdHN1lHMUltQk1KTGVvYmt0M2pNc1pLVXNUVTQxRG5CUm9Ba0VxNnpWM0oyVVJIQmhIUm5IZUJkaE5YR1pfcjNIczNiSXhsTkpCdE9FdmpWN3U5WFRDZXVUR0hpVlotRl9MR1dmVFdNUWhmLTk0Z3JoRkJwOHlOd9IBqwFBVV95cUxPVmFqRC1aU25VdjlOek40cFBsS2w3eXUzQ1A4YkV2N1hVbi02Mm4xVklWREc0UWN3cEQtYURWaG52b3dMSENxVUZaUkJwcjBXMFQ4MkItU0RYSEhHbW9xQkFHM21DTE5meXVQb3UwSTBaNXBscjdtYnlEQ1loSmUyMlgzNnlFbmFudkxuWXdBTkhOLW5iTnV2ZVNZb1FBRmV0d2VOOXh1MHBWMkE?oc=5",
+      "title": "Uzunköprü'de Bir Vefat Daha! Ersan Kaçak Hayatını Kaybetti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-23T21:06:05.243Z"
     }
   ],
   "usedImageHashes": [
@@ -3178,5 +3177,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T19:06:18.107Z"
+  "lastUpdated": "2026-12-23T21:06:06.073Z"
 }
