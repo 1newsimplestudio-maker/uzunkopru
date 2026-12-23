@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "key": "195d349c5431dcc3",
-      "link": "",
-      "title": "Edirne'de Toplanan Atık Yağ Miktarı 31 Tonu Aştı",
-      "cardTitle": "Edirne'de Toplanan Atık Yağ Miktarı 31 Tonu Aştı",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-toplanan-bitkisel-atik-yag-miktari-31-tonu-asti/52128/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T08:37:03.110Z"
-    },
-    {
-      "key": "fec8829d11f4789f",
-      "link": "",
-      "title": "DOĞAN SEYFİ ATLI UNUTULMADI",
-      "cardTitle": "DOĞAN SEYFİ ATLI UNUTULMADI",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/edirnespor-atli-yi-unutmadi/52129/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T08:37:29.553Z"
-    },
-    {
-      "key": "d65b5e5faaf02ec0",
-      "link": "",
-      "title": "VEFAT Varoş Mahallesi sakinlerinden, merhum Cemal DOMURCUK ve Raciye DOMURCUK'un kızı, Enver KABAK'ı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "obituary_or_condolence",
-      "snippet": "VEFAT Varoş Mahallesi sakinlerinden, merhum Cemal DOMURCUK ve Raciye DOMURCUK'un kızı, Enver KABAK'ı",
-      "source": "Havsa Belediyesi",
-      "publishedAt": "2026-12-17T09:05:55.838Z"
-    },
-    {
       "key": "c8b4bb213d0db8bc",
       "link": "",
       "title": "https://www.edirnegazetesi.com.tr/denizde-erkek-cesedi-bulundu/52131/",
@@ -3158,6 +3128,33 @@
       "skipReason": "too_short_stub",
       "source": "Önadım Gazetesi",
       "publishedAt": "2026-12-22T23:05:58.085Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWGtEZ1VWSTNtbTI1Y21pNTJhY3NEMEk5MVJmNm5PNjk1WjJiTEpoOHNJb25tSEQwRmhnOEZpU3FFMzRTcUtITUlqaFBTSTJCNTJJV2c4SG9pT2YwZjE1T0pqREd0WGd6dnhCV2wtV1BjZHlJRERpYzRtbl9HMjlEU19TVTgySEp4TjB2QmtFN2g2VEswWERtRFZ0SWFndzhqTkJUVlF30gGzAUFVX3lxTE1HVndhZGt2TmFUd01UYXROcTBiblNjTG1MRFBkdFNQRlpCUmhJX3RxbEllXzdPYW1JTmZLUERQSW9VZ2pEYXNlX2lxZEdfTHk2cEZySFZrOURkVXdhUmo0dVdLMllsaEozbW1GOXlrSE9US0t5QUtPU0V4cjVFODVRd1AtVGdmUGdrLUhHbUE3UHZaVzBSWTE3NGEwcC1VTjd6ZThBU00yTVg4ZzVDNmdCclN3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWGtEZ1VWSTNtbTI1Y21pNTJhY3NEMEk5MVJmNm5PNjk1WjJiTEpoOHNJb25tSEQwRmhnOEZpU3FFMzRTcUtITUlqaFBTSTJCNTJJV2c4SG9pT2YwZjE1T0pqREd0WGd6dnhCV2wtV1BjZHlJRERpYzRtbl9HMjlEU19TVTgySEp4TjB2QmtFN2g2VEswWERtRFZ0SWFndzhqTkJUVlF30gGzAUFVX3lxTE1HVndhZGt2TmFUd01UYXROcTBiblNjTG1MRFBkdFNQRlpCUmhJX3RxbEllXzdPYW1JTmZLUERQSW9VZ2pEYXNlX2lxZEdfTHk2cEZySFZrOURkVXdhUmo0dVdLMllsaEozbW1GOXlrSE9US0t5QUtPU0V4cjVFODVRd1AtVGdmUGdrLUhHbUE3UHZaVzBSWTE3NGEwcC1VTjd6ZThBU00yTVg4ZzVDNmdCclN3?oc=5",
+      "title": "Uzunköprü'de El Sanatlarına İlgi Duyanlar Bu Atölyede Buluşacak",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-23T03:05:50.387Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHRMNVlTTG5BTV9Ta24yc0xzemZLOUZSaDlmWTJzQnJmN0NpMTB1alNQc2FWd0RBM3Q1RFpTaExXRVBZQW16U3hmRW9zbGl2MU9ZNm5iNWFUbXlvM2IzZGZIM2d2NWNCd0ltOF9QT0M0Ry1rcDBhZVlycUExSVRoOGdFWm04czM5SnBnTmEyVjNHb05GNGJ1enYwN0hJZmszWmxHdnhMTWI5TkE0NWhLakpVUU3SAcIBQVVfeXFMTW04eTRtYmtVZ0RfcjBldVF2cm1uX1RNMXpuXzJzQ2pyWm8wTWxtNWhLNk9CZktmWGZ4MFJhNHlQTnBlZVBSLURZdS02ZkQzMVlfcnlZX1RTeU1LdHpzcUJfLTVKTkEwbFhFWmYyVk5RWWpYbXlPVDBpQ2YwaDZYMGRrVnNJaTliVGFjeXBKc0poYjVQdXUwYTdZXy1ZenNlNFVKaGswdGN1YW5QaUM0dFF4aTNTWUdGcHhKM2FQdEpZbEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHRMNVlTTG5BTV9Ta24yc0xzemZLOUZSaDlmWTJzQnJmN0NpMTB1alNQc2FWd0RBM3Q1RFpTaExXRVBZQW16U3hmRW9zbGl2MU9ZNm5iNWFUbXlvM2IzZGZIM2d2NWNCd0ltOF9QT0M0Ry1rcDBhZVlycUExSVRoOGdFWm04czM5SnBnTmEyVjNHb05GNGJ1enYwN0hJZmszWmxHdnhMTWI5TkE0NWhLakpVUU3SAcIBQVVfeXFMTW04eTRtYmtVZ0RfcjBldVF2cm1uX1RNMXpuXzJzQ2pyWm8wTWxtNWhLNk9CZktmWGZ4MFJhNHlQTnBlZVBSLURZdS02ZkQzMVlfcnlZX1RTeU1LdHpzcUJfLTVKTkEwbFhFWmYyVk5RWWpYbXlPVDBpQ2YwaDZYMGRrVnNJaTliVGFjeXBKc0poYjVQdXUwYTdZXy1ZenNlNFVKaGswdGN1YW5QaUM0dFF4aTNTWUdGcHhKM2FQdEpZbEE?oc=5",
+      "title": "Uzunköprü Acı Kayıp!Eski Gazimehmet Köyü Muhtarı Abdullah Hayata Veda Etti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-23T03:05:50.387Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZE9ZWFMzcmlpRktJTXZJQ3kzQzR6WHpyT2JjQmhBa3hmWHl3M0tDUFhUOFppY2xPcS1pdmRzeEsxRW8yZ3hBZmVfbmZVd05jTFJWV2UyWktwSWp1Y0lSTEdnMUliNHU0dGdaVGI5cnZDQm9kVEtxeV9hLWNUb3pLQk55b1h4WF9n0gGWAUFVX3lxTE5zcEViV2J0LUJjM0UtbldncTBub3VXeHR4OWZuRXYxVTNZWlptT0VfYXJLQnF6UXhZWmFZSTJ0NFR5REowYWtfU3h6M3NxcUc2akoyWEVVdHJlOGJDYlBYRVoyeEVMRG1fV191TnRDUUt0Wk9yWmhuMU9YVzdFZGZ2b05UMll5RmtmUFRIRnRBSzBoWEw0Zw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZE9ZWFMzcmlpRktJTXZJQ3kzQzR6WHpyT2JjQmhBa3hmWHl3M0tDUFhUOFppY2xPcS1pdmRzeEsxRW8yZ3hBZmVfbmZVd05jTFJWV2UyWktwSWp1Y0lSTEdnMUliNHU0dGdaVGI5cnZDQm9kVEtxeV9hLWNUb3pLQk55b1h4WF9n0gGWAUFVX3lxTE5zcEViV2J0LUJjM0UtbldncTBub3VXeHR4OWZuRXYxVTNZWlptT0VfYXJLQnF6UXhZWmFZSTJ0NFR5REowYWtfU3h6M3NxcUc2akoyWEVVdHJlOGJDYlBYRVoyeEVMRG1fV191TnRDUUt0Wk9yWmhuMU9YVzdFZGZ2b05UMll5RmtmUFRIRnRBSzBoWEw0Zw?oc=5",
+      "title": "Uzunköprü'de Altınkaya Ailesinin Acı Günü!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-23T03:05:50.387Z"
     }
   ],
   "usedImageHashes": [
@@ -3176,5 +3173,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-22T23:05:58.607Z"
+  "lastUpdated": "2026-12-23T03:05:51.023Z"
 }
