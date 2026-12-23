@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "key": "52244efd95d39647",
-      "link": "",
-      "title": "GAYTANCIOĞLU: ÇELTİKÇİNİN SORUNU AĞIRLAŞTI",
-      "cardTitle": "GAYTANCIOĞLU: ÇELTİKÇİNİN SORUNU AĞIRLAŞTI",
-      "skipReason": null,
-      "snippet": "GAYTANCIOĞLU: ÇELTİKÇİNİN SORUNU DAHA DA AĞIRLAŞTI Geçmiş dönem Edirne Milletvekili Okan Gaytancıoğlu, çeltik üreticiler",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T13:07:09.191Z"
-    },
-    {
-      "key": "7b646e41340c1a8f",
-      "link": "",
-      "title": "Ergene Nehri'ndeki kirlilik ve kaçak deşarjlar Avrupa Birliği desteğiyle yürütülen RiverGuard-AI Pro",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Ergene Nehri'ndeki kirlilik ve kaçak deşarjlar Avrupa Birliği desteğiyle yürütülen RiverGuard-AI Pro",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T13:07:41.198Z"
-    },
-    {
-      "key": "4408406ca42f62a3",
-      "link": "",
-      "title": "Kaçak Deşarjlara Yapay Zeka Engeli: Ergene'ye 5 Akıllı Kamera! https://www.edirneninsesi.com.tr/kaca",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "Kaçak Deşarjlara Yapay Zeka Engeli: Ergene'ye 5 Akıllı Kamera! https://www.edirneninsesi.com.tr/kaca",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T13:07:59.351Z"
-    },
-    {
       "key": "25cb2d95d8558118",
       "link": "",
       "title": "UZUNKÖPRÜLÜ ÖĞRENCİLERDEN SPORDA ÇİFTE GURUR",
@@ -3163,6 +3133,33 @@
       "skipReason": "too_short_stub",
       "source": "Habokado",
       "publishedAt": "2026-12-23T18:05:58.327Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRmdhTFJpb0JFTzZDQndPVV9RWTk1Y0gxN0F5TlVwVlV1TWFxSkpKRTlFNVYtbG5tSFdfamUxdWxuSktFN1ViUV9JREVRZVNmZ3FzLVdaeEE0dDd5SGJxMS1odnZKNmFXVGQxZ3VqYTBoLUU0bEFFZE9Zank0YzZPemhfRTExMTV2?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRmdhTFJpb0JFTzZDQndPVV9RWTk1Y0gxN0F5TlVwVlV1TWFxSkpKRTlFNVYtbG5tSFdfamUxdWxuSktFN1ViUV9JREVRZVNmZ3FzLVdaeEE0dDd5SGJxMS1odnZKNmFXVGQxZ3VqYTBoLUU0bEFFZE9Zank0YzZPemhfRTExMTV2?oc=5",
+      "title": "TYBB Edirne Şubesi Kongresi 17 Ocak’ta toplanacak",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Keşan Postası",
+      "publishedAt": "2026-12-23T19:06:17.540Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRlJKanFLR0dUX1lod2l1WjR3T201YXZnSW1pS0gxNUlLVnRJM2h3MnYtYkNIdVpmV2J6Y3g0MXJ5SDhhUjlmLUkweTBoSW00SVBXNndZRDNMNGpMTnFTZ0pPcUhlNWhrMkZsRDRtRk9qa0dsUG1Cako2QkVwVXhjcU1vYmJRbnpQZmVRaWp4MS1xamNNeENEVEdaSlU2SEFUYy1rM2tpS3l2MDdwdUxvQUVUUm1zS3N3RVNUelFxMFRCU2JseFV1Mg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRlJKanFLR0dUX1lod2l1WjR3T201YXZnSW1pS0gxNUlLVnRJM2h3MnYtYkNIdVpmV2J6Y3g0MXJ5SDhhUjlmLUkweTBoSW00SVBXNndZRDNMNGpMTnFTZ0pPcUhlNWhrMkZsRDRtRk9qa0dsUG1Cako2QkVwVXhjcU1vYmJRbnpQZmVRaWp4MS1xamNNeENEVEdaSlU2SEFUYy1rM2tpS3l2MDdwdUxvQUVUUm1zS3N3RVNUelFxMFRCU2JseFV1Mg?oc=5",
+      "title": "Edirne'de tarım işçilerini taşıyan minibüsün tarlaya devrildiği kaza kamerada; 14 yaralı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "DHA | Demirören Haber Ajansı",
+      "publishedAt": "2026-12-23T19:06:17.540Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRF9wOFMyaURfSWpRRGVmV2prZHA2N3hsbGFxQWU2emd5WllsdGJ4ZzVTN1dUYy15OXpMM29FUENtLWU5cjB1SjBLbGZ4Mmt3dV9XOXN2a251VUJHSHpndFkwVDZVSFlnbVFVejNxM285eFNHa3MxUFA3VXZJVHd6QW1PTnlmSGcxUzVjQ0V1WDlZYlZEQU9HS1VpRkdKQTA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRF9wOFMyaURfSWpRRGVmV2prZHA2N3hsbGFxQWU2emd5WllsdGJ4ZzVTN1dUYy15OXpMM29FUENtLWU5cjB1SjBLbGZ4Mmt3dV9XOXN2a251VUJHSHpndFkwVDZVSFlnbVFVejNxM285eFNHa3MxUFA3VXZJVHd6QW1PTnlmSGcxUzVjQ0V1WDlZYlZEQU9HS1VpRkdKQTA?oc=5",
+      "title": "Uzunköprü’de Yol, Kaldırım ve Altyapı Çalışmaları Sürüyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-23T19:06:17.540Z"
     }
   ],
   "usedImageHashes": [
@@ -3181,5 +3178,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T18:05:58.941Z"
+  "lastUpdated": "2026-12-23T19:06:18.107Z"
 }
