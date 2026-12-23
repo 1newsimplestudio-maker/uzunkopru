@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "512d2fedf5ef0889",
-      "link": "",
-      "title": "HAVSA HAYVAN PAZARI BİR HAFTA KAPALI KALACAK Havsa Belediyesi, Hayvan Pazarı’nda görevli belediye pe",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "HAVSA HAYVAN PAZARI BİR HAFTA KAPALI KALACAK Havsa Belediyesi, Hayvan Pazarı’nda görevli belediye pe",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-17T13:06:14.410Z"
-    },
-    {
       "key": "b71162070780dcf1",
       "link": "",
       "title": "KEŞAN'DA KAZAN DAİRESİ VE KÖMÜR DENETİMİ",
@@ -3165,6 +3155,15 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-23T16:06:26.493Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnN4TkZsVDNJMi1UOUk3WHVWREliaS1kUDlGbWUwb2dfdEJ6bzdFRmtMbTMwTV9pOEFqdmdraXBqSG1BbGNYQ2w4TGhmU3B4UFFlRTZDU2ctX1ZuVng2UmxMSVJubU0zaU5HU2JMYTBWbDlBWWFZNFFlbkhad2l1ekhrNHRNa09VLVpzLUVYMGIxcUFYLUHSAZIBQVVfeXFMTy1tR3pycXhDaFVUQVBFd1R3M0FRamZFS2NVWDZILVdFUWtQR1pYWXprZkZmX3lqbUpWSHBqc2NQekllbXIyT1JOMnZEUlFOVEcza2pBOXhhVTVFbGYzWjZCcWlSWVhGWFU3ZGlkWTBqU2xHdmpBT012dEUtZ0xHeURPdDkwUXJ4OC1QMy1xQ09iWHc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnN4TkZsVDNJMi1UOUk3WHVWREliaS1kUDlGbWUwb2dfdEJ6bzdFRmtMbTMwTV9pOEFqdmdraXBqSG1BbGNYQ2w4TGhmU3B4UFFlRTZDU2ctX1ZuVng2UmxMSVJubU0zaU5HU2JMYTBWbDlBWWFZNFFlbkhad2l1ekhrNHRNa09VLVpzLUVYMGIxcUFYLUHSAZIBQVVfeXFMTy1tR3pycXhDaFVUQVBFd1R3M0FRamZFS2NVWDZILVdFUWtQR1pYWXprZkZmX3lqbUpWSHBqc2NQekllbXIyT1JOMnZEUlFOVEcza2pBOXhhVTVFbGYzWjZCcWlSWVhGWFU3ZGlkWTBqU2xHdmpBT012dEUtZ0xHeURPdDkwUXJ4OC1QMy1xQ09iWHc?oc=5",
+      "title": "Edirne'de işçileri taşıyan minibüs tarlaya devrilerek 14 kişiyi yaraladı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Son Dakika",
+      "publishedAt": "2026-12-23T17:06:06.812Z"
     }
   ],
   "usedImageHashes": [
@@ -3183,5 +3182,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T16:06:27.211Z"
+  "lastUpdated": "2026-12-23T17:06:07.708Z"
 }
