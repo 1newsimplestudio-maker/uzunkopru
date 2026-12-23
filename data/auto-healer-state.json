@@ -5,6 +5,9 @@
     ],
     "deploy-pages": [
       "2026-12-21T18:42:05+00:00"
+    ],
+    "pharmacy": [
+      "2026-12-23T06:02:14+00:00"
     ]
   },
   "history": [
@@ -32,6 +35,15 @@
       "runId": "50871741146",
       "category": "AI_CODE_HEAL",
       "status": "ℹ️ Teşhis Raporu (Otomatik Kod Yaması Yok)",
+      "changedFiles": [],
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-23T06:02:30+00:00",
+      "workflow": "Uzunkopru Gunluk Nobetci Eczane (09:00)",
+      "runId": "51261558978",
+      "category": "TRANSIENT_RETRY",
+      "status": "✅ Otomatik Onarıldı (Yeniden Çalıştırıldı)",
       "changedFiles": [],
       "dryRun": false
     }
