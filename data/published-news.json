@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "7432b44d4e697920",
-      "link": "",
-      "title": "Bina Yangın Yönetmeliği Resmî Gazete’de Yayımlandı",
-      "cardTitle": "Bina Yangın Yönetmeliği Resmî Gazete’de Yayımlandı",
-      "skipReason": null,
-      "snippet": "İlgili Yönetmeliğin Ayrıntıları İçin Linke Tıklayınız ⤵️ https://www.utso.org.tr/tr/utso-paylasimlari/bina-yangin-yonetm",
-      "source": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
-      "publishedAt": "2026-12-18T08:06:21.592Z"
-    },
-    {
       "key": "fb735d0f8ea76730",
       "link": "",
       "title": "MUZAFFER ATASAY LİSESİ VOLEYBOLDA İL ŞAMPİYONU",
@@ -3174,6 +3164,17 @@
       "source": "Hudut Gazetesi",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-24T19:06:03.622Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/barodan-dilekce-hakkinin-engellenmesine-suc-duyurusu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=barodan-dilekce-hakkinin-engellenmesine-suc-duyurusu",
+      "link": "https://hudutgazetesi.com/guncel/barodan-dilekce-hakkinin-engellenmesine-suc-duyurusu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=barodan-dilekce-hakkinin-engellenmesine-suc-duyurusu",
+      "title": "Baro’dan dilekçe hakkının engellenmesine suç duyurusu",
+      "cardTitle": "Edirne Barosu'ndan Suç Duyurusu: Dilekçe Hakkı Engellendi",
+      "snippet": "Olgay GÜLER Edirne Barosu, müvekkili adına dilekçe vermek üzere Edirne Dini İhtisas Merkezi Müdürlüğü’ne giden Av. Ataol Aydın’ın dilekçesin",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T20:06:03.113Z"
     }
   ],
   "usedImageHashes": [
@@ -3192,5 +3193,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T19:06:04.331Z"
+  "lastUpdated": "2026-12-24T20:06:03.678Z"
 }
