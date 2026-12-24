@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "2f364de693114954",
-      "link": "",
-      "title": "Kırbiç: “Çiftçimizin en büyük sorunu gençleri tarımda tutabilmek” Trakya Birlik Yönetim Kurulu Başka",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Kırbiç: “Çiftçimizin en büyük sorunu gençleri tarımda tutabilmek” Trakya Birlik Yönetim Kurulu Başka",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T08:06:51.080Z"
-    },
-    {
       "key": "7f07ea1e32c38007",
       "link": "",
       "title": "ERGENE NEHRİ'NDEKİ KİRLİLİK YAPAY ZEKA DESTEKLİ KAMERALARLA İZLENİYOR Ergene Nehri'ndeki kirlilik ve",
@@ -3174,6 +3164,17 @@
       "skipReason": "vefat/taziye ilanı",
       "source": "Edirne Ahval",
       "publishedAt": "2026-12-24T21:06:01.869Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/balkan-senfoni-orkestrasi-ndan-rock-rhapsody-konseri-230765",
+      "link": "https://www.batiekspres.com/edirne/balkan-senfoni-orkestrasi-ndan-rock-rhapsody-konseri-230765",
+      "title": "Balkan Senfoni Orkestrası’ndan “Rock Rhapsody” Konseri",
+      "cardTitle": "Balkan Senfoni Orkestrası'ndan Rock Rhapsody Konseri",
+      "snippet": "TÜ Balkan Senfoni Orkestrası, “Rock Rhapsody” konseptiyle düzenlediği yeni yıl konserinde, unutulmaz bir performans sergiledi. Şebnem Ferah’",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T23:06:11.595Z"
     }
   ],
   "usedImageHashes": [
@@ -3192,5 +3193,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T21:06:02.313Z"
+  "lastUpdated": "2026-12-24T23:06:12.180Z"
 }
