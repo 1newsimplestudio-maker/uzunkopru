@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "88528fb3ca9c1a6b",
-      "link": "",
-      "title": "KREDİ KARTI FAİZLERİNDE YENİ DÖNEM Kredi kartı kullanan milyonlarca vatandaşı ilgilendiren yeni düze",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "KREDİ KARTI FAİZLERİNDE YENİ DÖNEM Kredi kartı kullanan milyonlarca vatandaşı ilgilendiren yeni düze",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T07:06:01.260Z"
-    },
-    {
-      "key": "af2d1cf42fba6c8d",
-      "link": "",
-      "title": "Edirne Valiliğince ihya edilen Muradiye Mevlevihanesi'nde 102 yıl sonra yeniden Şeb-i Arus programı ",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Edirne Valiliğince ihya edilen Muradiye Mevlevihanesi'nde 102 yıl sonra yeniden Şeb-i Arus programı ",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-18T07:06:11.700Z"
-    },
-    {
       "link": "https://edirnesonhaber.com/yesilaydan-uzunkoprude-ogrencilere-bagimlilikla-mucadele-bilgilendirmesi/203627",
       "title": "Yeşilaydan Uzunköprü'de öğrencilere bağımlılıkla mücadele bilgilendirmesi",
       "cardTitle": "UZUNKÖPRÜ'DE ÖĞRENCİLERE BAĞIMLILIKLA MÜCADELE BİLGİLENDİRMESİ",
@@ -3174,6 +3154,28 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-24T13:06:54.538Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/edirne-de-iyilik-var-gonulluluk-platformu-tanitildi-230744",
+      "link": "https://www.batiekspres.com/gundem/edirne-de-iyilik-var-gonulluluk-platformu-tanitildi-230744",
+      "title": "Edirne’de İyilik Var Gönüllülük Platformu Tanıtıldı",
+      "cardTitle": "Edirne'de İyilik Var Platformu Tanıtıldı",
+      "snippet": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü tarafından Eğitime Destek Platformunda İyilik Var Gönüllülük Platformu Tanıtım Toplantısı düzen",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T14:06:26.193Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirneden-umut-erol-icin-adalet-cagrisi-cocuklarimizin-hayatindan-endise-etmek-istemiyoruz/107172",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirneden-umut-erol-icin-adalet-cagrisi-cocuklarimizin-hayatindan-endise-etmek-istemiyoruz/107172",
+      "title": "Edirne’den Umut Erol İçin Adalet Çağrısı: “Çocuklarımızın Hayatından Endişe Etmek İstemiyoruz”",
+      "cardTitle": "Edirne'den Umut Erol İçin Adalet Çağrısı Yapıldı",
+      "snippet": "Edirne’de engelli bireyler ve aileleri, Umut Erol’un ölümü üzerine adalet çağrısı yaparak bakım merkezlerinin etkin ve habersiz denetlenmesi",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T14:06:38.403Z"
     }
   ],
   "usedImageHashes": [
@@ -3192,5 +3194,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T13:06:55.188Z"
+  "lastUpdated": "2026-12-24T14:06:39.184Z"
 }
