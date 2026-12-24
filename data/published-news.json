@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "key": "7937bfcd1a3f82f7",
-      "link": "",
-      "title": "EDİRNE KIŞ FESTİVALİ BAŞLIYOR",
-      "cardTitle": "EDİRNE KIŞ FESTİVALİ BAŞLIYOR",
-      "skipReason": null,
-      "snippet": "EDİRNE’DE KIŞ FESTİVALİ HEYECANI BAŞLIYOR Edirne Belediyesi, yeni yıl öncesinde kenti kış festivaliyle buluşturmaya hazı",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T13:38:36.746Z"
-    },
-    {
-      "key": "2e85014ac20425d1",
-      "link": "",
-      "title": "TRAKYA ÜNİVERSİTESİ'NDE İŞ HAYATINA GEÇİŞ KONFERANSI",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE İŞ HAYATINA GEÇİŞ KONFERANSI",
-      "skipReason": null,
-      "snippet": "TRAKYA ÜNİVERSİTESİNDE “İŞ HAYATINA GEÇİŞ” KONFERANSI DÜZENLENDİ Trakya Teknopark tarafından öğrencilerin kariyer gelişi",
-      "source": "Trakya Üniversitesi",
-      "publishedAt": "2026-12-17T14:06:37.516Z"
-    },
-    {
-      "key": "e99f35d2c31d6549",
-      "link": "",
-      "title": "Gelirler Müdürlüğüne Seçkin Çetin Atandı Edirne Belediyesi’nde müdürlük kadrolarında değişiklik yaşa",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Gelirler Müdürlüğüne Seçkin Çetin Atandı Edirne Belediyesi’nde müdürlük kadrolarında değişiklik yaşa",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T14:06:44.992Z"
-    },
-    {
       "key": "5423420cd1054340",
       "link": "",
       "title": "https://www.edirnegazetesi.com.tr/selim-e-son-veda/52143/",
@@ -3157,6 +3127,35 @@
       "skipReason": "other_province",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-24T04:06:24.078Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORTFXdGFSWFZmZ0NENGM3Nzh0RnlicDlhQTRpTlJqSnRVQXVWYlZBdGhxWHUzWUJwVTZ3UXJUcUJzV29Fd1dCSHBfSXkyVEQ3cEVrWlM3OHpTZm5RVF9jM08zWTZTX1BpbHdyZ3VPRlBaYUdPLV83NS1UZ1R3Wmp0VXpiVDV6R1ZmXzlxdEdQWlpKQkt5aHAtUFI3bjJ0SEYyNm56Y2YzaVpqeWtKaE1sbA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORTFXdGFSWFZmZ0NENGM3Nzh0RnlicDlhQTRpTlJqSnRVQXVWYlZBdGhxWHUzWUJwVTZ3UXJUcUJzV29Fd1dCSHBfSXkyVEQ3cEVrWlM3OHpTZm5RVF9jM08zWTZTX1BpbHdyZ3VPRlBaYUdPLV83NS1UZ1R3Wmp0VXpiVDV6R1ZmXzlxdEdQWlpKQkt5aHAtUFI3bjJ0SEYyNm56Y2YzaVpqeWtKaE1sbA?oc=5",
+      "title": "26-12-2026 Uzunköprü Edirne Elektrik Kesintisi Hakkında",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "guncelkesintiler.com",
+      "publishedAt": "2026-12-24T05:06:46.714Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92VEZGUnQyeUxXYmtWcmt3TjJuMkh1cHZrZFZOY0JobVc0RlBLOEtfYXRkcFRNTjk3TU4xWlNRc2lfRFoydUdJMDQtTnVuUkhCUjBKQW1mZXFnaDVkbkVCQXNtNXBVOTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92VEZGUnQyeUxXYmtWcmt3TjJuMkh1cHZrZFZOY0JobVc0RlBLOEtfYXRkcFRNTjk3TU4xWlNRc2lfRFoydUdJMDQtTnVuUkhCUjBKQW1mZXFnaDVkbkVCQXNtNXBVOTQ?oc=5",
+      "title": "Edirne'den kısa kısa haberi. Son Dakika Güncel haber başlıkları ve gelişmeler",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Edirne Haber",
+      "publishedAt": "2026-12-24T05:06:46.715Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-ye-yeni-bagcilik-sistemi-230453",
+      "link": "https://www.batiekspres.com/edirne/edirne-ye-yeni-bagcilik-sistemi-230453",
+      "title": "Edirne’ye Yeni Bağcılık Sistemi",
+      "cardTitle": "Uzunköprü ve Meriç'te Yeni Bağcılık Projesi",
+      "snippet": "Edirne İl Özel İdaresi, “Edirne’nin Ardı Bağlar Projesi” kapsamında toplam 56,83 dekarlık alanda telli terbiye sistemli bağcılık sistemlerin",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T05:06:54.786Z"
     }
   ],
   "usedImageHashes": [
@@ -3175,5 +3174,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T04:06:24.728Z"
+  "lastUpdated": "2026-12-24T05:06:55.428Z"
 }
