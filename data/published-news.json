@@ -1,46 +1,6 @@
 {
   "published": [
     {
-      "key": "07263d6d3dd9424d",
-      "link": "",
-      "title": "Vali Karakaya'dan Kurum Ziyaretleri",
-      "cardTitle": "Vali Karakaya'dan Kurum Ziyaretleri",
-      "skipReason": null,
-      "snippet": "Valimiz Ahmet Karakaya, 📌 Edirne Garnizon Komutanı Tuğgeneral Mahmut Sert, 📌Edirne Belediye Başkanı Filiz Gencan’a ziy",
-      "source": "Edirne Valiliği",
-      "publishedAt": "2026-12-17T16:06:52.015Z"
-    },
-    {
-      "key": "e05ebe420beb1a88",
-      "link": "",
-      "title": "Ahmet Ümit Edirne'de Kitapseverlerle Buluştu",
-      "cardTitle": "Ahmet Ümit Edirne'de Kitapseverlerle Buluştu",
-      "skipReason": null,
-      "snippet": "TED Edirne Koleji'nde Kitap Sevgisi Ahmet Ümit'le Taçlandı https://www.edirneninsesi.com.tr/ted-edirne-koleji-nde-kitap-",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T16:07:44.780Z"
-    },
-    {
-      "key": "a975688b28203328",
-      "link": "",
-      "title": "TED Edirne Koleji’nin 3. Kitap, Kültür ve Sanat Festivali kapsamında ağırladığı usta yazar Ahmet Ümi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate_in_same_run",
-      "snippet": "TED Edirne Koleji’nin 3. Kitap, Kültür ve Sanat Festivali kapsamında ağırladığı usta yazar Ahmet Ümi",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T16:07:44.781Z"
-    },
-    {
-      "key": "299015f01d27ea8d",
-      "link": "",
-      "title": "VALİ KARAKAYA'YA KURUM VE İSİMLERDEN ZİYARET",
-      "cardTitle": "VALİ KARAKAYA'YA KURUM VE İSİMLERDEN ZİYARET",
-      "skipReason": null,
-      "snippet": "📌 Edirne Baro Başkanı Av. Özgür Yıldırım ve yönetim kurulu üyeleri, 📌İş İnsanı Temel Soyyiğit, 📌 Edirne Mimar Sinan V",
-      "source": "Edirne Valiliği",
-      "publishedAt": "2026-12-17T16:36:23.817Z"
-    },
-    {
       "key": "91f41275c9e71a1d",
       "link": "",
       "title": "📌Milliyetçi Hareket Partisi (MHP) Edirne İl Başkanı Ahmet Biçer ve yönetim kurulu üyeleri, 📌 Uzunk",
@@ -3162,6 +3122,46 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-24T08:06:34.271Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/uzunkopru-de-yol-ve-kaldirim-onarimlari-yapildi-230639",
+      "link": "https://www.batiekspres.com/gundem/uzunkopru-de-yol-ve-kaldirim-onarimlari-yapildi-230639",
+      "title": "Uzunköprü’de Yol ve Kaldırım Onarımları Yapıldı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-24T09:05:57.815Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/siyaset/faizciye-trilyonlar-emekciye-aclik/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=faizciye-trilyonlar-emekciye-aclik",
+      "link": "https://hudutgazetesi.com/siyaset/faizciye-trilyonlar-emekciye-aclik/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=faizciye-trilyonlar-emekciye-aclik",
+      "title": "‘Faizciye trilyonlar, emekçiye açlık!’",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-24T09:06:00.366Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirneden-balkanlara-500-yillik-manevi-kopru/107157",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirneden-balkanlara-500-yillik-manevi-kopru/107157",
+      "title": "Edirne’den Balkanlar’a 500 Yıllık Manevi Köprü",
+      "cardTitle": "Edirne'den Balkanlar'a Tasavvuf Köprüsü",
+      "snippet": "Semazen ve yazar İskender Cüre, Edirne’nin 500 yıllık Osmanlı tasavvuf mirasını Balkanlar’la buluşturacak önemli bir manevi merkez olabilece",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T09:06:08.391Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirne-kademden-kadin-kooperatiflerine-is-birligi-adimi/107158",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirne-kademden-kadin-kooperatiflerine-is-birligi-adimi/107158",
+      "title": "Edirne KADEM’den Kadın Kooperatiflerine İş Birliği Adımı",
+      "cardTitle": "KADEM'den Kooperatife Ziyaret İş Birliği Adımı",
+      "snippet": "Edirne Kadın ve Demokrasi Derneği (KADEM) İl Temsilciliği, Edirne Valide Kadın Girişimi Kooperatifini ziyaret etti.",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T09:06:14.269Z"
     }
   ],
   "usedImageHashes": [
@@ -3180,5 +3180,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T08:06:34.887Z"
+  "lastUpdated": "2026-12-24T09:06:15.198Z"
 }
