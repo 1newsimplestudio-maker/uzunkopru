@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "fb735d0f8ea76730",
-      "link": "",
-      "title": "MUZAFFER ATASAY LİSESİ VOLEYBOLDA İL ŞAMPİYONU",
-      "cardTitle": "MUZAFFER ATASAY LİSESİ VOLEYBOLDA İL ŞAMPİYONU",
-      "skipReason": null,
-      "snippet": "MUZAFFER ATASAY ANADOLU LİSESİ VOLEYBOLDA İL ŞAMPİYONU Okul Sporları kapsamında Keşan’da düzenlenen Genç Erkekler Voleyb",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-18T08:06:45.797Z"
-    },
-    {
       "key": "2f364de693114954",
       "link": "",
       "title": "Kırbiç: “Çiftçimizin en büyük sorunu gençleri tarımda tutabilmek” Trakya Birlik Yönetim Kurulu Başka",
@@ -3175,6 +3165,15 @@
       "source": "Hudut Gazetesi",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-24T20:06:03.113Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-bugun-aramizdan-ayrilanlar-24-aralik-2026/107174",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-bugun-aramizdan-ayrilanlar-24-aralik-2026/107174",
+      "title": "Edirne’de Bugün Aramızdan Ayrılanlar (24 Aralık 2026)",
+      "cardTitle": "SKIPPED",
+      "skipReason": "vefat/taziye ilanı",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-24T21:06:01.869Z"
     }
   ],
   "usedImageHashes": [
@@ -3193,5 +3192,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T20:06:03.678Z"
+  "lastUpdated": "2026-12-24T21:06:02.313Z"
 }
