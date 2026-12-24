@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "91f41275c9e71a1d",
-      "link": "",
-      "title": "📌Milliyetçi Hareket Partisi (MHP) Edirne İl Başkanı Ahmet Biçer ve yönetim kurulu üyeleri, 📌 Uzunk",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "📌Milliyetçi Hareket Partisi (MHP) Edirne İl Başkanı Ahmet Biçer ve yönetim kurulu üyeleri, 📌 Uzunk",
-      "source": "Edirne Valiliği",
-      "publishedAt": "2026-12-17T16:36:44.333Z"
-    },
-    {
       "key": "1558e3e4e39c0190",
       "link": "",
       "title": "Edirne'de İkinci Maçta da Milli Heyecan Yaşandı https://www.edirneninsesi.com.tr/edirne-de-ikinci-ma",
@@ -3162,6 +3152,15 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-24T09:06:14.269Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/siyaset/turkan-bebegi-unutmadik-unutturmayacagiz/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=turkan-bebegi-unutmadik-unutturmayacagiz",
+      "link": "https://hudutgazetesi.com/siyaset/turkan-bebegi-unutmadik-unutturmayacagiz/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=turkan-bebegi-unutmadik-unutturmayacagiz",
+      "title": "‘Türkan Bebeği unutmadık, unutturmayacağız!’",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-24T10:06:07.263Z"
     }
   ],
   "usedImageHashes": [
@@ -3180,5 +3179,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T09:06:15.198Z"
+  "lastUpdated": "2026-12-24T10:06:08.009Z"
 }
