@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "ce8f01534a6ebd76",
-      "link": "",
-      "title": "YÜK TRENİNDEN 45 KİLO 600 GRAM UYUŞTURUCU ÇIKTI! Edirne’de Bulgaristan’dan gelen yük treniyle gerçek",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "YÜK TRENİNDEN 45 KİLO 600 GRAM UYUŞTURUCU ÇIKTI! Edirne’de Bulgaristan’dan gelen yük treniyle gerçek",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T13:38:00.642Z"
-    },
-    {
-      "key": "8d90ff758a0cf020",
-      "link": "",
-      "title": "Edirne'de, Bulgaristan'dan gelen yük treninden ray kenarına atılan 45 kilo 600 gram uyuşturucu ele g",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne'de, Bulgaristan'dan gelen yük treninden ray kenarına atılan 45 kilo 600 gram uyuşturucu ele g",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T13:38:09.088Z"
-    },
-    {
       "key": "7937bfcd1a3f82f7",
       "link": "",
       "title": "EDİRNE KIŞ FESTİVALİ BAŞLIYOR",
@@ -3157,6 +3137,26 @@
       "skipReason": "too_short_stub",
       "source": "Önadım Gazetesi",
       "publishedAt": "2026-12-24T03:06:04.270Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/sukrupasada-market-tepkisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sukrupasada-market-tepkisi",
+      "link": "https://hudutgazetesi.com/guncel/sukrupasada-market-tepkisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sukrupasada-market-tepkisi",
+      "title": "Şükrüpaşa’da market tepkisi!",
+      "cardTitle": "Şükrüpaşa'da Market Tepkisi Ortak Alan ve Trafik Sorunu",
+      "snippet": "Marketin mal indirme çalışmalarında yaşanan trafik olumsuzlukları İsmail DEMİRAY Edirne merkez Şükrüpaşa Mahallesi Efgan Yıldırım Caddesi’nd",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T04:06:19.486Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/tuden-canakkalede-tanitim-2/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=tuden-canakkalede-tanitim-2",
+      "link": "https://hudutgazetesi.com/guncel/tuden-canakkalede-tanitim-2/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=tuden-canakkalede-tanitim-2",
+      "title": "TÜ'den Çanakkale'de tanıtım",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-24T04:06:24.078Z"
     }
   ],
   "usedImageHashes": [
@@ -3175,5 +3175,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T03:06:04.966Z"
+  "lastUpdated": "2026-12-24T04:06:24.728Z"
 }
