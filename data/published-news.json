@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "1558e3e4e39c0190",
-      "link": "",
-      "title": "Edirne'de İkinci Maçta da Milli Heyecan Yaşandı https://www.edirneninsesi.com.tr/edirne-de-ikinci-ma",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Edirne'de İkinci Maçta da Milli Heyecan Yaşandı https://www.edirneninsesi.com.tr/edirne-de-ikinci-ma",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T16:39:34.498Z"
-    },
-    {
       "key": "d7a970f87104d47f",
       "link": "",
       "title": "MUZAFFER ATASAY'DAN FİNALDE BÜYÜK BAŞARI",
@@ -3161,6 +3151,17 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-24T10:06:07.263Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirne-emlak-sektorunde-yeni-donem-basliyor/205145",
+      "link": "https://edirnesonhaber.com/edirne-emlak-sektorunde-yeni-donem-basliyor/205145",
+      "title": "Edirne emlak sektöründe yeni dönem başlıyor",
+      "cardTitle": "Edirne Emlak Sektöründe Tek Emlakçı Dönemi",
+      "snippet": "Edirne Emlak Müşavirleri Derneği Başkanı Serhat Çeker, emlak sektöründe uzun süredir tartışma konusu olan aynı taşınmazın birden fazla emlak",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T11:06:00.778Z"
     }
   ],
   "usedImageHashes": [
@@ -3179,5 +3180,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T10:06:08.009Z"
+  "lastUpdated": "2026-12-24T11:06:01.240Z"
 }
