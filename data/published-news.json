@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "40d9367c33681670",
-      "link": "",
-      "title": "Uzunköprü Belediyesi için yaptığımız takvimlerimizi teslim ettik. Bize uğramadan karar vermeyin 0537",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Uzunköprü Belediyesi için yaptığımız takvimlerimizi teslim ettik. Bize uğramadan karar vermeyin 0537",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-18T07:37:19.037Z"
-    },
-    {
       "key": "4d4ce0b20b59c669",
       "link": "",
       "title": "https://www.edirnegazetesi.com.tr/vize-basvurularinda-vfs-ye-gecici-tedbir/52144/",
@@ -3175,6 +3165,15 @@
       "source": "Hudut Gazetesi",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-24T16:06:12.172Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ydlhpNmkzX0llNVZWeEd6U2d2dUczTTFrOXdvSzd5NlN5Qno5bWFxanc3UGhSNThMd3htejREU3ZoWk5IRlVMVE5XQmdCanZ1R0xhSlVhU0NGRk03YlBBamZnallNNF9SWkduME8xc3NBLW9RbTU1SzhINXQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ydlhpNmkzX0llNVZWeEd6U2d2dUczTTFrOXdvSzd5NlN5Qno5bWFxanc3UGhSNThMd3htejREU3ZoWk5IRlVMVE5XQmdCanZ1R0xhSlVhU0NGRk03YlBBamZnallNNF9SWkduME8xc3NBLW9RbTU1SzhINXQ?oc=5",
+      "title": "Uzunköprü’de RES’in yer seçimine itiraz!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-24T17:05:59.982Z"
     }
   ],
   "usedImageHashes": [
@@ -3193,5 +3192,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T16:06:12.643Z"
+  "lastUpdated": "2026-12-24T17:06:00.747Z"
 }
