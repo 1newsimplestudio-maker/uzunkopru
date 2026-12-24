@@ -1,62 +1,6 @@
 {
   "published": [
     {
-      "key": "d7a970f87104d47f",
-      "link": "",
-      "title": "MUZAFFER ATASAY'DAN FİNALDE BÜYÜK BAŞARI",
-      "cardTitle": "MUZAFFER ATASAY'DAN FİNALDE BÜYÜK BAŞARI",
-      "skipReason": null,
-      "snippet": "🏆 İL ŞAMPİYONU MUZAFFER ATASAY ANADOLU LİSESİ! 🏐 Okul Sporları kapsamında Keşan’da düzenlenen Genç Erkekler Voleybol M",
-      "source": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "publishedAt": "2026-12-17T17:06:06.933Z"
-    },
-    {
-      "key": "b1760589c29cfb59",
-      "link": "",
-      "title": "AHMET ÜMİT EDİRNE’DE OKURLARIYLA BULUŞTU Türk polisiye edebiyatının usta kalemlerinden Ahmet Ümit, T",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "AHMET ÜMİT EDİRNE’DE OKURLARIYLA BULUŞTU Türk polisiye edebiyatının usta kalemlerinden Ahmet Ümit, T",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T17:06:14.781Z"
-    },
-    {
-      "link": "https://edirnesonhaber.com/taksicilerin-sigindigi-kulubeye-zarar-verdiler/203543",
-      "title": "Taksicilerin sığındığı kulübeye zarar verdiler",
-      "cardTitle": "EDİRNE'DE TAKSİ DURAĞINA ÇİRKİN SALDIRI",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-17T17:16:05.205Z"
-    },
-    {
-      "key": "610a29dcc2cfc122",
-      "link": "",
-      "title": "SODAM KURSİYERLERİNDEN AFAD'A ANLAMLI ZİYARET",
-      "cardTitle": "SODAM KURSİYERLERİNDEN AFAD'A ANLAMLI ZİYARET",
-      "skipReason": null,
-      "snippet": "Afetlere Karşı Bilinçleniyor, Geleceğe Güvenle Hazırlanıyoruz! Vakfımıza bağlı SODAM merkezlerimizde Teşvikli Eğitim Pro",
-      "source": "Edirne SYDV",
-      "publishedAt": "2026-12-17T17:36:02.903Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-sema-mukabelesi-duzenlendi-229232",
-      "title": "Edirne’de Semâ Mukâbelesi Düzenlendi",
-      "cardTitle": "EDİRNE'DE VUSLAT GECESİ SEMÂ MUKÂBELESİ DÜZENLENDİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-17T18:16:18.489Z"
-    },
-    {
-      "key": "b41c03c13d09d721",
-      "link": "",
-      "title": "TRAKYA ÜNİVERSİTESİ'NDE İŞ HAYATINA GEÇİŞ KONFERANSI",
-      "cardTitle": "TRAKYA ÜNİVERSİTESİ'NDE İŞ HAYATINA GEÇİŞ KONFERANSI",
-      "skipReason": null,
-      "snippet": "🚀 TRAKYA ÜNİVERSİTESİNDE “İŞ HAYATINA GEÇİŞ” KONFERANSI 🎓 Trakya Teknopark tarafından GURU Sistem Yönetim ve Yazılım f",
-      "source": "Trakya Üniversitesi",
-      "publishedAt": "2026-12-17T19:36:19.266Z"
-    },
-    {
       "key": "e049340fbd5e4377",
       "link": "",
       "title": "MURADİYE MEVLEVİHANESİ'NDE VUSLAT GECESİ PROGRAMI",
@@ -3162,6 +3106,64 @@
       "source": "Edirne Sonhaber",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-24T11:06:00.778Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaUhpWThBSnVUdzQwR3EtVlNjUElmMmRub2diczRlN2YtZFZPRHFwazI2NEMzc0dTYTBucEtsOXllTVcxR2x1OV9QZDEtTVRCTEZycVdRai1HMEZmay1FYmFBeDZlSWV0Q1JWdmlWdkNqdld1WnhlSXV6cklSRGlDNHVEUzlsYTFzMGN5MER6cE9hVGM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaUhpWThBSnVUdzQwR3EtVlNjUElmMmRub2diczRlN2YtZFZPRHFwazI2NEMzc0dTYTBucEtsOXllTVcxR2x1OV9QZDEtTVRCTEZycVdRai1HMEZmay1FYmFBeDZlSWV0Q1JWdmlWdkNqdld1WnhlSXV6cklSRGlDNHVEUzlsYTFzMGN5MER6cE9hVGM?oc=5",
+      "title": "Uzunköprü’de Yol ve Kaldırım Onarımları Yapıldı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-24T12:05:50.423Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/siyaset/yazgandan-cifte-soru-onergesi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yazgandan-cifte-soru-onergesi",
+      "link": "https://hudutgazetesi.com/siyaset/yazgandan-cifte-soru-onergesi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yazgandan-cifte-soru-onergesi",
+      "title": "Yazgan’dan çifte soru önergesi",
+      "cardTitle": "Eskiköy ve Enez Sınır Kapıları Meclis Gündemine Taşındı",
+      "snippet": "Cumhuriyet Halk Partisi (CHP) Edirne Milletvekili Ahmet Baran Yazgan, Ticaret ile Ulaştırma ve Altyapı bakanlıklarına ayrı ayrı verdiği soru",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T12:06:00.225Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/sonhaber-ailesi-33-yili-kutladi/205198",
+      "link": "https://edirnesonhaber.com/sonhaber-ailesi-33-yili-kutladi/205198",
+      "title": "Sonhaber ailesi 33. yılı kutladı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-24T12:06:00.432Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesinden-arac-bakiminda-dijital-donusum/107162",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesinden-arac-bakiminda-dijital-donusum/107162",
+      "title": "Edirne Belediyesi’nden Araç Bakımında Dijital Dönüşüm",
+      "cardTitle": "Araç Bakımında Dijital Dönüşüm Adımı",
+      "snippet": "Edirne Belediyesi, araç bakım ve onarım işlemlerinin yüzde 97,13’ünü kendi atölyelerinde gerçekleştirirken tüm süreci kendi yazılımıyla taki",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T12:06:06.445Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/meric-kaymakami-odabasi-judoda-derece-elde-eden-ogrenciyi-kabul-etti/205192",
+      "link": "https://edirnesonhaber.com/meric-kaymakami-odabasi-judoda-derece-elde-eden-ogrenciyi-kabul-etti/205192",
+      "title": "Meriç Kaymakamı Odabaşı, judoda derece elde eden öğrenciyi kabul etti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "insignificant_or_routine",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-24T12:06:08.904Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/balkanli-gecim-bir-lutuf-degil-temel-haktir/107161",
+      "link": "https://www.edirneahval.com/edirne-haberler/balkanli-gecim-bir-lutuf-degil-temel-haktir/107161",
+      "title": "Balkanlı: “Geçim Bir Lütuf Değil, Temel Haktır”",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-24T12:06:11.724Z"
     }
   ],
   "usedImageHashes": [
@@ -3180,5 +3182,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T11:06:01.240Z"
+  "lastUpdated": "2026-12-24T12:06:12.366Z"
 }
