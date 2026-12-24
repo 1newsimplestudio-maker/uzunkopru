@@ -1,34 +1,6 @@
 {
   "published": [
     {
-      "link": "https://edirnesonhaber.com/yesilaydan-uzunkoprude-ogrencilere-bagimlilikla-mucadele-bilgilendirmesi/203627",
-      "title": "Yeşilaydan Uzunköprü'de öğrencilere bağımlılıkla mücadele bilgilendirmesi",
-      "cardTitle": "UZUNKÖPRÜ'DE ÖĞRENCİLERE BAĞIMLILIKLA MÜCADELE BİLGİLENDİRMESİ",
-      "visualMode": "original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-18T07:16:16.006Z"
-    },
-    {
-      "key": "e9defd6aed43a559",
-      "link": "",
-      "title": "UZUNKÖPRÜLÜ GENÇLERDEN SPORDA ÜÇ MADALYA",
-      "cardTitle": "UZUNKÖPRÜLÜ GENÇLERDEN SPORDA ÜÇ MADALYA",
-      "skipReason": null,
-      "snippet": "🏆 İki Branşta Üç Madalya! Uzunköprü Mimar Muslihiddin Mesleki ve Teknik Anadolu Lisesi öğrencilerimiz, katıldıkları Oku",
-      "source": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "publishedAt": "2026-12-18T07:36:09.365Z"
-    },
-    {
-      "key": "d69e696b974af184",
-      "link": "",
-      "title": "DUR İKAZINA UYMAYAN ALKOLLÜ SÜRÜCÜYE 232 BİN TL CEZA",
-      "cardTitle": "DUR İKAZINA UYMAYAN ALKOLLÜ SÜRÜCÜYE 232 BİN TL CEZA",
-      "skipReason": null,
-      "snippet": "POLİSİN DUR İKAZINA UYMAYAN ALKOLLÜ SÜRÜCÜYE 232 BİN 500 TL CEZA Polis ekiplerinin dur ihtarına uymayarak kaçan kamyonet",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-18T07:36:30.092Z"
-    },
-    {
       "key": "029abce9670bd089",
       "link": "",
       "title": "ISITAN ELLER PROJESİ ÖĞRENCİLERİN YÜZÜNÜ GÜLDÜRDÜ",
@@ -3176,6 +3148,33 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-24T14:06:38.403Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/bulgaristan-da-isim-benzerliginden-tutuklanmisti-turkiye-ye-getirildi-230756",
+      "link": "https://www.batiekspres.com/edirne/bulgaristan-da-isim-benzerliginden-tutuklanmisti-turkiye-ye-getirildi-230756",
+      "title": "Bulgaristan’da İsim Benzerliğinden Tutuklanmıştı, Türkiye’ye Getirildi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-24T15:06:02.097Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/egitim-emekcisinin-sirtindaki-vergi-yuku-indirilmelidir/205248",
+      "link": "https://edirnesonhaber.com/egitim-emekcisinin-sirtindaki-vergi-yuku-indirilmelidir/205248",
+      "title": "\"Eğitim emekçisinin sırtındaki vergi yükü indirilmelidir\"",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-24T15:06:09.144Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/sedefci-gencanla-kahve-ziyaretinde/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sedefci-gencanla-kahve-ziyaretinde",
+      "link": "https://hudutgazetesi.com/guncel/sedefci-gencanla-kahve-ziyaretinde/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sedefci-gencanla-kahve-ziyaretinde",
+      "title": "Sedefçi Gencan'la kahve ziyaretinde!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-24T15:06:14.216Z"
     }
   ],
   "usedImageHashes": [
@@ -3194,5 +3193,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T14:06:39.184Z"
+  "lastUpdated": "2026-12-24T15:06:15.002Z"
 }
