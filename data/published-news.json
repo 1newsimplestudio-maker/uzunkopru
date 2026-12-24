@@ -1,46 +1,6 @@
 {
   "published": [
     {
-      "key": "f019845f480b4d61",
-      "link": "",
-      "title": "Trakya Üniversitesi'nde Erasmus+ Sınav Sonuçları Açıklandı",
-      "cardTitle": "Trakya Üniversitesi'nde Erasmus+ Sınav Sonuçları Açıklandı",
-      "skipReason": null,
-      "snippet": "📢 Erasmus+ Yabancı Dil Sınavı Sonuçları Açıklandı! 2026 Erasmus+ Yabancı Dil Sınavı sonuçları yayımlanmıştır. Öğrencile",
-      "source": "Trakya Üniversitesi",
-      "publishedAt": "2026-12-17T14:36:51.913Z"
-    },
-    {
-      "key": "79caf9ebf7fb24b8",
-      "link": "",
-      "title": "EDİRNE VALİSİ KARAKAYA'DAN BELEDİYE BAŞKANI GENCAN'A ZİYARET",
-      "cardTitle": "EDİRNE VALİSİ KARAKAYA'DAN BELEDİYE BAŞKANI GENCAN'A ZİYARET",
-      "skipReason": null,
-      "snippet": "Karakaya'dan Gencan'a Ziyaret Edirne Valisi Ahmet Karakaya, Edirne Belediye Başkanı Filiz Gencan'ı ziyaret etti.",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T14:37:15.634Z"
-    },
-    {
-      "key": "5d4a3c45b95002ea",
-      "link": "",
-      "title": "YTB Edirne Koordinatörü Yılmaz'dan Rektör Hatipler'e Ziyaret",
-      "cardTitle": "YTB Edirne Koordinatörü Yılmaz'dan Rektör Hatipler'e Ziyaret",
-      "skipReason": null,
-      "snippet": "YTB EDİRNE KOORDİNATÖRÜ DUHAN CAN YILMAZ’DAN REKTÖR PROF. DR. MUSTAFA HATİPLER’E ZİYARET Yurtdışı Türkler ve Akraba Topl",
-      "source": "Trakya Üniversitesi",
-      "publishedAt": "2026-12-17T14:37:55.120Z"
-    },
-    {
-      "key": "9d4a2ae59ef787d5",
-      "link": "",
-      "title": "ÖĞRENCİLERE ULAŞIM DESTEĞİ PROJESİ",
-      "cardTitle": "ÖĞRENCİLERE ULAŞIM DESTEĞİ PROJESİ",
-      "skipReason": null,
-      "snippet": "Edirne Şehir Gönüllüleri Vakfı’ndan Öğrencilere Ulaşım Desteği 100 lise öğrencisinin şehir içi ulaşım giderlerine katkı ",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T14:38:43.423Z"
-    },
-    {
       "key": "1ec5f37c75b11513",
       "link": "",
       "title": "EDİRNE BELEDİYESİ'NDE YENİ ATAMA",
@@ -3157,6 +3117,46 @@
       "skipReason": "protocol_or_empty_visit",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-24T06:06:29.222Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-vagon-ustunde-akima-kapilan-gocmen-oldu-230615",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-vagon-ustunde-akima-kapilan-gocmen-oldu-230615",
+      "title": "Edirne’de Vagon Üstünde Akıma Kapılan Göçmen Öldü",
+      "cardTitle": "Trende Akıma Kapılan Göçmen Hayatını Kaybetti",
+      "snippet": "Edirne’den yasa dışı yollarla Bulgaristan’a geçmek isterken yük treninin vagonuna çıkan düzensiz göçmen, elektrik akımına kapılarak hayatını",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T07:06:08.961Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirneden-kisa-kisa-27/205089",
+      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-27/205089",
+      "title": "Edirne'den kısa kısa",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-24T07:06:11.366Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/trakya-universitesi-ile-istanbul-universitesi-dijital-donusum-alaninda-is-birligini-gorustu-230594",
+      "link": "https://www.batiekspres.com/gundem/trakya-universitesi-ile-istanbul-universitesi-dijital-donusum-alaninda-is-birligini-gorustu-230594",
+      "title": "Trakya Üniversitesi İle İstanbul Üniversitesi Dijital Dönüşüm Alanında İş Birliğini Görüştü",
+      "cardTitle": "Trakya ve İstanbul Üniversitesinden Dijital Dönüşüm İş Birliği",
+      "snippet": "Trakya Üniversitesi heyeti, iki üniversite arasında imzalanan akademik iş birliği protokolü kapsamında bilişim teknolojileri ve dijital dönü",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T07:06:18.007Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-valisi-karakaya-yaralilari-hastanede-ziyaret-etti-230543",
+      "link": "https://www.batiekspres.com/edirne/edirne-valisi-karakaya-yaralilari-hastanede-ziyaret-etti-230543",
+      "title": "Edirne Valisi Karakaya, Yaralıları Hastanede Ziyaret Etti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-24T07:06:21.137Z"
     }
   ],
   "usedImageHashes": [
@@ -3175,5 +3175,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T06:06:29.841Z"
+  "lastUpdated": "2026-12-24T07:06:21.723Z"
 }
