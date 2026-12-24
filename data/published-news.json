@@ -1,34 +1,6 @@
 {
   "published": [
     {
-      "key": "5423420cd1054340",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/selim-e-son-veda/52143/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "funeral_obituary",
-      "snippet": "https://www.edirnegazetesi.com.tr/selim-e-son-veda/52143/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T14:06:56.944Z"
-    },
-    {
-      "key": "50e5073b97a8f7de",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/alicopehlivan-koyu-nden-cikan-basari-hikayesi/52142/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "https://www.edirnegazetesi.com.tr/alicopehlivan-koyu-nden-cikan-basari-hikayesi/52142/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T14:07:26.839Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-avengers-doomsday-heyecani-on-biletler-doldu-229217",
-      "title": "Edirne’de “Avengers: Doomsday” Heyecanı: Ön Biletler Doldu",
-      "cardTitle": "EDİRNE'DE AVENGERS FİLMİNE YOĞUN İLGİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-17T14:16:13.984Z"
-    },
-    {
       "key": "f019845f480b4d61",
       "link": "",
       "title": "Trakya Üniversitesi'nde Erasmus+ Sınav Sonuçları Açıklandı",
@@ -3156,6 +3128,35 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-24T05:06:54.786Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaDQ3b3pvc3NCSkt2cGlzSlZGMXNObnRGU2RGMXZnQkRhVEZrVnRzeG0tcEtyeXlHRnBOTGNmSlp4NE82dE1Vay1FbVBqOXNSQmpKY29GN2hEajNrcXZSaFBiX25IQmVid1NsanV5MUVjVzJlY0xpMGdLeVZZdEVqVnJwTFVUMi1OUkZIUnNOdzJZQkV3Y0RnNg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaDQ3b3pvc3NCSkt2cGlzSlZGMXNObnRGU2RGMXZnQkRhVEZrVnRzeG0tcEtyeXlHRnBOTGNmSlp4NE82dE1Vay1FbVBqOXNSQmpKY29GN2hEajNrcXZSaFBiX25IQmVid1NsanV5MUVjVzJlY0xpMGdLeVZZdEVqVnJwTFVUMi1OUkZIUnNOdzJZQkV3Y0RnNg?oc=5",
+      "title": "Haberi Yapay Zeka ile Özetinden Okuyun - Edirne'de İşçileri Taşıyan Minibüs Devrildi: 14 Yaralı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Habokado",
+      "publishedAt": "2026-12-24T06:06:15.475Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-il-hayvanlari-koruma-kurulu-toplantisi-yapildi-230570",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-il-hayvanlari-koruma-kurulu-toplantisi-yapildi-230570",
+      "title": "Edirne'de İl Hayvanları Koruma Kurulu Toplantısı Yapıldı",
+      "cardTitle": "İl Hayvanları Koruma Kurulu Toplantısı Gerçekleştirildi",
+      "snippet": "İl Hayvanları Koruma Kurulunun 2026 yılı 4. toplantısı, Edirne Valisi Ahmet Karakaya başkanlığında gerçekleştirildi. İl Hayvanları Koruma Ku",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T06:06:26.635Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/vali-karakaya-ya-hayirli-olsun-ziyaretleri-230567",
+      "link": "https://www.batiekspres.com/gundem/vali-karakaya-ya-hayirli-olsun-ziyaretleri-230567",
+      "title": "Vali Karakaya'ya Hayırlı Olsun Ziyaretleri",
+      "cardTitle": "SKIPPED",
+      "skipReason": "protocol_or_empty_visit",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-24T06:06:29.222Z"
     }
   ],
   "usedImageHashes": [
@@ -3174,5 +3175,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T05:06:55.428Z"
+  "lastUpdated": "2026-12-24T06:06:29.841Z"
 }
