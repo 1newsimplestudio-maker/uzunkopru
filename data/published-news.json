@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "69e7fe5889b7efae",
-      "link": "",
-      "title": "2027 yeni yıl takvimlerimizi teslim etmeye devam ediyoruz.Serem Köy Muhtarlığına bizleri tercih etti",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "2027 yeni yıl takvimlerimizi teslim etmeye devam ediyoruz.Serem Köy Muhtarlığına bizleri tercih etti",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-18T07:37:29.730Z"
-    },
-    {
       "key": "7432b44d4e697920",
       "link": "",
       "title": "Bina Yangın Yönetmeliği Resmî Gazete’de Yayımlandı",
@@ -3173,6 +3163,17 @@
       "skipReason": "too_short_stub",
       "source": "Medya Keşan",
       "publishedAt": "2026-12-24T18:06:22.798Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/edirne-belediyenden-adres-guncelleme-uyarisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-belediyenden-adres-guncelleme-uyarisi",
+      "link": "https://hudutgazetesi.com/guncel/edirne-belediyenden-adres-guncelleme-uyarisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-belediyenden-adres-guncelleme-uyarisi",
+      "title": "Edirne Belediye'nden adres güncelleme uyarısı",
+      "cardTitle": "Edirne Belediyesinden Uyarı: Adresleri Güncelleyin",
+      "snippet": "Edirne Belediyesi, kentte yaşayan ancak yerleşim yeri adresi başka bir yerde kayıtlı olan vatandaşlara, yıl sonu nüfus kayıtları oluşmadan a",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T19:06:03.622Z"
     }
   ],
   "usedImageHashes": [
@@ -3191,5 +3192,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T18:06:23.450Z"
+  "lastUpdated": "2026-12-24T19:06:04.331Z"
 }
