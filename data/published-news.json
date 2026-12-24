@@ -1,54 +1,6 @@
 {
   "published": [
     {
-      "key": "1ec5f37c75b11513",
-      "link": "",
-      "title": "EDİRNE BELEDİYESİ'NDE YENİ ATAMA",
-      "cardTitle": "EDİRNE BELEDİYESİ'NDE YENİ ATAMA",
-      "skipReason": null,
-      "snippet": "Edirne Belediyesi’nde müdürlük kadrolarında değişiklik yaşandığı öğrenildi. Belediyede yapılan görev değişikliği kapsamı",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-17T14:39:17.380Z"
-    },
-    {
-      "key": "7a42d2ed03fd38b1",
-      "link": "",
-      "title": "TED Edirne Kolejinden Kültürel Miras Gezisi TED Edirne Koleji Ortaokulu 7. sınıf öğrencileri, Türk-İ",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "TED Edirne Kolejinden Kültürel Miras Gezisi TED Edirne Koleji Ortaokulu 7. sınıf öğrencileri, Türk-İ",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T15:05:59.947Z"
-    },
-    {
-      "key": "46533d00fcecb602",
-      "link": "",
-      "title": "Lise Öğrencilerinin Ulaşım Giderlerine Katkı https://www.edirneninsesi.com.tr/lise-ogrencilerinin-ul",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Lise Öğrencilerinin Ulaşım Giderlerine Katkı https://www.edirneninsesi.com.tr/lise-ogrencilerinin-ul",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T15:06:16.849Z"
-    },
-    {
-      "key": "177cf6fa5ef806c4",
-      "link": "",
-      "title": "KEŞAN'DA KAN BAĞIŞI REKORU PLAKETLE TAÇLANDI",
-      "cardTitle": "KEŞAN'DA KAN BAĞIŞI REKORU PLAKETLE TAÇLANDI",
-      "skipReason": null,
-      "snippet": "Keşan'ın Kan Bağışı Başarısı Plaketle Taçlandı https://www.edirneninsesi.com.tr/kesan-in-kan-bagisi-basarisi-plaketle-ta",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T15:06:59.577Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-tunca-kiyisinda-toprak-kaymasi-ve-cokme-229223",
-      "title": "Edirne’de Tunca Kıyısında Toprak Kayması ve Çökme",
-      "cardTitle": "TUNCA NEHRİ KIYISINDA TOPRAK KAYMASI",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-17T15:20:28.072Z"
-    },
-    {
       "key": "07263d6d3dd9424d",
       "link": "",
       "title": "Vali Karakaya'dan Kurum Ziyaretleri",
@@ -3157,6 +3109,59 @@
       "skipReason": "duplicate",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-24T07:06:21.137Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/yilbasi-heyecani-kuruyemis-tezgahlarina-yansimadi-230627",
+      "link": "https://www.batiekspres.com/edirne/yilbasi-heyecani-kuruyemis-tezgahlarina-yansimadi-230627",
+      "title": "Yılbaşı Heyecanı Kuruyemiş Tezgâhlarına Yansımadı",
+      "cardTitle": "Yılbaşı Öncesi Esnafın Yüzü Piyasada Durgunluk Hakim",
+      "snippet": "Edirne'de yılbaşı öncesinde kuruyemiş ve şekerleme sektöründe beklenen hareketlilik yaşanmadı. Esnaf, artan fiyatlar ve Bulgar müşterilerin ",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T08:06:13.653Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirne-ve-kirklarelinde-saganak-etkili-oluyor-4/205099",
+      "link": "https://edirnesonhaber.com/edirne-ve-kirklarelinde-saganak-etkili-oluyor-4/205099",
+      "title": "Edirne ve Kırklareli'nde sağanak etkili oluyor",
+      "cardTitle": "Edirne'de Sağanak Yağış Ulaşımı Zorlaştırıyor",
+      "snippet": "EDİRNE (AA) - Edirne ve Kırklareli'nde sağanak etkili oluyor.",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T08:06:18.921Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/vali-karakaya-yarali-iscileri-hastanede-ziyaret-etti-son-durumlarini-acikladi/107150",
+      "link": "https://www.edirneahval.com/edirne-haberler/vali-karakaya-yarali-iscileri-hastanede-ziyaret-etti-son-durumlarini-acikladi/107150",
+      "title": "Vali Karakaya Yaralı İşçileri Hastanede Ziyaret Etti, Son Durumlarını Açıkladı!",
+      "cardTitle": "Lalapaşa'dan Uzunköprü'ye Giden Servis Tarlaya Devrildi",
+      "snippet": "Edirne Valisi Ahmet Karakaya, trafik kazasında yaralanan tarım işçilerini hastanede ziyaret etti. Karakaya, 14 yaralının genel sağlık durumu",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T08:06:25.645Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-araliklarla-yagmur-bekleniyor-230621",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-araliklarla-yagmur-bekleniyor-230621",
+      "title": "Edirne’de Aralıklarla Yağmur Bekleniyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-24T08:06:28.512Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-noel-ve-yilbasi-bereketi-balkanlardan-turist-akini-bekleniyor/107155",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-noel-ve-yilbasi-bereketi-balkanlardan-turist-akini-bekleniyor/107155",
+      "title": "Edirne’de Noel ve Yılbaşı Bereketi: Balkanlardan Turist Akını Bekleniyor!",
+      "cardTitle": "Yılbaşında Edirne'ye Balkan Turist Akını",
+      "snippet": "Edirne, Noel ve yılbaşında Balkanlar'dan gelecek turistleri ağırlamaya hazırlanıyor",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-24T08:06:34.271Z"
     }
   ],
   "usedImageHashes": [
@@ -3175,5 +3180,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T07:06:21.723Z"
+  "lastUpdated": "2026-12-24T08:06:34.887Z"
 }
