@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "4d4ce0b20b59c669",
-      "link": "",
-      "title": "https://www.edirnegazetesi.com.tr/vize-basvurularinda-vfs-ye-gecici-tedbir/52144/",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "https://www.edirnegazetesi.com.tr/vize-basvurularinda-vfs-ye-gecici-tedbir/52144/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T07:37:25.185Z"
-    },
-    {
       "key": "69e7fe5889b7efae",
       "link": "",
       "title": "2027 yeni yıl takvimlerimizi teslim etmeye devam ediyoruz.Serem Köy Muhtarlığına bizleri tercih etti",
@@ -3174,6 +3164,15 @@
       "skipReason": "too_short_stub",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-24T17:05:59.982Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWtkbnV4Rmpic29qdDZ6T0UwLVBlaTlnSV8yZjMxU2pSNGtWNXdGckl2YW01UmhJeTJreVp5a2FJaEtHVlhGd0JZdzhObGdQVlhHRE9jWGNBZGFjb3pJUXQzc0Y4clhLaEJpSWJxMHZSTVZvNDZtNXBZcWxWXy11MXJEZU5DMGdjOWE1MA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWtkbnV4Rmpic29qdDZ6T0UwLVBlaTlnSV8yZjMxU2pSNGtWNXdGckl2YW01UmhJeTJreVp5a2FJaEtHVlhGd0JZdzhObGdQVlhHRE9jWGNBZGFjb3pJUXQzc0Y4clhLaEJpSWJxMHZSTVZvNDZtNXBZcWxWXy11MXJEZU5DMGdjOWE1MA?oc=5",
+      "title": "TYBB Edirne Şubesi Kongresi 17 Ocak’ta toplanacak",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Medya Keşan",
+      "publishedAt": "2026-12-24T18:06:22.798Z"
     }
   ],
   "usedImageHashes": [
@@ -3192,5 +3191,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T17:06:00.747Z"
+  "lastUpdated": "2026-12-24T18:06:23.450Z"
 }
