@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "11bca9549a3d6bc0",
-      "link": "",
-      "title": "KAPIKULE'DE UYUŞTURUCU OPERASYONU: 5 GÖZALTI",
-      "cardTitle": "KAPIKULE'DE UYUŞTURUCU OPERASYONU: 5 GÖZALTI",
-      "skipReason": null,
-      "snippet": "Bulgaristan'dan Gelen Trende Uyuşturucu Operasyonu: 5 Gözaltı https://www.edirneninsesi.com.tr/bulgaristan-dan-gelen-tre",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-17T13:37:55.125Z"
-    },
-    {
       "key": "ce8f01534a6ebd76",
       "link": "",
       "title": "YÜK TRENİNDEN 45 KİLO 600 GRAM UYUŞTURUCU ÇIKTI! Edirne’de Bulgaristan’dan gelen yük treniyle gerçek",
@@ -3158,6 +3148,15 @@
       "skipReason": "competitor_media_self_promo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-23T22:06:06.821Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOck1fUjNlNFVNV1MzUy1KU2hnMFJLeGltcldnZHoxT1hlMVJTNENCdlVFR0tDLUFWODYtX2VVTlJ0RmNFcUs3VkJtTWg1eHNQRDVfb3gzRG9tbGhMZGZiWkVkSVowYW9zTVVzZVJTdHR6TjhoSVMxWTNoVi01cFcxNjJ4b2RMUy04TDVKdUdxaWxzVnRzVmYwRtIBpgFBVV95cUxOckgxTjFuQVVlZHdhVjhlelNtdnVLcGZFN1I2VDRsX3Rfd2RBOGYxa2ptbWFGSHRKTFpoWDJZaDRNZ3U1T2hLY0dETnFfOXBQeGN2dm80Vk5QeTlvcV84c29iZE9iVTJPOUp1bDMtVFZrbFlEVFAyeU1vNTdWdnpvbjNPdk5adHBwQW42M1YzVE05c1hnNW1TN0xzY3ZoSWZ5bGRFbGF3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOck1fUjNlNFVNV1MzUy1KU2hnMFJLeGltcldnZHoxT1hlMVJTNENCdlVFR0tDLUFWODYtX2VVTlJ0RmNFcUs3VkJtTWg1eHNQRDVfb3gzRG9tbGhMZGZiWkVkSVowYW9zTVVzZVJTdHR6TjhoSVMxWTNoVi01cFcxNjJ4b2RMUy04TDVKdUdxaWxzVnRzVmYwRtIBpgFBVV95cUxOckgxTjFuQVVlZHdhVjhlelNtdnVLcGZFN1I2VDRsX3Rfd2RBOGYxa2ptbWFGSHRKTFpoWDJZaDRNZ3U1T2hLY0dETnFfOXBQeGN2dm80Vk5QeTlvcV84c29iZE9iVTJPOUp1bDMtVFZrbFlEVFAyeU1vNTdWdnpvbjNPdk5adHBwQW42M1YzVE05c1hnNW1TN0xzY3ZoSWZ5bGRFbGF3?oc=5",
+      "title": "Uzunköprü'de Acı Kayıp! İzzet Balkan Hayatını Kaybetti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-24T03:06:04.270Z"
     }
   ],
   "usedImageHashes": [
@@ -3176,5 +3175,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-23T22:06:07.721Z"
+  "lastUpdated": "2026-12-24T03:06:04.966Z"
 }
