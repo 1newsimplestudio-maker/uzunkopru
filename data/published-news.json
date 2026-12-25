@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "d22e226445034ad3",
-      "link": "https://www.facebook.com/evalilik22",
-      "title": "Valimiz Ahmet Karakaya, Geniş Kapsamlı Asayiş Uygulamasını Takip Etti",
-      "cardTitle": "Edirne'de Geniş Kapsamlı Asayiş Uygulaması Yapıldı",
-      "snippet": "Valimiz Ahmet Karakaya, Geniş Kapsamlı Asayiş Uygulamasını Takip Etti İl merkezimiz ve ilçelerimizde Emniyet Müdürlüğü ekiplerimizce genel a",
-      "visualMode": "original_photo",
-      "source": "Edirne Valiliği",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T05:53:43.336Z"
-    },
-    {
       "key": "3c405fd39abb6874",
       "link": "https://www.facebook.com/trakyauniversitesirektorlugu",
       "title": "📢 ÇEVRİM İÇİ PANEL: “KUZEY MAKEDONYA’DA TÜRK KÜLTÜRÜ İZLERİ”",
@@ -3189,6 +3178,15 @@
       "skipReason": "too_short_stub",
       "source": "Son Dakika",
       "publishedAt": "2026-12-25T18:05:48.989Z"
+    },
+    {
+      "key": "f6035b9e30f74b1e",
+      "link": "https://www.facebook.com/uubyobvs",
+      "title": "2026-2027 Eğitim-Öğretim Yılı güz dönemi sonu sınavlarında tüm öğrencilerimize başarılar diliyorum.",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Uzunköprü Uygulamalı Bilimler Yüksekokulu",
+      "publishedAt": "2026-12-25T22:06:03.759Z"
     }
   ],
   "usedImageHashes": [
@@ -3207,5 +3205,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T18:05:49.651Z"
+  "lastUpdated": "2026-12-25T22:06:04.410Z"
 }
