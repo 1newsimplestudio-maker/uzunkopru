@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "key": "b7fbf97fa78f19b8",
-      "link": "",
-      "title": "MENDERES ORTAOKULU'NDA EĞİTİM İNCELEMESİ",
-      "cardTitle": "MENDERES ORTAOKULU'NDA EĞİTİM İNCELEMESİ",
-      "skipReason": null,
-      "snippet": "İlçe Millî Eğitim Müdürümüz Sayın Erdem Mısırlı ve Şube Müdürümüz Sayın Asım Emrah Çolak, Menderes Ortaokulumuzu ziyaret",
-      "source": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "publishedAt": "2026-12-18T09:06:10.436Z"
-    },
-    {
-      "key": "76e342e5aba3296c",
-      "link": "",
-      "title": "Öğrencilerden Minik Yüreklere Kış Desteği https://www.edirneninsesi.com.tr/ogrencilerden-minik-yurek",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Öğrencilerden Minik Yüreklere Kış Desteği https://www.edirneninsesi.com.tr/ogrencilerden-minik-yurek",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-18T09:06:17.251Z"
-    },
-    {
-      "key": "7ff2c6da20ff90b3",
-      "link": "",
-      "title": "İPSALA SINIR KAPISI'NDA TIR KUYRUĞU",
-      "cardTitle": "İPSALA SINIR KAPISI'NDA TIR KUYRUĞU",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/dozvala-sikintisi-tir-kuyrugu-olusturdu/52153/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T09:06:39.611Z"
-    },
-    {
       "key": "b1eb18284b85abf7",
       "link": "",
       "title": "ARAÇ BAKIM UZMANINDAN KIŞ SEZONU UYARILARI",
@@ -3176,6 +3146,37 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-25T08:06:20.605Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/fahis-fiyat-denetimi-siklasti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=fahis-fiyat-denetimi-siklasti",
+      "link": "https://hudutgazetesi.com/guncel/fahis-fiyat-denetimi-siklasti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=fahis-fiyat-denetimi-siklasti",
+      "title": "Fahiş fiyat denetimi sıklaştı!",
+      "cardTitle": "Edirne'de Fahiş Fiyat Denetimleri Sıklaştırıldı",
+      "snippet": "Olgay GÜLER Edirne’de asgari ücretin açıklanmasıyla birlikte yılbaşı öncesi olası fiyat artışlarının önüne geçilmesi amacıyla, Ticaret İl Mü",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T09:05:57.387Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-filistin-e-destek-kermesi-230858",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-filistin-e-destek-kermesi-230858",
+      "title": "‎Edirne’de Filistin’e Destek Kermesi",
+      "cardTitle": "Edirne'de Filistin İçin Dayanışma Kermesi Başladı",
+      "snippet": "‎Edirne’de Filistin’e Destek Platformu öncülüğünde, 29 sivil toplum kuruluşunun katılımıyla “Edirne’den Gazze’ye İyilik Köprüsü” adı altında",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T09:06:03.105Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/kultur-sanat/edirnede-hicazkar-huzzam-ve-nihavent-dolu-gece-bir-sonraki-konser-5-ocakta/107188",
+      "link": "https://www.edirneahval.com/kultur-sanat/edirnede-hicazkar-huzzam-ve-nihavent-dolu-gece-bir-sonraki-konser-5-ocakta/107188",
+      "title": "Edirne'de Hicazkar, Hüzzam ve Nihavent Dolu Gece: Bir Sonraki Konser 5 Ocak'ta",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-25T09:06:06.110Z"
     }
   ],
   "usedImageHashes": [
@@ -3194,5 +3195,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T08:06:21.288Z"
+  "lastUpdated": "2026-12-25T09:06:06.617Z"
 }
