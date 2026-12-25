@@ -1,15 +1,6 @@
 {
   "published": [
     {
-      "key": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjRpeEdpR2M5V1ZoTEdlc21JUE1DTnVjRERHTUEzT21vSWlTekFUYk9YUTVyRGZhcEFaemVadjRIYllLNDNqeUpmcUQ0UlNyN0g1cWhMVmpDM0NGWEZYTmVkSXJoaHZpSnBVNHBsbXJ0alNpT2hoOFJSMjB3RDFnelBid0otQdIBkwFBVV95cUxPeUdscHloLXVRdTAyNmRicFk5UzJsd216YTNYdHJVNUdwRzNLNjhrTjh2dTBjRTNkSUtZeUZmUVpmRFctNTllN2REZ2x1WUd1eGFFN3U4dVdZQXRSbWZCS1VqVkU4eDNWREI3RHFKMF9WU1pvMnNoVEJUT3dCZ2hOWWY2SkNucUVwc1Zkc2xvdVJxbFE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjRpeEdpR2M5V1ZoTEdlc21JUE1DTnVjRERHTUEzT21vSWlTekFUYk9YUTVyRGZhcEFaemVadjRIYllLNDNqeUpmcUQ0UlNyN0g1cWhMVmpDM0NGWEZYTmVkSXJoaHZpSnBVNHBsbXJ0alNpT2hoOFJSMjB3RDFnelBid0otQdIBkwFBVV95cUxPeUdscHloLXVRdTAyNmRicFk5UzJsd216YTNYdHJVNUdwRzNLNjhrTjh2dTBjRTNkSUtZeUZmUVpmRFctNTllN2REZ2x1WUd1eGFFN3U4dVdZQXRSbWZCS1VqVkU4eDNWREI3RHFKMF9WU1pvMnNoVEJUT3dCZ2hOWWY2SkNucUVwc1Zkc2xvdVJxbFE?oc=5",
-      "title": "Uzunköprü'de Aileyi Endişelendiren Olay",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-19T05:53:37.282Z"
-    },
-    {
       "key": "d22e226445034ad3",
       "link": "https://www.facebook.com/evalilik22",
       "title": "Valimiz Ahmet Karakaya, Geniş Kapsamlı Asayiş Uygulamasını Takip Etti",
@@ -3189,6 +3180,15 @@
       "skipReason": "Uzunköprü Belediyesi / Ediz Martin haftalık çalışma-faaliyet raporu özeti",
       "source": "Ediz Martin (Uzunköprü Belediye Başkanı)",
       "publishedAt": "2026-12-25T17:06:17.437Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORDJuTV84WGRybTV1dmJyTThTS1FmMHhkbDBNU3lmYl96M3FKdVAwdV9xcEpvQlJ1NHRVd0V2UG1RR1ZQT2VTT0lzT1hfcHR4OXI0OXk1eXlsOHdoa1ZseHczNWpLdmhpN1ltOEtnWXd6Z3J6RkdrQ0I5WmZwMnp4c0NTTEZNYW8xRVB6UHUwMTFzN0NP0gGPAUFVX3lxTE82SDFncFpRZUdOcDdXT1FDa0xNUXcwNVZWVEkyYzZycDJpX0JBczRhTmdPSDZUeF80ZTdoVUQyWEd4aDBNdUI1YU9UdVFfV1lOMVhBMkNycmdFOUVRNTVmS29iSHNhaWRTekkxcWpLLUYxZEZCaFRhV1h1VjBlX3VzQlROblpRSUZ3Yk96c05R?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORDJuTV84WGRybTV1dmJyTThTS1FmMHhkbDBNU3lmYl96M3FKdVAwdV9xcEpvQlJ1NHRVd0V2UG1RR1ZQT2VTT0lzT1hfcHR4OXI0OXk1eXlsOHdoa1ZseHczNWpLdmhpN1ltOEtnWXd6Z3J6RkdrQ0I5WmZwMnp4c0NTTEZNYW8xRVB6UHUwMTFzN0NP0gGPAUFVX3lxTE82SDFncFpRZUdOcDdXT1FDa0xNUXcwNVZWVEkyYzZycDJpX0JBczRhTmdPSDZUeF80ZTdoVUQyWEd4aDBNdUI1YU9UdVFfV1lOMVhBMkNycmdFOUVRNTVmS29iSHNhaWRTekkxcWpLLUYxZEZCaFRhV1h1VjBlX3VzQlROblpRSUZ3Yk96c05R?oc=5",
+      "title": "Edirne’de arkadaşının sesini taklit ederek 115 bin TL dolandırdılar",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Son Dakika",
+      "publishedAt": "2026-12-25T18:05:48.989Z"
     }
   ],
   "usedImageHashes": [
@@ -3207,5 +3207,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T17:06:17.967Z"
+  "lastUpdated": "2026-12-25T18:05:49.651Z"
 }
