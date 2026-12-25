@@ -1,66 +1,6 @@
 {
   "published": [
     {
-      "key": "726e6eefe66fb8e5",
-      "link": "",
-      "title": "17 Yaşındaki Güreşçi Avrupa'ya Odaklandı",
-      "cardTitle": "17 Yaşındaki Güreşçi Avrupa'ya Odaklandı",
-      "skipReason": null,
-      "snippet": "Genç Güreşçi Avrupa ve Dünya Şampiyonluğuna Odaklandı https://www.edirneninsesi.com.tr/genc-guresci-avrupa-ve-dunya-samp",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-18T08:36:50.401Z"
-    },
-    {
-      "key": "128c88338beec3da",
-      "link": "",
-      "title": "SÜPER AMATÖR'DE HEYECAN KALDIĞI YERDEN DEVAM EDİYOR",
-      "cardTitle": "SÜPER AMATÖR'DE HEYECAN KALDIĞI YERDEN DEVAM EDİYOR",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/super-amator-de-heyecan-kaldigi-yerden-devam-ediyor/52151/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T08:37:15.745Z"
-    },
-    {
-      "key": "29caeb6d555081de",
-      "link": "",
-      "title": "EDİRNE'DE YILBAŞI MALİYETLERİ BELLİ OLDU",
-      "cardTitle": "EDİRNE'DE YILBAŞI MALİYETLERİ BELLİ OLDU",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/edirne-de-yilbasi-hazirliklarinin-maliyeti-belli-oldu/52150/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T08:37:41.386Z"
-    },
-    {
-      "key": "b4aeb2ae1d30acfb",
-      "link": "",
-      "title": "Vali Yardımcısı Coşğun: “Edirne, Türkiye'nin önemli tarımsal üretim merkezlerinden biri” Edirne Vali",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Vali Yardımcısı Coşğun: “Edirne, Türkiye'nin önemli tarımsal üretim merkezlerinden biri” Edirne Vali",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T08:37:48.065Z"
-    },
-    {
-      "key": "8da37b6476502544",
-      "link": "",
-      "title": "Gencan: “Edirne'nin tarım geleceğini bilimle ve ortak akılla planlamalıyız” Edirne Belediye Başkanı ",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Gencan: “Edirne'nin tarım geleceğini bilimle ve ortak akılla planlamalıyız” Edirne Belediye Başkanı ",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T08:37:56.714Z"
-    },
-    {
-      "key": "a631c74513fe94d4",
-      "link": "",
-      "title": "MERİÇ'TE TSKGV TANITIM SUNUMU",
-      "cardTitle": "MERİÇ'TE TSKGV TANITIM SUNUMU",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/kaymakami-odabasi-tskgv-tanitim-programina-katildi/52149/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T08:38:24.749Z"
-    },
-    {
       "key": "b7fbf97fa78f19b8",
       "link": "",
       "title": "MENDERES ORTAOKULU'NDA EĞİTİM İNCELEMESİ",
@@ -3174,6 +3114,68 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-25T07:06:24.049Z"
+    },
+    {
+      "key": "b7138949b409a715",
+      "link": "https://www.facebook.com/havsabelediyesi22",
+      "title": "Safa geldin Ulugazi! Gazi Mustafa Kemal Atatürk’ün ilçemiz Havsa’yı onurlandırmasının 96. yıldönümünde; bağımsızlığımızın mimarı, Cumhuriyet",
+      "cardTitle": "Atatürk'ün Havsa'ya Gelişi 96. Yıldönümünde Anıldı",
+      "snippet": "Safa geldin Ulugazi! Gazi Mustafa Kemal Atatürk’ün ilçemiz Havsa’yı onurlandırmasının 96. yıldönümünde; bağımsızlığımızın mimarı, Cumhuriyet",
+      "visualMode": "custom_card",
+      "source": "Havsa Belediyesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T08:05:57.462Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirneden-kisa-kisa-28/205278",
+      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-28/205278",
+      "title": "Edirne'den kısa kısa",
+      "cardTitle": "SKIPPED",
+      "skipReason": "incomplete_5n1k",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-25T08:05:59.640Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/kent-lokantasi-iki-yilda-231-bin-897-ogun-yemek-sundu-230846",
+      "link": "https://www.batiekspres.com/gundem/kent-lokantasi-iki-yilda-231-bin-897-ogun-yemek-sundu-230846",
+      "title": "Kent Lokantası İki Yılda 231 Bin 897 Öğün Yemek Sundu",
+      "cardTitle": "Kent Lokantası İki Yılda 231 Bin Öğe Sundu",
+      "snippet": "Edirne Belediyesi tarafından 25 Aralık 2024 tarihinde hizmete açılan Kent Lokantası, ikinci hizmet yılını tamamladı. Açıldığı günden bu yana",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T08:06:05.076Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirne-lisesinde-yarinin-dunyasinda-sinema-ve-yayincilik-soylesisi-duzenlendi/107183",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirne-lisesinde-yarinin-dunyasinda-sinema-ve-yayincilik-soylesisi-duzenlendi/107183",
+      "title": "Edirne Lisesinde \"Yarının Dünyasında Sinema Ve Yayıncılık\" Söyleşisi Düzenlendi",
+      "cardTitle": "Edirne Lisesinde Söyleşi: Sinema ve Yayıncılık",
+      "snippet": "Edirne Lisesinde \"Maarifin Kalbinde Gençlik Buluşmaları\" kapsamında gazeteci ve senarist Ömer Erbil'in katılımıyla 185 öğrencinin yer aldığı",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T08:06:13.073Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/trakya-universitesi/trakya-universitesi-marmara-balikesir-bolgesel-kariyer-fuarina-katildi/107182",
+      "link": "https://www.edirneahval.com/trakya-universitesi/trakya-universitesi-marmara-balikesir-bolgesel-kariyer-fuarina-katildi/107182",
+      "title": "Trakya Üniversitesi, Marmara Balıkesir Bölgesel Kariyer Fuarı'na Katıldı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-25T08:06:15.316Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/hasan-sezai-camisinde-aileler-bulustu-birlik-ve-beraberlik-mesaji-verildi/107185",
+      "link": "https://www.edirneahval.com/edirne-haberler/hasan-sezai-camisinde-aileler-bulustu-birlik-ve-beraberlik-mesaji-verildi/107185",
+      "title": "Hasan Sezai Camisi'nde Aileler Buluştu: Birlik ve Beraberlik Mesajı Verildi",
+      "cardTitle": "Hasan Sezai Camisi'nde Aile Buluşması Gerçekleşti",
+      "snippet": "Edirne Müftülüğü tarafından Hasan Sezai Camisi'nde \"Ailece Camide Buluşuyoruz\" programı düzenlendi.",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T08:06:20.605Z"
     }
   ],
   "usedImageHashes": [
@@ -3192,5 +3194,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T07:06:24.582Z"
+  "lastUpdated": "2026-12-25T08:06:21.288Z"
 }
