@@ -1,44 +1,6 @@
 {
   "published": [
     {
-      "link": "https://www.batiekspres.com/gundem/havsa-da-gencler-ve-aileler-camide-bulustu-229355",
-      "title": "Havsa’da Gençler ve Aileler Camide Buluştu",
-      "cardTitle": "HAVSA'DA GENÇLER VE AİLELER CAMİDE BULUŞTU",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-18T10:16:10.224Z"
-    },
-    {
-      "key": "5f4f89ce8d9ecefa",
-      "link": "",
-      "title": "Evinizde o sıcak yeni yıl atmosferini kurma vakti geldi! Işıl ışıl çam ağaçlarından her tarza uygun ",
-      "cardTitle": "SKIPPED",
-      "skipReason": "commercial_advertisement",
-      "snippet": "Evinizde o sıcak yeni yıl atmosferini kurma vakti geldi! Işıl ışıl çam ağaçlarından her tarza uygun ",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T10:36:12.451Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/tekirdag-da-eriklice-kinali-bamyasi-cografi-isaret-tescili-aldi-229439",
-      "link": "https://www.batiekspres.com/gundem/tekirdag-da-eriklice-kinali-bamyasi-cografi-isaret-tescili-aldi-229439",
-      "title": "Tekirdağ'da Eriklice Kınalı Bamyası Coğrafi İşaret Tescili Aldı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-18T15:06:52.866Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-emeklilerden-60-30-10-formulune-tepki-229391",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-emeklilerden-60-30-10-formulune-tepki-229391",
-      "title": "Edirne’de Emeklilerden “60-30-10” Formülüne Tepki",
-      "cardTitle": "Emeklilerden Gündemdeki Formüle Tepki",
-      "snippet": "Edirne’de 2017 Tüm Emeklilerin Sendikası İl Temsilciliği, kamuoyunda gündeme getirilen emekli zammı için “60-30-10” formülüne karşı tepki gö",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-2.5-flash",
-      "publishedAt": "2026-12-18T15:07:04.769Z"
-    },
-    {
       "key": "d957478e9d422f21",
       "link": "https://www.facebook.com/edirnepostasi.net",
       "title": "YAZGAN’DAN EDİRNE İÇİN TBMM’DE YATIRIM TEPKİSİ…",
@@ -3191,6 +3153,44 @@
       "skipReason": "other_province",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-25T13:06:07.249Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnp4QVB0T2ZrS2dkVTdvTl9kUURuZkthOXJwbURLYU1Vd3ZOZ1JlR1Fid196UlI4ZHJEWThwSkJtZzVTenZ1UnNCU0c4T0I3TGk2Vm5lZ19wNUVqcVpHOUZPM1c2NGJScENveV83STdFR2NmbGVyM25UdnRaWi1ncnpzdnJPQnJEUnE1bmluYlBOMDg2SUJUUWVrX0xGU2R0OW40cHY1S0JGcTdDUHlF0gG8AUFVX3lxTE9mTGJBR25sVlZtT1Y4TjRMc2d6MlUtejY2WnBZUmVfbWhmR2xzRWJ0el9rUHRxOFZVWF8xaUJfb0lZQ085M09UTGo5cndDVmhhcW93SGxTMUdweERXWmprTTBKNXJSMmNkS19UMTQxTW1zaW1MRjVQVU5YeGdpN0Fyd1dXSmpPejNEQVFaTFRkdjRaWFBQZEFkM1ZfVkVaVklGSW4yMHptNS1jYzhGeXJfNDJiX284S3ZiYV9C?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnp4QVB0T2ZrS2dkVTdvTl9kUURuZkthOXJwbURLYU1Vd3ZOZ1JlR1Fid196UlI4ZHJEWThwSkJtZzVTenZ1UnNCU0c4T0I3TGk2Vm5lZ19wNUVqcVpHOUZPM1c2NGJScENveV83STdFR2NmbGVyM25UdnRaWi1ncnpzdnJPQnJEUnE1bmluYlBOMDg2SUJUUWVrX0xGU2R0OW40cHY1S0JGcTdDUHlF0gG8AUFVX3lxTE9mTGJBR25sVlZtT1Y4TjRMc2d6MlUtejY2WnBZUmVfbWhmR2xzRWJ0el9rUHRxOFZVWF8xaUJfb0lZQ085M09UTGo5cndDVmhhcW93SGxTMUdweERXWmprTTBKNXJSMmNkS19UMTQxTW1zaW1MRjVQVU5YeGdpN0Fyd1dXSmpPejNEQVFaTFRkdjRaWFBQZEFkM1ZfVkVaVklGSW4yMHptNS1jYzhGeXJfNDJiX284S3ZiYV9C?oc=5",
+      "title": "Uzunköprü'de Öğrencilere YKS Müjdesi! Ücretsiz Matematik Kampı Başlıyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-25T14:05:52.906Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/siyaset/ibadan-sert-yanit/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ibadan-sert-yanit",
+      "link": "https://hudutgazetesi.com/siyaset/ibadan-sert-yanit/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ibadan-sert-yanit",
+      "title": "İba’dan sert yanıt!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-25T14:06:00.820Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/isim-benzerligi-nedeniyle-bulgaristanda-3-ay-tutuklu-kaldi-sacettin-demir-dun-tahliye-edildi/107175",
+      "link": "https://www.edirneahval.com/edirne-haberler/isim-benzerligi-nedeniyle-bulgaristanda-3-ay-tutuklu-kaldi-sacettin-demir-dun-tahliye-edildi/107175",
+      "title": "İsim Benzerliği Nedeniyle Bulgaristan'da 3 Ay Tutuklu Kaldı: Sacettin Demir Dün Tahliye Edildi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-25T14:06:03.579Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirne-adliyesinde-sma-hastasi-ata-bebek-icin-yardim-kermesi-duzenlenecek/107202",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirne-adliyesinde-sma-hastasi-ata-bebek-icin-yardim-kermesi-duzenlenecek/107202",
+      "title": "Edirne Adliyesinde SMA Hastası Ata Bebek İçin Yardım Kermesi Düzenlenecek",
+      "cardTitle": "Ata Bebek İçin Edirne'de Yardım Kermesi Düzenlenecek",
+      "snippet": "Edirne Adliyesinde, SMA hastası Ata bebeğin tedavisine destek olmak amacıyla 28 Aralık’ta yardım kermesi düzenlenecek.",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T14:06:12.552Z"
     }
   ],
   "usedImageHashes": [
@@ -3209,5 +3209,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T13:06:07.821Z"
+  "lastUpdated": "2026-12-25T14:06:13.234Z"
 }
