@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "3c405fd39abb6874",
-      "link": "https://www.facebook.com/trakyauniversitesirektorlugu",
-      "title": "📢 ÇEVRİM İÇİ PANEL: “KUZEY MAKEDONYA’DA TÜRK KÜLTÜRÜ İZLERİ”",
-      "cardTitle": "Trakya Üniversitesinden Kuzey Makedonya Paneli",
-      "snippet": "📢 ÇEVRİM İÇİ PANEL: “KUZEY MAKEDONYA’DA TÜRK KÜLTÜRÜ İZLERİ” Trakya Üniversitesi Balkan Araştırma Enstitüsü tarafından düzenlenen panelde, ",
-      "visualMode": "original_photo",
-      "source": "Trakya Üniversitesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T06:05:26.597Z"
-    },
-    {
       "key": "1f19de3bb4dfc635",
       "link": "https://www.facebook.com/EdirneAileveSosyalHizmetler",
       "title": "İl Müdürlüğümüz Kreş ve Gündüz Bakımevi Birimi tarafından, ilimizde faaliyet gösteren kreş ve gündüz bakımevlerine yönelik değerlendirme top",
@@ -3187,6 +3176,17 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Uzunköprü Uygulamalı Bilimler Yüksekokulu",
       "publishedAt": "2026-12-25T22:06:03.759Z"
+    },
+    {
+      "key": "4fe8bf5b03f05009",
+      "link": "https://www.facebook.com/evalilik22",
+      "title": "Valimiz Ahmet Karakaya, Edirne Merkez Mahalle Muhtarlarıyla Bir Araya Geldi",
+      "cardTitle": "Vali Karakaya Muhtarlarla Toplantıda Buluştu",
+      "snippet": "Valimiz Ahmet Karakaya, Edirne Merkez Mahalle Muhtarlarıyla Bir Araya Geldi Valimiz Ahmet Karakaya, Edirne merkez mahalle muhtarlarıyla tanı",
+      "visualMode": "custom_card",
+      "source": "Edirne Valiliği",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T23:06:08.009Z"
     }
   ],
   "usedImageHashes": [
@@ -3205,5 +3205,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T22:06:04.410Z"
+  "lastUpdated": "2026-12-25T23:06:08.807Z"
 }
