@@ -1,16 +1,6 @@
 {
   "published": [
     {
-      "key": "7f07ea1e32c38007",
-      "link": "",
-      "title": "ERGENE NEHRİ'NDEKİ KİRLİLİK YAPAY ZEKA DESTEKLİ KAMERALARLA İZLENİYOR Ergene Nehri'ndeki kirlilik ve",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "ERGENE NEHRİ'NDEKİ KİRLİLİK YAPAY ZEKA DESTEKLİ KAMERALARLA İZLENİYOR Ergene Nehri'ndeki kirlilik ve",
-      "source": "İlkhaber Gazetesi",
-      "publishedAt": "2026-12-18T08:06:59.848Z"
-    },
-    {
       "key": "92bb52b265573ce0",
       "link": "",
       "title": "MİMAR MUSLİHİDDİN’DEN İKİ BRANŞTA ÜÇ MADALYA Uzunköprü Mimar Muslihiddin Mesleki ve Teknik Anadolu L",
@@ -3175,6 +3165,15 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-24T23:06:11.595Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSkpPaVFocHRHa29saTJXcjlnWUNHVXBZenBTMnY2eUNkODlGQ0tIaVFrUUNrb3JTb2M4bzRIanJOWTF2QWF5emdZWnUxSHZCRDlRYklzRF9vNlpRcUlVbTVDcUpzTzVlSlNlZEdjYUdKTFQ3eUhzUzBtcHFmWmtjNkxiUE03YzNHZXpUajhBbkwtb2RWUk8zcm5vVXRrTXdHR2JENzhVakV1UFFaMXBHNVdJcEVGZjFhN1NFNm9JRQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSkpPaVFocHRHa29saTJXcjlnWUNHVXBZenBTMnY2eUNkODlGQ0tIaVFrUUNrb3JTb2M4bzRIanJOWTF2QWF5emdZWnUxSHZCRDlRYklzRF9vNlpRcUlVbTVDcUpzTzVlSlNlZEdjYUdKTFQ3eUhzUzBtcHFmWmtjNkxiUE03YzNHZXpUajhBbkwtb2RWUk8zcm5vVXRrTXdHR2JENzhVakV1UFFaMXBHNVdJcEVGZjFhN1NFNm9JRQ?oc=5",
+      "title": "Uzunköprü'de 27/12 2026 Pazar Elektrik Kesintisi Hakkında Detaylar",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "guncelkesintiler.com",
+      "publishedAt": "2026-12-25T00:06:00.892Z"
     }
   ],
   "usedImageHashes": [
@@ -3193,5 +3192,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-24T23:06:12.180Z"
+  "lastUpdated": "2026-12-25T00:06:01.716Z"
 }
