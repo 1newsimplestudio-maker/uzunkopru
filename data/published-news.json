@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "61efc23b6ce7adb0",
-      "link": "https://www.facebook.com/ediz.martin.9",
-      "title": "🟡 UZUNKÖPRÜ BELEDİYESİ'NDE BU HAFTA!",
-      "cardTitle": "UZUNKÖPRÜ BELEDİYESİ'NDEN HAFTALIK ÇALIŞMA RAPORU",
-      "snippet": "🟡 UZUNKÖPRÜ BELEDİYESİ'NDE BU HAFTA! Şehrimizin dört bir yanında çalışmalarımız aralıksız devam ediyor. Daha modern, daha yaşanabilir ve da",
-      "visualMode": "custom_card",
-      "source": "Ediz Martin (Uzunköprü Belediye Başkanı)",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T05:53:37.282Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnFYLXlUT1l0U2RSMEVVRmM2eEZyd3VqRUJGOC1Id3RCRFMzOThEdExyMHNjbzlOUy1oU1ZRSlNwNHk0LVgwWEJtRWpjOE9GMjAxUUZobXc2VnFiSzd5YzlERU5NMFAyOUdGcHhiNEdydklrazUwZWJrTXhfakZfTmpLQjNaSnk5SnpmcC1GNVNpQzV5OWE2RmI3eWFuaEtucVR5UnRB?oc=5",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnFYLXlUT1l0U2RSMEVVRmM2eEZyd3VqRUJGOC1Id3RCRFMzOThEdExyMHNjbzlOUy1oU1ZRSlNwNHk0LVgwWEJtRWpjOE9GMjAxUUZobXc2VnFiSzd5YzlERU5NMFAyOUdGcHhiNEdydklrazUwZWJrTXhfakZfTmpLQjNaSnk5SnpmcC1GNVNpQzV5OWE2RmI3eWFuaEtucVR5UnRB?oc=5",
       "title": "Uzunköprü'de Veda Hutbesi bağlamında İnsan Hakları Konferansı düzenlendi",
@@ -3191,6 +3180,15 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-25T15:06:08.752Z"
+    },
+    {
+      "key": "8f84d0f0f435e92f",
+      "link": "https://www.facebook.com/edirnepostasi.net",
+      "title": "İBA’DAN ÖZEL VE BALKANLI’YA SERT TEPKİ…",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne Postası",
+      "publishedAt": "2026-12-25T16:05:51.945Z"
     }
   ],
   "usedImageHashes": [
@@ -3209,5 +3207,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T15:06:09.254Z"
+  "lastUpdated": "2026-12-25T16:05:52.596Z"
 }
