@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "1db2ec8bf3f97167",
-      "link": "",
-      "title": "YENİ PARTİ’DEN YEDİ MADDELİK TÜRKİYE VİZYONU “Yeni Parti geliyor, yeni siyaset başlıyor” sloganıyla ",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "YENİ PARTİ’DEN YEDİ MADDELİK TÜRKİYE VİZYONU “Yeni Parti geliyor, yeni siyaset başlıyor” sloganıyla ",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-18T08:07:47.583Z"
-    },
-    {
-      "key": "13e58ff6b768f040",
-      "link": "",
-      "title": "CHP Edirne İl Başkanı Özlem Becan ve beraberindeki heyet, Keşan Ticaret Borsasını ziyaret etti. Part",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "CHP Edirne İl Başkanı Özlem Becan ve beraberindeki heyet, Keşan Ticaret Borsasını ziyaret etti. Part",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T08:07:53.201Z"
-    },
-    {
       "key": "16a98b47ee4ee753",
       "link": "",
       "title": "Edirne'nin Tarımı İçin Yol Haritası Şart",
@@ -3171,6 +3151,26 @@
       "skipReason": "too_short_stub",
       "source": "Önadım Gazetesi",
       "publishedAt": "2026-12-25T03:06:01.436Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/yurtlig-futbol-turnuvasi-tamamlandi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yurtlig-futbol-turnuvasi-tamamlandi",
+      "link": "https://hudutgazetesi.com/spor/yurtlig-futbol-turnuvasi-tamamlandi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yurtlig-futbol-turnuvasi-tamamlandi",
+      "title": "YURTLİG Futbol Turnuvası tamamlandı!",
+      "cardTitle": "YURTLİG Futbol Turnuvası Şampiyonu Belli Oldu",
+      "snippet": "Edirne Gençlik ve Spor İl Müdürlüğü tarafından düzenlenen 2026-2027 sezonu YURTLİG Erkekler Futbol Turnuvası'nda Sultan Çelebi Mehmet Yurt M",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T04:06:12.550Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/u19-gelisim-liginde-ilk-yari-tamam/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=u19-gelisim-liginde-ilk-yari-tamam",
+      "link": "https://hudutgazetesi.com/spor/u19-gelisim-liginde-ilk-yari-tamam/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=u19-gelisim-liginde-ilk-yari-tamam",
+      "title": "U19 Gelişim Ligi’nde ilk yarı tamam",
+      "cardTitle": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-25T04:06:17.279Z"
     }
   ],
   "usedImageHashes": [
@@ -3189,5 +3189,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T03:06:01.991Z"
+  "lastUpdated": "2026-12-25T04:06:17.745Z"
 }
