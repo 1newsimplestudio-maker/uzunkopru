@@ -1,34 +1,6 @@
 {
   "published": [
     {
-      "key": "16a98b47ee4ee753",
-      "link": "",
-      "title": "Edirne'nin Tarımı İçin Yol Haritası Şart",
-      "cardTitle": "Edirne'nin Tarımı İçin Yol Haritası Şart",
-      "skipReason": null,
-      "snippet": "Kurban: “Edirne'nin tarımı için 2035'e uzanan sürdürülebilir yol haritası oluşturmalıyız” Edirne Ticaret Borsası Başkanı",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T08:08:16.272Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/gundem/berkin-elvan-parki-nda-yenileme-calismalari-suruyor-229343",
-      "title": "Berkin Elvan Parkı’nda Yenileme Çalışmaları Sürüyor",
-      "cardTitle": "KEŞAN'DA PARKLAR YENİLENİYOR",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-18T08:16:13.472Z"
-    },
-    {
-      "key": "fa22696cb4639510",
-      "link": "",
-      "title": "GÖKÇEN SEVEN ANAOKULU'NDA YERLİ MALI HAFTASI",
-      "cardTitle": "GÖKÇEN SEVEN ANAOKULU'NDA YERLİ MALI HAFTASI",
-      "skipReason": null,
-      "snippet": "İlçe Millî Eğitim Şube Müdürlerimiz Sayın Mehmet Ali Sucu ve Sayın Görkem Çifçi, Tutum, Yatırım ve Türk Malları Haftası ",
-      "source": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "publishedAt": "2026-12-18T08:36:20.703Z"
-    },
-    {
       "key": "726e6eefe66fb8e5",
       "link": "",
       "title": "17 Yaşındaki Güreşçi Avrupa'ya Odaklandı",
@@ -3171,6 +3143,37 @@
       "skipReason": "handled_by_dedicated_module",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-25T04:06:17.279Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/lalapasa-kaymakami-nalbant-ogrencilerle-sabah-namazinda-bulustu-230828",
+      "link": "https://www.batiekspres.com/gundem/lalapasa-kaymakami-nalbant-ogrencilerle-sabah-namazinda-bulustu-230828",
+      "title": "Lalapaşa Kaymakamı Nalbant Öğrencilerle Sabah Namazında Buluştu",
+      "cardTitle": "Lalapaşa Kaymakamı Nalbant Öğrencilerle Buluştu",
+      "snippet": "Lalapaşa Kaymakamı Furkan Recep Nalbant, öğrencilerle birlikte Edirne’nin tarihî camilerinden Şahabettin Paşa (Kirazlı) Camii’nde sabah nama",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T07:06:15.592Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/trakya-universitesi-marmara-balikesir-bolgesel-kariyer-fuari-na-katildi-230810",
+      "link": "https://www.batiekspres.com/gundem/trakya-universitesi-marmara-balikesir-bolgesel-kariyer-fuari-na-katildi-230810",
+      "title": "Trakya Üniversitesi Marmara Balıkesir Bölgesel Kariyer Fuarı'na Katıldı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-25T07:06:18.261Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/ipsala-da-ana-sinifi-ogrencilerine-atki-ve-bere-hediye-edildi-230807",
+      "link": "https://www.batiekspres.com/gundem/ipsala-da-ana-sinifi-ogrencilerine-atki-ve-bere-hediye-edildi-230807",
+      "title": "İpsala'da Ana Sınıfı Öğrencilerine Atkı ve Bere Hediye Edildi",
+      "cardTitle": "İpsala'da Öğrencilere Kışlık Atkı ve Bere Hediyesi",
+      "snippet": "Edirne'nin İpsala ilçesinde \"Isıtan Eller Projesi\" kapsamında ana sınıfı öğrencilerine atkı ve bere dağıtıldı. İpsala İlçe Milli Eğitim Müdü",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T07:06:24.049Z"
     }
   ],
   "usedImageHashes": [
@@ -3189,5 +3192,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T04:06:17.745Z"
+  "lastUpdated": "2026-12-25T07:06:24.582Z"
 }
