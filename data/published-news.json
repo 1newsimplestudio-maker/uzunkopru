@@ -1,15 +1,6 @@
 {
   "published": [
     {
-      "key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnFYLXlUT1l0U2RSMEVVRmM2eEZyd3VqRUJGOC1Id3RCRFMzOThEdExyMHNjbzlOUy1oU1ZRSlNwNHk0LVgwWEJtRWpjOE9GMjAxUUZobXc2VnFiSzd5YzlERU5NMFAyOUdGcHhiNEdydklrazUwZWJrTXhfakZfTmpLQjNaSnk5SnpmcC1GNVNpQzV5OWE2RmI3eWFuaEtucVR5UnRB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnFYLXlUT1l0U2RSMEVVRmM2eEZyd3VqRUJGOC1Id3RCRFMzOThEdExyMHNjbzlOUy1oU1ZRSlNwNHk0LVgwWEJtRWpjOE9GMjAxUUZobXc2VnFiSzd5YzlERU5NMFAyOUdGcHhiNEdydklrazUwZWJrTXhfakZfTmpLQjNaSnk5SnpmcC1GNVNpQzV5OWE2RmI3eWFuaEtucVR5UnRB?oc=5",
-      "title": "Uzunköprü'de Veda Hutbesi bağlamında İnsan Hakları Konferansı düzenlendi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Diyanet Haber",
-      "publishedAt": "2026-12-19T05:53:37.282Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjRpeEdpR2M5V1ZoTEdlc21JUE1DTnVjRERHTUEzT21vSWlTekFUYk9YUTVyRGZhcEFaemVadjRIYllLNDNqeUpmcUQ0UlNyN0g1cWhMVmpDM0NGWEZYTmVkSXJoaHZpSnBVNHBsbXJ0alNpT2hoOFJSMjB3RDFnelBid0otQdIBkwFBVV95cUxPeUdscHloLXVRdTAyNmRicFk5UzJsd216YTNYdHJVNUdwRzNLNjhrTjh2dTBjRTNkSUtZeUZmUVpmRFctNTllN2REZ2x1WUd1eGFFN3U4dVdZQXRSbWZCS1VqVkU4eDNWREI3RHFKMF9WU1pvMnNoVEJUT3dCZ2hOWWY2SkNucUVwc1Zkc2xvdVJxbFE?oc=5",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjRpeEdpR2M5V1ZoTEdlc21JUE1DTnVjRERHTUEzT21vSWlTekFUYk9YUTVyRGZhcEFaemVadjRIYllLNDNqeUpmcUQ0UlNyN0g1cWhMVmpDM0NGWEZYTmVkSXJoaHZpSnBVNHBsbXJ0alNpT2hoOFJSMjB3RDFnelBid0otQdIBkwFBVV95cUxPeUdscHloLXVRdTAyNmRicFk5UzJsd216YTNYdHJVNUdwRzNLNjhrTjh2dTBjRTNkSUtZeUZmUVpmRFctNTllN2REZ2x1WUd1eGFFN3U4dVdZQXRSbWZCS1VqVkU4eDNWREI3RHFKMF9WU1pvMnNoVEJUT3dCZ2hOWWY2SkNucUVwc1Zkc2xvdVJxbFE?oc=5",
       "title": "Uzunköprü'de Aileyi Endişelendiren Olay",
@@ -3189,6 +3180,15 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Edirne Postası",
       "publishedAt": "2026-12-25T16:05:51.945Z"
+    },
+    {
+      "key": "d4cc5ea04abec69f",
+      "link": "https://www.facebook.com/ediz.martin.9",
+      "title": "İşimiz Gücümüz Uzunköprü. 🚧",
+      "cardTitle": "SKIPPED",
+      "skipReason": "Uzunköprü Belediyesi / Ediz Martin haftalık çalışma-faaliyet raporu özeti",
+      "source": "Ediz Martin (Uzunköprü Belediye Başkanı)",
+      "publishedAt": "2026-12-25T17:06:17.437Z"
     }
   ],
   "usedImageHashes": [
@@ -3207,5 +3207,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T16:05:52.596Z"
+  "lastUpdated": "2026-12-25T17:06:17.967Z"
 }
