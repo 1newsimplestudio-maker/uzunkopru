@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "key": "b1eb18284b85abf7",
-      "link": "",
-      "title": "ARAÇ BAKIM UZMANINDAN KIŞ SEZONU UYARILARI",
-      "cardTitle": "ARAÇ BAKIM UZMANINDAN KIŞ SEZONU UYARILARI",
-      "skipReason": null,
-      "snippet": "Araç Bakım Uzmanı Balcı'dan Sürücülere Hayati Tavsiyeler https://www.edirneninsesi.com.tr/arac-bakim-uzmani-balci-dan-su",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-18T09:07:01.558Z"
-    },
-    {
-      "key": "415c4036d4f0ac95",
-      "link": "",
-      "title": "SELİMİYE CAMİİ SİSTE KAYBOLDU",
-      "cardTitle": "SELİMİYE CAMİİ SİSTE KAYBOLDU",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/selimiye-camii-siste-kayboldu/52152/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T09:07:29.743Z"
-    },
-    {
-      "key": "dc16dce88777a3fd",
-      "link": "",
-      "title": "Kan Bağışıyla İhtiyaç Sahiplerine Umut Oldular https://www.edirneninsesi.com.tr/kan-bagisiyla-ihtiya",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Kan Bağışıyla İhtiyaç Sahiplerine Umut Oldular https://www.edirneninsesi.com.tr/kan-bagisiyla-ihtiya",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-18T09:07:43.891Z"
-    },
-    {
       "key": "148eced989141178",
       "link": "",
       "title": "Ablasının antrenmanlarını izlerken başladığı güreşte Türkiye şampiyonu ve Balkan beşincisi olan 17 y",
@@ -3177,6 +3147,39 @@
       "skipReason": "requires_original_photo",
       "source": "Edirne Ahval",
       "publishedAt": "2026-12-25T09:06:06.110Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/edirnenin-cicekleri-bu-sergide-acacak/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnenin-cicekleri-bu-sergide-acacak",
+      "link": "https://hudutgazetesi.com/guncel/edirnenin-cicekleri-bu-sergide-acacak/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnenin-cicekleri-bu-sergide-acacak",
+      "title": "Edirne’nin çiçekleri bu sergide açacak",
+      "cardTitle": "Edirne'nin Çiçekleri Sergide Açacak",
+      "snippet": "Edirne Belediyesi ve Trakya Üniversitesi iş birliğiyle hayata geçirilecek olan “Edirne’de Açan Çiçekler: Gelenekten Yeniden Üretime Süheyl Ü",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T10:06:02.551Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/havsa-hayvan-pazari-saldiri-sonrasi-guvenlik-onlemleriyle-aciliyor-230882",
+      "link": "https://www.batiekspres.com/edirne/havsa-hayvan-pazari-saldiri-sonrasi-guvenlik-onlemleriyle-aciliyor-230882",
+      "title": "Havsa Hayvan Pazarı Saldırı Sonrası Güvenlik Önlemleriyle Açılıyor",
+      "cardTitle": "Havsa Hayvan Pazarı Yeniden Açılıyor",
+      "snippet": "Edirne’nin Havsa ilçesinde bulunan hayvan pazarı, personele yönelik saldırı nedeniyle verilen bir haftalık aranın ardından 26 Aralık’ta yeni",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-2.5-flash",
+      "publishedAt": "2026-12-25T10:06:18.611Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-ekmek-fiyati-22-5-liraya-cikabilir-230879",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-ekmek-fiyati-22-5-liraya-cikabilir-230879",
+      "title": "‎Edirne’de Ekmek Fiyatı 22,5 Liraya Çıkabilir",
+      "cardTitle": "Edirne'de Ekmek Fiyatı 22,5 Liraya Çıkabilir",
+      "snippet": "‎Edirne’de 17,5 liradan satılan ekmeğin yeni yıldan itibaren 22,5 liraya yükselmesi için fırıncı esnafının başvuru hazırlığında olduğu öğren",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T10:06:24.605Z"
     }
   ],
   "usedImageHashes": [
@@ -3195,5 +3198,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T09:06:06.617Z"
+  "lastUpdated": "2026-12-25T10:06:25.181Z"
 }
