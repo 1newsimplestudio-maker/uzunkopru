@@ -1,32 +1,6 @@
 {
   "published": [
     {
-      "key": "03c88606dc7b04e2",
-      "link": "",
-      "title": "Promosyonlarımızı teslim ediyoruz.Promosyon ürünleri çakmak ve kalem ürünlerinde bizleri tercih eden",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Promosyonlarımızı teslim ediyoruz.Promosyon ürünleri çakmak ve kalem ürünlerinde bizleri tercih eden",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-18T10:06:10.144Z"
-    },
-    {
-      "key": "08883518ff087445",
-      "link": "",
-      "title": "ERİKLİ SAHİLİ'NİN GELECEĞİ GÖRÜŞÜLDÜ",
-      "cardTitle": "ERİKLİ SAHİLİ'NİN GELECEĞİ GÖRÜŞÜLDÜ",
-      "skipReason": null,
-      "snippet": "Belediyemiz mücavir alanında bulunan Erikli Sahili’nde uzun yıllardır devam eden mülkiyet konusu ve bunlarla bağlantılı ",
-      "source": "Keşan Belediyesi",
-      "publishedAt": "2026-12-18T10:06:32.360Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/edirne/edirne-de-sis-etkili-oluyor-229370",
-      "title": "Edirne'de Sis Etkili Oluyor",
-      "cardTitle": "SKIPPED",
-      "publishedAt": "2026-12-18T10:15:54.208Z"
-    },
-    {
       "link": "https://www.batiekspres.com/gundem/havsa-da-gencler-ve-aileler-camide-bulustu-229355",
       "title": "Havsa’da Gençler ve Aileler Camide Buluştu",
       "cardTitle": "HAVSA'DA GENÇLER VE AİLELER CAMİDE BULUŞTU",
@@ -3188,6 +3162,35 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-25T11:06:46.918Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEFoa25OUkNhMTFNbHFUZjRrX2p2U3hDOTlDU25wOUJoaEtTcVVsQ2JmR0lCMEh1YVBJVVBfZHRiV29MaGpBa2RJdGFqZDcwX3RXMjhyRmY0YkdHU25NZEJ5UmVJb1UyNkF2QUJrMFpPekM5MFlja0JiTmNoVThBa3o2RzlNai1M0gGMAUFVX3lxTFBHS3dqejlhN1BMVU93M2NuX2kzY05EWXMxaGxkWFE0MVNBeUoyLWdyZVlmQWIwMHYtMkJZRGREMm5KU1ZlelBjaEhEeGtSeHIycDhXeWtUOTlYcW44TTJlc25MT2xDUnduc2NCYTBMbEpmRi1jQkhTVDZYdHMyZ2xjX2JtbFpYQ2g3dTI5?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEFoa25OUkNhMTFNbHFUZjRrX2p2U3hDOTlDU25wOUJoaEtTcVVsQ2JmR0lCMEh1YVBJVVBfZHRiV29MaGpBa2RJdGFqZDcwX3RXMjhyRmY0YkdHU25NZEJ5UmVJb1UyNkF2QUJrMFpPekM5MFlja0JiTmNoVThBa3o2RzlNai1M0gGMAUFVX3lxTFBHS3dqejlhN1BMVU93M2NuX2kzY05EWXMxaGxkWFE0MVNBeUoyLWdyZVlmQWIwMHYtMkJZRGREMm5KU1ZlelBjaEhEeGtSeHIycDhXeWtUOTlYcW44TTJlc25MT2xDUnduc2NCYTBMbEpmRi1jQkhTVDZYdHMyZ2xjX2JtbFpYQ2g3dTI5?oc=5",
+      "title": "‘Meriç ve Uzunköprü’nün geleceği tehlikede!’",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Edirne Yenigün",
+      "publishedAt": "2026-12-25T13:05:52.080Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-tir-surucusu-olu-bulundu-230945",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-tir-surucusu-olu-bulundu-230945",
+      "title": "Edirne’de TIR Sürücüsü Ölü Bulundu",
+      "cardTitle": "Edirne'de TIR Sürücüsü Ölü Bulundu",
+      "snippet": "Edirne’nin 100. Yıl Mahallesi Eski Kırklareli Kavşağı yakınlarında yol kenarına park eden Bulgaristan plakalı TIR’ın 57 yaşındaki sürücüsü h",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T13:06:04.770Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirneden-kisa-kisa-29/205460",
+      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-29/205460",
+      "title": "Edirne'den kısa kısa",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-25T13:06:07.249Z"
     }
   ],
   "usedImageHashes": [
@@ -3206,5 +3209,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T11:06:47.501Z"
+  "lastUpdated": "2026-12-25T13:06:07.821Z"
 }
