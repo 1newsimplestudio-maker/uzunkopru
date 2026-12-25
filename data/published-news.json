@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "d957478e9d422f21",
-      "link": "https://www.facebook.com/edirnepostasi.net",
-      "title": "YAZGAN’DAN EDİRNE İÇİN TBMM’DE YATIRIM TEPKİSİ…",
-      "cardTitle": "Yazgan’dan Edirne Yatırımlarına TBMM’de Tepki",
-      "snippet": "YAZGAN’DAN EDİRNE İÇİN TBMM’DE YATIRIM TEPKİSİ… CHP Edirne Milletvekili Ahmet Baran Yazgan, TBMM’de 2027 yılı bütçe görüşmeleri sırasında Ed",
-      "visualMode": "custom_card",
-      "source": "Edirne Postası",
-      "provider": "gemini:gemini-2.5-flash",
-      "publishedAt": "2026-12-18T19:06:15.022Z"
-    },
-    {
       "key": "61efc23b6ce7adb0",
       "link": "https://www.facebook.com/ediz.martin.9",
       "title": "🟡 UZUNKÖPRÜ BELEDİYESİ'NDE BU HAFTA!",
@@ -3191,6 +3180,17 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-25T14:06:12.552Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/asayis/kesan-da-motosikletli-kuryenin-uzerinden-ruhsatsiz-tabanca-ve-uyusturucu-cikti-230978",
+      "link": "https://www.batiekspres.com/asayis/kesan-da-motosikletli-kuryenin-uzerinden-ruhsatsiz-tabanca-ve-uyusturucu-cikti-230978",
+      "title": "Keşan'da Motosikletli Kuryenin Üzerinden Ruhsatsız Tabanca ve Uyuşturucu Çıktı",
+      "cardTitle": "Keşan'da Kurye Üstünde Uyuşturucu ve Silah Yakalandı",
+      "snippet": "Edirne'nin Keşan ilçesinde polis ekiplerince durdurulan motosikletli kurye sürücüsünün üzerinde ruhsatsız tabanca, 5 adet fişek ve 6,71 gram",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T15:06:08.752Z"
     }
   ],
   "usedImageHashes": [
@@ -3209,5 +3209,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T14:06:13.234Z"
+  "lastUpdated": "2026-12-25T15:06:09.254Z"
 }
