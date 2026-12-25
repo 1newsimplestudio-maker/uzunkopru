@@ -1,64 +1,6 @@
 {
   "published": [
     {
-      "key": "148eced989141178",
-      "link": "",
-      "title": "Ablasının antrenmanlarını izlerken başladığı güreşte Türkiye şampiyonu ve Balkan beşincisi olan 17 y",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Ablasının antrenmanlarını izlerken başladığı güreşte Türkiye şampiyonu ve Balkan beşincisi olan 17 y",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-18T09:07:48.939Z"
-    },
-    {
-      "key": "2b3f3c4ededbe048",
-      "link": "",
-      "title": "Edirne’de sabah saatlerinde etkili olan yoğun sis, kentte görüş mesafesini düşürürken tarihi yapılar",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "snippet": "Edirne’de sabah saatlerinde etkili olan yoğun sis, kentte görüş mesafesini düşürürken tarihi yapılar",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-18T09:07:54.030Z"
-    },
-    {
-      "link": "https://www.batiekspres.com/gundem/kesan-da-kati-yakit-ve-kazan-dairesi-denetimleri-suruyor-229340",
-      "title": "Keşan’da Katı Yakıt ve Kazan Dairesi Denetimleri Sürüyor",
-      "cardTitle": "KEŞAN BELEDİYESİ'NDEN KATI YAKIT VE KAZAN DAİRESİ DENETİMİ",
-      "visualMode": "original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-18T09:16:26.232Z"
-    },
-    {
-      "key": "8aa46ff0933a6f90",
-      "link": "",
-      "title": "KEŞAN'DA SAĞLIKLI ÇOCUK GELECEK PROJESİ",
-      "cardTitle": "KEŞAN'DA SAĞLIKLI ÇOCUK GELECEK PROJESİ",
-      "skipReason": null,
-      "snippet": "SAĞLIKLI ÇOCUKLAR, SAĞLIKLI GELECEK İÇİN BİR ARAYA GELDİK Keşan İlçe Sağlık Müdürlüğü ve Keşan İlçe Millî Eğitim Müdürlü",
-      "source": "Keşan Belediyesi",
-      "publishedAt": "2026-12-18T09:36:10.575Z"
-    },
-    {
-      "key": "b7f4af7a23ac9f9d",
-      "link": "",
-      "title": "Selimiye Camii Gözden Kayboldu https://www.edirneninsesi.com.tr/selimiye-camii-gozden-kayboldu/45946",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "Selimiye Camii Gözden Kayboldu https://www.edirneninsesi.com.tr/selimiye-camii-gozden-kayboldu/45946",
-      "source": "Edirne'nin Sesi",
-      "publishedAt": "2026-12-18T09:36:23.719Z"
-    },
-    {
-      "key": "a8960006ee3db432",
-      "link": "",
-      "title": "EDİRNE'DE 229 KÖY OKULU ATIL DURUMDA BEKLİYOR",
-      "cardTitle": "EDİRNE'DE 229 KÖY OKULU ATIL DURUMDA BEKLİYOR",
-      "skipReason": null,
-      "snippet": "EDİRNE’DE 229 KÖY OKULSUZ Edirne Genç Çiftçiler Derneği Başkanı Egemen Ilgın, Edirne’deki köy okullarının büyük bölümünü",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T09:36:56.569Z"
-    },
-    {
       "key": "03c88606dc7b04e2",
       "link": "",
       "title": "Promosyonlarımızı teslim ediyoruz.Promosyon ürünleri çakmak ve kalem ürünlerinde bizleri tercih eden",
@@ -3180,6 +3122,72 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-25T10:06:24.605Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/uzunkopru-de-cocuklara-akil-ve-zeka-oyunlari-ile-resim-kursu-230915",
+      "link": "https://www.batiekspres.com/gundem/uzunkopru-de-cocuklara-akil-ve-zeka-oyunlari-ile-resim-kursu-230915",
+      "title": "Uzunköprü’de Çocuklara Akıl ve Zekâ Oyunları ile Resim Kursu",
+      "cardTitle": "Uzunköprü'de Çocuklara Yönelik Kurslar Başlatıldı",
+      "snippet": "Uzunköprü Belediyesi tarafından Mehmet Bağcı, Mahmure Eren Bağcı Çocuk Kültür ve Spor Tesisi’nde düzenlenen akıl ve zekâ oyunları ile resim ",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T11:06:08.472Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/balkanlidan-meric-ve-uzunkopru-icin-kritik-uyari-yarin-cok-gec-olabilir/107195",
+      "link": "https://www.edirneahval.com/edirne-haberler/balkanlidan-meric-ve-uzunkopru-icin-kritik-uyari-yarin-cok-gec-olabilir/107195",
+      "title": "Balkanlı’dan Meriç ve Uzunköprü İçin Kritik Uyarı: “Yarın Çok Geç Olabilir!”",
+      "cardTitle": "Meriç ve Uzunköprü'de RES Projelerine Yönelik Uyarı",
+      "snippet": "Yeni Parti Edirne İl Başkanı Yücel Balkanlı, Meriç ve Uzunköprü’de planlanan RES projelerinin tarımsal ve çevresel etkilerine dikkat çekerek",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T11:06:16.998Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/gaytancioglundan-kanola-ureticisi-icin-destek-cagrisi/205422",
+      "link": "https://edirnesonhaber.com/gaytancioglundan-kanola-ureticisi-icin-destek-cagrisi/205422",
+      "title": "Gaytancıoğlu’ndan kanola üreticisi için destek çağrısı",
+      "cardTitle": "Edirne'de Kanola Üretimi İçin Destek Çağrısı",
+      "snippet": "CHP Edirne 27’nci Dönem Milletvekili Okan Gaytancıoğlu, Edirne’de kanola ekili tarlaları gezerek bitkilerin gelişimini değerlendirdi. Gece s",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T11:06:23.325Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/edirne-deki-okullara-eti-30-bisiklet-bagisladi-230900",
+      "link": "https://www.batiekspres.com/gundem/edirne-deki-okullara-eti-30-bisiklet-bagisladi-230900",
+      "title": "Edirne'deki Okullara ETİ 30 Bisiklet Bağışladı",
+      "cardTitle": "Edirne'deki Okullara 30 Bisiklet Bağışı",
+      "snippet": "ETİ Gıda Sanayi ve Ticaret A.Ş, Edirne'deki okullarda hareketli yaşamı teşvik etmek amacıyla 30 bisiklet bağışladı. Edirne İl Milli Eğitim M",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T11:06:29.693Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/dort-yani-acik-cadirlarda-ekmek-mucadelesi/107194",
+      "link": "https://www.edirneahval.com/edirne-haberler/dort-yani-acik-cadirlarda-ekmek-mucadelesi/107194",
+      "title": "Dört Yanı Açık Çadırlarda Ekmek Mücadelesi!",
+      "cardTitle": "Saraçlar'da Emekçi Kadınların Yağmur Altında Mücadelesi",
+      "snippet": "Edirne Saraçlar Caddesi’nde yılbaşı stantları açan emekçi kadınlar, yoğun yağmur ve soğuk havaya rağmen el emeği ürünlerini satmaya çalışıyo",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T11:06:39.517Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/trakya-universitesi/trakya-universitesi-hastanesi-acil-servisi-yenilendi-yatak-kapasitesi-yuzde-76-artti/107193",
+      "link": "https://www.edirneahval.com/trakya-universitesi/trakya-universitesi-hastanesi-acil-servisi-yenilendi-yatak-kapasitesi-yuzde-76-artti/107193",
+      "title": "Trakya Üniversitesi Hastanesi Acil Servisi Yenilendi: Yatak Kapasitesi Yüzde 76 Arttı",
+      "cardTitle": "Trakya Üniversitesi Hastanesi Acil Servisi Yenilenen Yüzüyle Hizmete Giriyor",
+      "snippet": "Trakya Üniversitesi Hastanesi Acil Servisinde 12 bin metrekarelik alanda yürütülen yenileme ve güçlendirme çalışmaları tamamlandı.",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-25T11:06:46.918Z"
     }
   ],
   "usedImageHashes": [
@@ -3198,5 +3206,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T10:06:25.181Z"
+  "lastUpdated": "2026-12-25T11:06:47.501Z"
 }
