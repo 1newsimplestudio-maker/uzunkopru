@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "key": "92bb52b265573ce0",
-      "link": "",
-      "title": "MİMAR MUSLİHİDDİN’DEN İKİ BRANŞTA ÜÇ MADALYA Uzunköprü Mimar Muslihiddin Mesleki ve Teknik Anadolu L",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "snippet": "MİMAR MUSLİHİDDİN’DEN İKİ BRANŞTA ÜÇ MADALYA Uzunköprü Mimar Muslihiddin Mesleki ve Teknik Anadolu L",
-      "source": "Hür Gazete",
-      "publishedAt": "2026-12-18T08:07:04.302Z"
-    },
-    {
-      "key": "f01016d7f2b6931f",
-      "link": "",
-      "title": "SAADET PARTİSİ'NDEN BÜYÜKELÇİ YÖRÜK'E ZİYARET",
-      "cardTitle": "SAADET PARTİSİ'NDEN BÜYÜKELÇİ YÖRÜK'E ZİYARET",
-      "skipReason": null,
-      "snippet": "https://www.edirnegazetesi.com.tr/saadet-partisi-heyetinden-buyukelci-yoruk-e-ziyaret/52148/",
-      "source": "Edirne Gazetesi",
-      "publishedAt": "2026-12-18T08:07:30.128Z"
-    },
-    {
-      "key": "f84c5006e1d63b15",
-      "link": "",
-      "title": "3 GÜNDÜR KAYIP OLAN KİŞİNİN CESEDİ DENİZDE BULUNDU Tekirdağ'da 3 gündür kayıp olarak aranan kişinin ",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province_main_subject",
-      "snippet": "3 GÜNDÜR KAYIP OLAN KİŞİNİN CESEDİ DENİZDE BULUNDU Tekirdağ'da 3 gündür kayıp olarak aranan kişinin ",
-      "source": "İlkhaber Gazetesi",
-      "publishedAt": "2026-12-18T08:07:38.255Z"
-    },
-    {
       "key": "1db2ec8bf3f97167",
       "link": "",
       "title": "YENİ PARTİ’DEN YEDİ MADDELİK TÜRKİYE VİZYONU “Yeni Parti geliyor, yeni siyaset başlıyor” sloganıyla ",
@@ -3174,6 +3144,33 @@
       "skipReason": "too_short_stub",
       "source": "guncelkesintiler.com",
       "publishedAt": "2026-12-25T00:06:00.892Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYXZQaXBDbm9YY0gzZ3VLV1Jzb251OGgtZTZ6ZDh0VTRDLWd0ck54SzVhdy1fYVNLSG12dWZHRTFpNjRhN3Jqa3hwdHlrMkFpZnBXMC1zaXJYRDRXeF82RVZTVTVqQXFETlVuZVZJdEZyaGI1ZDZxbXpBUHJqV05YUnlBR2I0d9IBkwFBVV95cUxOTXFZZ1dfMnFJTjdTMnV2a2VDNnZ6cG0wM3F0NXY0QzNvbVh2VVRBenBVenl0dUFPLUZ2SDFFTmVVYXhMdkU5c0RHdy1qT0VfVC00bEludW4zOEpCVmFKZDR5SWFyUHR5bWpxelk0LXExU0w3dG54UFFQenM4ZFZOaW9mNjBYdUc2M1hXOG5OSUgxTGc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYXZQaXBDbm9YY0gzZ3VLV1Jzb251OGgtZTZ6ZDh0VTRDLWd0ck54SzVhdy1fYVNLSG12dWZHRTFpNjRhN3Jqa3hwdHlrMkFpZnBXMC1zaXJYRDRXeF82RVZTVTVqQXFETlVuZVZJdEZyaGI1ZDZxbXpBUHJqV05YUnlBR2I0d9IBkwFBVV95cUxOTXFZZ1dfMnFJTjdTMnV2a2VDNnZ6cG0wM3F0NXY0QzNvbVh2VVRBenBVenl0dUFPLUZ2SDFFTmVVYXhMdkU5c0RHdy1qT0VfVC00bEludW4zOEpCVmFKZDR5SWFyUHR5bWpxelk0LXExU0w3dG54UFFQenM4ZFZOaW9mNjBYdUc2M1hXOG5OSUgxTGc?oc=5",
+      "title": "Uzunköprü'de Yavuz Ailesi'nin Acı Kaybı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-25T03:05:56.066Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/yazarlar/edirne-marka-kent-olmali-mi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-marka-kent-olmali-mi",
+      "link": "https://hudutgazetesi.com/yazarlar/edirne-marka-kent-olmali-mi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-marka-kent-olmali-mi",
+      "title": "EDİRNE MARKA KENT OLMALI MI?",
+      "cardTitle": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-25T03:06:01.436Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbVlVMjFSczFDczBBRGdvQ0Y5VDg1NWlXMXVSZ1ZpYkhadnNYNVRRYU5HUEZYSU94Z1lZXzJrbGV6U2hSaGdhNkhmYi1hWHFidjFYZXBDQW5VdGRJM1V1cy1tQVdaQXlUdmtNMWdDcXJvT2hrVGV6Qms3QVR6RGxFaElFZ00xWFQ4aENiTXg5aXBFbDVqOE41blhOONIBqAFBVV95cUxPZ2x1a1JQZUVCUHNnQ0RZbUhGcmxPSTVKMkhZcl93WnBEVFl4SDl4Vlp0STlNYm9EUEVQX3lXYWNIVi1VRWMyUFpOUF84bk5Fbmltc2EwWTlrSlhxdnJBVUJ1a0dWR3B6UEVNODhCRFpZazZRbzI5RmFaYzNCWFBkWmltbkJZc3RRX3ExYVJIUEhwOG82MVIwOVJPanR5Sl9EdXNfTzk0Wk8?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbVlVMjFSczFDczBBRGdvQ0Y5VDg1NWlXMXVSZ1ZpYkhadnNYNVRRYU5HUEZYSU94Z1lZXzJrbGV6U2hSaGdhNkhmYi1hWHFidjFYZXBDQW5VdGRJM1V1cy1tQVdaQXlUdmtNMWdDcXJvT2hrVGV6Qms3QVR6RGxFaElFZ00xWFQ4aENiTXg5aXBFbDVqOE41blhOONIBqAFBVV95cUxPZ2x1a1JQZUVCUHNnQ0RZbUhGcmxPSTVKMkhZcl93WnBEVFl4SDl4Vlp0STlNYm9EUEVQX3lXYWNIVi1VRWMyUFpOUF84bk5Fbmltc2EwWTlrSlhxdnJBVUJ1a0dWR3B6UEVNODhCRFpZazZRbzI5RmFaYzNCWFBkWmltbkJZc3RRX3ExYVJIUEhwOG82MVIwOVJPanR5Sl9EdXNfTzk0Wk8?oc=5",
+      "title": "Uzunköprü'den Acı Haber! Gürol Özdemir Hayatını Kaybetti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-25T03:06:01.436Z"
     }
   ],
   "usedImageHashes": [
@@ -3192,5 +3189,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T00:06:01.716Z"
+  "lastUpdated": "2026-12-25T03:06:01.991Z"
 }
