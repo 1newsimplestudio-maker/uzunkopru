@@ -1,60 +1,6 @@
 {
   "published": [
     {
-      "key": "https://edirnesonhaber.com/batum-yeni-anayasa-icin-once-hukuka-uyumali/204148",
-      "link": "https://edirnesonhaber.com/batum-yeni-anayasa-icin-once-hukuka-uyumali/204148",
-      "title": "Batum, “Yeni anayasa için önce hukuka uyumalı”",
-      "cardTitle": "SKIPPED",
-      "skipReason": "partisan_propaganda_or_attack",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-19T14:06:11.148Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/uluslararasi-ogrencilerden-goc-idaresine-anlamli-ziyaret/204161",
-      "link": "https://edirnesonhaber.com/uluslararasi-ogrencilerden-goc-idaresine-anlamli-ziyaret/204161",
-      "title": "Uluslararası öğrencilerden Göç İdaresine anlamlı ziyaret",
-      "cardTitle": "SKIPPED",
-      "skipReason": "insufficient_daily_importance_or_routine_visit",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-19T15:05:56.963Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/prof-dr-batum-turkiye-de-yeni-anayasa-yapmak-su-an-mumkun-degil-229640",
-      "link": "https://www.batiekspres.com/edirne/prof-dr-batum-turkiye-de-yeni-anayasa-yapmak-su-an-mumkun-degil-229640",
-      "title": "‎Prof. Dr. Batum: “Türkiye’de Yeni Anayasa Yapmak Şu An Mümkün Değil”",
-      "cardTitle": "SKIPPED",
-      "skipReason": "partisan_propaganda_or_attack",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-19T15:05:59.316Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV0s3QUFZMWY2dzZJQ2F6eDBXQ3BNUmtwSU5lNU9PM0dPLWFMX0t0LVVZMGhUV1FCdnFuRUxpMFNEa2FFMExUd3RQbEE4blM3ZXpPMk9GZ1RkV3IwSS02STZvZFh1QjRyV0JXWEpTVjFNUW8xNktjQUVUQnpBYWFOUVQ2ZlRvNVdITjRIVWdKUDduWlc4STdGeFhmenJhWDFSNVZqajk3VWxNM181cGt5Q2p3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV0s3QUFZMWY2dzZJQ2F6eDBXQ3BNUmtwSU5lNU9PM0dPLWFMX0t0LVVZMGhUV1FCdnFuRUxpMFNEa2FFMExUd3RQbEE4blM3ZXpPMk9GZ1RkV3IwSS02STZvZFh1QjRyV0JXWEpTVjFNUW8xNktjQUVUQnpBYWFOUVQ2ZlRvNVdITjRIVWdKUDduWlc4STdGeFhmenJhWDFSNVZqajk3VWxNM181cGt5Q2p3?oc=5",
-      "title": "21.12.2026 Edirne Uzunköprü'de Elektrik Verilemeyecektir",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "guncelkesintiler.com",
-      "publishedAt": "2026-12-19T16:06:05.205Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/akalin-butcenin-her-100-lirasinin-15-lirasi-faize-gidiyor/107049",
-      "link": "https://www.edirneahval.com/edirne-haberler/akalin-butcenin-her-100-lirasinin-15-lirasi-faize-gidiyor/107049",
-      "title": "Akalın: “Bütçenin Her 100 Lirasının 15 Lirası Faize Gidiyor”",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "source": "Edirne Ahval",
-      "publishedAt": "2026-12-19T16:06:10.367Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirnenin-ufku-yeniden-tarihle-bulustu-uc-ihtisamli-eser-tek-karede/107051",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirnenin-ufku-yeniden-tarihle-bulustu-uc-ihtisamli-eser-tek-karede/107051",
-      "title": "Edirne’nin Ufku Yeniden Tarihle Buluştu: Üç İhtişamlı Eser Tek Karede!",
-      "cardTitle": "SKIPPED",
-      "skipReason": "requires_original_photo",
-      "source": "Edirne Ahval",
-      "publishedAt": "2026-12-19T16:06:12.888Z"
-    },
-    {
       "key": "https://www.edirneahval.com/edirne-haberler/batumdan-edirnede-yeni-anayasa-mesaji-su-anda-mumkun-degil/107052",
       "link": "https://www.edirneahval.com/edirne-haberler/batumdan-edirnede-yeni-anayasa-mesaji-su-anda-mumkun-degil/107052",
       "title": "Batum’dan Edirne’de Yeni Anayasa Mesajı: “Şu Anda Mümkün Değil”",
@@ -3187,6 +3133,68 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-26T13:06:06.038Z"
+    },
+    {
+      "key": "b531247a2e65a4ec",
+      "link": "https://www.facebook.com/UzunkopruHurGazete",
+      "title": "EMİNEVİM EDİRNE’DEKİ İLK ŞUBESİNİ HİZMETE AÇTI",
+      "cardTitle": "SKIPPED",
+      "skipReason": "commercial_or_promo",
+      "source": "Hür Gazete",
+      "publishedAt": "2026-12-26T14:06:01.339Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-ogrencilerden-insansiz-itfaiye-araci-projesi-231170",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-ogrencilerden-insansiz-itfaiye-araci-projesi-231170",
+      "title": "Edirne'de Öğrencilerden İnsansız İtfaiye Aracı Projesi",
+      "cardTitle": "Öğrencilerden İnsansız İtfaiye Aracı Projesi",
+      "snippet": "Türkiye Teknoloji Takımı Vakfı (T3 Vakfı) tarafından Edirne'de düzenlenen DENEYAP Proje Final Sergisi’nde, 30 ekip ve 100 öğrencinin projele",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T14:06:12.484Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/ciftciler-icin-cks-mesaisi-suruyor/205664",
+      "link": "https://edirnesonhaber.com/ciftciler-icin-cks-mesaisi-suruyor/205664",
+      "title": "Çiftçiler için ÇKS mesaisi sürüyor",
+      "cardTitle": "ÇKS Başvurularında 31 Aralık Mesaisi",
+      "snippet": "Edirne’de çiftçilerin tarımsal desteklemelerden yararlanabilmesi ve üretim bilgilerinin kayıt altına alınması açısından önem taşıyan Çiftçi ",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T14:06:24.643Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirneli-kurabiyeci-dede-bu-gece-milyonerde-yarisacak/107222",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirneli-kurabiyeci-dede-bu-gece-milyonerde-yarisacak/107222",
+      "title": "Edirneli Kurabiyeci Dede Bu Gece Milyoner’de Yarışacak!",
+      "cardTitle": "Kurabiyeci Dede Milyoner'de Yarışacak",
+      "snippet": "Edirneli Kurabiyeci Dede Arif Meriç, bu gece saat 20.00’de Kim Milyoner Olmak İster? yarışmasında ekranlara çıkacak.",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T14:06:33.620Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-deki-avm-de-boyama-etkinligi-231158",
+      "link": "https://www.batiekspres.com/edirne/edirne-deki-avm-de-boyama-etkinligi-231158",
+      "title": "Edirne’deki AVM’de Boyama Etkinliği",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-26T14:06:42.886Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/kisin-soguk-ve-kuru-hava-goz-kurulugunu-artiriyor-231065",
+      "link": "https://www.batiekspres.com/edirne/kisin-soguk-ve-kuru-hava-goz-kurulugunu-artiriyor-231065",
+      "title": "Kışın Soğuk ve Kuru Hava Göz Kuruluğunu Artırıyor",
+      "cardTitle": "Kış Aylarında Göz Sağlığına Dikkat Uzmanlardan Göz Kuruluğu Uyarısı",
+      "snippet": "Soğuk, rüzgarlı ve kuru havanın yanı sıra kapalı ortamlarda kullanılan kalorifer ve ısıtıcılar göz kuruluğu şikayetlerini artırırken, uzmanl",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T14:06:51.006Z"
     }
   ],
   "usedImageHashes": [
@@ -3205,5 +3213,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T13:06:06.616Z"
+  "lastUpdated": "2026-12-26T14:06:51.899Z"
 }
