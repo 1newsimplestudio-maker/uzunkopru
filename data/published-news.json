@@ -1,66 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/gundem/meric-cpal-den-masa-tenisinde-uzunkopru-sampiyonlugu-229604",
-      "link": "https://www.batiekspres.com/gundem/meric-cpal-den-masa-tenisinde-uzunkopru-sampiyonlugu-229604",
-      "title": "Meriç ÇPAL’den Masa Tenisinde Uzunköprü Şampiyonluğu",
-      "cardTitle": "Meriç ÇPAL'den Masa Tenisinde Büyük Uzunköprü Başarısı",
-      "snippet": "Meriç Çok Programlı Anadolu Lisesi Erkek Masa Tenisi Takımı, Okul Sporları kapsamında Uzunköprü’de düzenlenen liseler arası turnuvada ilçe b",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T11:06:31.558Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/edirnede-hafif-ticari-aracin-karistigi-kazada-1-kisi-yaralandi/204076",
-      "link": "https://edirnesonhaber.com/edirnede-hafif-ticari-aracin-karistigi-kazada-1-kisi-yaralandi/204076",
-      "title": "Edirne'de hafif ticari aracın karıştığı kazada 1 kişi yaralandı",
-      "cardTitle": "Edirne'de Zincirleme Kaza: 1 Yaralı",
-      "snippet": "EDİRNE (AA) - Edirne'de hafif ticari aracın kamyonete, yayaya ve park halindeki tur midibüsüne çarpması sonucu meydana gelen kazada 1 kişi y",
-      "visualMode": "custom_card",
-      "source": "Edirne Sonhaber",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T11:06:36.359Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/kesan-belediyesi-mali-musavir-ve-muhasebecilerle-kahvaltida-bulustu-229601",
-      "link": "https://www.batiekspres.com/edirne/kesan-belediyesi-mali-musavir-ve-muhasebecilerle-kahvaltida-bulustu-229601",
-      "title": "Keşan Belediyesi, Mali Müşavir ve Muhasebecilerle Kahvaltıda Buluştu",
-      "cardTitle": "SKIPPED",
-      "skipReason": "importance_too_low",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-19T11:06:39.376Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/trakya-da-gecen-ay-4-bin-282-konut-satildi-229583",
-      "link": "https://www.batiekspres.com/gundem/trakya-da-gecen-ay-4-bin-282-konut-satildi-229583",
-      "title": "Trakya'da Geçen Ay 4 Bin 282 Konut Satıldı",
-      "cardTitle": "Trakya Genelinde Konut Satışları Kasım Ayı Verileri Açıklandı",
-      "snippet": "Edirne, Kırklareli ve Tekirdağ'da kasım ayında 4 bin 282 konut satıldı. Türkiye İstatistik Kurumu (TÜİK) 2026 yılı kasım ayına ilişkin konut",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T11:06:44.134Z"
-    },
-    {
-      "key": "7c65c47e171d46b9",
-      "link": "https://www.facebook.com/ChpUzunkopru",
-      "title": "19 Aralık 1978 Maraş Katliamı’nı unutmadık, unutturmayacağız…",
-      "cardTitle": "SKIPPED",
-      "skipReason": "partisan_propaganda_or_attack",
-      "source": "CHP Uzunköprü İlçe Başkanlığı",
-      "publishedAt": "2026-12-19T12:05:52.501Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdWVoRnVXZjE1cm01MzZqa2U4aUJlWnlPbHZWV19nNk1FNnJaTjlGWGlreWRPaDZaR3JEQWs2T2NZUTFSdE9LVGxUSVZQWHVOWGJnLU1DVnFrU1BxdmloZ2pfdkIyaGcyQlpmczViY0lDME8taXE3dW9zMFh1QU90WmstelgxSk4tNl9oSFZBQU90cWhOLVp5VDd0MHZHOHlKRWhpUtIBsgFBVV95cUxPaHBxWk5Jc0VGYnFicmpCLUwzWHB2SElGejZlQ2toUEJKZXhOczZCVFNoVnRqR3c2TmNqcHgzMTZXWC0zQm9vMDhXTjFMeVZ2eDZfdWR3WEpITTdFWnNpakhBdW5GUEdDNFR5T0hDVEpRTDV4d2VadUFpWmlCbjZDenR3UzVkbXM3MzBmRUx3VnBhVEJvSEwtRWI0SmZNM2tQTG1iZnlVd2VQNXMtOG1PcVl3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdWVoRnVXZjE1cm01MzZqa2U4aUJlWnlPbHZWV19nNk1FNnJaTjlGWGlreWRPaDZaR3JEQWs2T2NZUTFSdE9LVGxUSVZQWHVOWGJnLU1DVnFrU1BxdmloZ2pfdkIyaGcyQlpmczViY0lDME8taXE3dW9zMFh1QU90WmstelgxSk4tNl9oSFZBQU90cWhOLVp5VDd0MHZHOHlKRWhpUtIBsgFBVV95cUxPaHBxWk5Jc0VGYnFicmpCLUwzWHB2SElGejZlQ2toUEJKZXhOczZCVFNoVnRqR3c2TmNqcHgzMTZXWC0zQm9vMDhXTjFMeVZ2eDZfdWR3WEpITTdFWnNpakhBdW5GUEdDNFR5T0hDVEpRTDV4d2VadUFpWmlCbjZDenR3UzVkbXM3MzBmRUx3VnBhVEJvSEwtRWI0SmZNM2tQTG1iZnlVd2VQNXMtOG1PcVl3?oc=5",
-      "title": "Uzunköprü Halk Eğitimi Merkezi'nden Gönüllere Dokunan Etkinlik",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-19T12:05:52.501Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/edirneli-gozlukcuden-sisli-havadaki-kazalara-karsi-cam-onerisi-229607",
       "link": "https://www.batiekspres.com/edirne/edirneli-gozlukcuden-sisli-havadaki-kazalara-karsi-cam-onerisi-229607",
       "title": "‎Edirneli Gözlükçüden Sisli Havadaki Kazalara Karşı Cam Önerisi",
@@ -3183,6 +3123,68 @@
       "skipReason": "requires_original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-26T11:06:23.115Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR3BUMW5GT1hMUzBtTU5EMm1MXzZGTlJKei1LNkVmTXhYbUVhSzg2YWg1T1RQd01DNFl6SFNMdENNLUViMzFhQzJsczRPWmdORXBLMDZzOGR0OGxtN2p3ZG9NWDBsc2RfSlRDdWRlMFIyYXJyaG8wWnVMb0piU2dKYjF3RWYwZnVmejZTSnJfc2h2Ujdad1ZNTlpUSzc5MU1RX1JtbGVCWjlROTFhc1l4c210b2xPS3ZSWG1XYTg2NjhUZFh3RmFBS2luRUVHS004ejlneHlR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR3BUMW5GT1hMUzBtTU5EMm1MXzZGTlJKei1LNkVmTXhYbUVhSzg2YWg1T1RQd01DNFl6SFNMdENNLUViMzFhQzJsczRPWmdORXBLMDZzOGR0OGxtN2p3ZG9NWDBsc2RfSlRDdWRlMFIyYXJyaG8wWnVMb0piU2dKYjF3RWYwZnVmejZTSnJfc2h2Ujdad1ZNTlpUSzc5MU1RX1JtbGVCWjlROTFhc1l4c210b2xPS3ZSWG1XYTg2NjhUZFh3RmFBS2luRUVHS004ejlneHlR?oc=5",
+      "title": "Uzunköprü 27.12.2026 Pazar Tarihinde 8 Saat Sürecek elektrik Kesintisi Yaşanacaktır",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "guncelkesintiler.com",
+      "publishedAt": "2026-12-26T12:05:58.205Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/bakkallar-odasi-baskani-mano-dan-oda-uyelerine-uyari-231143",
+      "link": "https://www.batiekspres.com/edirne/bakkallar-odasi-baskani-mano-dan-oda-uyelerine-uyari-231143",
+      "title": "Bakkallar Odası Başkanı Mano’dan Oda Üyelerine Uyarı",
+      "cardTitle": "TAPDK Ücretleri İçin Son Tarih Uyarısı",
+      "snippet": "Edirne Bakkal ve Tekel Bayileri Odası Başkanı Okan Mano, tütün mamulleri ve alkollü ürün satış ve sunum belgelerinin yenileme işleminin 1 Oc",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T12:06:08.916Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirne-dahil-46-ilde-dev-kacak-icki-operasyonu/205642",
+      "link": "https://edirnesonhaber.com/edirne-dahil-46-ilde-dev-kacak-icki-operasyonu/205642",
+      "title": "Edirne dahil 46 ilde dev kaçak içki operasyonu",
+      "cardTitle": "Edirne Dahil 46 İlde Kaçak İçki Operasyonu",
+      "snippet": "Edirne, Kırklareli ve Tekirdağ’ın da aralarında bulunduğu 46 ilde jandarma ekiplerince kaçak ve sahte alkollü içki imalatı ile ticaretine yö",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T12:06:18.943Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/ergene-ilkokulu-nun-bilgi-yarismasi-finalistleri-belli-oldu-231134",
+      "link": "https://www.batiekspres.com/edirne/ergene-ilkokulu-nun-bilgi-yarismasi-finalistleri-belli-oldu-231134",
+      "title": "Ergene İlkokulu’nun Bilgi Yarışması Finalistleri Belli Oldu",
+      "cardTitle": "Ergene İlkokulu Finalistleri Belli Oldu",
+      "snippet": "Uzunköprü’de düzenlenecek “Uzunköprü’mü Öğreniyorum” Kahoot Bilgi Yarışması’nda Ergene İlkokulu’nu temsil edecek üç öğrenci belirlendi. Fina",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T12:06:28.548Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-lisesi-badminton-turnuvasini-ikinci-sirada-tamamladi-231131",
+      "link": "https://www.batiekspres.com/edirne/edirne-lisesi-badminton-turnuvasini-ikinci-sirada-tamamladi-231131",
+      "title": "Edirne Lisesi Badminton Turnuvasını İkinci Sırada Tamamladı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-26T12:06:35.201Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/ipsala-sydv-nin-2027-yili-mutevelli-heyeti-uyeleri-belli-oldu-231116",
+      "link": "https://www.batiekspres.com/edirne/ipsala-sydv-nin-2027-yili-mutevelli-heyeti-uyeleri-belli-oldu-231116",
+      "title": "İpsala SYDV’nin 2027 Yılı Mütevelli Heyeti Üyeleri Belli Oldu",
+      "cardTitle": "İpsala SYDV Heyeti Belirlendi",
+      "snippet": "İpsala Sosyal Yardımlaşma ve Dayanışma Vakfında (SYDV) 2027 yılında görev yapacak mütevelli heyeti üyeleri seçildi. Kaymakamlıktan yapılan a",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T12:06:44.609Z"
     }
   ],
   "usedImageHashes": [
@@ -3201,5 +3203,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T11:06:23.701Z"
+  "lastUpdated": "2026-12-26T12:06:45.503Z"
 }
