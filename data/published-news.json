@@ -1,55 +1,6 @@
 {
   "published": [
     {
-      "key": "1f19de3bb4dfc635",
-      "link": "https://www.facebook.com/EdirneAileveSosyalHizmetler",
-      "title": "İl Müdürlüğümüz Kreş ve Gündüz Bakımevi Birimi tarafından, ilimizde faaliyet gösteren kreş ve gündüz bakımevlerine yönelik değerlendirme top",
-      "cardTitle": "Kreş ve Gündüz Bakımevleri İçin Değerlendirme Toplantısı",
-      "snippet": "İl Müdürlüğümüz Kreş ve Gündüz Bakımevi Birimi tarafından, ilimizde faaliyet gösteren kreş ve gündüz bakımevlerine yönelik değerlendirme top",
-      "visualMode": "original_photo",
-      "source": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T06:05:36.336Z"
-    },
-    {
-      "key": "efff7ccf8641e8cc",
-      "link": "https://www.facebook.com/profile.php?id=61574275223635",
-      "title": "Bağımsız Türkiye Partisi (BTP) Edirne İl Başkanı Cemile Akyol, Merkez İlçe Başkanı İsmail Yıldırım ve İl Yöneticisi Cemal Hatay il başkanlığ",
-      "cardTitle": "SKIPPED",
-      "skipReason": "routine_party_visit",
-      "source": "Anahtar Parti Edirne İl Başkanlığı",
-      "publishedAt": "2026-12-19T06:05:43.064Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/guncel/osman-inci-muzesinde-uluslararasi-sergi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=osman-inci-muzesinde-uluslararasi-sergi",
-      "link": "https://hudutgazetesi.com/guncel/osman-inci-muzesinde-uluslararasi-sergi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=osman-inci-muzesinde-uluslararasi-sergi",
-      "title": "Osman İnci Müzesi'nde uluslararası sergi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "requires_original_photo",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-19T06:05:48.642Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/edirnede-gorus-azaldi/203866",
-      "link": "https://edirnesonhaber.com/edirnede-gorus-azaldi/203866",
-      "title": "Edirne’de görüş azaldı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-19T06:05:55.137Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/balkan-pazari-nda-noel-hareketliligi-229448",
-      "link": "https://www.batiekspres.com/edirne/balkan-pazari-nda-noel-hareketliligi-229448",
-      "title": "Balkan Pazarı’nda Noel Hareketliliği",
-      "cardTitle": "Balkan Pazarı’nda Noel Hareketliliği",
-      "snippet": "Edirne’de her cuma günü kurulan Balkan Pazarı, Noel bayramı dolayısıyla komşu ülkelerden gelen ziyaretçilerin etkisi ile yoğun bir gün geçir",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T06:06:03.931Z"
-    },
-    {
       "key": "https://hudutgazetesi.com/spor/birinci-amatorde-7-mac-var/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=birinci-amatorde-7-mac-var",
       "link": "https://hudutgazetesi.com/spor/birinci-amatorde-7-mac-var/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=birinci-amatorde-7-mac-var",
       "title": "Birinci Amatörde 7 maç var",
@@ -3187,6 +3138,51 @@
       "source": "Edirne Valiliği",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-25T23:06:08.009Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUNTN2VaLXM2bUVxYm9NZDVrZnJiemd3S3gyNlFOeDcwT3hydnZSZ0hQSGd2SUZSYm5GQ1F5VnAtdV9ldnlqa2hGWHhQVGVPRWFHZWZLZENmSXBaSl9TSzc5MDYyNTRFQUEzbEIyN19LdFRBY2Jla2JTVUwyNnFlLVBRSERUM3VDbmxzVF9xdzMwREdGeEI2dzA5eGl4WVVWYktaNUlSdklSMFJfaUN2Yy1JeHREUHRfdGU40gHIAUFVX3lxTE5ZSDk5Q3VGS2pFVktsdmNiNTRZNGJINXpKYUh1Wk9DaHNyYmpEY183YW9mQURBaGxoWVRsMHdoak1OYktvWkxVWU9yNGQxLTl1dE9la2EyMy1mX3JfSHlRSEd6cUYtYUtTQVgyVHZmZXJzVVNzVU9MYVdCaHd1bUlnSHpuYmpubG9GaG5rNDRhTmxJOXhSbno2eDRIcEtqTnZtemVZOEttdEsxakI1eUhKOFl0RTR6UGpIckcybG9lN2tiUUZDUlhX?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUNTN2VaLXM2bUVxYm9NZDVrZnJiemd3S3gyNlFOeDcwT3hydnZSZ0hQSGd2SUZSYm5GQ1F5VnAtdV9ldnlqa2hGWHhQVGVPRWFHZWZLZENmSXBaSl9TSzc5MDYyNTRFQUEzbEIyN19LdFRBY2Jla2JTVUwyNnFlLVBRSERUM3VDbmxzVF9xdzMwREdGeEI2dzA5eGl4WVVWYktaNUlSdklSMFJfaUN2Yy1JeHREUHRfdGU40gHIAUFVX3lxTE5ZSDk5Q3VGS2pFVktsdmNiNTRZNGJINXpKYUh1Wk9DaHNyYmpEY183YW9mQURBaGxoWVRsMHdoak1OYktvWkxVWU9yNGQxLTl1dE9la2EyMy1mX3JfSHlRSEd6cUYtYUtTQVgyVHZmZXJzVVNzVU9MYVdCaHd1bUlnSHpuYmpubG9GaG5rNDRhTmxJOXhSbno2eDRIcEtqTnZtemVZOEttdEsxakI1eUhKOFl0RTR6UGpIckcybG9lN2tiUUZDUlhX?oc=5",
+      "title": "Uzunköprü'de Şok Dolandırıcılık! Arkadaşının Sesini Taklit Edip Parasını Aldılar",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-26T00:06:25.226Z"
+    },
+    {
+      "key": "a3c1d5f5bb2c61e0",
+      "link": "https://www.facebook.com/trakyauniversitesirektorlugu",
+      "title": "MEHMET RUŞEN ERKURT ORTAOKULU ÖĞRENCİLERİ TRAKYA ÜNİVERSİTESİ KÜTÜPHANESİNİ ZİYARET ETTİ",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Trakya Üniversitesi",
+      "publishedAt": "2026-12-26T00:06:37.493Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3g2eDI4VWV3Z0tSTHdEUEJYN0lWSzV3N3dFeHN3Wmh4MEk3TER0NTI1R2VHdnZhRXFiV09RU0l3TlVDRkFhMzVkbWFRSUh0eW9XenJVdmVmM3ZyRGFlZTJrS3R1aWFhMFlVMWtHRkhRaEZaOFRUMXNYWDZfaGhzOFljVnVUd0l0a2ZvWG1kVklmUjNLRDFkUndHT0N5aExGOGZMOGoyOEpfNDhUWjlaUURLa9IBwAFBVV95cUxOWVJBbHpyODdFUU1XU1JNTHZzSG9yYmZvMzBHTU1YVVpfM0FxaC1SUkVmQTRlbG9qcW8yRFFLSFJaY2REQVBvV3p3d2ZEQXlNQjlSc2I2V0ZqalRZLTlQTEp0NzZaVXoyTFlZb3RNd2tRTDlpdTlrZE9LSXNHQXd4UmN6SEVWS1pCTENYS3ozS040ZUs4X1ZnVndEVE00M05pMy1vQWNpWmJ2VlB4MlBldWU5c05KVHZTU0gwa3h2aFQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3g2eDI4VWV3Z0tSTHdEUEJYN0lWSzV3N3dFeHN3Wmh4MEk3TER0NTI1R2VHdnZhRXFiV09RU0l3TlVDRkFhMzVkbWFRSUh0eW9XenJVdmVmM3ZyRGFlZTJrS3R1aWFhMFlVMWtHRkhRaEZaOFRUMXNYWDZfaGhzOFljVnVUd0l0a2ZvWG1kVklmUjNLRDFkUndHT0N5aExGOGZMOGoyOEpfNDhUWjlaUURLa9IBwAFBVV95cUxOWVJBbHpyODdFUU1XU1JNTHZzSG9yYmZvMzBHTU1YVVpfM0FxaC1SUkVmQTRlbG9qcW8yRFFLSFJaY2REQVBvV3p3d2ZEQXlNQjlSc2I2V0ZqalRZLTlQTEp0NzZaVXoyTFlZb3RNd2tRTDlpdTlrZE9LSXNHQXd4UmN6SEVWS1pCTENYS3ozS040ZUs4X1ZnVndEVE00M05pMy1vQWNpWmJ2VlB4MlBldWU5c05KVHZTU0gwa3h2aFQ?oc=5",
+      "title": "Uzunköprü Yeniköy Muhtarından Doğalgaz Müjdesi \"Martta İlk Kazma Vurulacak!\"",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-26T00:06:37.493Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUZVVUdhVDV3bDZYR1ptRXJqUVNtQzBXbmt4NjNmWFZWMEFqS3liNHZrN0VUcDV5VE9fY1F5YXYtMHNId2NydzFVVGN0TFQyTnVyQnFvaC1Cc19seEI4QlJCWS1iOGt6Rms5T1VMTC01cnBBQ3pRQTRSUHVSU1cwNFBUNnBmSVB3Y201MjE3eXgxNWREOFBrWjI5MkFKZEXSAawBQVVfeXFMTk5LamtPZGFGbTdmeFZDa1BZeGN0ZGY5ZnZ4RHhmWUlVSlQtd2VkTW1kdXRIQV9yVzZ5a19kUWRhMnNtSEFWTU96UUZqVXN4RmFGNHphTHlwRnRHclVUR3FnaWgtTy02WndaS2UyOVNWbmJrMmowWGNqNTZEcGJZbWRHcE1ndHZGRVFZNHZRQXNpcmN5NllFcEEzVmpBa1NQT2lBUkxSNUlvdWxQQw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUZVVUdhVDV3bDZYR1ptRXJqUVNtQzBXbmt4NjNmWFZWMEFqS3liNHZrN0VUcDV5VE9fY1F5YXYtMHNId2NydzFVVGN0TFQyTnVyQnFvaC1Cc19seEI4QlJCWS1iOGt6Rms5T1VMTC01cnBBQ3pRQTRSUHVSU1cwNFBUNnBmSVB3Y201MjE3eXgxNWREOFBrWjI5MkFKZEXSAawBQVVfeXFMTk5LamtPZGFGbTdmeFZDa1BZeGN0ZGY5ZnZ4RHhmWUlVSlQtd2VkTW1kdXRIQV9yVzZ5a19kUWRhMnNtSEFWTU96UUZqVXN4RmFGNHphTHlwRnRHclVUR3FnaWgtTy02WndaS2UyOVNWbmJrMmowWGNqNTZEcGJZbWRHcE1ndHZGRVFZNHZRQXNpcmN5NllFcEEzVmpBa1NQT2lBUkxSNUlvdWxQQw?oc=5",
+      "title": "Uzunköprü'de Üzen Vefat! Besim Ergen Hayata Gözlerini Yumdu",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-26T00:06:37.493Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUmNWRC13YmFsUkJlZHg1emxqTjNIaDExVWZkMFV4YUEwVEdHYXVtdEJJYXUtMGFYaGRLWVB0b1d3MkNYQnZKUzFIZzY0MWVuSWxJYXdLQTh3a05MUURfYUgzdTYwVHBldTI5RXIzZDFGb1Iwak9zRDh1LTFLNXo0OEJKb9IBkAFBVV95cUxPQV9RU0Y5MFlVZ19tdHhMQ2huY3ppX25UUUJZeUVjMWN6YkxjUGVzcVZzV05QMzdncUsxcU1DVS0tS1lHUnQyRG1oeXFMdHNzbThWT1YtWjNyMXN4QWNLOXkzSFNLcXF1Y2tCT1N3UXBVT2tZSnpaMTZrdF95c09HNWxHTGZScl9kQk1sS3p1ajA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUmNWRC13YmFsUkJlZHg1emxqTjNIaDExVWZkMFV4YUEwVEdHYXVtdEJJYXUtMGFYaGRLWVB0b1d3MkNYQnZKUzFIZzY0MWVuSWxJYXdLQTh3a05MUURfYUgzdTYwVHBldTI5RXIzZDFGb1Iwak9zRDh1LTFLNXo0OEJKb9IBkAFBVV95cUxPQV9RU0Y5MFlVZ19tdHhMQ2huY3ppX25UUUJZeUVjMWN6YkxjUGVzcVZzV05QMzdncUsxcU1DVS0tS1lHUnQyRG1oeXFMdHNzbThWT1YtWjNyMXN4QWNLOXkzSFNLcXF1Y2tCT1N3UXBVT2tZSnpaMTZrdF95c09HNWxHTGZScl9kQk1sS3p1ajA?oc=5",
+      "title": "Uzunköprü'den İl Birinciliği Başarısı!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-26T00:06:37.493Z"
     }
   ],
   "usedImageHashes": [
@@ -3205,5 +3201,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-25T23:06:08.807Z"
+  "lastUpdated": "2026-12-26T00:06:38.173Z"
 }
