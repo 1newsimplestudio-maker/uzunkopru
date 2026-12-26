@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-cami-gorevlileriyle-istisare-toplantisi-gerceklestirildi-229529",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-cami-gorevlileriyle-istisare-toplantisi-gerceklestirildi-229529",
-      "title": "Edirne'de Cami Görevlileriyle İstişare Toplantısı Gerçekleştirildi",
-      "cardTitle": "Edirne'de Müftülükten İstişare Toplantısı",
-      "snippet": "Edirne İl Müftülüğünce, cami görevlilerine yönelik istişare toplantısı düzenlendi. Müftülükten yapılan açıklamaya göre, İl Müftüsü Burhan Ça",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T05:06:53.047Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/edirne-de-hayvan-nakli-yapanlara-yonelik-egitim-duzenlendi-229499",
       "link": "https://www.batiekspres.com/edirne/edirne-de-hayvan-nakli-yapanlara-yonelik-egitim-duzenlendi-229499",
       "title": "Edirne'de Hayvan Nakli Yapanlara Yönelik Eğitim Düzenlendi",
@@ -3195,6 +3184,15 @@
       "skipReason": "duplicate",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-26T19:05:59.654Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirne-valisi-ahmet-karakayaya-ziyaretler-suruyor/205754",
+      "link": "https://edirnesonhaber.com/edirne-valisi-ahmet-karakayaya-ziyaretler-suruyor/205754",
+      "title": "Edirne Valisi Ahmet Karakaya'ya ziyaretler sürüyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "empty_or_routine_protocol_visit",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-26T21:06:01.075Z"
     }
   ],
   "usedImageHashes": [
@@ -3213,5 +3211,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T19:06:00.372Z"
+  "lastUpdated": "2026-12-26T21:06:01.569Z"
 }
