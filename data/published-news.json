@@ -1,15 +1,6 @@
 {
   "published": [
     {
-      "key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMi1vTjNnejR6MGRzRlZlbmY0dnJrclByZFVpaU53ZlVJakE5TXhWcWNiVEYwWnlXSmM2d0VERmhKbmgyOGRJeEt2YlpvOXVEN01zSXhqRVdzNGZRdm1kS3ZMZTh6aERKOHk0MS0wSDE1bTA1N19aRGktRkNQbzZYMXFyVU5VNjNpdG5yYy1acUtzMmRmZmfSAaMBQVVfeXFMTkxOLWIzTFAyWEtwQXpMeW1WbWI1b1llaVF6OXBxcndYRUpDS05OUXgyTFBxdGpKTUFrOXBNdE1rNDJ1ZE9SU1NvRnp1MEZUdW96VUdILUozQ0FvM1l6RC13X05mc3J2Ujl5SmtFWjZNLXV4MmY4bmhrb183RmlrQkdoZnJnanBMNHMtQzlYaldlOGc5Zk9NN2ZPVHA5OFAyZ25Iaw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMi1vTjNnejR6MGRzRlZlbmY0dnJrclByZFVpaU53ZlVJakE5TXhWcWNiVEYwWnlXSmM2d0VERmhKbmgyOGRJeEt2YlpvOXVEN01zSXhqRVdzNGZRdm1kS3ZMZTh6aERKOHk0MS0wSDE1bTA1N19aRGktRkNQbzZYMXFyVU5VNjNpdG5yYy1acUtzMmRmZmfSAaMBQVVfeXFMTkxOLWIzTFAyWEtwQXpMeW1WbWI1b1llaVF6OXBxcndYRUpDS05OUXgyTFBxdGpKTUFrOXBNdE1rNDJ1ZE9SU1NvRnp1MEZUdW96VUdILUozQ0FvM1l6RC13X05mc3J2Ujl5SmtFWjZNLXV4MmY4bmhrb183RmlrQkdoZnJnanBMNHMtQzlYaldlOGc5Zk9NN2ZPVHA5OFAyZ25Iaw?oc=5",
-      "title": "Uzunköprü'de Acı Kayıp! Şevki Koca Hayatını Kaybetti",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-19T22:05:46.418Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/edirne-de-cami-gorevlileriyle-istisare-toplantisi-gerceklestirildi-229529",
       "link": "https://www.batiekspres.com/edirne/edirne-de-cami-gorevlileriyle-istisare-toplantisi-gerceklestirildi-229529",
       "title": "Edirne'de Cami Görevlileriyle İstişare Toplantısı Gerçekleştirildi",
@@ -3195,6 +3186,15 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Keşan Belediyesi",
       "publishedAt": "2026-12-26T16:06:11.140Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/u-14-liginde-ilk-yarida-son-hafta/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=u-14-liginde-ilk-yarida-son-hafta",
+      "link": "https://hudutgazetesi.com/spor/u-14-liginde-ilk-yarida-son-hafta/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=u-14-liginde-ilk-yarida-son-hafta",
+      "title": "U-14 Ligi’nde ilk yarıda son hafta",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-26T19:05:59.654Z"
     }
   ],
   "usedImageHashes": [
@@ -3213,5 +3213,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T16:06:11.760Z"
+  "lastUpdated": "2026-12-26T19:06:00.372Z"
 }
