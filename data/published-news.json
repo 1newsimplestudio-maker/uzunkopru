@@ -1,24 +1,6 @@
 {
   "published": [
     {
-      "key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmwtMGtxT3RYRW9ELXlIR1dMc0dXZDZNZnpadUJjTkNKTW1TeS0yUGFFME5COFllSVAwSDNVZmpJRFFCYndLY1BKNUxNcnB0b2hKSHdlMnV6NG0tejhIMnR4TVl4eXhIMS1Tb2FHdDc4VEZwOEFTbi1oRExZd3R6b3p5blFTZldLaVVldHJjMVR6dkhGTWkzTFhjRdIBqAFBVV95cUxPWTVQaW1sckxOVzV1dmZkdHBBenRzLW1EUk1FMTVLeG1ZTHpNcDlTcnhCVU90emZhX3gyaXhPSnFGWUVpS3g3VlpFUzR0djd5WDVIaXdySmE5VWxweDBYYkZNSHg1RkNmWnplb1d2eENBZ29PTTMyNEVQUzljTG01S3VoaExQRDdIRlRrUHBFcWhDNW9rX0ViVW9LdGhweEpVUk9jUFV4dlU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmwtMGtxT3RYRW9ELXlIR1dMc0dXZDZNZnpadUJjTkNKTW1TeS0yUGFFME5COFllSVAwSDNVZmpJRFFCYndLY1BKNUxNcnB0b2hKSHdlMnV6NG0tejhIMnR4TVl4eXhIMS1Tb2FHdDc4VEZwOEFTbi1oRExZd3R6b3p5blFTZldLaVVldHJjMVR6dkhGTWkzTFhjRdIBqAFBVV95cUxPWTVQaW1sckxOVzV1dmZkdHBBenRzLW1EUk1FMTVLeG1ZTHpNcDlTcnhCVU90emZhX3gyaXhPSnFGWUVpS3g3VlpFUzR0djd5WDVIaXdySmE5VWxweDBYYkZNSHg1RkNmWnplb1d2eENBZ29PTTMyNEVQUzljTG01S3VoaExQRDdIRlRrUHBFcWhDNW9rX0ViVW9LdGhweEpVUk9jUFV4dlU?oc=5",
-      "title": "Uzunköprü'de Alkollü Sürücü Trafik Uygulamasına Takıldı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-19T07:05:58.041Z"
-    },
-    {
-      "key": "2d621a46edd7459f",
-      "link": "https://www.facebook.com/edirnetarimorman",
-      "title": "📍Üretimin Her Aşamasında Üreticimizin Yanındayız",
-      "cardTitle": "SKIPPED",
-      "skipReason": "generic_announcement",
-      "source": "Edirne İl Tarım ve Orman Müdürlüğü",
-      "publishedAt": "2026-12-19T07:06:01.610Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/havsa-da-yapimi-suren-kur-an-kursu-insaatina-inceleme-229490",
       "link": "https://www.batiekspres.com/edirne/havsa-da-yapimi-suren-kur-an-kursu-insaatina-inceleme-229490",
       "title": "Havsa’da Yapımı Süren Kur’an Kursu İnşaatına İnceleme",
@@ -3183,6 +3165,26 @@
       "skipReason": "handled_by_dedicated_module",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-26T05:06:34.855Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/u17-ligine-4-macla-devam/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=u17-ligine-4-macla-devam",
+      "link": "https://hudutgazetesi.com/spor/u17-ligine-4-macla-devam/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=u17-ligine-4-macla-devam",
+      "title": "U17 Ligi’ne 4 maçla devam",
+      "cardTitle": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-26T06:06:25.727Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/edirne-de-arkadasinin-sesini-taklit-ederek-115-bin-tl-dolandirdilar-230984",
+      "link": "https://www.batiekspres.com/gundem/edirne-de-arkadasinin-sesini-taklit-ederek-115-bin-tl-dolandirdilar-230984",
+      "title": "Edirne’de Arkadaşının Sesini Taklit Ederek 115 Bin TL Dolandırdılar",
+      "cardTitle": "Ses Taklidiyle Dolandırıcılık: 115 Bin TL Kaptırdı",
+      "snippet": "Edirne’nin Uzunköprü ilçesine bağlı Kiremitçisalih köyünde bir kişi, arkadaşının sesini taklit ederek kendisinden para isteyen dolandırıcıla",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-2.5-flash",
+      "publishedAt": "2026-12-26T06:06:40.874Z"
     }
   ],
   "usedImageHashes": [
@@ -3201,5 +3203,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T05:06:35.630Z"
+  "lastUpdated": "2026-12-26T06:06:41.707Z"
 }
