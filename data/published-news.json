@@ -1,37 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-guney-cevre-yolu-aydinlaniyor-229556",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-guney-cevre-yolu-aydinlaniyor-229556",
-      "title": "‎Edirne’de Güney Çevre Yolu Aydınlanıyor",
-      "cardTitle": "Güney Çevre Yolu'nda Aydınlatma Çalışması",
-      "snippet": "‎Edirne’de alternatif güzergah olarak yoğun şekilde kullanılan Güney Çevre Yolu’nda aydınlatma çalışmaları başladı. Uzun süredir aydınlatman",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T09:06:32.040Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/vergi-bataginda-edirne-turkiyenin-aynasi/203938",
-      "link": "https://edirnesonhaber.com/vergi-bataginda-edirne-turkiyenin-aynasi/203938",
-      "title": "Vergi batağında Edirne, Türkiye’nin aynası",
-      "cardTitle": "Edirne'de Vergi Borçları İki Yılda Arttı",
-      "snippet": "Gelir İdaresi Başkanlığının açıkladığı son veriler, Edirne’de vergi borçlarının ulaştığı vahim boyutu gözler önüne serdi. İki yılda yüzde 33",
-      "visualMode": "custom_card",
-      "source": "Edirne Sonhaber",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T09:06:37.508Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/spor/pgl-de-gozler-10-haftaya-cevrildi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pgl-de-gozler-10-haftaya-cevrildi",
-      "link": "https://hudutgazetesi.com/spor/pgl-de-gozler-10-haftaya-cevrildi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pgl-de-gozler-10-haftaya-cevrildi",
-      "title": "PGL de gözler 10. haftaya çevrildi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "handled_by_dedicated_module",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-19T09:06:41.786Z"
-    },
-    {
       "key": "https://www.edirneahval.com/edirne-haberler/vekil-aksal-duyurdu-meric-sulamasi-projesi-ile-78-bin-dekar-arazi-suya-kavusuyor/107037",
       "link": "https://www.edirneahval.com/edirne-haberler/vekil-aksal-duyurdu-meric-sulamasi-projesi-ile-78-bin-dekar-arazi-suya-kavusuyor/107037",
       "title": "Vekil Aksal Duyurdu: Meriç Sulaması Projesi ile 78 Bin Dekar Arazi Suya Kavuşuyor",
@@ -3183,6 +3152,35 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-26T09:06:20.775Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/muftu-simsek-ten-veda-ziyareti-231095",
+      "link": "https://www.batiekspres.com/edirne/muftu-simsek-ten-veda-ziyareti-231095",
+      "title": "Müftü Şimşek’ten Veda Ziyareti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "protocol_visit_or_routine",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-26T10:06:01.734Z"
+    },
+    {
+      "key": "31728d9e8e3a8059",
+      "link": "https://www.facebook.com/edirneninsesi22",
+      "title": "Kırklareli'nin Vize ilçesinde tır ile otomobilin çarpışması sonucu 1 kişi ağır yaralandı.",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Edirne'nin Sesi",
+      "publishedAt": "2026-12-26T10:06:07.639Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/kaymakam-kokenden-istihdam-ve-egitim-odakli-ziyaretler/107211",
+      "link": "https://www.edirneahval.com/edirne-haberler/kaymakam-kokenden-istihdam-ve-egitim-odakli-ziyaretler/107211",
+      "title": "Kaymakam Köken’den İstihdam ve Eğitim Odaklı Ziyaretler",
+      "cardTitle": "Kaymakam Köken'den Okul ve SODAM Ziyaretleri",
+      "snippet": "Uzunköprü Kaymakamı Muammer Köken, SODAM ve okul ziyaretlerinde istihdam, öğrenci devamsızlığı ve okula bağlılığın artırılması konularını el",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T10:06:18.942Z"
     }
   ],
   "usedImageHashes": [
@@ -3201,5 +3199,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T09:06:21.202Z"
+  "lastUpdated": "2026-12-26T10:06:19.592Z"
 }
