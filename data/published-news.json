@@ -1,24 +1,6 @@
 {
   "published": [
     {
-      "key": "https://hudutgazetesi.com/yazarlar/komsuluklar/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=komsuluklar",
-      "link": "https://hudutgazetesi.com/yazarlar/komsuluklar/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=komsuluklar",
-      "title": "KOMŞULUKLAR",
-      "cardTitle": "SKIPPED",
-      "skipReason": "incomplete_5n1k",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-19T06:06:24.494Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/uysaldan-iktidara-ekonomi-ve-teknoloji-elestirisi/203814",
-      "link": "https://edirnesonhaber.com/uysaldan-iktidara-ekonomi-ve-teknoloji-elestirisi/203814",
-      "title": "Uysal’dan iktidara ekonomi ve teknoloji eleştirisi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-19T06:06:26.487Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmwtMGtxT3RYRW9ELXlIR1dMc0dXZDZNZnpadUJjTkNKTW1TeS0yUGFFME5COFllSVAwSDNVZmpJRFFCYndLY1BKNUxNcnB0b2hKSHdlMnV6NG0tejhIMnR4TVl4eXhIMS1Tb2FHdDc4VEZwOEFTbi1oRExZd3R6b3p5blFTZldLaVVldHJjMVR6dkhGTWkzTFhjRdIBqAFBVV95cUxPWTVQaW1sckxOVzV1dmZkdHBBenRzLW1EUk1FMTVLeG1ZTHpNcDlTcnhCVU90emZhX3gyaXhPSnFGWUVpS3g3VlpFUzR0djd5WDVIaXdySmE5VWxweDBYYkZNSHg1RkNmWnplb1d2eENBZ29PTTMyNEVQUzljTG01S3VoaExQRDdIRlRrUHBFcWhDNW9rX0ViVW9LdGhweEpVUk9jUFV4dlU?oc=5",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmwtMGtxT3RYRW9ELXlIR1dMc0dXZDZNZnpadUJjTkNKTW1TeS0yUGFFME5COFllSVAwSDNVZmpJRFFCYndLY1BKNUxNcnB0b2hKSHdlMnV6NG0tejhIMnR4TVl4eXhIMS1Tb2FHdDc4VEZwOEFTbi1oRExZd3R6b3p5blFTZldLaVVldHJjMVR6dkhGTWkzTFhjRdIBqAFBVV95cUxPWTVQaW1sckxOVzV1dmZkdHBBenRzLW1EUk1FMTVLeG1ZTHpNcDlTcnhCVU90emZhX3gyaXhPSnFGWUVpS3g3VlpFUzR0djd5WDVIaXdySmE5VWxweDBYYkZNSHg1RkNmWnplb1d2eENBZ29PTTMyNEVQUzljTG01S3VoaExQRDdIRlRrUHBFcWhDNW9rX0ViVW9LdGhweEpVUk9jUFV4dlU?oc=5",
       "title": "Uzunköprü'de Alkollü Sürücü Trafik Uygulamasına Takıldı",
@@ -3181,6 +3163,26 @@
       "skipReason": "handled_by_dedicated_module",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-26T04:06:23.780Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/1-amatorde-erteleme-maci-kircasalihte/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=1-amatorde-erteleme-maci-kircasalihte",
+      "link": "https://hudutgazetesi.com/spor/1-amatorde-erteleme-maci-kircasalihte/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=1-amatorde-erteleme-maci-kircasalihte",
+      "title": "1.Amatör’de erteleme maçı Kırcasalih’te",
+      "cardTitle": "Kırcasalih'te Erteleme Maçı Heyecanı Yaşanacak",
+      "snippet": "Edirne 1. Amatör Futbol Ligi’nde ilk yarı programı A Grubu’nda yarın Kırcasalih – B. Gerdelli takımları arasında oynanacak erteleme maçı ile",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T05:06:29.512Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/gelisim-liginde-8-mactan-6si-deplasmanda/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=gelisim-liginde-8-mactan-6si-deplasmanda",
+      "link": "https://hudutgazetesi.com/spor/gelisim-liginde-8-mactan-6si-deplasmanda/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=gelisim-liginde-8-mactan-6si-deplasmanda",
+      "title": "Gelişim Ligi’nde 8 maçtan 6’sı deplasmanda",
+      "cardTitle": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-26T05:06:34.855Z"
     }
   ],
   "usedImageHashes": [
@@ -3199,5 +3201,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T04:06:24.359Z"
+  "lastUpdated": "2026-12-26T05:06:35.630Z"
 }
