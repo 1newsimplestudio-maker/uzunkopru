@@ -1,46 +1,6 @@
 {
   "published": [
     {
-      "key": "e8ecb7d0486bd899",
-      "link": "https://www.facebook.com/edirneninsesi22",
-      "title": "Klimalarda Düzenli Bakım Isıtma Performansını Artırıyor",
-      "cardTitle": "Klima Bakımı Kışın Verimliliği Artırıyor",
-      "snippet": "Klimalarda Düzenli Bakım Isıtma Performansını Artırıyor https://www.edirneninsesi.com.tr/klimalarda-duzenli-bakim-isitma-performansini-artir",
-      "visualMode": "custom_card",
-      "source": "Edirne'nin Sesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T08:06:08.129Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-unesco-dunya-mirasi-ve-selimiye-camisi-konferansi-tezyinat-uyarisi-dikkat-cekti/107033",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-unesco-dunya-mirasi-ve-selimiye-camisi-konferansi-tezyinat-uyarisi-dikkat-cekti/107033",
-      "title": "Edirne’de “UNESCO Dünya Mirası ve Selimiye Camisi” Konferansı: Tezyinat Uyarısı Dikkat Çekti",
-      "cardTitle": "Selimiye Camisi ve Mimari Dehası Konferansta Anlatıldı",
-      "snippet": "Trakya Üniversitesi Öğretim Üyesi Dr. Esin Benian, Edirne’de düzenlenen konferansta Mimar Sinan’ın Selimiye Camisi’ndeki mimari dehasını anl",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T08:06:14.319Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-5-bin-813-kisi-sorgulandi-duzensiz-gocmen-ve-aranan-4-kisi-yakalandi/107035",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-5-bin-813-kisi-sorgulandi-duzensiz-gocmen-ve-aranan-4-kisi-yakalandi/107035",
-      "title": "Edirne’de 5 Bin 813 Kişi Sorgulandı: Düzensiz Göçmen ve Aranan 4 Kişi Yakalandı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "source": "Edirne Ahval",
-      "publishedAt": "2026-12-19T08:06:17.268Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaUpyVWFpelJfZlprV2w4SEJCcEllZGdTTWtXanhVdGJCMEg4aFZaVnp2UWYxZXVBQlNEWEczdXpxMlJuM0tsNUR1S1lPVkp4c2tuTGZfYkRDQjJKeU1BUmt6UnlPbXp5VzJZNUZtMDhSQkItVnJ1b3JLMS1nbXNnNzZrMnFKR0o2NjRjd2V5UWp0S2VVbzdWSnVMV0hjM2xkVk1vTXJB0gGzAUFVX3lxTE5jZEk4bmN1YVcwVnJjbXVYTlF0UXBNTjBnSmx2S2pLUVJwSjR2NW9mSzhqTXJFVUdYeHRVN0x5c3RleDdnOVpiQnNYbmxPU3ZRdkd5T2pEbUx3WXlaaVRtRFNpT2pTb051aTlfZlpVaE5lcEFlYWRFbDNtTXJ3VHlZX1lIRThaeV9Ua0tWd3VETVY4blQ4WGJTNDFpUzRmbmZnMi14RVlLVXpZbTFNNXphVC1V?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaUpyVWFpelJfZlprV2w4SEJCcEllZGdTTWtXanhVdGJCMEg4aFZaVnp2UWYxZXVBQlNEWEczdXpxMlJuM0tsNUR1S1lPVkp4c2tuTGZfYkRDQjJKeU1BUmt6UnlPbXp5VzJZNUZtMDhSQkItVnJ1b3JLMS1nbXNnNzZrMnFKR0o2NjRjd2V5UWp0S2VVbzdWSnVMV0hjM2xkVk1vTXJB0gGzAUFVX3lxTE5jZEk4bmN1YVcwVnJjbXVYTlF0UXBNTjBnSmx2S2pLUVJwSjR2NW9mSzhqTXJFVUdYeHRVN0x5c3RleDdnOVpiQnNYbmxPU3ZRdkd5T2pEbUx3WXlaaVRtRFNpT2pTb051aTlfZlpVaE5lcEFlYWRFbDNtTXJ3VHlZX1lIRThaeV9Ua0tWd3VETVY4blQ4WGJTNDFpUzRmbmZnMi14RVlLVXpZbTFNNXphVC1V?oc=5",
-      "title": "Uzunköprü'de Acı Kayıp! Mehmet Yücekök Son Yolculuğuna Uğurlandı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-19T09:06:21.041Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/edirne-de-guney-cevre-yolu-aydinlaniyor-229556",
       "link": "https://www.batiekspres.com/edirne/edirne-de-guney-cevre-yolu-aydinlaniyor-229556",
       "title": "‎Edirne’de Güney Çevre Yolu Aydınlanıyor",
@@ -3185,6 +3145,44 @@
       "skipReason": "incomplete_5n1k",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-26T08:06:26.424Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGt4cnRubzFBYXY4dTZHUVN3ZXd2cVo5UjFKM3VRWDRNV1hzSFhIc2pwVndzVlp3VkM4Y2xpNDB6OFpIck5yMk8tajV3MkVYTVNqcEVRMVFOdS1PcnBVM1FZVkw5RFV0b1NKeDVkX3BlY3JqdElyaHZpYmFXVmpQdA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGt4cnRubzFBYXY4dTZHUVN3ZXd2cVo5UjFKM3VRWDRNV1hzSFhIc2pwVndzVlp3VkM4Y2xpNDB6OFpIck5yMk8tajV3MkVYTVNqcEVRMVFOdS1PcnBVM1FZVkw5RFV0b1NKeDVkX3BlY3JqdElyaHZpYmFXVmpQdA?oc=5",
+      "title": "‘Meriç ve Uzunköprü’nün geleceği tehlikede!’",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-26T09:06:03.656Z"
+    },
+    {
+      "key": "2f64ddfc56c3242b",
+      "link": "https://www.facebook.com/edirnegazetem",
+      "title": "Bocuk Gecesi 29 Ocak’ta",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Edirne Gazetesi",
+      "publishedAt": "2026-12-26T09:06:07.697Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirne-valiliginden-firtina-uyarisi-hizi-75-kilometreyi-bulacak/107206",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirne-valiliginden-firtina-uyarisi-hizi-75-kilometreyi-bulacak/107206",
+      "title": "Edirne Valiliğinden Fırtına Uyarısı: Hızı 75 Kilometreyi Bulacak!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-26T09:06:11.822Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-istiklal-marsi-sairi-mehmet-akif-ersoy-anildi/107208",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-istiklal-marsi-sairi-mehmet-akif-ersoy-anildi/107208",
+      "title": "Edirne’de İstiklal Marşı Şairi Mehmet Akif Ersoy Anıldı",
+      "cardTitle": "Mehmet Akif Ersoy Edirne'de Anıldı",
+      "snippet": "Edirne'de Mehmet Akif Ersoy'un hayatı ve edebi kişiliği anlatıldı",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T09:06:20.775Z"
     }
   ],
   "usedImageHashes": [
@@ -3203,5 +3201,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T08:06:27.135Z"
+  "lastUpdated": "2026-12-26T09:06:21.202Z"
 }
