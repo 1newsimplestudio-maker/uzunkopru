@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/havsa-da-yapimi-suren-kur-an-kursu-insaatina-inceleme-229490",
-      "link": "https://www.batiekspres.com/edirne/havsa-da-yapimi-suren-kur-an-kursu-insaatina-inceleme-229490",
-      "title": "Havsa’da Yapımı Süren Kur’an Kursu İnşaatına İnceleme",
-      "cardTitle": "Havsa'da Yapımı Süren Kur'an Kursu İncelendi",
-      "snippet": "Edirne İl Müftüsü Burhan Çakır ve Süloğlu İlçe Müftüsü Necat Şimşek, Havsa’da yapımı devam eden Kur’an kursu inşaatını ziyaret ederek çalışm",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T07:06:08.783Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/edirnede-8-duzensiz-gocmen-ve-aranan-4-kisi-yakalandi/203870",
-      "link": "https://edirnesonhaber.com/edirnede-8-duzensiz-gocmen-ve-aranan-4-kisi-yakalandi/203870",
-      "title": "Edirne'de 8 düzensiz göçmen ve aranan 4 kişi yakalandı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-19T07:06:11.162Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/kose-den-suloglu-nda-hayvancilik-isletmesine-ziyaret-229484",
       "link": "https://www.batiekspres.com/edirne/kose-den-suloglu-nda-hayvancilik-isletmesine-ziyaret-229484",
       "title": "‎Köse’den Süloğlu’nda Hayvancılık İşletmesine Ziyaret",
@@ -3185,6 +3165,26 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-2.5-flash",
       "publishedAt": "2026-12-26T06:06:40.874Z"
+    },
+    {
+      "key": "6e0918b450eb6a01",
+      "link": "https://www.facebook.com/edirnetarimorman",
+      "title": "🌿 Kaymakam Adayı Emrecan Elmas’tan İl Müdürlüğümüze Ziyaret 🌾",
+      "cardTitle": "SKIPPED",
+      "skipReason": "routine_protocol_visit",
+      "source": "Edirne İl Tarım ve Orman Müdürlüğü",
+      "publishedAt": "2026-12-26T07:05:55.981Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/kesan-da-elektronik-atiklar-geri-donusume-kazandiriliyor-231008",
+      "link": "https://www.batiekspres.com/edirne/kesan-da-elektronik-atiklar-geri-donusume-kazandiriliyor-231008",
+      "title": "Keşan’da Elektronik Atıklar Geri Dönüşüme Kazandırılıyor",
+      "cardTitle": "Keşan'da Elektronik Atıklar Geri Dönüşüme Kazandırılıyor",
+      "snippet": "Keşan Belediyesi, elektronik atıkların çevreye zarar vermesini önlemek ve doğal kaynakların korunmasına katkı sağlamak amacıyla toplama çalı",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T07:06:03.407Z"
     }
   ],
   "usedImageHashes": [
@@ -3203,5 +3203,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T06:06:41.707Z"
+  "lastUpdated": "2026-12-26T07:06:04.169Z"
 }
