@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "https://edirnesonhaber.com/edirnede-uluslararasi-ogrenciler-kuran-i-kerimi-guzel-okuma-yarismasi-duzenlendi/204212",
-      "link": "https://edirnesonhaber.com/edirnede-uluslararasi-ogrenciler-kuran-i-kerimi-guzel-okuma-yarismasi-duzenlendi/204212",
-      "title": "Edirne'de, Uluslararası Öğrenciler Kur'an-ı Kerim'i Güzel Okuma Yarışması düzenlendi",
-      "cardTitle": "Selimiye'de Uluslararası Kur'an-ı Kerim Güzel Okuma Yarışması Düzenlendi",
-      "snippet": "EDİRNE (AA) - Edirne'de, Selimiye Camisi'nde, Trakya Üniversitesinde eğitim gören uluslararası öğrencilerin katıldığı \"Uluslararası Öğrencil",
-      "visualMode": "custom_card",
-      "source": "Edirne Sonhaber",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T21:05:54.337Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMi1vTjNnejR6MGRzRlZlbmY0dnJrclByZFVpaU53ZlVJakE5TXhWcWNiVEYwWnlXSmM2d0VERmhKbmgyOGRJeEt2YlpvOXVEN01zSXhqRVdzNGZRdm1kS3ZMZTh6aERKOHk0MS0wSDE1bTA1N19aRGktRkNQbzZYMXFyVU5VNjNpdG5yYy1acUtzMmRmZmfSAaMBQVVfeXFMTkxOLWIzTFAyWEtwQXpMeW1WbWI1b1llaVF6OXBxcndYRUpDS05OUXgyTFBxdGpKTUFrOXBNdE1rNDJ1ZE9SU1NvRnp1MEZUdW96VUdILUozQ0FvM1l6RC13X05mc3J2Ujl5SmtFWjZNLXV4MmY4bmhrb183RmlrQkdoZnJnanBMNHMtQzlYaldlOGc5Zk9NN2ZPVHA5OFAyZ25Iaw?oc=5",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMi1vTjNnejR6MGRzRlZlbmY0dnJrclByZFVpaU53ZlVJakE5TXhWcWNiVEYwWnlXSmM2d0VERmhKbmgyOGRJeEt2YlpvOXVEN01zSXhqRVdzNGZRdm1kS3ZMZTh6aERKOHk0MS0wSDE1bTA1N19aRGktRkNQbzZYMXFyVU5VNjNpdG5yYy1acUtzMmRmZmfSAaMBQVVfeXFMTkxOLWIzTFAyWEtwQXpMeW1WbWI1b1llaVF6OXBxcndYRUpDS05OUXgyTFBxdGpKTUFrOXBNdE1rNDJ1ZE9SU1NvRnp1MEZUdW96VUdILUozQ0FvM1l6RC13X05mc3J2Ujl5SmtFWjZNLXV4MmY4bmhrb183RmlrQkdoZnJnanBMNHMtQzlYaldlOGc5Zk9NN2ZPVHA5OFAyZ25Iaw?oc=5",
       "title": "Uzunköprü'de Acı Kayıp! Şevki Koca Hayatını Kaybetti",
@@ -3197,6 +3186,15 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-26T15:06:27.462Z"
+    },
+    {
+      "key": "f4b4506b25febf21",
+      "link": "https://www.facebook.com/kesanbeltr",
+      "title": "İlçemiz genelinde budama seferberliği",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Keşan Belediyesi",
+      "publishedAt": "2026-12-26T16:06:11.140Z"
     }
   ],
   "usedImageHashes": [
@@ -3215,5 +3213,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T15:06:27.983Z"
+  "lastUpdated": "2026-12-26T16:06:11.760Z"
 }
