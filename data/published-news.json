@@ -1,35 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/edirneli-gozlukcuden-sisli-havadaki-kazalara-karsi-cam-onerisi-229607",
-      "link": "https://www.batiekspres.com/edirne/edirneli-gozlukcuden-sisli-havadaki-kazalara-karsi-cam-onerisi-229607",
-      "title": "‎Edirneli Gözlükçüden Sisli Havadaki Kazalara Karşı Cam Önerisi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-19T12:05:55.241Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0xFSjRPLUF6aVdudW1HY0FVNXdRYW9FMUNSUTVHNm0xWVdCa1hUZHlUMU9MQ09yc0RDY21TbkRFM0tNRElPd2ZuRmFjVEpfNjIzMVdDMnlvcWRBUExQaTJyVk0wYlFEVG15TGtZUTBVSTh5MEgySVJUSGd5T2d6VDdCN3pBUF9nTWRHTUx2eFF3MGotcnBkWHQ3TDdFMnl4VlB6eFF30gGzAUFVX3lxTFBqM19vT0pvRm9ySHlodEZWSXJzZVpla2ppQ0dVVmRGa1h4M0dlNS0yemhCazh5cWs5OGZwbnVMOUlpd1Z5VnlsRGNqVUpyZWZ4d1Q4UWVuWmxuR2pEdEgzTHNfNEtFeGtYU0NXbGdodXJLWW5VSVlTVVZGb3poc19fc0g1NzdHcDlxQW9SYUVveVdiRnFuYjR0Z2xUaGdPT2NMQnFjd1A4Wks2cDZkWDJoMEx3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0xFSjRPLUF6aVdudW1HY0FVNXdRYW9FMUNSUTVHNm0xWVdCa1hUZHlUMU9MQ09yc0RDY21TbkRFM0tNRElPd2ZuRmFjVEpfNjIzMVdDMnlvcWRBUExQaTJyVk0wYlFEVG15TGtZUTBVSTh5MEgySVJUSGd5T2d6VDdCN3pBUF9nTWRHTUx2eFF3MGotcnBkWHQ3TDdFMnl4VlB6eFF30gGzAUFVX3lxTFBqM19vT0pvRm9ySHlodEZWSXJzZVpla2ppQ0dVVmRGa1h4M0dlNS0yemhCazh5cWs5OGZwbnVMOUlpd1Z5VnlsRGNqVUpyZWZ4d1Q4UWVuWmxuR2pEdEgzTHNfNEtFeGtYU0NXbGdodXJLWW5VSVlTVVZGb3poc19fc0g1NzdHcDlxQW9SYUVveVdiRnFuYjR0Z2xUaGdPT2NMQnFjd1A4Wks2cDZkWDJoMEx3?oc=5",
-      "title": "Uzunköprü'de Avcı Ailesinin Acı Günü! Şen Avcı Hayatını Kaybetti",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-19T13:05:43.669Z"
-    },
-    {
-      "key": "03ec8a09325b13a4",
-      "link": "https://www.facebook.com/UzunkopruHurGazete",
-      "title": "UZUNKÖPRÜ’DE DÜŞÜK VOLTAJ VATANDAŞI CANINDAN BEZDİRDİ!",
-      "cardTitle": "Uzunköprü'de Düşük Voltaj Vatandaşı İsyan Ettirdi",
-      "snippet": "UZUNKÖPRÜ’DE DÜŞÜK VOLTAJ VATANDAŞI CANINDAN BEZDİRDİ! Uzunköprü’de çarşı merkezinde, özellikle Hayrabolu Caddesi’nde yaşanan düşük elektrik",
-      "visualMode": "custom_card",
-      "source": "Hür Gazete",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T14:06:08.840Z"
-    },
-    {
       "key": "https://edirnesonhaber.com/batum-yeni-anayasa-icin-once-hukuka-uyumali/204148",
       "link": "https://edirnesonhaber.com/batum-yeni-anayasa-icin-once-hukuka-uyumali/204148",
       "title": "Batum, “Yeni anayasa için önce hukuka uyumalı”",
@@ -3185,6 +3156,37 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-26T12:06:44.609Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczU4OWtzRkZaQ1lycFduSlY5VmNjVmdKMzhoZmtzUzlmdWpSZHV4WURZN3hJQUIyMl9mMzRZWnZtX0RJSGdmQ0xJRDVYcTMzQkZtVU9TVF9sNEp6TkplcVBuV0k1RWEzejFOTklMT2k1ZnFVYXo5dmItaE1TVTRfTkVzUGItczFoMlc1THUwVzRMSmV1dG0yeDNrM1hQVDkwYUdMMWVBS2s2d9IBtwFBVV95cUxOV3RPWjhtSFBmN0I3ZXZIUE1DY1hLZjd0VW1BeV9hYkkxa0d4cUNib3JkdEhpSEZ1V1hnRFZQY2lTZmstajFXRURBcExtNFc2dXZBOGpaZV9qOVpnSU5ST3BFWVFoS2hHdkk3QnF0amhXR1Bnb0JtZ2MtWGFSNDJFQmRmUVZ1WjFjTUVuY3BsQmlUWFR2MlFGM3VzVnA2SVU3SWQxVWZINlVTd01SNk4xZU9ua3FBMWM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczU4OWtzRkZaQ1lycFduSlY5VmNjVmdKMzhoZmtzUzlmdWpSZHV4WURZN3hJQUIyMl9mMzRZWnZtX0RJSGdmQ0xJRDVYcTMzQkZtVU9TVF9sNEp6TkplcVBuV0k1RWEzejFOTklMT2k1ZnFVYXo5dmItaE1TVTRfTkVzUGItczFoMlc1THUwVzRMSmV1dG0yeDNrM1hQVDkwYUdMMWVBS2s2d9IBtwFBVV95cUxOV3RPWjhtSFBmN0I3ZXZIUE1DY1hLZjd0VW1BeV9hYkkxa0d4cUNib3JkdEhpSEZ1V1hnRFZQY2lTZmstajFXRURBcExtNFc2dXZBOGpaZV9qOVpnSU5ST3BFWVFoS2hHdkk3QnF0amhXR1Bnb0JtZ2MtWGFSNDJFQmRmUVZ1WjFjTUVuY3BsQmlUWFR2MlFGM3VzVnA2SVU3SWQxVWZINlVTd01SNk4xZU9ua3FBMWM?oc=5",
+      "title": "Uzunköprü'den İl Birinciliği Başarısı! Hazal'ın Eseri Zirveye Çıktı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-26T13:05:50.306Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/meric-nehrinden-barajlara-su-takviyesi-suruyor/107217",
+      "link": "https://www.edirneahval.com/edirne-haberler/meric-nehrinden-barajlara-su-takviyesi-suruyor/107217",
+      "title": "Meriç Nehri'nden Barajlara Su Takviyesi Sürüyor",
+      "cardTitle": "Meriç Nehri Suları Barajlara Aktarılıyor",
+      "snippet": "Sulama sahalarına su sağlayan Hamzadere, Yenikarpuzlu, Sultanköy ve Altınyazı barajlarının Meriç Nehri'nden suyla doldurulması çalışmaları a",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T13:05:57.840Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-13-ulkeden-ogrenciler-gazze-icin-tek-yurek-oldu/107219",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-13-ulkeden-ogrenciler-gazze-icin-tek-yurek-oldu/107219",
+      "title": "Edirne’de 13 Ülkeden Öğrenciler Gazze İçin Tek Yürek Oldu",
+      "cardTitle": "Uluslararası Öğrencilerden Gazze'ye Destek Kermesi",
+      "snippet": "Endonezya’dan Kosova’ya 13 Farklı Ülkeden Gazze’ye Destek",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T13:06:06.038Z"
     }
   ],
   "usedImageHashes": [
@@ -3203,5 +3205,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T12:06:45.503Z"
+  "lastUpdated": "2026-12-26T13:06:06.616Z"
 }
