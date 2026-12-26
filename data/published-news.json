@@ -1,37 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/edirne-haberler/batumdan-edirnede-yeni-anayasa-mesaji-su-anda-mumkun-degil/107052",
-      "link": "https://www.edirneahval.com/edirne-haberler/batumdan-edirnede-yeni-anayasa-mesaji-su-anda-mumkun-degil/107052",
-      "title": "Batum’dan Edirne’de Yeni Anayasa Mesajı: “Şu Anda Mümkün Değil”",
-      "cardTitle": "Edirne Barosu'ndan Anayasa Konferansı: \"Mevcut Koşullarda Mümkün Değil\"",
-      "snippet": "Edirne Barosu tarafından düzenlenen “Yeni Anayasa Tartışmaları ve Nedenleri” konulu konferansta hukukçular ve vatandaşlarla bir araya gelen ",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T17:06:00.930Z"
-    },
-    {
-      "key": "d36aaa70bff52785",
-      "link": "https://www.facebook.com/kesanbeltr",
-      "title": "Mali Müşavirler ve Muhasebeciler Birliği Derneği Keşan Şubesi’nin geleneksel kahvaltısında meslek mensupları ile buluştuk.",
-      "cardTitle": "Keşan'da Mali Müşavirler Kahvaltıda Buluştu",
-      "snippet": "Mali Müşavirler ve Muhasebeciler Birliği Derneği Keşan Şubesi’nin geleneksel kahvaltısında meslek mensupları ile buluştuk. Mesleki sorumlulu",
-      "visualMode": "original_photo",
-      "source": "Keşan Belediyesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T18:06:20.868Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/muftu-cakirdan-din-gorevlilerine-onemli-mesajlar/107043",
-      "link": "https://www.edirneahval.com/edirne-haberler/muftu-cakirdan-din-gorevlilerine-onemli-mesajlar/107043",
-      "title": "Müftü Çakır’dan Din Görevlilerine Önemli Mesajlar",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "source": "Edirne Ahval",
-      "publishedAt": "2026-12-19T18:06:23.909Z"
-    },
-    {
       "key": "https://edirnesonhaber.com/edirnede-uluslararasi-ogrenciler-kuran-i-kerimi-guzel-okuma-yarismasi-duzenlendi/204212",
       "link": "https://edirnesonhaber.com/edirnede-uluslararasi-ogrenciler-kuran-i-kerimi-guzel-okuma-yarismasi-duzenlendi/204212",
       "title": "Edirne'de, Uluslararası Öğrenciler Kur'an-ı Kerim'i Güzel Okuma Yarışması düzenlendi",
@@ -3195,6 +3164,39 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-26T14:06:51.006Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/mubadil-ve-muhacir-kavramlari-dogru-kullanilmali-231179",
+      "link": "https://www.batiekspres.com/edirne/mubadil-ve-muhacir-kavramlari-dogru-kullanilmali-231179",
+      "title": "“Mübadil ve Muhacir Kavramları Doğru Kullanılmalı”",
+      "cardTitle": "Mübadil ve Muhacir Kavramları Ele Alındı",
+      "snippet": "Edirne'de bugün Yerel Tarih Grubu'nun daveti ile Prof. Dr. Elçin Macar, tarafından Türk-Yunan nüfus mübadelesi anlatıldı. Macar, ‘mübadil’ v",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T15:06:13.012Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-siyer-i-nebi-yarismasi-duzenlendi-231176",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-siyer-i-nebi-yarismasi-duzenlendi-231176",
+      "title": "Edirne'de Siyer-İ Nebi Yarışması Düzenlendi",
+      "cardTitle": "Edirne'de Siyer-i Nebi Yarışması Yoğun İlgi Gördü",
+      "snippet": "Anadolu Gençlik Derneği (AGD) tarafından Türkiye genelinde düzenlenen Siyer-i Nebi Yarışması, Edirne'de gerçekleştirildi. AGD Edirne Şube Ba",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T15:06:20.116Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-kuzey-makedonya-turkce-egitim-bayrami-kutlandi-231173",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-kuzey-makedonya-turkce-egitim-bayrami-kutlandi-231173",
+      "title": "Edirne'de Kuzey Makedonya Türkçe Eğitim Bayramı Kutlandı",
+      "cardTitle": "Edirne'de Türkçe Eğitim Bayramı Uluslararası Öğrencilerle Kutlandı",
+      "snippet": "Trakya Uluslararası Öğrenci Derneği tarafından Kuzey Makedonya'da yaşayan Türklerin milli bayramı Türkçe Eğitim Bayramı dolayısıyla Edirne'd",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T15:06:27.462Z"
     }
   ],
   "usedImageHashes": [
@@ -3213,5 +3215,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T14:06:51.899Z"
+  "lastUpdated": "2026-12-26T15:06:27.983Z"
 }
