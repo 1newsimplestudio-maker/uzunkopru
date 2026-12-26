@@ -1,48 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/kose-den-suloglu-nda-hayvancilik-isletmesine-ziyaret-229484",
-      "link": "https://www.batiekspres.com/edirne/kose-den-suloglu-nda-hayvancilik-isletmesine-ziyaret-229484",
-      "title": "‎Köse’den Süloğlu’nda Hayvancılık İşletmesine Ziyaret",
-      "cardTitle": "Süloğlu'nda Hayvancılık İşletmesi Ziyaret Edildi",
-      "snippet": "‎Edirne İl Tarım ve Orman Müdürü İslam Köse, Süloğlu ilçesine bağlı Domurcalı Köyü’nde büyükbaş ve küçükbaş hayvan yetiştiriciliği yapan Ahm",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T07:06:17.034Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/enez-de-balikci-teknelerine-denetim-229469",
-      "link": "https://www.batiekspres.com/edirne/enez-de-balikci-teknelerine-denetim-229469",
-      "title": "Enez’de Balıkçı Teknelerine Denetim",
-      "cardTitle": "ENEZ'DE BALIKÇI TEKNELERİNE KAPSAMLI DENETİM",
-      "snippet": "Edirne’nin Enez ilçesinde ticari balıkçı teknelerine yönelik ortak denetimler gerçekleştirildi. Enez Balıkçı Barınakları’nda yapılan denetim",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T07:06:23.579Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbXhNckRHM1lKbnR5U284MkVRQnZPZER4QU1yRFpFUzRCWGJmNGZ6SkdsYjY4WmtvcC1qOGgwaVhPQ1dMSzNuTlZqdEgxajlzZ0pOX0c5Ym9DM3o4Y0RXTk5ZMVdWZVF6ckVxZjFqVXhNY3VtcVhtVGMtLWhmZTluM3VnN25lekxaSFHSAZcBQVVfeXFMUEtSZjJSTGRENjBlQ3JVZEFxSTVnX0R2Ql90RlE5a0xZRVFHWFJ4N0Rubk50LUJkekcwcXRvX0pMNXgtUmRSU1FEY01xcHE2TS1CZGt6MndfZnZlandIS1loc2tUWWNXNTVVOUVsQnppcDJfbTZ3YWNhWHpncHJzdFZFUlRfZ0pCZnJyRk04eGZjX0tRVGRCaw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbXhNckRHM1lKbnR5U284MkVRQnZPZER4QU1yRFpFUzRCWGJmNGZ6SkdsYjY4WmtvcC1qOGgwaVhPQ1dMSzNuTlZqdEgxajlzZ0pOX0c5Ym9DM3o4Y0RXTk5ZMVdWZVF6ckVxZjFqVXhNY3VtcVhtVGMtLWhmZTluM3VnN25lekxaSFHSAZcBQVVfeXFMUEtSZjJSTGRENjBlQ3JVZEFxSTVnX0R2Ql90RlE5a0xZRVFHWFJ4N0Rubk50LUJkekcwcXRvX0pMNXgtUmRSU1FEY01xcHE2TS1CZGt6MndfZnZlandIS1loc2tUWWNXNTVVOUVsQnppcDJfbTZ3YWNhWHpncHJzdFZFUlRfZ0pCZnJyRk04eGZjX0tRVGRCaw?oc=5",
-      "title": "Uzunköprü'den Spor Arenasında Çifte Başarı!",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-19T08:05:48.515Z"
-    },
-    {
-      "key": "a4c21bbc7ec58972",
-      "link": "https://www.facebook.com/edirnegazetem",
-      "title": "15 sağlık çalışanına Hastane Afet Timi eğitimi verildi",
-      "cardTitle": "Sağlık Çalışanlarına Afet Timi Eğitimi Verildi",
-      "snippet": "15 sağlık çalışanına Hastane Afet Timi eğitimi verildi Edirne'de hastanelerin afet ve acil durumlara müdahale kapasitesinin artırılması amac",
-      "visualMode": "custom_card",
-      "source": "Edirne Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T08:05:57.121Z"
-    },
-    {
       "key": "e8ecb7d0486bd899",
       "link": "https://www.facebook.com/edirneninsesi22",
       "title": "Klimalarda Düzenli Bakım Isıtma Performansını Artırıyor",
@@ -3185,6 +3143,48 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-26T07:06:03.407Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/cumartesi-pazari-gune-sakin-basladi-231050",
+      "link": "https://www.batiekspres.com/edirne/cumartesi-pazari-gune-sakin-basladi-231050",
+      "title": "Cumartesi Pazarı Güne Sakin Başladı",
+      "cardTitle": "Cumartesi Pazarı'nda Beklenen Yılbaşı Yoğunluğu Yaşanmadı",
+      "snippet": "Edirne’de her hafta cumartesi günü kurulan halk pazarı, yeni yıl öncesinde beklenen hareketliliğe ulaşamadı. Edirne’de cumartesi günleri kur",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T08:06:11.044Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-okul-sporlari-hentbol-yildiz-il-birinciligi-musabakalari-tamamlandi-231038",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-okul-sporlari-hentbol-yildiz-il-birinciligi-musabakalari-tamamlandi-231038",
+      "title": "Edirne'de Okul Sporları Hentbol Yıldız İl Birinciliği Müsabakaları Tamamlandı",
+      "cardTitle": "Hentbol Yıldız İl Birinciliği Müsabakaları Sona Erdi",
+      "snippet": "Edirne'de Okul Sporları Hentbol Yıldız Kız-Erkek İl Birinciliği müsabakaları sona erdi. Edirne Gençlik ve Spor İl Müdürlüğünden yapılan açık",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T08:06:17.729Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirneli-fotografci-ulgudur-den-yuzyillik-bakis-sunumu-231035",
+      "link": "https://www.batiekspres.com/edirne/edirneli-fotografci-ulgudur-den-yuzyillik-bakis-sunumu-231035",
+      "title": "Edirneli Fotoğrafçı Ülgüdür'den \"Yüzyıllık Bakış\" Sunumu",
+      "cardTitle": "Edirne'nin Tarihi Değişimi 'Yüzyıllık Bakış'ta Buluştu",
+      "snippet": "Edirne Fotoğraf Sanatı Derneği (EFOD) 45. Yıl Sunumları kapsamında fotoğrafçı Turhan Ülgüdür, \"Yüzyıllık Bakış\" başlıklı sunumda eski ve yen",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-26T08:06:23.850Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/kaymakam-adayi-elmas-tan-edirne-il-tarim-mudurlugune-ziyaret-230996",
+      "link": "https://www.batiekspres.com/edirne/kaymakam-adayi-elmas-tan-edirne-il-tarim-mudurlugune-ziyaret-230996",
+      "title": "Kaymakam Adayı Elmas’tan Edirne İl Tarım Müdürlüğüne Ziyaret",
+      "cardTitle": "SKIPPED",
+      "skipReason": "incomplete_5n1k",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-26T08:06:26.424Z"
     }
   ],
   "usedImageHashes": [
@@ -3203,5 +3203,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T07:06:04.169Z"
+  "lastUpdated": "2026-12-26T08:06:27.135Z"
 }
