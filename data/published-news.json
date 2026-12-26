@@ -1,35 +1,6 @@
 {
   "published": [
     {
-      "key": "https://hudutgazetesi.com/spor/birinci-amatorde-7-mac-var/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=birinci-amatorde-7-mac-var",
-      "link": "https://hudutgazetesi.com/spor/birinci-amatorde-7-mac-var/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=birinci-amatorde-7-mac-var",
-      "title": "Birinci Amatörde 7 maç var",
-      "cardTitle": "SKIPPED",
-      "skipReason": "handled_by_dedicated_module",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-19T06:06:09.291Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/edirnede-uluslararasi-ogrencilerden-il-goc-idaresine-ziyaret/203833",
-      "link": "https://edirnesonhaber.com/edirnede-uluslararasi-ogrencilerden-il-goc-idaresine-ziyaret/203833",
-      "title": "Edirne'de uluslararası öğrencilerden İl Göç İdaresine ziyaret",
-      "cardTitle": "SKIPPED",
-      "skipReason": "protocol_visit",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-19T06:06:11.541Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/trakya-universitesinde-koruyucu-aile-farkindalik-semineri-duzenlendi-229424",
-      "link": "https://www.batiekspres.com/gundem/trakya-universitesinde-koruyucu-aile-farkindalik-semineri-duzenlendi-229424",
-      "title": "Trakya Üniversitesinde Koruyucu Aile Farkındalık Semineri Düzenlendi",
-      "cardTitle": "Trakya Üniversitesinde Koruyucu Aile Farkındalık Semineri Düzenlendi",
-      "snippet": "Trakya Üniversitesi Mimarlık Fakültesinde, koruyucu aile hizmet modeli ve çocukların gelişimindeki önemine dikkat çekmek amacıyla “Koruyucu ",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-19T06:06:19.647Z"
-    },
-    {
       "key": "https://hudutgazetesi.com/yazarlar/komsuluklar/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=komsuluklar",
       "link": "https://hudutgazetesi.com/yazarlar/komsuluklar/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=komsuluklar",
       "title": "KOMŞULUKLAR",
@@ -3183,6 +3154,33 @@
       "skipReason": "too_short_stub",
       "source": "Önadım Gazetesi",
       "publishedAt": "2026-12-26T00:06:37.493Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/tuden-balikesirde-tanitim/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=tuden-balikesirde-tanitim",
+      "link": "https://hudutgazetesi.com/guncel/tuden-balikesirde-tanitim/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=tuden-balikesirde-tanitim",
+      "title": "TÜ’den Balıkesir’de tanıtım",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-26T04:06:14.071Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/edirnenin-pgldeki-3-takimi-da-deplasmanda/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnenin-pgldeki-3-takimi-da-deplasmanda",
+      "link": "https://hudutgazetesi.com/spor/edirnenin-pgldeki-3-takimi-da-deplasmanda/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnenin-pgldeki-3-takimi-da-deplasmanda",
+      "title": "Edirne’nin PGL’deki 3 takımı da deplasmanda",
+      "cardTitle": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-26T04:06:19.257Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/salda-devre-molasi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=salda-devre-molasi",
+      "link": "https://hudutgazetesi.com/spor/salda-devre-molasi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=salda-devre-molasi",
+      "title": "SAL’da devre molası",
+      "cardTitle": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-26T04:06:23.780Z"
     }
   ],
   "usedImageHashes": [
@@ -3201,5 +3199,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T00:06:38.173Z"
+  "lastUpdated": "2026-12-26T04:06:24.359Z"
 }
