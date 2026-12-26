@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-hayvan-nakli-yapanlara-yonelik-egitim-duzenlendi-229499",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-hayvan-nakli-yapanlara-yonelik-egitim-duzenlendi-229499",
-      "title": "Edirne'de Hayvan Nakli Yapanlara Yönelik Eğitim Düzenlendi",
-      "cardTitle": "Hayvan Nakli Yapanlara Eğitim Verildi",
-      "snippet": "Edirne'de canlı hayvan ticareti yapan satıcılar ile hayvan nakliyesinde görev alan sürücü, bakıcı ve nakliyecilere yönelik eğitim gerçekleşt",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T06:06:21.722Z"
-    },
-    {
       "key": "ee87699d89fdc4db",
       "link": "https://www.facebook.com/profile.php?id=61581123808995",
       "title": "BELEDİYEDEN KAPSAMLI BAKIM ATAĞI",
@@ -3193,6 +3182,15 @@
       "skipReason": "empty_or_routine_protocol_visit",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-26T21:06:01.075Z"
+    },
+    {
+      "key": "04c28c3b09b762ae",
+      "link": "https://www.facebook.com/ChpUzunkopru",
+      "title": "Uzunköprü Cumhuriyet Mahallemizde bulunan Forewer Davet Evi’nin başarılı kadın girişimcilerinin özenle hazırladığı, kadınlarımızla birlikte ",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "CHP Uzunköprü İlçe Başkanlığı",
+      "publishedAt": "2026-12-26T23:06:00.879Z"
     }
   ],
   "usedImageHashes": [
@@ -3211,5 +3209,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T21:06:01.569Z"
+  "lastUpdated": "2026-12-26T23:06:01.726Z"
 }
