@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "https://hudutgazetesi.com/guncel/otel-ve-restoranlarda-yilbasi-hareketliligi-2/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=otel-ve-restoranlarda-yilbasi-hareketliligi-2",
-      "link": "https://hudutgazetesi.com/guncel/otel-ve-restoranlarda-yilbasi-hareketliligi-2/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=otel-ve-restoranlarda-yilbasi-hareketliligi-2",
-      "title": "Otel ve restoranlarda 'yılbaşı' hareketliliği",
-      "cardTitle": "Edirne'de Yılbaşı Yoğunluğu Otel ve Restoranlar Doluyor",
-      "snippet": "Olgay GÜLER Edirne'de, Bulgaristan ve Yunanistan'dan gelen turistler için yılbaşı öncesi otel ve eğlence mekanlarında rezervasyon hareketlil",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T04:06:38.427Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/spor/u-liglerinde-8-mac-oynandi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=u-liglerinde-8-mac-oynandi",
-      "link": "https://hudutgazetesi.com/spor/u-liglerinde-8-mac-oynandi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=u-liglerinde-8-mac-oynandi",
-      "title": "U Liglerinde 8 maç oynandı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "handled_by_dedicated_module",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-21T05:06:09.491Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/beklenen-onkoloji-hastanesi-icin-harekete-gecildi-229754",
       "link": "https://www.batiekspres.com/edirne/beklenen-onkoloji-hastanesi-icin-harekete-gecildi-229754",
       "title": "Beklenen Onkoloji Hastanesi İçin Harekete Geçildi",
@@ -3187,6 +3167,24 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-27T16:06:02.711Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSEgwUUE1d0lzVWl3ck1xLWJ0Y2FlWUpOYjgwV3V1ak5DUG9JWHBHY2swckx5aGFUMlB0d3F1WmdPWVpsMFFFdVkxVnlKajI2X2g5RmVDU2hfcHVCdk5JZ0txOWc1c3NoYVRhS1JQenBQU3lVRGRiRjVLLWpjVTZvX2dn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSEgwUUE1d0lzVWl3ck1xLWJ0Y2FlWUpOYjgwV3V1ak5DUG9JWHBHY2swckx5aGFUMlB0d3F1WmdPWVpsMFFFdVkxVnlKajI2X2g5RmVDU2hfcHVCdk5JZ0txOWc1c3NoYVRhS1JQenBQU3lVRGRiRjVLLWpjVTZvX2dn?oc=5",
+      "title": "Uzunköprü Belediye Başkanı İşbilen:",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Haber 7",
+      "publishedAt": "2026-12-27T20:06:07.866Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLWY1SWFKMmQzVU5QbzhreF9Ram80VHRvQUpTNEx1VjM0b0FZQW1IYTRlSU4yd2dsa3FSbW1zYkRjSTRidFhGR0Jjd3dScllaLVl4c2hMeFBqV3ZzY2Y1bWNFRFdkUTY2R3FLa3FER1RaWl9RSVhrTUl3LWFHcVd2V0Q0Wi1lUkZlTGcyRjBsQktHRFI4N3dKaFF1ZzbSAaoBQVVfeXFMT09OVnpLSkVWeXphMHZXc1FwcW9ac3JDX25kTGFtRHBsVmFBRXhUSEN6Q3E1N2JQVWk3OE1WRXpTTU5wdFhIYmNjRmEtMWFjX1ItNjV1RGpZZXpicG9ZeWt6UjBoRFlWNnh6aERvWHBKTVkyMjFEaXBON200UmF6TURINmd4LWt0aktYRXZDcGNjZW1JYmtjeFFqRXhTZGoxcF9XSFp6X1Z6dUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLWY1SWFKMmQzVU5QbzhreF9Ram80VHRvQUpTNEx1VjM0b0FZQW1IYTRlSU4yd2dsa3FSbW1zYkRjSTRidFhGR0Jjd3dScllaLVl4c2hMeFBqV3ZzY2Y1bWNFRFdkUTY2R3FLa3FER1RaWl9RSVhrTUl3LWFHcVd2V0Q0Wi1lUkZlTGcyRjBsQktHRFI4N3dKaFF1ZzbSAaoBQVVfeXFMT09OVnpLSkVWeXphMHZXc1FwcW9ac3JDX25kTGFtRHBsVmFBRXhUSEN6Q3E1N2JQVWk3OE1WRXpTTU5wdFhIYmNjRmEtMWFjX1ItNjV1RGpZZXpicG9ZeWt6UjBoRFlWNnh6aERvWHBKTVkyMjFEaXBON200UmF6TURINmd4LWt0aktYRXZDcGNjZW1JYmtjeFFqRXhTZGoxcF9XSFp6X1Z6dUE?oc=5",
+      "title": "Uzunköprü'de Hangi Köyde Elektrikler Saatlerce Kesilecek!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-27T20:06:07.866Z"
     }
   ],
   "usedImageHashes": [
@@ -3207,5 +3205,5 @@
     "fb:961468102_1033023772597584_9216072929567104292_n.png",
     "fb:958296888_1170566928895332_5445859758846242230_n.png"
   ],
-  "lastUpdated": "2026-12-27T16:06:03.355Z"
+  "lastUpdated": "2026-12-27T20:06:08.452Z"
 }
