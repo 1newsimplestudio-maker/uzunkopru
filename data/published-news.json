@@ -1,39 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/edirne-haberler/istanbuldaki-yoneticiligi-birakip-lalapasaya-dondu-umit-dirikin-edirnedeki-koyunculuk-basarisi/107068",
-      "link": "https://www.edirneahval.com/edirne-haberler/istanbuldaki-yoneticiligi-birakip-lalapasaya-dondu-umit-dirikin-edirnedeki-koyunculuk-basarisi/107068",
-      "title": "İstanbul’daki Yöneticiliği Bırakıp Lalapaşa’ya Döndü: Ümit Dirik’in Edirne’deki Koyunculuk Başarısı",
-      "cardTitle": "İstanbul'u Bırakıp Köyüne Döndü Koyunculukta Büyük Başarı Yakaladı",
-      "snippet": "Boğaziçi Üniversitesi mezunu Ümit Dirik, İstanbul’daki yöneticilik kariyerini bırakıp memleketi Edirne Lalapaşa’da başladığı hayvancılıkta 5",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T12:06:22.948Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/edirneli-ascilik-ogrencilerinden-yarismada-buyuk-basari-229808",
-      "link": "https://www.batiekspres.com/gundem/edirneli-ascilik-ogrencilerinden-yarismada-buyuk-basari-229808",
-      "title": "Edirneli Aşçılık Öğrencilerinden Yarışmada Büyük Başarı",
-      "cardTitle": "Edirneli Aşçılık Öğrencilerinden Yarışmada Büyük Başarı",
-      "snippet": "Edirne Mesleki Eğitim Merkezi Yiyecek ve İçecek Hizmetleri Alanı Aşçılık öğrencileri Kerem Engin ve Doruk Satar, katıldıkları yarışmada elde",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T12:06:27.800Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/edirnede-coken-ahirin-enkazinda-kalan-kisi-agir-yaralandi/204344",
-      "link": "https://edirnesonhaber.com/edirnede-coken-ahirin-enkazinda-kalan-kisi-agir-yaralandi/204344",
-      "title": "Edirne'de çöken ahırın enkazında kalan kişi ağır yaralandı",
-      "cardTitle": "Uzunköprü'de Ahır Çöktü 1 Kişi Ağır Yaralandı",
-      "snippet": "EDİRNE (AA) - Edirne'nin Uzunköprü ilçesinde çöken ahırın enkazında kalan kişi ağır yaralandı.",
-      "visualMode": "custom_card",
-      "source": "Edirne Sonhaber",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T13:06:09.572Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/edirne-de-aralik-ayinin-en-sicak-gununde-millet-bahcesi-ne-akin-229835",
       "link": "https://www.batiekspres.com/edirne/edirne-de-aralik-ayinin-en-sicak-gununde-millet-bahcesi-ne-akin-229835",
       "title": "‎Edirne’de Aralık Ayının En Sıcak Gününde Millet Bahçesi’ne Akın",
@@ -3187,6 +3154,37 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-27T11:06:05.763Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/yoresel-halk-kasap-yilbasi-alisverisinde-uygun-fiyatlariyla-one-cikiyor-231311",
+      "link": "https://www.batiekspres.com/edirne/yoresel-halk-kasap-yilbasi-alisverisinde-uygun-fiyatlariyla-one-cikiyor-231311",
+      "title": "Yöresel Halk Kasap Yılbaşı Alışverişinde Uygun Fiyatlarıyla Öne Çıkıyor",
+      "cardTitle": "Yöresel Halk Kasap’ta Yılbaşı Fiyatları",
+      "snippet": "Edirne Belediyesi Yöresel Halk Kasap, kıyma, kuşbaşı, köfte ve sucuk fiyatlarıyla uygun fiyatlı alışveriş yapmak isteyen vatandaşlara altern",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-27T12:06:21.463Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/hava-durumu/edirnede-yilbasinda-hava-nasil-olacak/107239",
+      "link": "https://www.edirneahval.com/hava-durumu/edirnede-yilbasinda-hava-nasil-olacak/107239",
+      "title": "Edirne’de Yılbaşında Hava Nasıl Olacak?",
+      "cardTitle": "SKIPPED",
+      "skipReason": "handled_by_dedicated_module",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-27T12:06:24.297Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-taksinin-carptigi-kadin-hastaneye-kaldirildi-231308",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-taksinin-carptigi-kadin-hastaneye-kaldirildi-231308",
+      "title": "Edirne’de Taksinin Çarptığı Kadın Hastaneye Kaldırıldı",
+      "cardTitle": "Taksi Çarpan Yaşlı Kadın Hastaneye Kaldırıldı",
+      "snippet": "Edirne’nin Sarıcapaşa Mahallesi’nde meydana gelen trafik kazasında, ticari taksinin çarptığı yaşlı kadın yaralandı. Edirne’nin Sarıcapaşa Ma",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-27T12:06:30.007Z"
     }
   ],
   "usedImageHashes": [
@@ -3207,5 +3205,5 @@
     "fb:961468102_1033023772597584_9216072929567104292_n.png",
     "fb:958296888_1170566928895332_5445859758846242230_n.png"
   ],
-  "lastUpdated": "2026-12-27T11:06:06.455Z"
+  "lastUpdated": "2026-12-27T12:06:30.476Z"
 }
