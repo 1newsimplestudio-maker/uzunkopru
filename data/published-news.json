@@ -1,101 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirnedeki-gumruk-kapilarinda-avukatlara-aracla-giris-izni-tek-sartla-serbest/107062",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirnedeki-gumruk-kapilarinda-avukatlara-aracla-giris-izni-tek-sartla-serbest/107062",
-      "title": "Edirne’deki Gümrük Kapılarında Avukatlara Araçla Giriş İzni: Tek Şartla Serbest",
-      "cardTitle": "Gümrük Kapılarında Avukatlara Araçla Giriş İzni",
-      "snippet": "Edirne Barosu’nun başvurusu olumlu sonuçlandı. Müdafiilik görevi kapsamındaki avukatlar, araçta başka kimse olmamak kaydıyla kimlik ibrazı s",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T09:06:35.068Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-gencler-plaklarla-nostalji-yasiyor-229736",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-gencler-plaklarla-nostalji-yasiyor-229736",
-      "title": "Edirne’de Gençler Plaklarla Nostalji Yaşıyor",
-      "cardTitle": "Edirneli Gençlerden Plaklara İlgi",
-      "snippet": "Edirne’de Tarihi Rüstempaşa Kervansarayı’nın dış dükkanlarında 1975’ten bu yana faaliyet gösteren işletmenin sahibi Aydın Kalıpçinden, son y",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T09:06:41.008Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-yilbasi-hediyelik-esya-festivali-ne-ilgi-suruyor-229727",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-yilbasi-hediyelik-esya-festivali-ne-ilgi-suruyor-229727",
-      "title": "‎Edirne’de Yılbaşı Hediyelik Eşya Festivali'ne İlgi Sürüyor",
-      "cardTitle": "Edirne'de Hediyelik Eşya Festivaline Yoğun İlgi",
-      "snippet": "‎Edirne’de bir alışveriş merkezinde düzenlenen Yılbaşı Hediyelik Eşya Festivali, yeni yıl öncesinde ziyaretçilerini ağırlamaya devam ediyor.",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T09:06:47.701Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/kaymakam-vekili-mutlu-dan-sehit-ailesi-ve-gazilere-ziyaret-229763",
-      "link": "https://www.batiekspres.com/gundem/kaymakam-vekili-mutlu-dan-sehit-ailesi-ve-gazilere-ziyaret-229763",
-      "title": "Kaymakam Vekili Mutlu’dan Şehit Ailesi ve Gazilere Ziyaret",
-      "cardTitle": "SKIPPED",
-      "skipReason": "incomplete_5n1k",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-20T10:06:06.669Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirne-sarayinin-simgesi-cihannuma-kasri-150-yil-sonra-yeniden-yukseldi/107063",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirne-sarayinin-simgesi-cihannuma-kasri-150-yil-sonra-yeniden-yukseldi/107063",
-      "title": "Edirne Sarayı’nın Simgesi Cihannüma Kasrı 150 Yıl Sonra Yeniden Yükseldi",
-      "cardTitle": "Edirne Sarayı'nın Simgesi Cihannüma Kasrı Yükseldi",
-      "snippet": "Fatih Sultan Mehmet’in Edirne Sarayı’nda yaptırdığı Cihannüma Kasrı, yaklaşık 150 yıl sonra yeniden yükselerek Selimiye Camisi ile aynı kare",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-2.5-flash",
-      "publishedAt": "2026-12-20T10:06:23.447Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-zincirleme-trafik-kazasi-3-aracta-maddi-hasar-olustu-229757",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-zincirleme-trafik-kazasi-3-aracta-maddi-hasar-olustu-229757",
-      "title": "Edirne’de Zincirleme Trafik Kazası: 3 Araçta Maddi Hasar Oluştu",
-      "cardTitle": "Edirne'de Zincirleme Kaza: 3 Araç Hasar Gördü",
-      "snippet": "Edirne’nin Kıyık Caddesi’nde sürücüsünün direksiyon hakimiyetini kaybettiği otomobil, biri park halinde diğeri seyir halindeki iki otomobile",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T10:06:29.718Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/hava-durumu/edirnede-sabah-sisi-etkisini-artirdigorus-mesafesi-40-metreye-dustu/107055",
-      "link": "https://www.edirneahval.com/hava-durumu/edirnede-sabah-sisi-etkisini-artirdigorus-mesafesi-40-metreye-dustu/107055",
-      "title": "Edirne’de Sabah Sisi Etkisini Artırdı:Görüş Mesafesi 40 Metreye Düştü",
-      "cardTitle": "Edirne'de Yoğun Sis: Görüş Mesafesi Düştü",
-      "snippet": "Edirne’de sabah saatlerinde etkisini artıran yoğun sis nedeniyle görüş mesafesi yer yer 40 metreye düştü.",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T10:06:35.396Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUtnOWE2SXZteEQxelVCQzBqRXhwaHhyWk5qSzRULTlhemVNM3VESUt0X2xSNjNiYmxwaGhZdy1fQUpXVVZ4NUl1RFZlZTFmSVI0WTUxM0ctSERmZFVKTlJJVVBKQl9pZUZxVmwxbGxVVmNES29yaXlVaS1oNDlqNnhnUlh0dU1ZTVlMOFlIZE5oNVZ6Q2fSAZsBQVVfeXFMUHJBXzRUMXQ3SEl4UVcwRC1SRWxRWXZaTDdtU1NmaEJRUjhDdXBlNkZQYWhVZGc5QzRtTC1heWI4ZHBIUFFUN1FvUS00NnJKbTB4NjEzMG9nTU12XzVGTWt3VkRtbkYxbHlfcDdLY1dkbFRUOTVla195QzBFVXN4bGxrYzRkMDlDSzd5OWxjWmtQRnRBRDA5MXI3Qjg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUtnOWE2SXZteEQxelVCQzBqRXhwaHhyWk5qSzRULTlhemVNM3VESUt0X2xSNjNiYmxwaGhZdy1fQUpXVVZ4NUl1RFZlZTFmSVI0WTUxM0ctSERmZFVKTlJJVVBKQl9pZUZxVmwxbGxVVmNES29yaXlVaS1oNDlqNnhnUlh0dU1ZTVlMOFlIZE5oNVZ6Q2fSAZsBQVVfeXFMUHJBXzRUMXQ3SEl4UVcwRC1SRWxRWXZaTDdtU1NmaEJRUjhDdXBlNkZQYWhVZGc5QzRtTC1heWI4ZHBIUFFUN1FvUS00NnJKbTB4NjEzMG9nTU12XzVGTWt3VkRtbkYxbHlfcDdLY1dkbFRUOTVla195QzBFVXN4bGxrYzRkMDlDSzd5OWxjWmtQRnRBRDA5MXI3Qjg?oc=5",
-      "title": "UZUNKÖPRÜ'DE 40 POLİSLE ŞOK UYGULAMA: 489 KİŞİ SORGULANDI",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Edirne Haber Gazetesi",
-      "publishedAt": "2026-12-20T11:05:48.593Z"
-    },
-    {
-      "key": "c2e183af3b853ab2",
-      "link": "https://www.facebook.com/edirnebelediyebaskanligi",
-      "title": "ATATÜRK HEYKELLERİ SERGİSİ EDİRNE’DE!",
-      "cardTitle": "ATATÜRK HEYKELLERİ SERGİSİ EDİRNE'DE AÇILIYOR",
-      "snippet": "ATATÜRK HEYKELLERİ SERGİSİ EDİRNE’DE! Gazi Mustafa Kemal Atatürk’ün Edirne’ye gelişinin 96. yıl dönümünde, “Atatürk Heykelleri: Cesaret ve İ",
-      "visualMode": "custom_card",
-      "source": "T.C. Edirne Belediye Başkanlığı",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T11:05:58.774Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/minikler-yilbasi-kapi-suslerini-elleriyle-hazirladi-229793",
       "link": "https://www.batiekspres.com/edirne/minikler-yilbasi-kapi-suslerini-elleriyle-hazirladi-229793",
       "title": "‎Minikler Yılbaşı Kapı Süslerini Elleriyle Hazırladı",
@@ -3189,6 +3094,95 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-27T08:05:57.238Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/garaj-indirim-gunlerinde-son-gun-231269",
+      "link": "https://www.batiekspres.com/edirne/garaj-indirim-gunlerinde-son-gun-231269",
+      "title": "Garaj İndirim Günlerinde Son Gün",
+      "cardTitle": "SKIPPED",
+      "skipReason": "commercial_store_or_promo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-27T10:05:56.714Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/edirne-hurdaci-rehberi-hurdaci-sitesinden-hurda-satis-ipuclari/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-hurdaci-rehberi-hurdaci-sitesinden-hurda-satis-ipuclari",
+      "link": "https://hudutgazetesi.com/guncel/edirne-hurdaci-rehberi-hurdaci-sitesinden-hurda-satis-ipuclari/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-hurdaci-rehberi-hurdaci-sitesinden-hurda-satis-ipuclari",
+      "title": "Edirne Hurdacı Rehberi: Hurdacı Sitesi'nden Hurda Satış İpuçları",
+      "cardTitle": "SKIPPED",
+      "skipReason": "competitor_media_self_promo",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-27T10:06:03.398Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/meric-kaymakamligindan-yapay-zeka-hamlesi/107234",
+      "link": "https://www.edirneahval.com/edirne-haberler/meric-kaymakamligindan-yapay-zeka-hamlesi/107234",
+      "title": "Meriç Kaymakamlığı'ndan Yapay Zeka Hamlesi",
+      "cardTitle": "Meriç'te Yapay Zeka Dönemi Proje Sözleşmesi İmzalandı",
+      "snippet": "Meriç Kaymakamlığı ve Trakya Kalkınma Ajansı arasında, 2026 Yılı Teknik Destek Programı kapsamında \"Meriç’te Yapay Zeka Destekli İş Geliştir",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-27T10:06:12.022Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-trafik-ekiplerinden-emniyet-kemeri-denetimi-231266",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-trafik-ekiplerinden-emniyet-kemeri-denetimi-231266",
+      "title": "Edirne’de Trafik Ekiplerinden Emniyet Kemeri Denetimi",
+      "cardTitle": "Edirne'de Emniyet Kemeri Denetimi Gerçekleştirildi",
+      "snippet": "Edirne’de trafik polis ekipleri tarafından kent genelinde emniyet kemeri denetimi gerçekleştirildi. Edirne’de trafik güvenliğini artırmak ve",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-27T10:06:20.269Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/kis-ortasinda-akdeniz-molasi-kas-ve-kalkanda-sezon-disi-tatil/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kis-ortasinda-akdeniz-molasi-kas-ve-kalkanda-sezon-disi-tatil",
+      "link": "https://hudutgazetesi.com/guncel/kis-ortasinda-akdeniz-molasi-kas-ve-kalkanda-sezon-disi-tatil/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kis-ortasinda-akdeniz-molasi-kas-ve-kalkanda-sezon-disi-tatil",
+      "title": "Kış Ortasında Akdeniz Molası: Kaş ve Kalkan'da Sezon Dışı Tatil",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-27T10:06:28.056Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/en-islek-noktadaki-tuvaletlere-asma-kilit/107232",
+      "link": "https://www.edirneahval.com/edirne-haberler/en-islek-noktadaki-tuvaletlere-asma-kilit/107232",
+      "title": "En İşlek Noktadaki Tuvaletlere Asma Kilit",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-27T10:06:28.449Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/emek-pazarinda-guzel-hava-hareketliligi-231260",
+      "link": "https://www.batiekspres.com/edirne/emek-pazarinda-guzel-hava-hareketliligi-231260",
+      "title": "Emek Pazarında Güzel Hava Hareketliliği",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-27T10:06:28.756Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-yilbasi-pazar-takvimi-belli-oldupazarlar-ne-zaman-acik/107231",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-yilbasi-pazar-takvimi-belli-oldupazarlar-ne-zaman-acik/107231",
+      "title": "Edirne'de Yılbaşı Pazar Takvimi Belli Oldu:Pazarlar Ne Zaman Açık?",
+      "cardTitle": "Edirne'de Yılbaşı Pazarı Çalışma Takvimi Netleşti",
+      "snippet": "Edirne'de yılbaşı öncesi ve yeni yılın ilk gününde pazarların çalışma takvimi belli oldu.",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-27T10:06:37.767Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/edirne-de-cocuklar-masal-dolu-bir-kis-gecesinde-bulustu-231254",
+      "link": "https://www.batiekspres.com/gundem/edirne-de-cocuklar-masal-dolu-bir-kis-gecesinde-bulustu-231254",
+      "title": "Edirne’de Çocuklar Masal Dolu Bir Kış Gecesinde Buluştu",
+      "cardTitle": "Edirne'de Masal Gecesi Çocuklarla Buluştu",
+      "snippet": "Edirne’de özel bir okulun düzenlediği etkinlikte çocuklar pijamaları ve pelüş oyuncaklarıyla kış masallarına konuk olurken, aileler salep eş",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-27T10:06:46.642Z"
     }
   ],
   "usedImageHashes": [
@@ -3207,5 +3201,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-27T08:05:57.788Z"
+  "lastUpdated": "2026-12-27T10:06:47.252Z"
 }
