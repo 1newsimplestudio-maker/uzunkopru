@@ -1,33 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/minikler-yilbasi-kapi-suslerini-elleriyle-hazirladi-229793",
-      "link": "https://www.batiekspres.com/edirne/minikler-yilbasi-kapi-suslerini-elleriyle-hazirladi-229793",
-      "title": "‎Minikler Yılbaşı Kapı Süslerini Elleriyle Hazırladı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "requires_original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-20T11:05:58.959Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1YzcEs1TU9PcTJKaWF5Rk5iNXZwVFo3cFdta2FmRXZSZHhjZEs2ajZxTnpXdmFsZm1fTFZyZE5zdXFKeF9mYWVHcGVmcDRMV3Bxdk1Cdld1VzJaUmZPdkQySS02TDNuQkN1YjlGQVhCOEQ2VVBDc1JrZ1AyWkRiTWM3bnRVYWFkRDJtQ2RhRQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1YzcEs1TU9PcTJKaWF5Rk5iNXZwVFo3cFdta2FmRXZSZHhjZEs2ajZxTnpXdmFsZm1fTFZyZE5zdXFKeF9mYWVHcGVmcDRMV3Bxdk1Cdld1VzJaUmZPdkQySS02TDNuQkN1YjlGQVhCOEQ2VVBDc1JrZ1AyWkRiTWM3bnRVYWFkRDJtQ2RhRQ?oc=5",
-      "title": "Uzunköprü'de Çöken Ahırın Enkazında Kalan Kişi Ağır Yaralandı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Zafer Gazetesi",
-      "publishedAt": "2026-12-20T12:06:09.433Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/ilce-muftusu-mahmut-ates-ten-resat-bayindir-a-ziyaret-229814",
-      "link": "https://www.batiekspres.com/gundem/ilce-muftusu-mahmut-ates-ten-resat-bayindir-a-ziyaret-229814",
-      "title": "İlçe Müftüsü Mahmut Ateş’ten Reşat Bayındır’a Ziyaret",
-      "cardTitle": "SKIPPED",
-      "skipReason": "protocol_or_empty_visit",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-20T12:06:13.749Z"
-    },
-    {
       "key": "https://www.edirneahval.com/edirne-haberler/istanbuldaki-yoneticiligi-birakip-lalapasaya-dondu-umit-dirikin-edirnedeki-koyunculuk-basarisi/107068",
       "link": "https://www.edirneahval.com/edirne-haberler/istanbuldaki-yoneticiligi-birakip-lalapasaya-dondu-umit-dirikin-edirnedeki-koyunculuk-basarisi/107068",
       "title": "İstanbul’daki Yöneticiliği Bırakıp Lalapaşa’ya Döndü: Ümit Dirik’in Edirne’deki Koyunculuk Başarısı",
@@ -3183,6 +3156,37 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-27T10:06:46.642Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeF9MQ3JBbkJjSnF0R0ZUR2pzS1FndkRLNGtSM3A0MG1KZEkyS1ZGZnl1Qi1KMjJaWk5RWEdYWnhSYmtYcTFsMVpyLUlTOHFSaHZUTGpvdjg0VWt5VGJHbG1lZDRHaVdzdWRjZTM1VS15dlI5WlN3WENwYTU3NGs0NzNXNHg2N24tWDdXYVRBcnA0VktwT3doalNIZjJTdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeF9MQ3JBbkJjSnF0R0ZUR2pzS1FndkRLNGtSM3A0MG1KZEkyS1ZGZnl1Qi1KMjJaWk5RWEdYWnhSYmtYcTFsMVpyLUlTOHFSaHZUTGpvdjg0VWt5VGJHbG1lZDRHaVdzdWRjZTM1VS15dlI5WlN3WENwYTU3NGs0NzNXNHg2N24tWDdXYVRBcnA0VktwT3doalNIZjJTdw?oc=5",
+      "title": "Edirne'de bugün elektrik kesintisi yaşanacak! 6 ilçede kesinti var",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Batman Rehber Gazetesi",
+      "publishedAt": "2026-12-27T11:05:46.701Z"
+    },
+    {
+      "key": "1dde75563331801a",
+      "link": "https://www.facebook.com/edirnebelediyebaskanligi",
+      "title": "Edirne Kış Festivalimizde bir günü daha geride bıraktık! ❄️",
+      "cardTitle": "Edirne Kış Festivali Devam Ediyor",
+      "snippet": "Edirne Kış Festivalimizde bir günü daha geride bıraktık! ❄️ Atölyeler, konserler, sahne gösterileri ve imza günüyle festival alanımız bugün ",
+      "visualMode": "original_photo",
+      "source": "T.C. Edirne Belediye Başkanlığı",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-27T11:05:59.761Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-gunesli-hava-cadde-ve-meydanlara-hareketlilik-getirdi-231278",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-gunesli-hava-cadde-ve-meydanlara-hareketlilik-getirdi-231278",
+      "title": "Edirne’de Güneşli Hava Cadde ve Meydanlara Hareketlilik Getirdi",
+      "cardTitle": "Güneşli Havayı Görenler Saraçlar'a Akın Etti",
+      "snippet": "Edirne’de hava sıcaklığının 7 derece ölçüldüğü günde güneşli havayı fırsat bilen vatandaşlar, Saraçlar Caddesi ve Selimiye Meydanı’nda yoğun",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-27T11:06:05.763Z"
     }
   ],
   "usedImageHashes": [
@@ -3191,7 +3195,8 @@
     "ea80414f1c9a441bef8b89f9740b7d9426550d2c",
     "adf48d5774947ad739bf571e401ac0efb49df626",
     "23a9a92712f4cbee464b73e345318106d907a1ae",
-    "9d8b0acd445c7575b3aae7fb63eae5c27047507d"
+    "9d8b0acd445c7575b3aae7fb63eae5c27047507d",
+    "6baa9ec6efbd2245f4f0135d40982e238d9f3cdc"
   ],
   "usedImageUrls": [
     "fb:958141279_18421603450093570_1060042167144697414_n.jpg",
@@ -3199,7 +3204,8 @@
     "fb:935262907_4617962865188779_4519652699092099235_n.jpg",
     "fb:958778114_1185659320525032_7455217783874752905_n.png",
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
-    "fb:961468102_1033023772597584_9216072929567104292_n.png"
+    "fb:961468102_1033023772597584_9216072929567104292_n.png",
+    "fb:958296888_1170566928895332_5445859758846242230_n.png"
   ],
-  "lastUpdated": "2026-12-27T10:06:47.252Z"
+  "lastUpdated": "2026-12-27T11:06:06.455Z"
 }
