@@ -1,15 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-sisli-hava-etkisini-surduruyor-229691",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-sisli-hava-etkisini-surduruyor-229691",
-      "title": "Edirne'de Sisli Hava Etkisini Sürdürüyor",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-20T08:06:49.902Z"
-    },
-    {
       "key": "https://www.edirneahval.com/asayis/evde-dikkatsizlik-pahaliya-mal-oluyordu-uzunkoprude-kucuk-cocuk-hastanelik-oldu/107057",
       "link": "https://www.edirneahval.com/asayis/evde-dikkatsizlik-pahaliya-mal-oluyordu-uzunkoprude-kucuk-cocuk-hastanelik-oldu/107057",
       "title": "Evde Dikkatsizlik Pahalıya Mal Oluyordu: Uzunköprü’de Küçük Çocuk Hastanelik Oldu",
@@ -3189,6 +3180,15 @@
       "skipReason": "too_short_stub",
       "source": "Önadım Gazetesi",
       "publishedAt": "2026-12-27T01:06:05.686Z"
+    },
+    {
+      "key": "b9a2aa3c5d24b92b",
+      "link": "https://www.facebook.com/profile.php?id=61581123808995",
+      "title": "İBA: “2027’DE DE EDİRNE’MİZ İÇİN AYNI KARARLILIKLA ÇALIŞACAĞIZ”",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Uzunköprü Gazetesi",
+      "publishedAt": "2026-12-27T02:06:06.560Z"
     }
   ],
   "usedImageHashes": [
@@ -3207,5 +3207,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-27T01:06:06.166Z"
+  "lastUpdated": "2026-12-27T02:06:07.323Z"
 }
