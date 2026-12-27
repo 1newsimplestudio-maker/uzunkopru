@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/beklenen-onkoloji-hastanesi-icin-harekete-gecildi-229754",
-      "link": "https://www.batiekspres.com/edirne/beklenen-onkoloji-hastanesi-icin-harekete-gecildi-229754",
-      "title": "Beklenen Onkoloji Hastanesi İçin Harekete Geçildi",
-      "cardTitle": "Onkoloji Hastanesi İçin İhale Süreci Başladı",
-      "snippet": "TÜ Hamdi Çeker Onkoloji Hastanesi ek binasının teknik altyapı imalatları ve çevre düzenlemesi için ihale süreci başlatıldı. Edirne’de uzun s",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T05:06:18.003Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1EtcXZ2TGptdXVsbmNWS3NJbWF5R2RsOVZrQ3Z1RW4tTGVZSzd2TUNQRmZaR092YnNFZEQyLVBqSlUzV0pUcHE4TWxxbmozRTZmdjJmal93dS1POHluT29TSDVuejdPTnhLS1RNQmxoY2dDMHRCcm5nQVpKVUdOMzhiODkteWRRV1hqbUdjWnhDWmxiYnlqWElMUUREU1BvX1RnN25YM1TSAbYBQVVfeXFMT2xHWVN2dC10N0Q5RzhleHZYeEZZdko1eEdQaTVYeVFvam1FamRlUWtNakZXQ2o2WVQxZnJPOVUyLTg5UWtzNFdrLWVYclFncS1Oa3A1VTd1aURNb1gtbEdYbTd3OHM4cTIyTDM4SUZqR1djak9ZMlRJQ25MVjBTS01fRmZGcXdOZWdTOUtZQk9xV1ZvY1JqdDRBNXhQcDVBb0JXUUFtWTVxLWoxWlN3UG42RHRNRWc?oc=5",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1EtcXZ2TGptdXVsbmNWS3NJbWF5R2RsOVZrQ3Z1RW4tTGVZSzd2TUNQRmZaR092YnNFZEQyLVBqSlUzV0pUcHE4TWxxbmozRTZmdjJmal93dS1POHluT29TSDVuejdPTnhLS1RNQmxoY2dDMHRCcm5nQVpKVUdOMzhiODkteWRRV1hqbUdjWnhDWmxiYnlqWElMUUREU1BvX1RnN25YM1TSAbYBQVVfeXFMT2xHWVN2dC10N0Q5RzhleHZYeEZZdko1eEdQaTVYeVFvam1FamRlUWtNakZXQ2o2WVQxZnJPOVUyLTg5UWtzNFdrLWVYclFncS1Oa3A1VTd1aURNb1gtbEdYbTd3OHM4cTIyTDM4SUZqR1djak9ZMlRJQ25MVjBTS01fRmZGcXdOZWdTOUtZQk9xV1ZvY1JqdDRBNXhQcDVBb0JXUUFtWTVxLWoxWlN3UG42RHRNRWc?oc=5",
       "title": "Uzunköprü'de Öğrencilere Tarih ve Değerler Bilinci Kazandırılıyor",
@@ -3185,6 +3174,15 @@
       "skipReason": "too_short_stub",
       "source": "Önadım Gazetesi",
       "publishedAt": "2026-12-27T20:06:07.866Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/takvim/205667",
+      "link": "https://edirnesonhaber.com/takvim/205667",
+      "title": "Takvim",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-27T21:05:56.857Z"
     }
   ],
   "usedImageHashes": [
@@ -3205,5 +3203,5 @@
     "fb:961468102_1033023772597584_9216072929567104292_n.png",
     "fb:958296888_1170566928895332_5445859758846242230_n.png"
   ],
-  "lastUpdated": "2026-12-27T20:06:08.452Z"
+  "lastUpdated": "2026-12-27T21:05:57.446Z"
 }
