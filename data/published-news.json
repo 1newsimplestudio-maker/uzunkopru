@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/asayis/evde-dikkatsizlik-pahaliya-mal-oluyordu-uzunkoprude-kucuk-cocuk-hastanelik-oldu/107057",
-      "link": "https://www.edirneahval.com/asayis/evde-dikkatsizlik-pahaliya-mal-oluyordu-uzunkoprude-kucuk-cocuk-hastanelik-oldu/107057",
-      "title": "Evde Dikkatsizlik Pahalıya Mal Oluyordu: Uzunköprü’de Küçük Çocuk Hastanelik Oldu",
-      "cardTitle": "Uzunköprü'de Tehlikeli Olay: Çocuk Hastanelik Oldu",
-      "snippet": "Edirne’nin Uzunköprü ilçesinde bulaşık makinesi tableti yediği ailesi tarafından fark edilen çocuk, hastaneye götürülerek tedavi altına alın",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T09:06:20.111Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/ataturk-un-edirne-ye-gelisinin-96-nci-yilinda-satrancta-final-heyecani-229739",
       "link": "https://www.batiekspres.com/edirne/ataturk-un-edirne-ye-gelisinin-96-nci-yilinda-satrancta-final-heyecani-229739",
       "title": "Atatürk'ün Edirne'ye Gelişinin 96'ncı Yılında Satrançta Final Heyecanı",
@@ -3189,6 +3178,17 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Uzunköprü Gazetesi",
       "publishedAt": "2026-12-27T02:06:06.560Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/edirne-sehir-gonulluleri-vakfi-trakya-kalkinma-ajansindan-proje-destegi-alacak-231200",
+      "link": "https://www.batiekspres.com/gundem/edirne-sehir-gonulluleri-vakfi-trakya-kalkinma-ajansindan-proje-destegi-alacak-231200",
+      "title": "Edirne Şehir Gönüllüleri Vakfı, Trakya Kalkınma Ajansından Proje Desteği Alacak",
+      "cardTitle": "Şehir Gönüllüleri Vakfı'na Proje Desteği",
+      "snippet": "Trakya Kalkınma Ajansı ile Edirne Şehir Gönüllüleri Vakfı arasında destek programı kapsamında sözleşme imzalandı. Ajanstan yapılan açıklamay",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-27T07:06:06.413Z"
     }
   ],
   "usedImageHashes": [
@@ -3207,5 +3207,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-27T02:06:07.323Z"
+  "lastUpdated": "2026-12-27T07:06:07.131Z"
 }
