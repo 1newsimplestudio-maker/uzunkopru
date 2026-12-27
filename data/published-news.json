@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-aralik-ayinin-en-sicak-gununde-millet-bahcesi-ne-akin-229835",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-aralik-ayinin-en-sicak-gununde-millet-bahcesi-ne-akin-229835",
-      "title": "‎Edirne’de Aralık Ayının En Sıcak Gününde Millet Bahçesi’ne Akın",
-      "cardTitle": "Aralık Ayının En Sıcak Gününde Millet Bahçesi'ne Yoğun İlgi",
-      "snippet": "‎Edirne’de termometrelerin 17 dereceyi göstererek Aralık ayının şu ana kadarki en yüksek sıcaklığına ulaştığı hafta sonunda vatandaşlar, Söğ",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T14:06:02.298Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/edirnespor-evinde-maglup-2-1-229832",
       "link": "https://www.batiekspres.com/edirne/edirnespor-evinde-maglup-2-1-229832",
       "title": "‎Edirnespor Evinde Mağlup: 2-1",
@@ -3185,6 +3174,17 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-27T12:06:30.007Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/asayis/trakyada-yasa-disi-gecislere-gecit-yok-19-duzensiz-gocmen-yakalandi/107229",
+      "link": "https://www.edirneahval.com/asayis/trakyada-yasa-disi-gecislere-gecit-yok-19-duzensiz-gocmen-yakalandi/107229",
+      "title": "Trakya'da Yasa Dışı Geçişlere Geçit Yok: 19 Düzensiz Göçmen Yakalandı",
+      "cardTitle": "Trakya Genelinde Operasyon: 19 Göçmen Yakalandı",
+      "snippet": "Edirne ve Kırklareli'nde güvenlik güçlerinin düzenlediği denetimlerde, yurda yasa dışı yollardan girdiği tespit edilen 19 düzensiz göçmen ya",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-27T13:06:16.675Z"
     }
   ],
   "usedImageHashes": [
@@ -3205,5 +3205,5 @@
     "fb:961468102_1033023772597584_9216072929567104292_n.png",
     "fb:958296888_1170566928895332_5445859758846242230_n.png"
   ],
-  "lastUpdated": "2026-12-27T12:06:30.476Z"
+  "lastUpdated": "2026-12-27T13:06:17.659Z"
 }
