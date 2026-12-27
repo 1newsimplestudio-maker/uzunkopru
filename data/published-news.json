@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "ee87699d89fdc4db",
-      "link": "https://www.facebook.com/profile.php?id=61581123808995",
-      "title": "BELEDİYEDEN KAPSAMLI BAKIM ATAĞI",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "source": "Uzunköprü Gazetesi",
-      "publishedAt": "2026-12-20T07:06:14.781Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/asayis/edirne-ve-kirklareli-nde-28-duzensiz-gocmen-yakalandi-229697",
-      "link": "https://www.batiekspres.com/asayis/edirne-ve-kirklareli-nde-28-duzensiz-gocmen-yakalandi-229697",
-      "title": "Edirne ve Kırklareli'nde 28 Düzensiz Göçmen Yakalandı",
-      "cardTitle": "Edirne Genelindeki Denetimlerde 28 Düzensiz Göçmen Yakalandı",
-      "snippet": "Edirne ve Kırklareli'nde 28 düzensiz göçmen yakalandı. Edirne'de güvenlik güçleri, kent genelindeki denetimlerde 21 yabancı uyruklunun yasa ",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T08:06:45.620Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/edirne-de-sisli-hava-etkisini-surduruyor-229691",
       "link": "https://www.batiekspres.com/edirne/edirne-de-sisli-hava-etkisini-surduruyor-229691",
       "title": "Edirne'de Sisli Hava Etkisini Sürdürüyor",
@@ -3191,6 +3171,24 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "CHP Uzunköprü İlçe Başkanlığı",
       "publishedAt": "2026-12-26T23:06:00.879Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTTl1UEp4RU1BNGtHLWFfc1hPWDV6ZmdrQV9pXzUzZFkxdzZfREptMWVyRElUZ2NFVGZISVVicVNWV1c3ME1rQUU2VVBDVnNJYXM0bU1GdkxQR0RYZ3VpU3ZJQk5jVTlUVU5IR3pOUnJOMHMtWmw1cFU5cFF0d0dIV3ZIb2lKTFpmaXpMdDdRRS1yaERpOFA0c25ER0tqcmVmTVHSAa8BQVVfeXFMTW92RWJad3c0ZzdvM2FmZ2J6UmoxdWZzRHR5NVhQZ05ac2RLSDJvS05kb2FmS25PcXdURDBJZ2szcWVpSWtpSHpRM28tQWUtdEZyUTU4QS1MNTRoUkhuTG13ak9nb3h3aVRlV080eHc0dG9UbzdUNlFiMzBpYkpFUVlTaWhNVU5CZkFReFlVVzBwTkhrRVNLdENUaktiMTZTaU5wMTQzOEVqT1ZNR2VfWQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTTl1UEp4RU1BNGtHLWFfc1hPWDV6ZmdrQV9pXzUzZFkxdzZfREptMWVyRElUZ2NFVGZISVVicVNWV1c3ME1rQUU2VVBDVnNJYXM0bU1GdkxQR0RYZ3VpU3ZJQk5jVTlUVU5IR3pOUnJOMHMtWmw1cFU5cFF0d0dIV3ZIb2lKTFpmaXpMdDdRRS1yaERpOFA0c25ER0tqcmVmTVHSAa8BQVVfeXFMTW92RWJad3c0ZzdvM2FmZ2J6UmoxdWZzRHR5NVhQZ05ac2RLSDJvS05kb2FmS25PcXdURDBJZ2szcWVpSWtpSHpRM28tQWUtdEZyUTU4QS1MNTRoUkhuTG13ak9nb3h3aVRlV080eHc0dG9UbzdUNlFiMzBpYkpFUVlTaWhNVU5CZkFReFlVVzBwTkhrRVNLdENUaktiMTZTaU5wMTQzOEVqT1ZNR2VfWQ?oc=5",
+      "title": "Uzunköprü'de Bir Köyde 8, Diğerinde 7 Saat Elektrik Kesilecek",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-27T01:06:05.686Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGxrNWNmVDBkNDNpYVNBTDBrQzhXWVA1YzNQQ1VzMVI2Zkl0M1ktNXJWVDg2SjV3TWJNV3VqbkJPcDg3dFlRMTctckdQWTlLdlZrSzBxaG5TWDRQSWRNRVllczZ1VVN5V1NwbGxtVlI3ZHl5eWd1MHp2dzlZaTgtVE1IMVJvbEp3ZjdJRGhLZDZGNHJYSEs4c25wZkdzNXlPS1HSAa8BQVVfeXFMTm1jOWJxaU15OXZ5VjFsakxKTFpFNTh2TUJudkhJTkRGeUdNUlpiTEttbXpKR0FHR012OXN5emtsSjViMDdrSDIxMXFkMnZnenc4QWFoT1g0akZhdnk3a0FFSnhoNVlKZUE4XzNnS3JDcE9pVXN0eERvYTdmdjlDcm04ejVQNXNuX01iNnZ0bmhzRlBkUVZCT1dLQlA1NE83UEY2MW4ta3A3Q0RFSF8xcw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGxrNWNmVDBkNDNpYVNBTDBrQzhXWVA1YzNQQ1VzMVI2Zkl0M1ktNXJWVDg2SjV3TWJNV3VqbkJPcDg3dFlRMTctckdQWTlLdlZrSzBxaG5TWDRQSWRNRVllczZ1VVN5V1NwbGxtVlI3ZHl5eWd1MHp2dzlZaTgtVE1IMVJvbEp3ZjdJRGhLZDZGNHJYSEs4c25wZkdzNXlPS1HSAa8BQVVfeXFMTm1jOWJxaU15OXZ5VjFsakxKTFpFNTh2TUJudkhJTkRGeUdNUlpiTEttbXpKR0FHR012OXN5emtsSjViMDdrSDIxMXFkMnZnenc4QWFoT1g0akZhdnk3a0FFSnhoNVlKZUE4XzNnS3JDcE9pVXN0eERvYTdmdjlDcm04ejVQNXNuX01iNnZ0bmhzRlBkUVZCT1dLQlA1NE83UEY2MW4ta3A3Q0RFSF8xcw?oc=5",
+      "title": "Uzunköprü'de Akrabalar Arasında Gerilim! Şikâyetle Sonuçlandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-27T01:06:05.686Z"
     }
   ],
   "usedImageHashes": [
@@ -3209,5 +3207,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-26T23:06:01.726Z"
+  "lastUpdated": "2026-12-27T01:06:06.166Z"
 }
