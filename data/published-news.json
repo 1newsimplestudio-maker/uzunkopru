@@ -1,28 +1,6 @@
 {
   "published": [
     {
-      "key": "https://edirnesonhaber.com/acele/204165",
-      "link": "https://edirnesonhaber.com/acele/204165",
-      "title": "Acele",
-      "cardTitle": "Fatih Mahallesi'ndeki Metruk Alan Vatandaşları Tedirgin Ediyor",
-      "snippet": "Camları kırık, Kapıları sökülmüş, Çatısı kara yamalarla dolu, Pembe zemini çatlamış, moloz yığınları köşe bucak dağılmış, Etrafında ne duvar",
-      "visualMode": "custom_card",
-      "source": "Edirne Sonhaber",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T22:06:21.656Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/guncel/edirneli-girisimciden-internette-yerlilik-cagrisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirneli-girisimciden-internette-yerlilik-cagrisi",
-      "link": "https://hudutgazetesi.com/guncel/edirneli-girisimciden-internette-yerlilik-cagrisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirneli-girisimciden-internette-yerlilik-cagrisi",
-      "title": "Edirneli girişimciden 'internette yerlilik' çağrısı!",
-      "cardTitle": "Edirneli Girişimciden Çağrı: İnternette '.tr' Vurgusu",
-      "snippet": "Olgay GÜLER Edirneli girişimci ve marka danışmanı Eren Açar, Yerli Malı Haftası kapsamında, Türkiye'deki müşterilere hizmet veren işletmeler",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T04:06:31.322Z"
-    },
-    {
       "key": "https://hudutgazetesi.com/guncel/otel-ve-restoranlarda-yilbasi-hareketliligi-2/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=otel-ve-restoranlarda-yilbasi-hareketliligi-2",
       "link": "https://hudutgazetesi.com/guncel/otel-ve-restoranlarda-yilbasi-hareketliligi-2/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=otel-ve-restoranlarda-yilbasi-hareketliligi-2",
       "title": "Otel ve restoranlarda 'yılbaşı' hareketliliği",
@@ -3189,6 +3167,26 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-27T14:06:45.033Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmlnN3NMZEUtU09IZlVvcXZ3ZEE5dlUwYVlPM0N0eXZxc2dsM3dnVlJ6X0M4d055WjBHM2JjNTNMR3dsNDg4bXFpVUFsRzBORkh1b1FaMmRKRnc4VmVSNFI1akZsMU9pMnNoVGZBUU16aktQSkJVVTVJUDlFcG15WE5iZmk4b28wd3JCQ2R6UHdWYk0wdjFnTXBueXU2b2E4c3lOM3VWR2bSAbYBQVVfeXFMUEVJb1hrS3pta09DZUpOdkhOMjluNldia3A5MHIyMWRtaTZFTUNMVjQ1ZWM4N1Azejc2eEJaTWpCTHEwTW9sbXVmOVhRdGduaFhLdzB0OFYwU09pbGJFZGU0Qmx5RERQUV9TT1lWMWdWejVnUTMxQzRKN3dHalhlSzNUZThjYWhmRllpU1A5ZUJ6SExQc29fZjFDcy1sUjdXZEw4MF9VRGcyNTBRRTQxbGdtZDVWMFE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmlnN3NMZEUtU09IZlVvcXZ3ZEE5dlUwYVlPM0N0eXZxc2dsM3dnVlJ6X0M4d055WjBHM2JjNTNMR3dsNDg4bXFpVUFsRzBORkh1b1FaMmRKRnc4VmVSNFI1akZsMU9pMnNoVGZBUU16aktQSkJVVTVJUDlFcG15WE5iZmk4b28wd3JCQ2R6UHdWYk0wdjFnTXBueXU2b2E4c3lOM3VWR2bSAbYBQVVfeXFMUEVJb1hrS3pta09DZUpOdkhOMjluNldia3A5MHIyMWRtaTZFTUNMVjQ1ZWM4N1Azejc2eEJaTWpCTHEwTW9sbXVmOVhRdGduaFhLdzB0OFYwU09pbGJFZGU0Qmx5RERQUV9TT1lWMWdWejVnUTMxQzRKN3dHalhlSzNUZThjYWhmRllpU1A5ZUJ6SExQc29fZjFDcy1sUjdXZEw4MF9VRGcyNTBRRTQxbGdtZDVWMFE?oc=5",
+      "title": "Vali Karakaya Başkanlığında Edirne OSB'nin Yol Haritası Görüşüldü",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-27T16:05:54.007Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-ciftciler-ziraat-odasi-icin-sandik-basinda-231377",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-ciftciler-ziraat-odasi-icin-sandik-basinda-231377",
+      "title": "Edirne’de Çiftçiler Ziraat Odası İçin Sandık Başında",
+      "cardTitle": "Edirne'de Çiftçiler Sandık Başında",
+      "snippet": "Edirne Ziraat Odası delege seçimleri, Edirne merkez ve Süloğlu ilçesinde devam ediyor. Odaya kayıtlı üreticiler, köy ve mahallelerini temsil",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-27T16:06:02.711Z"
     }
   ],
   "usedImageHashes": [
@@ -3209,5 +3207,5 @@
     "fb:961468102_1033023772597584_9216072929567104292_n.png",
     "fb:958296888_1170566928895332_5445859758846242230_n.png"
   ],
-  "lastUpdated": "2026-12-27T14:06:45.688Z"
+  "lastUpdated": "2026-12-27T16:06:03.355Z"
 }
