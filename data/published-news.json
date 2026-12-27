@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/ataturk-un-edirne-ye-gelisinin-96-nci-yilinda-satrancta-final-heyecani-229739",
-      "link": "https://www.batiekspres.com/edirne/ataturk-un-edirne-ye-gelisinin-96-nci-yilinda-satrancta-final-heyecani-229739",
-      "title": "Atatürk'ün Edirne'ye Gelişinin 96'ncı Yılında Satrançta Final Heyecanı",
-      "cardTitle": "Edirne'de Satranç Turnuvası Heyecanı Başladı",
-      "snippet": "Atatürk'ün Edirne'ye gelişinin 96'ncı yıl dönümü dolayısıyla düzenlenen satranç turnuvası, final heyecanıyla devam ediyor. Edirne'de, Atatür",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-20T09:06:26.520Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/edirneden-kisa-kisa-24/204263",
-      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-24/204263",
-      "title": "Edirne'den kısa kısa",
-      "cardTitle": "SKIPPED",
-      "skipReason": "incomplete_5n1k",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-20T09:06:28.862Z"
-    },
-    {
       "key": "https://www.edirneahval.com/edirne-haberler/edirnedeki-gumruk-kapilarinda-avukatlara-aracla-giris-izni-tek-sartla-serbest/107062",
       "link": "https://www.edirneahval.com/edirne-haberler/edirnedeki-gumruk-kapilarinda-avukatlara-aracla-giris-izni-tek-sartla-serbest/107062",
       "title": "Edirne’deki Gümrük Kapılarında Avukatlara Araçla Giriş İzni: Tek Şartla Serbest",
@@ -3189,6 +3169,26 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-27T07:06:06.413Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/tu-devlet-konservatuvari-nda-kis-konseri-231221",
+      "link": "https://www.batiekspres.com/gundem/tu-devlet-konservatuvari-nda-kis-konseri-231221",
+      "title": "‎TÜ Devlet Konservatuvarı’nda Kış Konseri",
+      "cardTitle": "TÜ Konservatuvarı'nda Kış Konseri Coşkusu",
+      "snippet": "‎TÜ Devlet Konservatuvarı'nda, Dr. Öğr. Üyesi Bilge Su Karaca tarafından \"Kış Konseri: Piyano, Keman ve Viyolonsel Dinletisi” gerçekleştiril",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-27T08:05:54.886Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/zafer-sirakaya-ve-ercan-torunogullari-ndan-vali-karakaya-ya-ziyaret-231209",
+      "link": "https://www.batiekspres.com/gundem/zafer-sirakaya-ve-ercan-torunogullari-ndan-vali-karakaya-ya-ziyaret-231209",
+      "title": "Zafer Sırakaya ve Ercan Torunoğulları’ndan Vali Karakaya’ya Ziyaret",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-27T08:05:57.238Z"
     }
   ],
   "usedImageHashes": [
@@ -3207,5 +3207,5 @@
     "fb:958141712_1559834372648766_7273455380957778467_n.png",
     "fb:961468102_1033023772597584_9216072929567104292_n.png"
   ],
-  "lastUpdated": "2026-12-27T07:06:07.131Z"
+  "lastUpdated": "2026-12-27T08:05:57.788Z"
 }
