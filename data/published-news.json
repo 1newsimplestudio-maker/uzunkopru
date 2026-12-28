@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "https://hudutgazetesi.com/guncel/balkanli-edirne-cumhuriyetin-kazanimlarini-yureginde-tasiyor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=balkanli-edirne-cumhuriyetin-kazanimlarini-yureginde-tasiyor",
-      "link": "https://hudutgazetesi.com/guncel/balkanli-edirne-cumhuriyetin-kazanimlarini-yureginde-tasiyor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=balkanli-edirne-cumhuriyetin-kazanimlarini-yureginde-tasiyor",
-      "title": "Balkanlı: Edirne Cumhuriyet’in kazanımlarını yüreğinde taşıyor",
-      "cardTitle": "SKIPPED",
-      "skipReason": "partisan_propaganda_or_attack",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-21T10:05:56.347Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/tema-vakfi-edirne-il-temsilciliginden-ogrencilere-iklim-ve-biyolojik-cesitlilik-etkinligi/107080",
-      "link": "https://www.edirneahval.com/edirne-haberler/tema-vakfi-edirne-il-temsilciliginden-ogrencilere-iklim-ve-biyolojik-cesitlilik-etkinligi/107080",
-      "title": "TEMA Vakfı Edirne İl Temsilciliği’nden Öğrencilere İklim Ve Biyolojik Çeşitlilik Etkinliği",
-      "cardTitle": "TEMA Vakfı'ndan Öğrencilere İklim ve Doğa Eğitimi",
-      "snippet": "TEMA Vakfı Edirne İl Temsilcisi Şirin Çoğal, Özel Edirne Meriç Koleji Ortaokulu öğrencilerine biyolojik çeşitlilik, ekosistemlerin korunması",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T10:06:05.175Z"
-    },
-    {
       "key": "https://hudutgazetesi.com/guncel/iyi-seneler-beyaa-gulumsetti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iyi-seneler-beyaa-gulumsetti",
       "link": "https://hudutgazetesi.com/guncel/iyi-seneler-beyaa-gulumsetti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iyi-seneler-beyaa-gulumsetti",
       "title": "“İYİ SENELER BEYAA” gülümsetti",
@@ -3185,6 +3165,24 @@
       "source": "Hudut Gazetesi",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-28T05:07:17.739Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirne-tarim-ve-orman-mudurlugu-personeli-atinada-seminere-katildi/205927",
+      "link": "https://edirnesonhaber.com/edirne-tarim-ve-orman-mudurlugu-personeli-atinada-seminere-katildi/205927",
+      "title": "Edirne Tarım ve Orman Müdürlüğü personeli Atina'da seminere katıldı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "incomplete_5n1k",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-28T07:06:01.706Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirneden-kisa-kisa-30/205924",
+      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-30/205924",
+      "title": "Edirne'den kısa kısa",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-28T07:06:04.025Z"
     }
   ],
   "usedImageHashes": [
@@ -3205,5 +3203,5 @@
     "fb:961468102_1033023772597584_9216072929567104292_n.png",
     "fb:958296888_1170566928895332_5445859758846242230_n.png"
   ],
-  "lastUpdated": "2026-12-28T05:07:18.146Z"
+  "lastUpdated": "2026-12-28T07:06:04.562Z"
 }
