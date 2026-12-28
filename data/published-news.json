@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/gundem/vali-karakaya-ya-hayirli-olsun-ziyaretleri-suruyor-230096",
-      "link": "https://www.batiekspres.com/gundem/vali-karakaya-ya-hayirli-olsun-ziyaretleri-suruyor-230096",
-      "title": "Vali Karakaya’ya Hayırlı Olsun Ziyaretleri Sürüyor",
-      "cardTitle": "SKIPPED",
-      "skipReason": "partisan_propaganda_or_attack",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-22T07:06:08.567Z"
-    },
-    {
-      "key": "c89ba8e53063798b",
-      "link": "https://www.facebook.com/profile.php?id=100093362911248",
-      "title": "17–20 Aralık 2026 tarihlerinde Antalya’da düzenlenen müsabakalarda gösterdiği üstün başarı sonucunda Yıldızlar 200 Metre Kelebek kategorisin",
-      "cardTitle": "Yunus Emre Ortaokulu Öğrencisi Millî Takım'a Seçildi",
-      "snippet": "17–20 Aralık 2026 tarihlerinde Antalya’da düzenlenen müsabakalarda gösterdiği üstün başarı sonucunda Yıldızlar 200 Metre Kelebek kategorisin",
-      "visualMode": "custom_card",
-      "source": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T08:06:24.343Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/edirne-gune-yagmurla-basladi-230150",
       "link": "https://www.batiekspres.com/edirne/edirne-gune-yagmurla-basladi-230150",
       "title": "Edirne Güne Yağmurla Başladı",
@@ -3179,6 +3159,24 @@
       "skipReason": "too_short_stub",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-28T19:05:48.978Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaEhEeGRFMWVxWDd3XzdSSWNIRUd6T0lQZ3hhdjRoTWZJZl9QRXowQzk5R3BBRU1iYmdIbXdsMTVRT1BOREI4MndJdnNOcGJMMExNdWdVSi1Nd254SkE2bVpJNXNYTGxFRWFTbnVyZWx4RHh0ZmM2SE9uaWtMaEhSM2NoSVpMa0h3Z0VWVEY0SDItSmJZMW9WUW9TeDhuLVM1bG800gGwAUFVX3lxTFBzSHdwNTJPcWU2Z2o4Z00zMWdTRWRwZGJMcGdvTzVqQUdWTXd6cnJ5R0FKTmRXTklfYklZaWhTWnZsZVpLeGlRMC1aVmpuVkFkTDNPQ3I4TWVjRzFSTmMzNzE1OVFySlFnXy1KYU1oU19BTTNHeDEzUFM0ZEZYQzVzb1lsOV9SbTJ1UHVlMG9MOVgxZWUtMjBwSlAwbGcxZ2wzd0NSVWt2ZkVvUGg3eVlv?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaEhEeGRFMWVxWDd3XzdSSWNIRUd6T0lQZ3hhdjRoTWZJZl9QRXowQzk5R3BBRU1iYmdIbXdsMTVRT1BOREI4MndJdnNOcGJMMExNdWdVSi1Nd254SkE2bVpJNXNYTGxFRWFTbnVyZWx4RHh0ZmM2SE9uaWtMaEhSM2NoSVpMa0h3Z0VWVEY0SDItSmJZMW9WUW9TeDhuLVM1bG800gGwAUFVX3lxTFBzSHdwNTJPcWU2Z2o4Z00zMWdTRWRwZGJMcGdvTzVqQUdWTXd6cnJ5R0FKTmRXTklfYklZaWhTWnZsZVpLeGlRMC1aVmpuVkFkTDNPQ3I4TWVjRzFSTmMzNzE1OVFySlFnXy1KYU1oU19BTTNHeDEzUFM0ZEZYQzVzb1lsOV9SbTJ1UHVlMG9MOVgxZWUtMjBwSlAwbGcxZ2wzd0NSVWt2ZkVvUGg3eVlv?oc=5",
+      "title": "Uzunköprü'de Bir Kayıp Daha! Selahaddin Piren Hayata Veda Etti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-28T23:05:51.830Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcEhnbFBKRVprODZieEpmSFJrQnFqRnFHWDFmM0Y3RWx2UUgzTi1XNXpLRDc3RFNYR2ZraW5TbExiRDZEX2tJd2tBbjNLWjVrOGhPaEQyLTZ1Tzh1aUFSbFlPa2xWazZSSXRVYmR5cklXcDNUOEVaYVVJNUNuamp5OHg0dTlMV05sdzNuUlV2bEMyRXRTa1NfeWJzTVc3Zmxm0gGuAUFVX3lxTFBlTks1UkpKMTNDVkVqNDdSOWdsSjFhUHg1ekJPMzkyVUJuSlVFLWFfb2ZHeHdSNWswWUgzclR5ZkZvVW10RmYwM0E5N2wwT050MndfR3U2VkZWSEx1NXVEZWJiVEhtbnhZX0V5NU5uVjJJZG41WmFFTzZXRjhQQTFxYkN6bVQ3b3RqXzFsTU1CUUpoTEE4Qld5YWhNaVQ4ekVOMUw3S09tUTFSbUNuUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcEhnbFBKRVprODZieEpmSFJrQnFqRnFHWDFmM0Y3RWx2UUgzTi1XNXpLRDc3RFNYR2ZraW5TbExiRDZEX2tJd2tBbjNLWjVrOGhPaEQyLTZ1Tzh1aUFSbFlPa2xWazZSSXRVYmR5cklXcDNUOEVaYVVJNUNuamp5OHg0dTlMV05sdzNuUlV2bEMyRXRTa1NfeWJzTVc3Zmxm0gGuAUFVX3lxTFBlTks1UkpKMTNDVkVqNDdSOWdsSjFhUHg1ekJPMzkyVUJuSlVFLWFfb2ZHeHdSNWswWUgzclR5ZkZvVW10RmYwM0E5N2wwT050MndfR3U2VkZWSEx1NXVEZWJiVEhtbnhZX0V5NU5uVjJJZG41WmFFTzZXRjhQQTFxYkN6bVQ3b3RqXzFsTU1CUUpoTEE4Qld5YWhNaVQ4ekVOMUw3S09tUTFSbUNuUQ?oc=5",
+      "title": "Uzunköprü'de Acı Kayıp: Veli Özcan Son Yolculuğuna Uğurlandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-28T23:05:51.830Z"
     }
   ],
   "usedImageHashes": [
@@ -3201,5 +3199,5 @@
     "fb:958296888_1170566928895332_5445859758846242230_n.png",
     "fb:968998913_1525361629700442_5897931005946415187_n.png"
   ],
-  "lastUpdated": "2026-12-28T19:05:49.480Z"
+  "lastUpdated": "2026-12-28T23:05:52.662Z"
 }
