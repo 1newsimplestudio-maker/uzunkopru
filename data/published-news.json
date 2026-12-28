@@ -1,68 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/gundem/baskan-ozcan-700-evler-toki-site-yonetimini-agirladi-230027",
-      "link": "https://www.batiekspres.com/gundem/baskan-ozcan-700-evler-toki-site-yonetimini-agirladi-230027",
-      "title": "Başkan Özcan, 700 Evler TOKİ Site Yönetimini Ağırladı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "trivial_protocol_visit",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-21T13:06:00.542Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-pazari-nda-narenciye-bollugu-230021",
-      "link": "https://www.batiekspres.com/edirne/edirne-pazari-nda-narenciye-bollugu-230021",
-      "title": "Edirne Pazarı’nda Narenciye Bolluğu",
-      "cardTitle": "Edirne Pazarı'nda Narenciye Bolluğu Fiyatlar Dikkat Çekti",
-      "snippet": "Edirne’de bugün kurulan Pazartesi Pazarı’nda narenciye bolluğu dikkat çekti. Kış mevsiminde vitamin deposu olarak bilinen portakal ve mandal",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T13:06:11.463Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/edirne-de-afetlere-hazirlik-ve-kurumlar-arasi-koordinasyon-toplantisi-yapildi-230018",
-      "link": "https://www.batiekspres.com/gundem/edirne-de-afetlere-hazirlik-ve-kurumlar-arasi-koordinasyon-toplantisi-yapildi-230018",
-      "title": "Edirne'de Afetlere Hazırlık ve Kurumlar Arası Koordinasyon Toplantısı Yapıldı",
-      "cardTitle": "Edirne'de Afet Koordinasyon Toplantısı Gerçekleştirildi",
-      "snippet": "Edirne'de afetlere hazırlık ve kurumlar arası koordinasyon toplantısı gerçekleştirildi. Edirne Belediyesinden yapılan açıklamaya göre, Beled",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T13:06:16.501Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdjJKVHEybC1vMEpRVUJhV3V6akc5YVBwbTVWcEV2QW5YSGN2UVA2WmNpV29ycFZPWGJxSUlscVZQNmVnZnRfOVdJdHlSRkVnZXlSaVlTeDB4ZlNKLXpzaVJ6RGJtdmphWm9uZ2x3bjVzVHhGb1Z6bjFWcHpPdEd1R0RncXZXY1F0WldESWxGSnN3YVl3dkVkQUZLemszejRxdTlpNERmV1FtWXpmOHE4ZFNPRXVZelZFUnJaS2lIQ2g3ZDZEcW9YTTV5NHlGUWM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdjJKVHEybC1vMEpRVUJhV3V6akc5YVBwbTVWcEV2QW5YSGN2UVA2WmNpV29ycFZPWGJxSUlscVZQNmVnZnRfOVdJdHlSRkVnZXlSaVlTeDB4ZlNKLXpzaVJ6RGJtdmphWm9uZ2x3bjVzVHhGb1Z6bjFWcHpPdEd1R0RncXZXY1F0WldESWxGSnN3YVl3dkVkQUZLemszejRxdTlpNERmV1FtWXpmOHE4ZFNPRXVZelZFUnJaS2lIQ2g3ZDZEcW9YTTV5NHlGUWM?oc=5",
-      "title": "Uzunköprü'de Ergene Nehri kirliliği endişesi: 8 milyar liralık yatırıma rağmen şikâyetler sürüyor",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Tirebolu Haber",
-      "publishedAt": "2026-12-21T14:05:59.686Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/guncel/7-yazilim-projesiyle-11-milyon-tl-tasarruf/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=7-yazilim-projesiyle-11-milyon-tl-tasarruf",
-      "link": "https://hudutgazetesi.com/guncel/7-yazilim-projesiyle-11-milyon-tl-tasarruf/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=7-yazilim-projesiyle-11-milyon-tl-tasarruf",
-      "title": "7 yazılım projesiyle 11 milyon TL tasarruf",
-      "cardTitle": "Edirne Belediyesi'nden Yazılım Projeleriyle Büyük Tasarruf",
-      "snippet": "Edirne Belediyesi, dijital dönüşüm çalışmalarını kendi imkanlarıyla sürdürüyor. Mali Hizmetler Müdürlüğüne bağlı Bilgi İşlem Biriminde görev",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T14:06:09.285Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-uc-tarimsal-orgute-birinci-derece-belgesi-verildi-230000",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-uc-tarimsal-orgute-birinci-derece-belgesi-verildi-230000",
-      "title": "Edirne’de Üç Tarımsal Örgüte Birinci Derece Belgesi Verildi",
-      "cardTitle": "Edirne'de Tarımsal Örgütlere Belge Verildi",
-      "snippet": "Tarım ve Orman Bakanlığı tarafından yürütülen 2026 yılı tarımsal örgüt derecelendirme çalışmaları sonucunda, Edirne’de üç tarımsal örgüt Bir",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T14:06:25.715Z"
-    },
-    {
       "key": "https://www.edirneahval.com/edirne-haberler/akalindan-tarimda-alarm-uyarisi-ciftcinin-borcu-416-milyar-lira-artti/107094",
       "link": "https://www.edirneahval.com/edirne-haberler/akalindan-tarimda-alarm-uyarisi-ciftcinin-borcu-416-milyar-lira-artti/107094",
       "title": "Akalın’dan Tarımda Alarm Uyarısı: Çiftçinin Borcu 416 Milyar Lira Arttı!",
@@ -3185,6 +3123,62 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-28T09:06:26.684Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZVGxJSFhraEdiVEhiaGxteXVFYVFLeFJYRVlqM0gyNmRyOUE5b2lxMktSSE42SWlhc2NMU0RJbm5nMk9yemNzb0tCUjI2TnA2d2JXQ2g5bG5Kc21zMllBNU1kTUxUenpYNmgxWGpDQTkxdUlKd0FTa1oxYUNodw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZVGxJSFhraEdiVEhiaGxteXVFYVFLeFJYRVlqM0gyNmRyOUE5b2lxMktSSE42SWlhc2NMU0RJbm5nMk9yemNzb0tCUjI2TnA2d2JXQ2g5bG5Kc21zMllBNU1kTUxUenpYNmgxWGpDQTkxdUlKd0FTa1oxYUNodw?oc=5",
+      "title": "Uzunköprü'de Başkan Martin emekçilerle buluştu",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Marmara Haber",
+      "publishedAt": "2026-12-28T10:06:26.372Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-yeni-yil-sanatla-karsilaniyor-231491",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-yeni-yil-sanatla-karsilaniyor-231491",
+      "title": "Edirne’de Yeni Yıl Sanatla Karşılanıyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-28T10:06:33.798Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/becandan-iktidara-bir-kusak-buyudu-sorunlar-bitmedi/107256",
+      "link": "https://www.edirneahval.com/edirne-haberler/becandan-iktidara-bir-kusak-buyudu-sorunlar-bitmedi/107256",
+      "title": "Becan’dan İktidara: Bir Kuşak Büyüdü, Sorunlar Bitmedi!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-28T10:06:36.259Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-canakkale-sinirindaki-res-e-onay-231488",
+      "link": "https://www.batiekspres.com/edirne/edirne-canakkale-sinirindaki-res-e-onay-231488",
+      "title": "Edirne-Çanakkale Sınırındaki RES’e Onay",
+      "cardTitle": "Keşan Sınırındaki RES Projesine ÇED Olumlu Kararı Verildi",
+      "snippet": "Edirne’nin Keşan ilçesine bağlı Sazlıdere köyü ile Çanakkale’nin Gelibolu ilçesine bağlı Adilhan köyü mevkiinde yapılması planlanan Subaşı R",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T10:06:47.594Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/istanbul-edirne-arasi-kac-km-2026-guncel-mesafe-yol-suresi-ve-guzergah-bilgileri/107254",
+      "link": "https://www.edirneahval.com/edirne-haberler/istanbul-edirne-arasi-kac-km-2026-guncel-mesafe-yol-suresi-ve-guzergah-bilgileri/107254",
+      "title": "İstanbul Edirne Arası Kaç Km? 2026 Güncel Mesafe, Yol Süresi ve Güzergâh Bilgileri",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-28T10:06:53.102Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/lalapasa-da-hos-geldin-bebek-ziyaretleri-suruyor-231476",
+      "link": "https://www.batiekspres.com/gundem/lalapasa-da-hos-geldin-bebek-ziyaretleri-suruyor-231476",
+      "title": "Lalapaşa’da “Hoş Geldin Bebek” Ziyaretleri Sürüyor",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-28T10:06:56.062Z"
     }
   ],
   "usedImageHashes": [
@@ -3205,5 +3199,5 @@
     "fb:961468102_1033023772597584_9216072929567104292_n.png",
     "fb:958296888_1170566928895332_5445859758846242230_n.png"
   ],
-  "lastUpdated": "2026-12-28T09:06:27.511Z"
+  "lastUpdated": "2026-12-28T10:06:56.532Z"
 }
