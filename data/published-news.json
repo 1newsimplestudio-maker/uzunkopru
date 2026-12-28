@@ -1,55 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/gundem/suloglu-nda-umre-yolculari-dualarla-ugurlandi-229871",
-      "link": "https://www.batiekspres.com/gundem/suloglu-nda-umre-yolculari-dualarla-ugurlandi-229871",
-      "title": "Süloğlu’nda Umre Yolcuları Dualarla Uğurlandı",
-      "cardTitle": "Süloğlu'nda Umre Yolcuları Dualarla Uğurlandı",
-      "snippet": "Süloğlu’nda umre ibadetini yerine getirmek üzere kutsal topraklara gidecek vatandaşlar için uğurlama programı düzenlendi. Programa Kaymakam ",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T07:06:01.008Z"
-    },
-    {
-      "key": "3532775cc09a1b1c",
-      "link": "https://www.facebook.com/ilkhabergazetesi.com.tr",
-      "title": "TEKİRDAĞ SAHİLİNDE ÖLÜ CARETTA CARETTA BULUNDU",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province",
-      "source": "İlkhaber Gazetesi",
-      "publishedAt": "2026-12-21T08:05:51.415Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/rafet-el-roman-edirneyi-gezdi-rotayi-havsaya-kirdi-ciger-yemeden-olmaz/107074",
-      "link": "https://www.edirneahval.com/edirne-haberler/rafet-el-roman-edirneyi-gezdi-rotayi-havsaya-kirdi-ciger-yemeden-olmaz/107074",
-      "title": "Rafet El Roman Edirne’yi Gezdi, Rotayı Havsa’ya Kırdı: “Ciğer Yemeden Olmaz”",
-      "cardTitle": "SKIPPED",
-      "skipReason": "requires_original_photo",
-      "source": "Edirne Ahval",
-      "publishedAt": "2026-12-21T08:06:03.467Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/edirne-sem-e-afyonkarahisar-da-takim-sampiyonlugu-229928",
-      "link": "https://www.batiekspres.com/gundem/edirne-sem-e-afyonkarahisar-da-takim-sampiyonlugu-229928",
-      "title": "Edirne SEM'e Afyonkarahisar'da Takım Şampiyonluğu",
-      "cardTitle": "Edirne SEM Sporcularından Madalya Yağmuru",
-      "snippet": "Edirne Sporcu Eğitim Merkezi (SEM) sporcuları, Afyonkarahisar'da düzenlenen SEM Ligi'nin ilk etabında 11-13 yaş kategorisinde takım halinde ",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T09:05:56.406Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNUXNqbXpxaldoSE5ERWpfVDYtQ3U1aEljUkRpX0tzZDZLMlEtUHprZ25oQkVBMXhVX0RJTmdpbTFzc2w4R1hSajJrLUwyczhQWG1XWnEyUENieEc0ZzhxSVBGc0hTRTgxdjdmQzdwLUk1NzA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNUXNqbXpxaldoSE5ERWpfVDYtQ3U1aEljUkRpX0tzZDZLMlEtUHprZ25oQkVBMXhVX0RJTmdpbTFzc2w4R1hSajJrLUwyczhQWG1XWnEyUENieEc0ZzhxSVBGc0hTRTgxdjdmQzdwLUk1NzA?oc=5",
-      "title": "Uzunköprü’de Ergene Alarmı sürüyor",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Keşan Postası",
-      "publishedAt": "2026-12-21T10:05:51.032Z"
-    },
-    {
       "key": "https://hudutgazetesi.com/guncel/balkanli-edirne-cumhuriyetin-kazanimlarini-yureginde-tasiyor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=balkanli-edirne-cumhuriyetin-kazanimlarini-yureginde-tasiyor",
       "link": "https://hudutgazetesi.com/guncel/balkanli-edirne-cumhuriyetin-kazanimlarini-yureginde-tasiyor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=balkanli-edirne-cumhuriyetin-kazanimlarini-yureginde-tasiyor",
       "title": "Balkanlı: Edirne Cumhuriyet’in kazanımlarını yüreğinde taşıyor",
@@ -3183,6 +3134,57 @@
       "skipReason": "official_announcement_or_legal_notice",
       "source": "Hudut Gazetesi",
       "publishedAt": "2026-12-28T00:06:10.392Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/saglik/eczanelerde-grip-yogunlugu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=eczanelerde-grip-yogunlugu",
+      "link": "https://hudutgazetesi.com/saglik/eczanelerde-grip-yogunlugu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=eczanelerde-grip-yogunlugu",
+      "title": "Eczanelerde ‘grip’ yoğunluğu!",
+      "cardTitle": "Edirne'deki Eczanelerde Grip Yoğunluğu Yaşanıyor",
+      "snippet": "Olgay GÜLER Edirne’de son dönemde artan grip ve soğuk algınlığı vakaları, kent genelindeki eczanelerde yoğunluğa neden oldu. Edirne'de son d",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T05:06:52.240Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/bocuk-gecesi-29-30-ocakta/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bocuk-gecesi-29-30-ocakta",
+      "link": "https://hudutgazetesi.com/guncel/bocuk-gecesi-29-30-ocakta/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bocuk-gecesi-29-30-ocakta",
+      "title": "Bocuk Gecesi 29-30 Ocak’ta!",
+      "cardTitle": "Bocuk Gecesi Tarihi Netleşti",
+      "snippet": "Olgay GÜLER Edirne’nin Keşan ilçesinde, Balkan geleneği 'Bocuk Gecesi' etkinliğinin, bu yıl 29-30 Ocak 2027 tarihlerinde yapılacağı duyuruld",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T05:06:58.873Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/almanyada-edirne-ruzgari/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=almanyada-edirne-ruzgari",
+      "link": "https://hudutgazetesi.com/guncel/almanyada-edirne-ruzgari/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=almanyada-edirne-ruzgari",
+      "title": "Almanya’da Edirne Rüzgarı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-28T05:07:05.406Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/mericin-suyunda-artis/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=mericin-suyunda-artis",
+      "link": "https://hudutgazetesi.com/guncel/mericin-suyunda-artis/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=mericin-suyunda-artis",
+      "title": "Meriç’in suyunda artış",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-28T05:07:11.094Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/deneyap-atolyesinde-donem-sergisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=deneyap-atolyesinde-donem-sergisi",
+      "link": "https://hudutgazetesi.com/guncel/deneyap-atolyesinde-donem-sergisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=deneyap-atolyesinde-donem-sergisi",
+      "title": "Deneyap Atölyesi’nde Dönem Sergisi",
+      "cardTitle": "Deneyap Atölyesi'nde Proje Sergisi",
+      "snippet": "Edirne Deneyap Teknoloji Atölyesi’nde eğitim gören ortaokul ve lise öğrencileri, takım çalışmasıyla geliştirdikleri projeleri sergiledi. Edi",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T05:07:17.739Z"
     }
   ],
   "usedImageHashes": [
@@ -3203,5 +3205,5 @@
     "fb:961468102_1033023772597584_9216072929567104292_n.png",
     "fb:958296888_1170566928895332_5445859758846242230_n.png"
   ],
-  "lastUpdated": "2026-12-28T00:06:11.221Z"
+  "lastUpdated": "2026-12-28T05:07:18.146Z"
 }
