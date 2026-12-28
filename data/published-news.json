@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/gundem/uzunkopru-de-kultur-turizmi-ve-kulturel-miras-egitimi-230117",
-      "link": "https://www.batiekspres.com/gundem/uzunkopru-de-kultur-turizmi-ve-kulturel-miras-egitimi-230117",
-      "title": "Uzunköprü’de Kültür Turizmi ve Kültürel Miras Eğitimi",
-      "cardTitle": "Uzunköprü'de Kültür Turizmi Eğitim Programı Başladı",
-      "snippet": "Uzunköprü Belediye Başkanı Ediz Martin, CULTHRA Projesi kapsamında düzenlenen 7 günlük kültür turizmi ve kültürel miras eğitim programına ka",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T07:06:05.889Z"
-    },
-    {
       "key": "https://www.batiekspres.com/gundem/vali-karakaya-ya-hayirli-olsun-ziyaretleri-suruyor-230096",
       "link": "https://www.batiekspres.com/gundem/vali-karakaya-ya-hayirli-olsun-ziyaretleri-suruyor-230096",
       "title": "Vali Karakaya’ya Hayırlı Olsun Ziyaretleri Sürüyor",
@@ -3181,6 +3170,15 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-28T15:06:25.570Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYUFTSFV6TDlaZlRjYkh5R0ZQOFRrWmpUZ183NVZYaUFRdWxPcklHU0UwTzZPOVRMTXdzU29BTFpOa1R5LWFwSVAwb29GaG9Sa05ZSk1VZEtiaDFjRG1INGFRaDVzLUVDVmlEVXA2T01zdTVLakhsN1hKWWVtWXR6REFGOWF2TmtscjBtYTYzRWJ3TllicnNpSEY3cVFvd0J4Nkx4ZHpvWWRoMUxGUlhmcWZR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYUFTSFV6TDlaZlRjYkh5R0ZQOFRrWmpUZ183NVZYaUFRdWxPcklHU0UwTzZPOVRMTXdzU29BTFpOa1R5LWFwSVAwb29GaG9Sa05ZSk1VZEtiaDFjRG1INGFRaDVzLUVDVmlEVXA2T01zdTVLakhsN1hKWWVtWXR6REFGOWF2TmtscjBtYTYzRWJ3TllicnNpSEY3cVFvd0J4Nkx4ZHpvWWRoMUxGUlhmcWZR?oc=5",
+      "title": "Uzunköprü Belediyesi Destek Hizmetleri Personeliyle Kahvaltıda Buluştu",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-28T19:05:48.978Z"
     }
   ],
   "usedImageHashes": [
@@ -3203,5 +3201,5 @@
     "fb:958296888_1170566928895332_5445859758846242230_n.png",
     "fb:968998913_1525361629700442_5897931005946415187_n.png"
   ],
-  "lastUpdated": "2026-12-28T15:06:26.329Z"
+  "lastUpdated": "2026-12-28T19:05:49.480Z"
 }
