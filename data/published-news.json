@@ -1,15 +1,6 @@
 {
   "published": [
     {
-      "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1EtcXZ2TGptdXVsbmNWS3NJbWF5R2RsOVZrQ3Z1RW4tTGVZSzd2TUNQRmZaR092YnNFZEQyLVBqSlUzV0pUcHE4TWxxbmozRTZmdjJmal93dS1POHluT29TSDVuejdPTnhLS1RNQmxoY2dDMHRCcm5nQVpKVUdOMzhiODkteWRRV1hqbUdjWnhDWmxiYnlqWElMUUREU1BvX1RnN25YM1TSAbYBQVVfeXFMT2xHWVN2dC10N0Q5RzhleHZYeEZZdko1eEdQaTVYeVFvam1FamRlUWtNakZXQ2o2WVQxZnJPOVUyLTg5UWtzNFdrLWVYclFncS1Oa3A1VTd1aURNb1gtbEdYbTd3OHM4cTIyTDM4SUZqR1djak9ZMlRJQ25MVjBTS01fRmZGcXdOZWdTOUtZQk9xV1ZvY1JqdDRBNXhQcDVBb0JXUUFtWTVxLWoxWlN3UG42RHRNRWc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1EtcXZ2TGptdXVsbmNWS3NJbWF5R2RsOVZrQ3Z1RW4tTGVZSzd2TUNQRmZaR092YnNFZEQyLVBqSlUzV0pUcHE4TWxxbmozRTZmdjJmal93dS1POHluT29TSDVuejdPTnhLS1RNQmxoY2dDMHRCcm5nQVpKVUdOMzhiODkteWRRV1hqbUdjWnhDWmxiYnlqWElMUUREU1BvX1RnN25YM1TSAbYBQVVfeXFMT2xHWVN2dC10N0Q5RzhleHZYeEZZdko1eEdQaTVYeVFvam1FamRlUWtNakZXQ2o2WVQxZnJPOVUyLTg5UWtzNFdrLWVYclFncS1Oa3A1VTd1aURNb1gtbEdYbTd3OHM4cTIyTDM4SUZqR1djak9ZMlRJQ25MVjBTS01fRmZGcXdOZWdTOUtZQk9xV1ZvY1JqdDRBNXhQcDVBb0JXUUFtWTVxLWoxWlN3UG42RHRNRWc?oc=5",
-      "title": "Uzunköprü'de Öğrencilere Tarih ve Değerler Bilinci Kazandırılıyor",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-21T06:06:07.313Z"
-    },
-    {
       "key": "https://www.batiekspres.com/gundem/suloglu-nda-umre-yolculari-dualarla-ugurlandi-229871",
       "link": "https://www.batiekspres.com/gundem/suloglu-nda-umre-yolculari-dualarla-ugurlandi-229871",
       "title": "Süloğlu’nda Umre Yolcuları Dualarla Uğurlandı",
@@ -3183,6 +3174,15 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-27T21:05:56.857Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/resmi-ilan/edirne-2-sulh-hukuk-mahkemesi-satis-memurlugu-5/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-2-sulh-hukuk-mahkemesi-satis-memurlugu-5",
+      "link": "https://hudutgazetesi.com/resmi-ilan/edirne-2-sulh-hukuk-mahkemesi-satis-memurlugu-5/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-2-sulh-hukuk-mahkemesi-satis-memurlugu-5",
+      "title": "EDİRNE 2. SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU",
+      "cardTitle": "SKIPPED",
+      "skipReason": "official_announcement_or_legal_notice",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-28T00:06:10.392Z"
     }
   ],
   "usedImageHashes": [
@@ -3203,5 +3203,5 @@
     "fb:961468102_1033023772597584_9216072929567104292_n.png",
     "fb:958296888_1170566928895332_5445859758846242230_n.png"
   ],
-  "lastUpdated": "2026-12-27T21:05:57.446Z"
+  "lastUpdated": "2026-12-28T00:06:11.221Z"
 }
