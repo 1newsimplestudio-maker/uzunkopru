@@ -1,75 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/gundem/uzunkopru-belediyesi-nden-pazar-esnafina-sicak-corba-ikrami-229979",
-      "link": "https://www.batiekspres.com/gundem/uzunkopru-belediyesi-nden-pazar-esnafina-sicak-corba-ikrami-229979",
-      "title": "Uzunköprü Belediyesi’nden Pazar Esnafına Sıcak Çorba İkramı",
-      "cardTitle": "Pazar Esnafına Sıcak Çorba İkramı",
-      "snippet": "Uzunköprü Belediyesi, sabahın erken saatlerinde Pazartesi Pazarı’nda tezgâh açan esnafa sıcak çorba ikramında bulundu. Belediye Başkanı Ediz",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T12:06:08.604Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaktrVy1tSUdjV05zSlpZN0ZyQmtpZm14dUpwQkRzUlM3MTBIRnRQQmpOS09aaGZmU0lzbzJ6ZWZhcHpmT0VEbzR5WGtKQXpwMzN3MEk3eGY5MExvN0hHY0N0TG5RWk9XYXJHVzc1OC1JNVpROWlEOF9wYTNnZDJIMGxBSk5xZGR5T2RiYzcwWXBVM25VZmxDaEc5T3ZTTmVW?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaktrVy1tSUdjV05zSlpZN0ZyQmtpZm14dUpwQkRzUlM3MTBIRnRQQmpOS09aaGZmU0lzbzJ6ZWZhcHpmT0VEbzR5WGtKQXpwMzN3MEk3eGY5MExvN0hHY0N0TG5RWk9XYXJHVzc1OC1JNVpROWlEOF9wYTNnZDJIMGxBSk5xZGR5T2RiYzcwWXBVM25VZmxDaEc5T3ZTTmVW?oc=5",
-      "title": "Uzunköprü'de 8 milyar TL'lik yatırıma rağmen kirlilik endişesi sürüyor",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Ereğli Önder Gazetesi",
-      "publishedAt": "2026-12-21T12:06:08.604Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWJ3TmVheUxRZXZCb2MzNGZVNnZYQ2h4bC1iNF94MEU0UVAydDFhLXVuNUF4T3ZoNlNuUW5aS1dRb0JsZm9FUXdIRUxnQnpCU1htVEJJRzB2WTJKY28wenl0X2UtTVozTTRWLUFIaVUxeGlDQUJHMnNpOWxIZUQxQTNkVXUwYTQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWJ3TmVheUxRZXZCb2MzNGZVNnZYQ2h4bC1iNF94MEU0UVAydDFhLXVuNUF4T3ZoNlNuUW5aS1dRb0JsZm9FUXdIRUxnQnpCU1htVEJJRzB2WTJKY28wenl0X2UtTVozTTRWLUFIaVUxeGlDQUJHMnNpOWxIZUQxQTNkVXUwYTQ?oc=5",
-      "title": "Uzunköprü'de ahırın altında kalan üretici hayatını kaybetti",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Türkinform",
-      "publishedAt": "2026-12-21T12:06:08.604Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/guncel/edirnenin-guney-icin-kuvvetli-yagis/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnenin-guney-icin-kuvvetli-yagis",
-      "link": "https://hudutgazetesi.com/guncel/edirnenin-guney-icin-kuvvetli-yagis/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnenin-guney-icin-kuvvetli-yagis",
-      "title": "Edirne’nin güney için kuvvetli yağış!",
-      "cardTitle": "Güney İlçeler İçin Kuvvetli Yağış Uyarısı",
-      "snippet": "Olgay GÜLER Meteoroloji Genel Müdürlüğü (MGM), Edirne’nin güneyi için kuvvetli yağış uyarısında bulundu. MGM İstanbul Tahmin ve Erken Uyarı ",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T12:06:15.316Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-en-uzun-geceyi-calisarak-gecirecekler-229988",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-en-uzun-geceyi-calisarak-gecirecekler-229988",
-      "title": "Edirne’de En Uzun Geceyi Çalışarak Geçirecekler",
-      "cardTitle": "SKIPPED",
-      "skipReason": "insufficient_importance_or_fluff",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-21T12:06:17.756Z"
-    },
-    {
-      "key": "10915cd90e1764ed",
-      "link": "https://www.facebook.com/UTSO22",
-      "title": "Cumhuriyet Halk Partisi (CHP) Edirne İl Başkanı Özlem Becan, CHP Uzunköprü İlçe Başkanı Derya Bıçkı ve il-ilçe yönetim kurulu üyeleri, Yönet",
-      "cardTitle": "UTSO'ya Siyasi Heyetten Kurumsal Ziyaret Gerçekleşti",
-      "snippet": "Cumhuriyet Halk Partisi (CHP) Edirne İl Başkanı Özlem Becan, CHP Uzunköprü İlçe Başkanı Derya Bıçkı ve il-ilçe yönetim kurulu üyeleri, Yönet",
-      "visualMode": "original_photo",
-      "source": "Uzunköprü Ticaret ve Sanayi Odası (UTSO)",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T13:05:56.430Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFkyeFNrc2ZWRzZjczdNamlhZXAweTJOUklwaEZscVRlS0doaXcxcHJFdF8tZHoxdi1WT0Jfbjloa20zOVpSVktfdG4zM1ZUTEwzcHR2TnA5OWtsMF9EdFNXZkcxSllFNzhDR2FELTZ6NEI4cUJNSWdsaU9lbGJPRjY0d0NwLXh5UnQtcEVVOWozYXhpVHlqaVJKN1JvTjVxU1U3QW5BSEZzRTBZRmFxT3d2T3lUMFU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFkyeFNrc2ZWRzZjczdNamlhZXAweTJOUklwaEZscVRlS0doaXcxcHJFdF8tZHoxdi1WT0Jfbjloa20zOVpSVktfdG4zM1ZUTEwzcHR2TnA5OWtsMF9EdFNXZkcxSllFNzhDR2FELTZ6NEI4cUJNSWdsaU9lbGJPRjY0d0NwLXh5UnQtcEVVOWozYXhpVHlqaVJKN1JvTjVxU1U3QW5BSEZzRTBZRmFxT3d2T3lUMFU?oc=5",
-      "title": "Ergene Havzası'ndaki 8 milyar TL yatırıma rağmen Uzunköprü'de kirlilik sürüyor",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Yorumla.Net",
-      "publishedAt": "2026-12-21T13:05:56.430Z"
-    },
-    {
       "key": "https://www.batiekspres.com/gundem/baskan-ozcan-700-evler-toki-site-yonetimini-agirladi-230027",
       "link": "https://www.batiekspres.com/gundem/baskan-ozcan-700-evler-toki-site-yonetimini-agirladi-230027",
       "title": "Başkan Özcan, 700 Evler TOKİ Site Yönetimini Ağırladı",
@@ -3183,6 +3114,77 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-28T08:06:23.920Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/asayis/uzunkopru-de-ehliyetsiz-surucuye-86-bin-lira-ceza-231455",
+      "link": "https://www.batiekspres.com/asayis/uzunkopru-de-ehliyetsiz-surucuye-86-bin-lira-ceza-231455",
+      "title": "Uzunköprü'de Ehliyetsiz Sürücüye 86 Bin Lira Ceza",
+      "cardTitle": "Ehliyetsiz ve Plakasız Sürücüye Büyük Ceza Kesildi",
+      "snippet": "Edirne'nin Uzunköprü ilçesinde ehliyetsiz sürücüye 86 bin lira idari para cezası uygulandı. Uzunköprü İlçe Emniyet Müdürlüğü ekipleri, Sanay",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T09:05:57.287Z"
+    },
+    {
+      "key": "994a5dcafce06404",
+      "link": "https://www.facebook.com/ilkhabergazetesi.com.tr",
+      "title": "OTOMOBİLDEN İNEN ŞÜPHELİ TABANCAYLA ATEŞ AÇTI",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "İlkhaber Gazetesi",
+      "publishedAt": "2026-12-28T09:06:01.492Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/turkiye/istanbuldan-edirneye-nasil-gidilir-2026-guncel-ulasim-rehberi/107252",
+      "link": "https://www.edirneahval.com/turkiye/istanbuldan-edirneye-nasil-gidilir-2026-guncel-ulasim-rehberi/107252",
+      "title": "İstanbul'dan Edirne'ye Nasıl Gidilir? (2026 Güncel Ulaşım Rehberi)",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-28T09:06:04.658Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/uzunkopru-belediyesi-destek-hizmetleri-personeliyle-kahvaltida-bulustu-231452",
+      "link": "https://www.batiekspres.com/gundem/uzunkopru-belediyesi-destek-hizmetleri-personeliyle-kahvaltida-bulustu-231452",
+      "title": "Uzunköprü Belediyesi Destek Hizmetleri Personeliyle Kahvaltıda Buluştu",
+      "cardTitle": "SKIPPED",
+      "skipReason": "Uzunköprü Belediyesi / Ediz Martin haftalık çalışma-faaliyet raporu ve iç toplantı/kahvaltı özeti niteliğindedir.",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-28T09:06:07.035Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/erikli-sahilinde-dogal-gaz-mesaisi-suruyor/107248",
+      "link": "https://www.edirneahval.com/edirne-haberler/erikli-sahilinde-dogal-gaz-mesaisi-suruyor/107248",
+      "title": "Erikli Sahili’nde Doğal Gaz Mesaisi Sürüyor",
+      "cardTitle": "Erikli Sahili’nde Doğal Gaz Altyapı Çalışmaları İncelendi",
+      "snippet": "Keşan Belediyesi yetkilileri, Erikli Sahili’nde GAZDAŞ tarafından sürdürülen doğal gaz altyapı çalışmalarını yerinde inceleyerek bilgi aldı.",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T09:06:11.778Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/havsa-da-genclerle-teknoloji-bagimliligi-uzerine-sohbet-231473",
+      "link": "https://www.batiekspres.com/gundem/havsa-da-genclerle-teknoloji-bagimliligi-uzerine-sohbet-231473",
+      "title": "Havsa’da Gençlerle Teknoloji Bağımlılığı Üzerine Sohbet",
+      "cardTitle": "Havsa'da Gençlerle Teknoloji Bağımlılığı Konuşuldu",
+      "snippet": "Havsa İlçe Müftülüğü tarafından Gençlik Merkezi’nde düzenlenen pazar buluşmasında gençlerle teknoloji bağımlılığı ve teknolojinin bilinçli k",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T09:06:18.165Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/trakya-daki-15-barajin-su-miktarinda-bir-yilda-yuzde-42-ye-yakin-artis-231458",
+      "link": "https://www.batiekspres.com/gundem/trakya-daki-15-barajin-su-miktarinda-bir-yilda-yuzde-42-ye-yakin-artis-231458",
+      "title": "Trakya'daki 15 Barajın Su Miktarında Bir Yılda Yüzde 42'ye Yakın Artış",
+      "cardTitle": "Trakya Barajlarında Su Miktarı Bir Yıldta Yüzde 42 Artı",
+      "snippet": "Trakya'daki 15 barajda depolanan su miktarı, geçen yılın aynı dönemine göre yaklaşık yüzde 42 artarak 505 milyon 805 bin metreküpe yükseldi.",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T09:06:26.684Z"
     }
   ],
   "usedImageHashes": [
@@ -3203,5 +3205,5 @@
     "fb:961468102_1033023772597584_9216072929567104292_n.png",
     "fb:958296888_1170566928895332_5445859758846242230_n.png"
   ],
-  "lastUpdated": "2026-12-28T08:06:24.768Z"
+  "lastUpdated": "2026-12-28T09:06:27.511Z"
 }
