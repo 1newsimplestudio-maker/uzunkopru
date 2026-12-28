@@ -1,57 +1,6 @@
 {
   "published": [
     {
-      "key": "https://hudutgazetesi.com/guncel/iyi-seneler-beyaa-gulumsetti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iyi-seneler-beyaa-gulumsetti",
-      "link": "https://hudutgazetesi.com/guncel/iyi-seneler-beyaa-gulumsetti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iyi-seneler-beyaa-gulumsetti",
-      "title": "“İYİ SENELER BEYAA” gülümsetti",
-      "cardTitle": "Edirne'de Yılbaşı Hazırlıkları 'Beyaa' Söylemiyle Renklendi",
-      "snippet": "Edirne Belediyesi Kültür Müdürlüğü sorumluluğunda hizmet veren Anıt Kafe, yeni yıl öncesinde süslenmeye başladı. Kafenin camına asılan “İYİ ",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T11:06:17.722Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-40-yildir-suren-iki-kadastro-davasi-karara-baglandi-229973",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-40-yildir-suren-iki-kadastro-davasi-karara-baglandi-229973",
-      "title": "Edirne'de 40 Yıldır Süren İki Kadastro Davası Karara Bağlandı",
-      "cardTitle": "Edirne'de 40 Yıllık Kadastro Davaları Sonuca Bağlandı",
-      "snippet": "\"Sıfır Kadastro Dosyası\" ve \"Sıfır Gecikmeli Yargı\" hedefleri doğrultusunda yürütülen çalışmalar kapsamında Edirne Kadastro Mahkemesinde top",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T11:06:23.701Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/rafet-el-romandan-memleketi-edirneye-ozel-tanitim/204444",
-      "link": "https://edirnesonhaber.com/rafet-el-romandan-memleketi-edirneye-ozel-tanitim/204444",
-      "title": "Rafet El Roman’dan memleketi Edirne’ye özel tanıtım",
-      "cardTitle": "SKIPPED",
-      "skipReason": "requires_original_photo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-21T11:06:34.117Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-tiyatroda-yeni-bir-donem-basladi/107083",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-tiyatroda-yeni-bir-donem-basladi/107083",
-      "title": "Edirne’de Tiyatroda Yeni Bir Dönem Başladı!",
-      "cardTitle": "SKIPPED",
-      "skipReason": "requires_original_photo",
-      "source": "Edirne Ahval",
-      "publishedAt": "2026-12-21T11:06:34.625Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/spor/edirneden-galatasaray-a-takimina/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirneden-galatasaray-a-takimina",
-      "link": "https://hudutgazetesi.com/spor/edirneden-galatasaray-a-takimina/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirneden-galatasaray-a-takimina",
-      "title": "Edirne’den Galatasaray A Takımı’na!",
-      "cardTitle": "Edirneli Genç Futbolcu Galatasaray A Takımı'nda",
-      "snippet": "Olgay GÜLER Edirne Birlik Spor Kulübü’nden, 2023 yılında Galatasaray Spor Kulübü’ne transfer olan Yağız Kaan Bilgili, sarı kırmızılıların A ",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T11:06:43.305Z"
-    },
-    {
       "key": "https://www.batiekspres.com/gundem/uzunkopru-belediyesi-nden-pazar-esnafina-sicak-corba-ikrami-229979",
       "link": "https://www.batiekspres.com/gundem/uzunkopru-belediyesi-nden-pazar-esnafina-sicak-corba-ikrami-229979",
       "title": "Uzunköprü Belediyesi’nden Pazar Esnafına Sıcak Çorba İkramı",
@@ -3183,6 +3132,57 @@
       "skipReason": "duplicate",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-28T07:06:04.025Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirne-birlik-u-14ten-basarili-ilk-yari/205941",
+      "link": "https://edirnesonhaber.com/edirne-birlik-u-14ten-basarili-ilk-yari/205941",
+      "title": "Edirne Birlik U-14’ten başarılı ilk yarı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-28T08:06:01.360Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/iste-altin-madalyanin-arkasindaki-baba-ogul-hikayesi-231440",
+      "link": "https://www.batiekspres.com/edirne/iste-altin-madalyanin-arkasindaki-baba-ogul-hikayesi-231440",
+      "title": "‎İşte Altın Madalyanın Arkasındaki Baba-Oğul Hikayesi",
+      "cardTitle": "Olimpiyat Şampiyonunun Baba-Oğul Başarı Hikayesi",
+      "snippet": "‎Dakar 2026 Gençlik Olimpiyatları’nda eskrimde altın madalya kazanan Candeniz Berrak’ın başarısının arkasında, 2017’de kendisiyle birlikte b",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T08:06:09.410Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/ipsalada-meltem-celik-delege-secildi-simdi-hedefi-baskanlik/107247",
+      "link": "https://www.edirneahval.com/edirne-haberler/ipsalada-meltem-celik-delege-secildi-simdi-hedefi-baskanlik/107247",
+      "title": "İpsala’da Meltem Çelik Delege Seçildi, Şimdi Hedefi Başkanlık!",
+      "cardTitle": "İpsala'da Kadın Girişimci Ziraat Odası'na Aday",
+      "snippet": "İpsala Ziraat Odası seçimlerinde Sarıcaali köyü delegesi seçilen kadın girişimci Meltem Çelik, başkanlık hedefini ve tarımsal üretime yöneli",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T08:06:15.735Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/baskan-martin-yeni-haftaya-sahada-basladi-231428",
+      "link": "https://www.batiekspres.com/gundem/baskan-martin-yeni-haftaya-sahada-basladi-231428",
+      "title": "Başkan Martin Yeni Haftaya Sahada Başladı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "Uzunköprü Belediyesi / Ediz Martin haftalık çalışma ve faaliyet raporu niteliğindeki içerikler ve rutin saha ziyaretleri editoryal kurallar gereği yayınlanmamaktadır.",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-28T08:06:18.308Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/edirne-tarim-ve-orman-mudurlugu-personeli-atina-da-seminere-katildi-231416",
+      "link": "https://www.batiekspres.com/gundem/edirne-tarim-ve-orman-mudurlugu-personeli-atina-da-seminere-katildi-231416",
+      "title": "Edirne Tarım ve Orman Müdürlüğü Personeli Atina'da Seminere Katıldı",
+      "cardTitle": "Atina'daki Seminere Katıldılar Yeşil Dönüşüm Projesi",
+      "snippet": "Edirne Tarım ve Orman Müdürlüğü personeli, Atina'da düzenlenen Yeşil Dönüşüm Projeleri Açılış Etkinliği ve Lider Ortaklar Eğitim Seminerine ",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T08:06:23.920Z"
     }
   ],
   "usedImageHashes": [
@@ -3203,5 +3203,5 @@
     "fb:961468102_1033023772597584_9216072929567104292_n.png",
     "fb:958296888_1170566928895332_5445859758846242230_n.png"
   ],
-  "lastUpdated": "2026-12-28T07:06:04.562Z"
+  "lastUpdated": "2026-12-28T08:06:24.768Z"
 }
