@@ -1,59 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/asayis/edirne-de-kaygan-zeminde-devrilen-motosikletteki-iki-kisi-yaralandi-230078",
-      "link": "https://www.batiekspres.com/asayis/edirne-de-kaygan-zeminde-devrilen-motosikletteki-iki-kisi-yaralandi-230078",
-      "title": "Edirne’de Kaygan Zeminde Devrilen Motosikletteki İki Kişi Yaralandı",
-      "cardTitle": "Atatürk Mahallesi'nde Motosiklet Kazası: İki Kişi Yaralandı",
-      "snippet": "Edirne’nin Atatürk Mahallesi’nde kaygan zeminde kontrolden çıkan motosikletin devrilmesi sonucu 2 kişi yaralandı. Edirne’nin Atatürk Mahalle",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T21:06:12.371Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/edirne-kafe-kulturu-tiloft-coffee/204531",
-      "link": "https://edirnesonhaber.com/edirne-kafe-kulturu-tiloft-coffee/204531",
-      "title": "Edirne’de kafe kültürüne dört dilli dokunuş",
-      "cardTitle": "SKIPPED",
-      "skipReason": "commercial_or_promotional",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-21T21:06:15.734Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-yeni-yilin-bedeli-belli-oldu-230075",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-yeni-yilin-bedeli-belli-oldu-230075",
-      "title": "Edirne’de Yeni Yılın Bedeli Belli Oldu",
-      "cardTitle": "Edirne'de Yeni Yıl Süslemesi İhalesi Sonuçlandı",
-      "snippet": "Edirne Belediyesi’nin yeni yıl etkinlikleri kapsamında kentin farklı noktalarında yapacağı ışıklı süslemeler için 4 milyon 378 bin 500 lira ",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T21:06:24.285Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-yanginda-yurekleri-isitan-bayrak-hassasiyeti-230081",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-yanginda-yurekleri-isitan-bayrak-hassasiyeti-230081",
-      "title": "Edirne’de Yangında Yürekleri Isıtan Bayrak Hassasiyeti",
-      "cardTitle": "Yangın Yerinde Türk Bayrağına Hassasiyet Gösterildi",
-      "snippet": "Edirne’de bir kümeste çıkan yangına müdahale eden itfaiye ekipleri, duvardaki Türk bayrağını öperek güvenli yere aldıktan sonra alevleri sön",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-21T23:05:55.680Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/yazarlar/gulcavus-ormani/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=gulcavus-ormani",
-      "link": "https://hudutgazetesi.com/yazarlar/gulcavus-ormani/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=gulcavus-ormani",
-      "title": "GÜLÇAVUŞ ORMANI",
-      "cardTitle": "Gülçavuş Ormanı'nda Yeniden Fidan Dikimi",
-      "snippet": "Sahille arası 4 kilometredir Gülçavuş köyünün. Sahile inerken yolun sol tarafı boydan boya Büyüevren köyüne kadar orman vasfını taşır. 1980’",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T03:06:12.879Z"
-    },
-    {
       "key": "https://hudutgazetesi.com/spor/bilge-sevdik-oryantiringte-turkiye-birincisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bilge-sevdik-oryantiringte-turkiye-birincisi",
       "link": "https://hudutgazetesi.com/spor/bilge-sevdik-oryantiringte-turkiye-birincisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bilge-sevdik-oryantiringte-turkiye-birincisi",
       "title": "Bilge Sevdik Oryantiringte Türkiye birincisi",
@@ -3179,6 +3126,57 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-28T13:06:29.377Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirneden-kisa-kisa-31/206058",
+      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-31/206058",
+      "title": "Edirne'den kısa kısa",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-28T14:06:01.637Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-yilbasi-fuarinda-son-2-gun-231578",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-yilbasi-fuarinda-son-2-gun-231578",
+      "title": "Edirne’de Yılbaşı Fuarında Son 2 Gün",
+      "cardTitle": "Edirne'de Yılbaşı Fuarında Son İki Gün",
+      "snippet": "Edirne’de bir alışveriş merkezinde yeni yıl öncesinde vatandaşların beğenisine sunulan hediyelik eşya fuarında sona yaklaşıldı. Yılbaşına öz",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T14:06:08.876Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/eminevim-edirnedeki-ilk-subesini-hizmete-acti/107264",
+      "link": "https://www.edirneahval.com/edirne-haberler/eminevim-edirnedeki-ilk-subesini-hizmete-acti/107264",
+      "title": "Eminevim Edirne’deki İlk Şubesini Hizmete Açtı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "commercial_store_or_promo_ad",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-28T14:06:11.860Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirnenin-tarihi-ticaret-merkezlerinde-alarm-zilleri-caliyor/206044",
+      "link": "https://edirnesonhaber.com/edirnenin-tarihi-ticaret-merkezlerinde-alarm-zilleri-caliyor/206044",
+      "title": "Edirne’nin tarihi ticaret merkezlerinde alarm zilleri çalıyor",
+      "cardTitle": "Edirne'nin Tarihi Çarşılarında Esnaf Zor Durumda",
+      "snippet": "Edirne’nin tarihi ticaret merkezleri arasında yer alan Ali Paşa, Arasta ve Bedesten çarşılarında 2026 yılı ekonomik açıdan beklentilerin alt",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T14:06:22.171Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-otelin-saunasinda-yangin-1-yarali-231557",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-otelin-saunasinda-yangin-1-yarali-231557",
+      "title": "Edirne’de Otelin Saunasında Yangın: 1 Yaralı",
+      "cardTitle": "Otelin Saunasında Yangın Çıktı 1 Kişi Yaralandı",
+      "snippet": "Edirne’nin 1. Murat Mahallesi’nde bulunan bir otelin sauna kısmında çıktığı iddia edilen yangında 1 kişi yaralandı. Edirne’nin 1. Murat Maha",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-28T14:06:27.329Z"
     }
   ],
   "usedImageHashes": [
@@ -3199,5 +3197,5 @@
     "fb:961468102_1033023772597584_9216072929567104292_n.png",
     "fb:958296888_1170566928895332_5445859758846242230_n.png"
   ],
-  "lastUpdated": "2026-12-28T13:06:30.023Z"
+  "lastUpdated": "2026-12-28T14:06:28.052Z"
 }
