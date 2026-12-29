@@ -1,15 +1,6 @@
 {
   "published": [
     {
-      "key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT1NBTEZtNkQwY2ZxV20zd2xkR01sTHRGUlF1MTRVbEYyMFRDVlF6Q25Ld0o5S2UySVlnMURoUzZXS0tUZ2JzazFEbHBaSy1NaU1wcDFMWlVNOUNFLUp2Y01QcVhsY2I5eGN4Wkh1NkdTbXFscXdjaWRkS2ZsbjJsNC1QdHlqVjhtcmtUWmRrMFgtcTRmSlFlMNIBpgFBVV95cUxOMFRFSTRaV2pBWnJ3ZFhQZGstOFVqaWl6UHNNYllzY3EzaVYyd2Y5UlpNQndzR3R0eDlJSWV3S3Y3LUdVV29LTVVtT3BFaVVlb0lLZkNnZXd3TzJpbXM2MEQ4Y3Bldm9TZUxyWlAtaHFnMlhCOFpSbXM2bkZUbTFQaTFfc0ExWEZtSllzbF81eVFLQUFnaGRGYmJtMnBWdFNGRzZiekZ3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT1NBTEZtNkQwY2ZxV20zd2xkR01sTHRGUlF1MTRVbEYyMFRDVlF6Q25Ld0o5S2UySVlnMURoUzZXS0tUZ2JzazFEbHBaSy1NaU1wcDFMWlVNOUNFLUp2Y01QcVhsY2I5eGN4Wkh1NkdTbXFscXdjaWRkS2ZsbjJsNC1QdHlqVjhtcmtUWmRrMFgtcTRmSlFlMNIBpgFBVV95cUxOMFRFSTRaV2pBWnJ3ZFhQZGstOFVqaWl6UHNNYllzY3EzaVYyd2Y5UlpNQndzR3R0eDlJSWV3S3Y3LUdVV29LTVVtT3BFaVVlb0lLZkNnZXd3TzJpbXM2MEQ4Y3Bldm9TZUxyWlAtaHFnMlhCOFpSbXM2bkZUbTFQaTFfc0ExWEZtSllzbF81eVFLQUFnaGRGYmJtMnBWdFNGRzZiekZ3?oc=5",
-      "title": "Uzunköprü'de Acı Vefat! Kıymet Biçer Hayatını Kaybetti",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-22T09:06:06.910Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/yeni-parti-edirne-den-uyelik-kampanyasi-230192",
       "link": "https://www.batiekspres.com/edirne/yeni-parti-edirne-den-uyelik-kampanyasi-230192",
       "title": "YENİ Parti Edirne’den Üyelik Kampanyası",
@@ -3173,6 +3164,17 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-29T06:06:11.109Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/edirne-de-yilbasi-guvenligi-icin-tedbirler-masaya-yatirildi-231629",
+      "link": "https://www.batiekspres.com/gundem/edirne-de-yilbasi-guvenligi-icin-tedbirler-masaya-yatirildi-231629",
+      "title": "Edirne’de Yılbaşı Güvenliği İçin Tedbirler Masaya Yatırıldı",
+      "cardTitle": "Edirne'de Yılbaşı Tedbirleri Masaya Yatırıldı",
+      "snippet": "Edirne’de vatandaşların yeni yıla huzur ve güven içerisinde girmesi amacıyla alınacak önlemler, Vali Ahmet Karakaya başkanlığında düzenlenen",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T07:06:25.603Z"
     }
   ],
   "usedImageHashes": [
@@ -3195,5 +3197,5 @@
     "fb:958296888_1170566928895332_5445859758846242230_n.png",
     "fb:968998913_1525361629700442_5897931005946415187_n.png"
   ],
-  "lastUpdated": "2026-12-29T06:06:11.632Z"
+  "lastUpdated": "2026-12-29T07:06:26.314Z"
 }
