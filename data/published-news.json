@@ -1,15 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/edirne-haberler/becan-uzunkoprude-uretici-ve-esnafin-sorunlarini-dinledi/107105",
-      "link": "https://www.edirneahval.com/edirne-haberler/becan-uzunkoprude-uretici-ve-esnafin-sorunlarini-dinledi/107105",
-      "title": "Becan, Uzunköprü’de Üretici ve Esnafın Sorunlarını Dinledi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "partisan_propaganda_or_attack",
-      "source": "Edirne Ahval",
-      "publishedAt": "2026-12-22T09:06:06.910Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT1NBTEZtNkQwY2ZxV20zd2xkR01sTHRGUlF1MTRVbEYyMFRDVlF6Q25Ld0o5S2UySVlnMURoUzZXS0tUZ2JzazFEbHBaSy1NaU1wcDFMWlVNOUNFLUp2Y01QcVhsY2I5eGN4Wkh1NkdTbXFscXdjaWRkS2ZsbjJsNC1QdHlqVjhtcmtUWmRrMFgtcTRmSlFlMNIBpgFBVV95cUxOMFRFSTRaV2pBWnJ3ZFhQZGstOFVqaWl6UHNNYllzY3EzaVYyd2Y5UlpNQndzR3R0eDlJSWV3S3Y3LUdVV29LTVVtT3BFaVVlb0lLZkNnZXd3TzJpbXM2MEQ4Y3Bldm9TZUxyWlAtaHFnMlhCOFpSbXM2bkZUbTFQaTFfc0ExWEZtSllzbF81eVFLQUFnaGRGYmJtMnBWdFNGRzZiekZ3?oc=5",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT1NBTEZtNkQwY2ZxV20zd2xkR01sTHRGUlF1MTRVbEYyMFRDVlF6Q25Ld0o5S2UySVlnMURoUzZXS0tUZ2JzazFEbHBaSy1NaU1wcDFMWlVNOUNFLUp2Y01QcVhsY2I5eGN4Wkh1NkdTbXFscXdjaWRkS2ZsbjJsNC1QdHlqVjhtcmtUWmRrMFgtcTRmSlFlMNIBpgFBVV95cUxOMFRFSTRaV2pBWnJ3ZFhQZGstOFVqaWl6UHNNYllzY3EzaVYyd2Y5UlpNQndzR3R0eDlJSWV3S3Y3LUdVV29LTVVtT3BFaVVlb0lLZkNnZXd3TzJpbXM2MEQ4Y3Bldm9TZUxyWlAtaHFnMlhCOFpSbXM2bkZUbTFQaTFfc0ExWEZtSllzbF81eVFLQUFnaGRGYmJtMnBWdFNGRzZiekZ3?oc=5",
       "title": "Uzunköprü'de Acı Vefat! Kıymet Biçer Hayatını Kaybetti",
@@ -3173,6 +3164,15 @@
       "source": "Hudut Gazetesi",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-29T04:06:17.096Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/milletvekili-aksal-dan-kutuphane-esnafina-ziyaret-231611",
+      "link": "https://www.batiekspres.com/gundem/milletvekili-aksal-dan-kutuphane-esnafina-ziyaret-231611",
+      "title": "Milletvekili Aksal’dan Kütüphane Esnafına Ziyaret",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-29T06:06:11.109Z"
     }
   ],
   "usedImageHashes": [
@@ -3195,5 +3195,5 @@
     "fb:958296888_1170566928895332_5445859758846242230_n.png",
     "fb:968998913_1525361629700442_5897931005946415187_n.png"
   ],
-  "lastUpdated": "2026-12-29T04:06:17.902Z"
+  "lastUpdated": "2026-12-29T06:06:11.632Z"
 }
