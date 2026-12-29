@@ -1,35 +1,6 @@
 {
   "published": [
     {
-      "key": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTGktM1VNb2c4dzZEb0hqRXhXcWFOOHlaa2laeElHcEliVks4QmNlYTZzNTJSU2o2Z3NsSjRBdUMyVk96MGlpcFBQN1BYRTR2d05XdGZ3Zlp4bW1VZncwR1pUQ2w5b3Jkb2ZOWVFYWHJFcnA1V01lUDZ1ZHFuYk1QUmZEQkE0WXlxVGhoTmZaV1pfb3ZYRGZYR3czZXhfVzU0M0ZrejFvTTJQT3VZRm05OVRkY1dMVVBOaUlpbHNiMGg1WHFiTkF6UEstNA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTGktM1VNb2c4dzZEb0hqRXhXcWFOOHlaa2laeElHcEliVks4QmNlYTZzNTJSU2o2Z3NsSjRBdUMyVk96MGlpcFBQN1BYRTR2d05XdGZ3Zlp4bW1VZncwR1pUQ2w5b3Jkb2ZOWVFYWHJFcnA1V01lUDZ1ZHFuYk1QUmZEQkE0WXlxVGhoTmZaV1pfb3ZYRGZYR3czZXhfVzU0M0ZrejFvTTJQT3VZRm05OVRkY1dMVVBOaUlpbHNiMGg1WHFiTkF6UEstNA?oc=5",
-      "title": "Edirne elektrik kesintisi 22-23-24-25 Aralık TREDAŞ (Keşan, İpsala, Uzunköprü, Enez)",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Türkiye Gazetesi",
-      "publishedAt": "2026-12-22T10:06:01.264Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/edirne-de-10-bin-safran-sogani-toprakla-bulusturuldu-230201",
-      "link": "https://www.batiekspres.com/gundem/edirne-de-10-bin-safran-sogani-toprakla-bulusturuldu-230201",
-      "title": "Edirne'de 10 Bin Safran Soğanı Toprakla Buluşturuldu",
-      "cardTitle": "Edirne'de 10 Bin Safran Soğanı Toprakla Buluştu",
-      "snippet": "Edirne'nin Uzunköprü ilçesine bağlı Karapınar köyünde kapalı alanda safran üretimine yönelik çalışma başlatıldı. Üretici Remzi Can Pencik ta",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T10:06:21.778Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbUQtQlliNFB4M0FJeUZOdTJhWHpZTVNwSWN5Y1BZeVZDQlNfLVhfOTAteWkyUFdjei1aZXNKRlNWVE9VQmZteVNTM1J3SE5LUkl0dkNSbVhhb0drVnZydkRkQlUtOE0xR0VCbW1ObTNLS1U0VHJ0YlBHZW00UkRSZDhhdzI0U21vWVNNMGZCX1Vfb0htckhHQ3RDZEozWkZ2MUFZ0gGwAUFVX3lxTFBQQ21Ld1VpOG15VVNMbTh2T3dPZ0JEV3A4XzAzYlVCV21zQ05pc241LVdQV2pZRHdoRUt5S1lZNGJ0T2tfUnpqZDBKUTZRRng2bGJzNVBPX1l4OHdNdktUZk8yWWp4bUdYa0hMS3Q1QVNIel9fUGRyeHFab01OMEhjaEJuZmUzZFNNZmFVelZFZUlSQVpoSWNQT3JmbDcwQmNILUZRaEZOekV1eVo5Qko0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbUQtQlliNFB4M0FJeUZOdTJhWHpZTVNwSWN5Y1BZeVZDQlNfLVhfOTAteWkyUFdjei1aZXNKRlNWVE9VQmZteVNTM1J3SE5LUkl0dkNSbVhhb0drVnZydkRkQlUtOE0xR0VCbW1ObTNLS1U0VHJ0YlBHZW00UkRSZDhhdzI0U21vWVNNMGZCX1Vfb0htckhHQ3RDZEozWkZ2MUFZ0gGwAUFVX3lxTFBQQ21Ld1VpOG15VVNMbTh2T3dPZ0JEV3A4XzAzYlVCV21zQ05pc241LVdQV2pZRHdoRUt5S1lZNGJ0T2tfUnpqZDBKUTZRRng2bGJzNVBPX1l4OHdNdktUZk8yWWp4bUdYa0hMS3Q1QVNIel9fUGRyeHFab01OMEhjaEJuZmUzZFNNZmFVelZFZUlSQVpoSWNQT3JmbDcwQmNILUZRaEZOekV1eVo5Qko0?oc=5",
-      "title": "UTSO Başkanı Akalın'dan Uzunköprü İş Dünyası İçin Vize Talebi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-22T11:05:54.301Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/edirne-de-yeni-yil-sanatla-karsilanacak-230213",
       "link": "https://www.batiekspres.com/edirne/edirne-de-yeni-yil-sanatla-karsilanacak-230213",
       "title": "Edirne’de Yeni Yıl Sanatla Karşılanacak",
@@ -3175,6 +3146,37 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-29T09:05:55.910Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/trakya-universitesi-65-akademik-personel-alacak/206143",
+      "link": "https://edirnesonhaber.com/trakya-universitesi-65-akademik-personel-alacak/206143",
+      "title": "Trakya Üniversitesi 65 akademik personel alacak",
+      "cardTitle": "Trakya Üniversitesi 65 Personel Alımı İçin Süreç Başladı",
+      "snippet": "Trakya Üniversitesi, akademik kadrosunu güçlendirmek amacıyla farklı birimlerde görevlendirilmek üzere toplam 65 personel alımı gerçekleştir",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T10:06:36.515Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/ev-alacaklar-ve-kiralayacaklar-dikkat-konutta-yeni-donem-basliyor/107279",
+      "link": "https://www.edirneahval.com/edirne-haberler/ev-alacaklar-ve-kiralayacaklar-dikkat-konutta-yeni-donem-basliyor/107279",
+      "title": "Ev Alacaklar ve Kiralayacaklar Dikkat! Konutta Yeni Dönem Başlıyor",
+      "cardTitle": "Edirne'de Konutta Yeni Dönem Değer Bilgi Merkezi Geliyor",
+      "snippet": "Bakan Murat Kurum açıkladı! Konutların gerçek piyasa değerini gösteren Değer Bilgi Merkezi, 2027 yılında Edirne dahil 81 ilde hizmete girece",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T10:06:41.993Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-aci-kayip-vehbi-resat-ayan-hayatini-kaybetti/107278",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-aci-kayip-vehbi-resat-ayan-hayatini-kaybetti/107278",
+      "title": "Edirne'de Acı Kayıp: Vehbi Reşat Ayan Hayatını Kaybetti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "death_notice",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-29T10:06:51.803Z"
     }
   ],
   "usedImageHashes": [
@@ -3197,5 +3199,5 @@
     "fb:958296888_1170566928895332_5445859758846242230_n.png",
     "fb:968998913_1525361629700442_5897931005946415187_n.png"
   ],
-  "lastUpdated": "2026-12-29T09:05:56.458Z"
+  "lastUpdated": "2026-12-29T10:06:52.651Z"
 }
