@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/gundem/havelsan-eski-genel-muduru-sadik-yamac-tan-milli-teknoloji-atolyesine-ziyaret-230300",
-      "link": "https://www.batiekspres.com/gundem/havelsan-eski-genel-muduru-sadik-yamac-tan-milli-teknoloji-atolyesine-ziyaret-230300",
-      "title": "HAVELSAN Eski Genel Müdürü Sadık Yamaç’tan Milli Teknoloji Atölyesine Ziyaret",
-      "cardTitle": "Milli Teknoloji Atölyesi'ne Önemli Ziyaret",
-      "snippet": "HAVELSAN eski Genel Müdürü, makine yüksek mühendisi Sadık Yamaç, Trakya Üniversitesi Milli Teknoloji Atölyesini ziyaret ederek öğrencilerle ",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T15:06:27.337Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/200-bin-avroluk-rusvet-davasinda-tahliye-230306",
       "link": "https://www.batiekspres.com/edirne/200-bin-avroluk-rusvet-davasinda-tahliye-230306",
       "title": "200 Bin Avroluk Rüşvet Davasında Tahliye",
@@ -3183,6 +3172,15 @@
       "skipReason": "too_short_stub",
       "source": "Haber Sunum",
       "publishedAt": "2026-12-29T21:06:50.517Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOWJBVGc2cWpaMzZoMzlBUS1ZTzU3NUtuMXR1bXkwaHdzR2RBWGo1cGcwMjhpN0NiakMyZzVIc24xdmtJYXhUdzJlQ3UyQVZxeXRIdVdfX2prYTJBZVM1Mjk3SkJOY3V6MGhQWHZIcXlhYzdNdlVJREQ5Q1htMzJRWjRtbDViUV9COGkzWDlPendySXg4c1ZhNtIBpgFBVV95cUxQeENnOFl4dGNXQldrTE01a2pueXVYV3BCUTVhQnhjdk5OamJkY3o1N2dxVHEwN0tjektDdHp5TlBuNzZnUXR5MWYtR1V4VE1FQWMyT3hzVmZ1SFJFRVQtUElLQXptaUtZOF9HWDc3Z1pQUE42ZnpnaUp0Nmt0VVZHNTFPYzhkV2RUaVNZU05aSUdiZkpscFhRZUQwNVNIeXNhMlZ4djdn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOWJBVGc2cWpaMzZoMzlBUS1ZTzU3NUtuMXR1bXkwaHdzR2RBWGo1cGcwMjhpN0NiakMyZzVIc24xdmtJYXhUdzJlQ3UyQVZxeXRIdVdfX2prYTJBZVM1Mjk3SkJOY3V6MGhQWHZIcXlhYzdNdlVJREQ5Q1htMzJRWjRtbDViUV9COGkzWDlPendySXg4c1ZhNtIBpgFBVV95cUxQeENnOFl4dGNXQldrTE01a2pueXVYV3BCUTVhQnhjdk5OamJkY3o1N2dxVHEwN0tjektDdHp5TlBuNzZnUXR5MWYtR1V4VE1FQWMyT3hzVmZ1SFJFRVQtUElLQXptaUtZOF9HWDc3Z1pQUE42ZnpnaUp0Nmt0VVZHNTFPYzhkV2RUaVNZU05aSUdiZkpscFhRZUQwNVNIeXNhMlZ4djdn?oc=5",
+      "title": "Uzunköprü'nün Minik Oryantiringcilerinden Çifte Zafer",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-29T22:05:57.589Z"
     }
   ],
   "usedImageHashes": [
@@ -3213,5 +3211,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-29T21:06:51.208Z"
+  "lastUpdated": "2026-12-29T22:05:58.238Z"
 }
