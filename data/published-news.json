@@ -1,55 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/edirne-haberler/ipsalada-kadin-ureticiden-ziraat-odasi-baskanligi-hedefi/107114",
-      "link": "https://www.edirneahval.com/edirne-haberler/ipsalada-kadin-ureticiden-ziraat-odasi-baskanligi-hedefi/107114",
-      "title": "İpsala’da Kadın Üreticiden Ziraat Odası Başkanlığı Hedefi!",
-      "cardTitle": "İpsala'da Kadın Girişimci Ziraat Odası Hedefini Açıkladı",
-      "snippet": "İpsala’da Kadın Üreticiden Ziraat Odası Başkanlığı Hedefi!",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T13:06:15.776Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/lalapasa-da-kaldirim-yenileme-calismalari-tamamlandi-230270",
-      "link": "https://www.batiekspres.com/edirne/lalapasa-da-kaldirim-yenileme-calismalari-tamamlandi-230270",
-      "title": "Lalapaşa’da Kaldırım Yenileme Çalışmaları Tamamlandı",
-      "cardTitle": "Lalapaşa'da Kaldırımlar Yenilendi",
-      "snippet": "Lalapaşa Belediye Başkanı Zafer Sezgin Geldi, Türkiye Çevre Ajansı tarafından belediyeye sağlanan 2 milyon TL hibe desteğiyle ilçenin ana ca",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T13:06:25.032Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/unlu-avukat-ozkan-edirne-adliyesi-ndeydi-230267",
-      "link": "https://www.batiekspres.com/edirne/unlu-avukat-ozkan-edirne-adliyesi-ndeydi-230267",
-      "title": "Ünlü Avukat Özkan Edirne Adliyesi’ndeydi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "incomplete_5n1k",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-22T13:06:33.232Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/dernek-baskani-ertek-ten-etso-baskani-irmak-a-ziyaret-230264",
-      "link": "https://www.batiekspres.com/gundem/dernek-baskani-ertek-ten-etso-baskani-irmak-a-ziyaret-230264",
-      "title": "Dernek Başkanı Ertek’ten ETSO Başkanı Irmak’a Ziyaret",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-22T13:06:35.921Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-kardan-adam-atolyesi-230294",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-kardan-adam-atolyesi-230294",
-      "title": "Edirne’de Kardan Adam Atölyesi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "requires_original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-22T14:05:56.300Z"
-    },
-    {
       "key": "https://edirnesonhaber.com/trakyada-yilbasi-oncesi-gida-satisi-yapan-isletmelere-yonelik-denetimler-artirildi/204750",
       "link": "https://edirnesonhaber.com/trakyada-yilbasi-oncesi-gida-satisi-yapan-isletmelere-yonelik-denetimler-artirildi/204750",
       "title": "Trakya'da yılbaşı öncesi gıda satışı yapan işletmelere yönelik denetimler artırıldı",
@@ -3179,6 +3130,59 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-29T13:06:10.426Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU44VDFjMGxMMVBWbG8xcXhLTG1zdnI4TzZyMzdPOUNzcGFzS2psQzhhZFAteFBROWJkcWJrNFJiZndEU2QySzMyX01lVWVuSmZGc0tGR2F5djBRd2FTRXNMSXhzeXpGcVJGSkhxV3BIMUprVEplRDc1MFdkelRMQ2RPcDRvYngzYlk5QldaMkJKX0UtR3hGdndFYnNDZTdmLWxVWFln?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU44VDFjMGxMMVBWbG8xcXhLTG1zdnI4TzZyMzdPOUNzcGFzS2psQzhhZFAteFBROWJkcWJrNFJiZndEU2QySzMyX01lVWVuSmZGc0tGR2F5djBRd2FTRXNMSXhzeXpGcVJGSkhxV3BIMUprVEplRDc1MFdkelRMQ2RPcDRvYngzYlk5QldaMkJKX0UtR3hGdndFYnNDZTdmLWxVWFln?oc=5",
+      "title": "Enez Deniz Hudut Kapısı ve Eskiköy Sınır Kapısı TBMM gündeminde",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "www.flashistanbul.com.tr",
+      "publishedAt": "2026-12-29T14:05:56.322Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/aysekadin-da-cevre-duzenlemesi-231788",
+      "link": "https://www.batiekspres.com/edirne/aysekadin-da-cevre-duzenlemesi-231788",
+      "title": "Ayşekadın’da Çevre Düzenlemesi",
+      "cardTitle": "Ayşekadın Semtinde Yeni Düzenleme Çalışmaları Başlatıldı",
+      "snippet": "Edirne Belediyesi, geçtiğimiz günlerde Ayşekadın’da semtinde bulunan Yıldız Park’ta gerçekleştirdiği çevre düzenlemesini büyüterek, Eski İst",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T14:06:11.626Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/persembe-cuma-pazar-kurulacak/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=persembe-cuma-pazar-kurulacak",
+      "link": "https://hudutgazetesi.com/guncel/persembe-cuma-pazar-kurulacak/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=persembe-cuma-pazar-kurulacak",
+      "title": "Perşembe-Cuma pazar kurulacak",
+      "cardTitle": "Yılbaşı Haftasında Pazar Düzenlemesi",
+      "snippet": "Edirne Belediyesi, yılbaşı haftasında vatandaşların alışverişlerini rahat ve sorunsuz bir şekilde gerçekleştirebilmeleri amacıyla semt pazar",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T14:06:18.771Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/posta-il-insan-haklari-kurulu-na-secildi-231782",
+      "link": "https://www.batiekspres.com/edirne/posta-il-insan-haklari-kurulu-na-secildi-231782",
+      "title": "Posta, İl İnsan Hakları Kurulu’na Seçildi",
+      "cardTitle": "İl İnsan Hakları Kurulu Üyeliği Seçimi Yapıldı",
+      "snippet": "Edirne İl Genel Meclisi’nde bugün düzenlenen seçimde, Meclis Üyesi Cengiz Posta, İl İnsan Hakları Kurulu Temsilciliği’ne seçildi. Edirne İl ",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T14:06:23.887Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/meclisten-ek-odenek-ve-odenek-aktarmalara-onay-231779",
+      "link": "https://www.batiekspres.com/edirne/meclisten-ek-odenek-ve-odenek-aktarmalara-onay-231779",
+      "title": "Meclisten Ek Ödenek ve Ödenek Aktarmalara Onay",
+      "cardTitle": "İl Genel Meclisi'nden Onay Ek Ödenek Kararı Çıktı",
+      "snippet": "Edirne İl Genel Meclisi, bugün düzenlenen toplantısında 2026 mali yılı bütçesine ek ödenek verilmesini ve çeşitli kalemler arasında ödenek a",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T14:06:33.727Z"
     }
   ],
   "usedImageHashes": [
@@ -3201,5 +3205,5 @@
     "fb:958296888_1170566928895332_5445859758846242230_n.png",
     "fb:968998913_1525361629700442_5897931005946415187_n.png"
   ],
-  "lastUpdated": "2026-12-29T13:06:10.973Z"
+  "lastUpdated": "2026-12-29T14:06:34.225Z"
 }
