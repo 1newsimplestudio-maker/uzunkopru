@@ -1,24 +1,6 @@
 {
   "published": [
     {
-      "key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWdhcElNeG9CdVJrazNJMTQ0TzJrR2g5MGlwR2pUWHRLb09FeVllYUpGdXNTcHNNS1VIUWhVdnFVNTZhb1FXYkMzWUFaWm9YeGw1VTdiVUN6d2tjZzRyVmVMQTZTTE5sWXZNakU3elVTTEtVWVhTN0FyUzJYM1NXem43QlpSaXRERVBlUkZkenhSb1pIdnRhb1pfZDRMVy00M2hZWEZXa19Qd1ZGN1AzRXN3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWdhcElNeG9CdVJrazNJMTQ0TzJrR2g5MGlwR2pUWHRLb09FeVllYUpGdXNTcHNNS1VIUWhVdnFVNTZhb1FXYkMzWUFaWm9YeGw1VTdiVUN6d2tjZzRyVmVMQTZTTE5sWXZNakU3elVTTEtVWVhTN0FyUzJYM1NXem43QlpSaXRERVBlUkZkenhSb1pIdnRhb1pfZDRMVy00M2hZWEZXa19Qd1ZGN1AzRXN3?oc=5",
-      "title": "Uzunköprü'de 8 milyar TL'lik yatırıma rağmen kirlilik endişesi sürüyor",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "yeniufuk.com.tr",
-      "publishedAt": "2026-12-22T12:06:01.022Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/vali-masatli-dan-malkara-belediyesine-ziyaret-230240",
-      "link": "https://www.batiekspres.com/gundem/vali-masatli-dan-malkara-belediyesine-ziyaret-230240",
-      "title": "Vali Masatlı’dan Malkara Belediyesine Ziyaret",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-22T12:06:10.680Z"
-    },
-    {
       "key": "https://www.edirneahval.com/edirne-haberler/edirnede-turkce-egitim-bayrami-coskusu-balkanlarla-kultur-koprusu/107112",
       "link": "https://www.edirneahval.com/edirne-haberler/edirnede-turkce-egitim-bayrami-coskusu-balkanlarla-kultur-koprusu/107112",
       "title": "Edirne’de Türkçe Eğitim Bayramı Coşkusu: Balkanlarla Kültür Köprüsü",
@@ -3177,6 +3159,28 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-29T11:06:23.886Z"
+    },
+    {
+      "key": "6d678b59b3c5b346",
+      "link": "https://www.facebook.com/EdirneAileveSosyalHizmetler",
+      "title": "📍Edirne Aile ve Sosyal Hizmetler İl Müdürlüğüne bağlı Şiddet Önleme ve İzleme Merkezi Müdürlüğünce İlhami Ertem Lisesi öğrencilerine Kadına",
+      "cardTitle": "ŞÖNİM'den Öğrencilere Seminer Desteği",
+      "snippet": "📍Edirne Aile ve Sosyal Hizmetler İl Müdürlüğüne bağlı Şiddet Önleme ve İzleme Merkezi Müdürlüğünce İlhami Ertem Lisesi öğrencilerine Kadına",
+      "visualMode": "custom_card",
+      "source": "Edirne Aile ve Sosyal Hizmetler İl Müdürlüğü",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T12:06:13.958Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/ecgdden-25-kasim-stadyumu-alani-icin-kent-parki-onerisi/206164",
+      "link": "https://edirnesonhaber.com/ecgdden-25-kasim-stadyumu-alani-icin-kent-parki-onerisi/206164",
+      "title": "EÇGD’den 25 Kasım Stadyumu alanı için kent parkı önerisi",
+      "cardTitle": "25 Kasım Stadyumu Alanı İçin Kent Parkı Önerisi Yapıldı",
+      "snippet": "Edirne Çevre Gönüllüleri Derneği (EÇGD) Başkanı Ayten Eren, yıkılan 25 Kasım Stadyumu’nun bulunduğu alanın geleceğine ilişkin değerlendirmel",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T12:06:19.830Z"
     }
   ],
   "usedImageHashes": [
@@ -3199,5 +3203,5 @@
     "fb:958296888_1170566928895332_5445859758846242230_n.png",
     "fb:968998913_1525361629700442_5897931005946415187_n.png"
   ],
-  "lastUpdated": "2026-12-29T11:06:24.720Z"
+  "lastUpdated": "2026-12-29T12:06:20.727Z"
 }
