@@ -1,15 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/edirne-haberler/unlu-avukat-rahmi-ozkan-edirnede/107117",
-      "link": "https://www.edirneahval.com/edirne-haberler/unlu-avukat-rahmi-ozkan-edirnede/107117",
-      "title": "Ünlü Avukat Rahmi Özkan Edirne’de",
-      "cardTitle": "SKIPPED",
-      "skipReason": "incomplete_5n1k",
-      "source": "Edirne Ahval",
-      "publishedAt": "2026-12-22T14:07:00.279Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVlFRXJHNlZpWHE5VXpZek9TMXFpRDZvSkh3YzFkYjB0c04tRUJ5aE5PU1FGSElycWtPQWRsNm4yQ05mV0lBLURtazVVOEhpNG5kbWFqQ2VvREFCeFE0cmtSV1VSc3NGQzZBdHppYXBHc1haU25hQ3h3cmIwTEVZYjMxcmpuVy1yX2FYVklnRFdmekFVSkM5LWxIYVFBYm5YaG8xX3U3QzI?oc=5",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVlFRXJHNlZpWHE5VXpZek9TMXFpRDZvSkh3YzFkYjB0c04tRUJ5aE5PU1FGSElycWtPQWRsNm4yQ05mV0lBLURtazVVOEhpNG5kbWFqQ2VvREFCeFE0cmtSV1VSc3NGQzZBdHppYXBHc1haU25hQ3h3cmIwTEVZYjMxcmpuVy1yX2FYVklnRFdmekFVSkM5LWxIYVFBYm5YaG8xX3U3QzI?oc=5",
       "title": "24.12.2026 : Uzunköprü, Edirne Elektrik Arıza Detayı",
@@ -3183,6 +3174,15 @@
       "source": "Uzunköprü İlçe Milli Eğitim Müdürlüğü",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-29T17:06:12.194Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeWJmZmFma2gtX3ZBbVpOeXZLMDlNaFhqQkNuZElwRGdqSUNoUElJamZXZTVSUEdEcDVPZDN5anlpQ1ZROU1HV2h1R2ktTTgxRHNWYUY1RldJXzVYUWVoVlI4SEdXTWQ2aUJDQkRiVFp3Yk1PZ0w5UUZGQUNoVmxMT0ZaazVweHR4eTJ0LWdRUFRPa1laUERfNtIBnAFBVV95cUxOTlVvU3IyOWdCSDVTZ3YzQlZYdE1EZnh3ZlpVb1JVMWNUS3JoOTNhVnNNUUFPYjhFcHUxWFB1dUhaMDVpaXpWNjhONkZ3TWN1bmxCVTE2LXpVYzVqOXJfTVBkellOdUFVaXhHWXhJdXNTYVNjenl6R0doN2JWS3IzbWd1TnBWdXBSaTF1VUQ5Z0FwRWp1eUhHNUZHQ2E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeWJmZmFma2gtX3ZBbVpOeXZLMDlNaFhqQkNuZElwRGdqSUNoUElJamZXZTVSUEdEcDVPZDN5anlpQ1ZROU1HV2h1R2ktTTgxRHNWYUY1RldJXzVYUWVoVlI4SEdXTWQ2aUJDQkRiVFp3Yk1PZ0w5UUZGQUNoVmxMT0ZaazVweHR4eTJ0LWdRUFRPa1laUERfNtIBnAFBVV95cUxOTlVvU3IyOWdCSDVTZ3YzQlZYdE1EZnh3ZlpVb1JVMWNUS3JoOTNhVnNNUUFPYjhFcHUxWFB1dUhaMDVpaXpWNjhONkZ3TWN1bmxCVTE2LXpVYzVqOXJfTVBkellOdUFVaXhHWXhJdXNTYVNjenl6R0doN2JWS3IzbWd1TnBWdXBSaTF1VUQ5Z0FwRWp1eUhHNUZHQ2E?oc=5",
+      "title": "İba’dan Türk Kızılay Uzunköprü Temsilciliğine ziyaret",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Edirne Yenigün",
+      "publishedAt": "2026-12-29T20:06:04.597Z"
     }
   ],
   "usedImageHashes": [
@@ -3213,5 +3213,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-29T17:06:12.819Z"
+  "lastUpdated": "2026-12-29T20:06:05.362Z"
 }
