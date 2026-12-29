@@ -1,50 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-turkce-egitim-bayrami-coskusu-balkanlarla-kultur-koprusu/107112",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-turkce-egitim-bayrami-coskusu-balkanlarla-kultur-koprusu/107112",
-      "title": "Edirne’de Türkçe Eğitim Bayramı Coşkusu: Balkanlarla Kültür Köprüsü",
-      "cardTitle": "Edirne’de Türkçe Eğitim Bayramı Balkanlar Kültür Buluşması",
-      "snippet": "Balkanların Türkçe Sevdası Edirne’de Buluştu",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T12:06:21.177Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/doa-uygulamasinda-limit-artisi-talebi-230216",
-      "link": "https://www.batiekspres.com/edirne/doa-uygulamasinda-limit-artisi-talebi-230216",
-      "title": "DOA Uygulamasında Limit Artışı Talebi",
-      "cardTitle": "DOA Sisteminde Limit Artışı Talebi Gündemde",
-      "snippet": "Edirne’de marketler ve muhtarlıklar başta olmak üzere birçok iade noktasının oluşturulduğu DOA uygulamasında 200 adetlik limit yetmiyor. Edi",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-2.5-flash",
-      "publishedAt": "2026-12-22T12:06:38.922Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/surlarla-birlikte-plastik-atiklar-da-ortaya-cikti-230276",
-      "link": "https://www.batiekspres.com/edirne/surlarla-birlikte-plastik-atiklar-da-ortaya-cikti-230276",
-      "title": "Surlarla Birlikte Plastik Atıklar da Ortaya Çıktı",
-      "cardTitle": "Tarihi Surlar Temizlendi Çöpler Ortaya Çıktı",
-      "snippet": "Edirne’nin Zindanaltı mevkisindeki Roma surları, ağaçlardan yeniden arındırılırken; tarihi alanda surlar ile birlikte insan eliyle atılmış p",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T13:06:04.348Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/saglik-bakanligi-temizlik-personeli-aliminda-edirneye-33-kadro/204720",
-      "link": "https://edirnesonhaber.com/saglik-bakanligi-temizlik-personeli-aliminda-edirneye-33-kadro/204720",
-      "title": "Sağlık Bakanlığı temizlik personeli alımında Edirne’ye 33 kadro",
-      "cardTitle": "Sağlık Bakanlığı Alımlarında Edirne'ye 33 Kadro",
-      "snippet": "Sağlık Bakanlığı, taşra teşkilatında görevlendirilmek üzere toplam 8 bin 939 sürekli işçi alımı yapacağını duyurdu. Türkiye genelinde gerçek",
-      "visualMode": "custom_card",
-      "source": "Edirne Sonhaber",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T13:06:10.128Z"
-    },
-    {
       "key": "https://www.edirneahval.com/edirne-haberler/ipsalada-kadin-ureticiden-ziraat-odasi-baskanligi-hedefi/107114",
       "link": "https://www.edirneahval.com/edirne-haberler/ipsalada-kadin-ureticiden-ziraat-odasi-baskanligi-hedefi/107114",
       "title": "İpsala’da Kadın Üreticiden Ziraat Odası Başkanlığı Hedefi!",
@@ -3181,6 +3137,48 @@
       "source": "Edirne Sonhaber",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-29T12:06:19.830Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirneden-kisa-kisa-32/206184",
+      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-32/206184",
+      "title": "Edirne'den kısa kısa",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-29T13:05:51.401Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/enezli-ogrencilerden-badmintonda-il-birinciligi-basarisi-231770",
+      "link": "https://www.batiekspres.com/gundem/enezli-ogrencilerden-badmintonda-il-birinciligi-basarisi-231770",
+      "title": "Enezli Öğrencilerden Badmintonda İl Birinciliği Başarısı",
+      "cardTitle": "Enezli Öğrencilerden Büyük Başarı, İl Birinciliğini Kazandılar",
+      "snippet": "Okul Sporları kapsamında düzenlenen müsabakalarda Edirne il birincisi olan Enez Çok Programlı Anadolu Lisesi badminton takımı, Kaymakam Yunu",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T13:05:59.383Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/ogrenciler-dijital-gelecegi-saraclar-caddesine-tasidi/206167",
+      "link": "https://edirnesonhaber.com/ogrenciler-dijital-gelecegi-saraclar-caddesine-tasidi/206167",
+      "title": "Öğrenciler dijital geleceği Saraçlar Caddesi’ne taşıdı",
+      "cardTitle": "Öğrencilerden Sokakta Dijital Okuryazarlık Eğitimi",
+      "snippet": "Edirne Serhad Borsa Mesleki ve Teknik Anadolu Lisesi 9-A sınıfı öğrencileri, “Dijital Geleceğin Ofisleri Sokakta” projesi kapsamında Saraçla",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T13:06:04.702Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/uzman-diyetisyen-calim-yeni-yila-diyetle-degil-dengeyle-girin-231764",
+      "link": "https://www.batiekspres.com/edirne/uzman-diyetisyen-calim-yeni-yila-diyetle-degil-dengeyle-girin-231764",
+      "title": "Uzman Diyetisyen Çalım: “Yeni Yıla Diyetle Değil, Dengeyle Girin”",
+      "cardTitle": "Yılbaşı Sofralarında Denge Önerisi",
+      "snippet": "Edirne’de uzman diyetisyen Pınar Çalım, yılbaşı gecesinde sağlıklı beslenmek isteyenlere önemli tavsiyelerde bulundu. Yılbaşı sofralarında s",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T13:06:10.426Z"
     }
   ],
   "usedImageHashes": [
@@ -3203,5 +3201,5 @@
     "fb:958296888_1170566928895332_5445859758846242230_n.png",
     "fb:968998913_1525361629700442_5897931005946415187_n.png"
   ],
-  "lastUpdated": "2026-12-29T12:06:20.727Z"
+  "lastUpdated": "2026-12-29T13:06:10.973Z"
 }
