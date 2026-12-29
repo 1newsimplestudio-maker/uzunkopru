@@ -1,57 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-yeni-yil-sanatla-karsilanacak-230213",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-yeni-yil-sanatla-karsilanacak-230213",
-      "title": "Edirne’de Yeni Yıl Sanatla Karşılanacak",
-      "cardTitle": "Edirne'de Yeni Yıl Sanatla Karşılanacak",
-      "snippet": "Sanat Dernekleri Platformu (SADER) tarafından Edirne’de düzenlenecek “Yeni Yıla Sanatla Merhaba” Sanat Edebiyat Günleri, 28 Aralık’ta kapıla",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T11:06:09.774Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/erikli-sahilinde-larvasit-ve-uckunla-mucadele-calismasi/204614",
-      "link": "https://edirnesonhaber.com/erikli-sahilinde-larvasit-ve-uckunla-mucadele-calismasi/204614",
-      "title": "Erikli Sahili'nde larvasit ve uçkunla mücadele çalışması",
-      "cardTitle": "Keşan'da Haşereye Karşı İlaçlama Çalışmaları",
-      "snippet": "EDİRNE (AA) - Keşan Belediyesi, haşere ve kemirgenle mücadele çalışmaları kapsamında mücavir alanlardan Erikli Sahili'nde ilaçlama yapıyor.",
-      "visualMode": "custom_card",
-      "source": "Edirne Sonhaber",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T11:06:18.564Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/siyaset/yeni-partide-uye-kampanyasi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yeni-partide-uye-kampanyasi",
-      "link": "https://hudutgazetesi.com/siyaset/yeni-partide-uye-kampanyasi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yeni-partide-uye-kampanyasi",
-      "title": "Yeni Parti’de üye kampanyası!",
-      "cardTitle": "SKIPPED",
-      "skipReason": "partisan_propaganda_or_attack",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-22T11:06:26.763Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-ogrencilere-kislik-mont-yardimi-230210",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-ogrencilere-kislik-mont-yardimi-230210",
-      "title": "Edirne’de Öğrencilere Kışlık Mont Yardımı",
-      "cardTitle": "Edirne'de Öğrenciler İçin Mont Alımı Gerçekleşti",
-      "snippet": "Edirne İl Tarım ve Orman Müdürlüğü, 9-13 yaş aralığındaki ilköğretim öğrencilerine dağıtılmak üzere 30 adet kışlık mont aldı. Edirne İl Tarı",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T11:06:32.287Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqYWdRVTl1RkJFaElhdWMxRE1ESGhvX2x5T3Yxb0VvQTNCUXB6YTNjQ3FBbE81cVIwVUd1VTFSVXh3STgwRlRxdUI2WGhQM2hTVTV0WnBRazFDSDNvRHNFbjNiSkNYMGEyWmNNNVktQ0U4dDg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqYWdRVTl1RkJFaElhdWMxRE1ESGhvX2x5T3Yxb0VvQTNCUXB6YTNjQ3FBbE81cVIwVUd1VTFSVXh3STgwRlRxdUI2WGhQM2hTVTV0WnBRazFDSDNvRHNFbjNiSkNYMGEyWmNNNVktQ0U4dDg?oc=5",
-      "title": "CHP Uzunköprü’nün nabzını tuttu",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-22T12:06:01.022Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWdhcElNeG9CdVJrazNJMTQ0TzJrR2g5MGlwR2pUWHRLb09FeVllYUpGdXNTcHNNS1VIUWhVdnFVNTZhb1FXYkMzWUFaWm9YeGw1VTdiVUN6d2tjZzRyVmVMQTZTTE5sWXZNakU3elVTTEtVWVhTN0FyUzJYM1NXem43QlpSaXRERVBlUkZkenhSb1pIdnRhb1pfZDRMVy00M2hZWEZXa19Qd1ZGN1AzRXN3?oc=5",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWdhcElNeG9CdVJrazNJMTQ0TzJrR2g5MGlwR2pUWHRLb09FeVllYUpGdXNTcHNNS1VIUWhVdnFVNTZhb1FXYkMzWUFaWm9YeGw1VTdiVUN6d2tjZzRyVmVMQTZTTE5sWXZNakU3elVTTEtVWVhTN0FyUzJYM1NXem43QlpSaXRERVBlUkZkenhSb1pIdnRhb1pfZDRMVy00M2hZWEZXa19Qd1ZGN1AzRXN3?oc=5",
       "title": "Uzunköprü'de 8 milyar TL'lik yatırıma rağmen kirlilik endişesi sürüyor",
@@ -3177,6 +3126,57 @@
       "skipReason": "death_notice",
       "source": "Edirne Ahval",
       "publishedAt": "2026-12-29T10:06:51.803Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOV1MtWVpkTURrWDdMdG1jOFdjTU1ncm1nbDlQQ1NVQXFUTDkzU01KNmhGNFR3WVpHLUV2Nkx4bmxUTnlrSFlkb2RCOFkxSXVQblA4Wng4a09hS0FqdXgxRE5NVFREY3JWWklHM0N1dnFUNkx6OVhpSk8tb0NLYlZ6WnVHN0hZd205Ukh2VGdDMEtJX2RHV1dtbUMtSUpMWENIZjR0dXdPLS1aUTh5NlNIV3FLVThwNzE0Q3BoNWtNX1JOWERxMXVuc3NHazhnSmVqTlV5OGROdG9odEFPamNHNXdXNG5vMjdsUl8tOGkzUjZSVC1uVmlybnExRmlYa1RlejRzUF84QTE3NUFfc3dwbmZDS01jVW4tekE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOV1MtWVpkTURrWDdMdG1jOFdjTU1ncm1nbDlQQ1NVQXFUTDkzU01KNmhGNFR3WVpHLUV2Nkx4bmxUTnlrSFlkb2RCOFkxSXVQblA4Wng4a09hS0FqdXgxRE5NVFREY3JWWklHM0N1dnFUNkx6OVhpSk8tb0NLYlZ6WnVHN0hZd205Ukh2VGdDMEtJX2RHV1dtbUMtSUpMWENIZjR0dXdPLS1aUTh5NlNIV3FLVThwNzE0Q3BoNWtNX1JOWERxMXVuc3NHazhnSmVqTlV5OGROdG9odEFPamNHNXdXNG5vMjdsUl8tOGkzUjZSVC1uVmlybnExRmlYa1RlejRzUF84QTE3NUFfc3dwbmZDS01jVW4tekE?oc=5",
+      "title": "TOKİ Edirne kura sonuçları: TOKİ Uzunköprü konut belirleme kura sonuçları isim listesi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Yeni Şafak",
+      "publishedAt": "2026-12-29T11:05:56.803Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/siyaset/dogalgaz-tarifesini-meclise-tasidi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=dogalgaz-tarifesini-meclise-tasidi",
+      "link": "https://hudutgazetesi.com/siyaset/dogalgaz-tarifesini-meclise-tasidi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=dogalgaz-tarifesini-meclise-tasidi",
+      "title": "Doğalgaz tarifesini Meclis’e taşıdı",
+      "cardTitle": "Doğalgaz Tarifesinde Kademe Uygulaması Meclis'e Taşındı",
+      "snippet": "Cumhuriyet Halk Partisi (CHP) Edirne Milletvekili Ahmet Baran Yazgan, doğalgaz faturalarındaki kademe uygulaması nedeniyle faturalarda 3 bin",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T11:06:08.323Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/dijital-gelecegin-ofisleri-sokakta-231740",
+      "link": "https://www.batiekspres.com/edirne/dijital-gelecegin-ofisleri-sokakta-231740",
+      "title": "Dijital Geleceğin Ofisleri Sokakta",
+      "cardTitle": "SKIPPED",
+      "skipReason": "competitor_media_postcheck",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-29T11:06:11.448Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-genc-fikirler-munazara-turnuvasinda-yaristi/107280",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-genc-fikirler-munazara-turnuvasinda-yaristi/107280",
+      "title": "Edirne’de Genç Fikirler Münazara Turnuvasında Yarıştı",
+      "cardTitle": "Edirne'de Münazara Heyecanı Öğrenciler Yarıştı",
+      "snippet": "Edirne Gazi Osman Paşa Ortaokulu tarafından düzenlenen Münazara Turnuvası’nın finalinde öğrenciler, bilgi ve hitabet becerileriyle yarıştı.",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T11:06:17.901Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-okul-sporlari-kick-boks-heyecani-231737",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-okul-sporlari-kick-boks-heyecani-231737",
+      "title": "Edirne’de Okul Sporları Kick Boks Heyecanı",
+      "cardTitle": "Edirne'de Okul Sporları Kick Boks Heyecanı",
+      "snippet": "Edirne’de yaklaşık 70 sporcunun katılımıyla düzenlenen Okul Sporları Kick Boks İl Şampiyonası’nda dereceye giren sporcular, Türkiye şampiyon",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T11:06:23.886Z"
     }
   ],
   "usedImageHashes": [
@@ -3199,5 +3199,5 @@
     "fb:958296888_1170566928895332_5445859758846242230_n.png",
     "fb:968998913_1525361629700442_5897931005946415187_n.png"
   ],
-  "lastUpdated": "2026-12-29T10:06:52.651Z"
+  "lastUpdated": "2026-12-29T11:06:24.720Z"
 }
