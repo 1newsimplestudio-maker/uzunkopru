@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "https://edirnesonhaber.com/trakya-universitesi-canakkalede-aday-ogrencilere-tanitildi/204746",
-      "link": "https://edirnesonhaber.com/trakya-universitesi-canakkalede-aday-ogrencilere-tanitildi/204746",
-      "title": "Trakya Üniversitesi Çanakkale'de aday öğrencilere tanıtıldı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-22T14:06:34.649Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirne-valisi-karakaya-sarikamis-sehitlerini-andi/107118",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirne-valisi-karakaya-sarikamis-sehitlerini-andi/107118",
-      "title": "Edirne Valisi Karakaya, Sarıkamış Şehitlerini Andı",
-      "cardTitle": "Sarıkamış Şehitleri İçin Anma Mesajı",
-      "snippet": "Edirne Valisi Ahmet Karakaya, Sarıkamış Harekatı'nın 112. yıl dönümü dolayısıyla mesaj yayımladı.",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T14:06:44.035Z"
-    },
-    {
       "key": "https://www.batiekspres.com/gundem/vali-karakaya-ya-hayirli-olsun-ziyaretleri-suruyor-230231",
       "link": "https://www.batiekspres.com/gundem/vali-karakaya-ya-hayirli-olsun-ziyaretleri-suruyor-230231",
       "title": "Vali Karakaya’ya Hayırlı Olsun Ziyaretleri Sürüyor",
@@ -3181,6 +3161,26 @@
       "skipReason": "requires_original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-29T15:06:51.049Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/hayat/2026nin-en-cok-izlenen-dizileri-aciklandi-turkiyede-tasacak-bu-deniz-zirvede-yeralti-firtina-estirdi/107289",
+      "link": "https://www.edirneahval.com/hayat/2026nin-en-cok-izlenen-dizileri-aciklandi-turkiyede-tasacak-bu-deniz-zirvede-yeralti-firtina-estirdi/107289",
+      "title": "2026’nın En Çok İzlenen Dizileri Açıklandı: Türkiye’de Taşacak Bu Deniz Zirvede, Yeraltı Fırtına Estirdi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-29T16:06:12.105Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirneden-canakkaleye-iyilik-ve-dayanisma-yolculugu/107288",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirneden-canakkaleye-iyilik-ve-dayanisma-yolculugu/107288",
+      "title": "Edirne’den Çanakkale’ye İyilik ve Dayanışma Yolculuğu",
+      "cardTitle": "Edirne'den Çanakkale'ye Kültür Gezisi",
+      "snippet": "\"İyilik Var\" Gönüllülük Programı kapsamında Edirne'den Çanakkale'ye gezi düzenlendi",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-2.5-flash",
+      "publishedAt": "2026-12-29T16:06:27.139Z"
     }
   ],
   "usedImageHashes": [
@@ -3203,5 +3203,5 @@
     "fb:958296888_1170566928895332_5445859758846242230_n.png",
     "fb:968998913_1525361629700442_5897931005946415187_n.png"
   ],
-  "lastUpdated": "2026-12-29T15:06:51.817Z"
+  "lastUpdated": "2026-12-29T16:06:27.752Z"
 }
