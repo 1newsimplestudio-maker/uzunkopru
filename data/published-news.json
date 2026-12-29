@@ -1,37 +1,6 @@
 {
   "published": [
     {
-      "key": "https://edirnesonhaber.com/trakyada-yilbasi-oncesi-gida-satisi-yapan-isletmelere-yonelik-denetimler-artirildi/204750",
-      "link": "https://edirnesonhaber.com/trakyada-yilbasi-oncesi-gida-satisi-yapan-isletmelere-yonelik-denetimler-artirildi/204750",
-      "title": "Trakya'da yılbaşı öncesi gıda satışı yapan işletmelere yönelik denetimler artırıldı",
-      "cardTitle": "Trakya Gençliğinde Yılbaşı Öncesi Gıda Denetimleri Artırıldı",
-      "snippet": "EDİRNE (AA) - Trakya'da yılbaşı öncesi gıda satışı yapan iş yerlerine yönelik denetimler sıkılaştırıldı.",
-      "visualMode": "custom_card",
-      "source": "Edirne Sonhaber",
-      "provider": "gemini:gemini-2.5-flash",
-      "publishedAt": "2026-12-22T14:06:09.150Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-cks-icin-son-gun-uyarisi-31-aralikta-sona-eriyor/107119",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-cks-icin-son-gun-uyarisi-31-aralikta-sona-eriyor/107119",
-      "title": "Edirne’de ÇKS İçin Son Gün Uyarısı: 31 Aralık’ta Sona Eriyor!",
-      "cardTitle": "ÇKS Başvuruları İçin Son Gün Uyarısı",
-      "snippet": "Edirne Tarım ve Orman Müdürü Köse'den Edirne Ziraat Odasına ziyaret",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T14:06:19.822Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/kirklareli-nde-osmanli-mirasi-hizirbey-camisi-restore-ediliyor-230288",
-      "link": "https://www.batiekspres.com/gundem/kirklareli-nde-osmanli-mirasi-hizirbey-camisi-restore-ediliyor-230288",
-      "title": "Kırklareli'nde Osmanlı Mirası Hızırbey Camisi Restore Ediliyor",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-22T14:06:32.226Z"
-    },
-    {
       "key": "https://edirnesonhaber.com/trakya-universitesi-canakkalede-aday-ogrencilere-tanitildi/204746",
       "link": "https://edirnesonhaber.com/trakya-universitesi-canakkalede-aday-ogrencilere-tanitildi/204746",
       "title": "Trakya Üniversitesi Çanakkale'de aday öğrencilere tanıtıldı",
@@ -3183,6 +3152,35 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-29T14:06:33.727Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdnZrSnZ6ZExJYXl0S3dSTUdsVXM3MUh4cF9PY1MxNklwMnlCYTRIUnJTeTJwWG5Ha0h5a0tKcEt5anlCdS1YczZwZDZXZ2dVOXlSSGlPanY5cjFmQlBlVk1GQ1N1WXhUM0h2bXUtSGdYVGF2OV9MeXM3eldGc1VKand6aw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdnZrSnZ6ZExJYXl0S3dSTUdsVXM3MUh4cF9PY1MxNklwMnlCYTRIUnJTeTJwWG5Ha0h5a0tKcEt5anlCdS1YczZwZDZXZ2dVOXlSSGlPanY5cjFmQlBlVk1GQ1N1WXhUM0h2bXUtSGdYVGF2OV9MeXM3eldGc1VKand6aw?oc=5",
+      "title": "Edirne'den kısa kısa",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Milliyet",
+      "publishedAt": "2026-12-29T15:06:28.163Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/tude-final-haftasi-corbasi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=tude-final-haftasi-corbasi",
+      "link": "https://hudutgazetesi.com/guncel/tude-final-haftasi-corbasi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=tude-final-haftasi-corbasi",
+      "title": "TÜ’de final haftası çorbası",
+      "cardTitle": "Trakya Üniversitesinde Öğrencilere Çorba İkramı Yapıldı",
+      "snippet": "Trakya Üniversitesi Merkez Kütüphanesinde, final sınavlarına hazırlanan öğrencilere destek olmak ve motivasyonlarını artırmak amacıyla çorba",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T15:06:46.366Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/mecliste-kokinali-yilbasi-kutlamasi-231791",
+      "link": "https://www.batiekspres.com/edirne/mecliste-kokinali-yilbasi-kutlamasi-231791",
+      "title": "Mecliste Kokinalı Yılbaşı Kutlaması",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-29T15:06:51.049Z"
     }
   ],
   "usedImageHashes": [
@@ -3205,5 +3203,5 @@
     "fb:958296888_1170566928895332_5445859758846242230_n.png",
     "fb:968998913_1525361629700442_5897931005946415187_n.png"
   ],
-  "lastUpdated": "2026-12-29T14:06:34.225Z"
+  "lastUpdated": "2026-12-29T15:06:51.817Z"
 }
