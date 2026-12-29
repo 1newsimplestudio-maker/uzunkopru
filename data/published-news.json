@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/yeni-parti-edirne-den-uyelik-kampanyasi-230192",
-      "link": "https://www.batiekspres.com/edirne/yeni-parti-edirne-den-uyelik-kampanyasi-230192",
-      "title": "YENİ Parti Edirne’den Üyelik Kampanyası",
-      "cardTitle": "SKIPPED",
-      "skipReason": "partisan_propaganda_or_attack",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-22T09:06:12.307Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/siyaset/edirne-sahipsiz-degildir/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-sahipsiz-degildir",
-      "link": "https://hudutgazetesi.com/siyaset/edirne-sahipsiz-degildir/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-sahipsiz-degildir",
-      "title": "Edirne sahipsiz değildir!",
-      "cardTitle": "Bölgede Enerji Projeleri Endişe Yaratıyor",
-      "snippet": "Edirne 21. Dönem Milletvekili Şadan Şimşek, Edirne'nin geleceğini doğrudan ilgilendiren büyük bir tehditle karşı karşıya olduğunu söyledi. E",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-22T09:06:22.435Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/sultan-2-selim-in-muhru-edirne-de-ziyaretcilerle-bulusuyor-230189",
       "link": "https://www.batiekspres.com/edirne/sultan-2-selim-in-muhru-edirne-de-ziyaretcilerle-bulusuyor-230189",
       "title": "Sultan 2. Selim'in Mührü Edirne'de Ziyaretçilerle Buluşuyor",
@@ -3175,6 +3155,26 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-29T07:06:25.603Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirne-valisi-karakayaya-hayirli-olsun-ziyaretleri-2/206093",
+      "link": "https://edirnesonhaber.com/edirne-valisi-karakayaya-hayirli-olsun-ziyaretleri-2/206093",
+      "title": "Edirne Valisi Karakaya'ya hayırlı olsun ziyaretleri",
+      "cardTitle": "SKIPPED",
+      "skipReason": "protocol_visit",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-29T08:06:04.395Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirne-huzurevinde-sira-gecesi-coskusu/107268",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirne-huzurevinde-sira-gecesi-coskusu/107268",
+      "title": "Edirne Huzurevinde Sıra Gecesi Coşkusu",
+      "cardTitle": "Edirne Huzurevinde Düzenlenen Sıra Gecesi Coşkusu",
+      "snippet": "Edirne Valisi Ahmet Karakaya ve eşi Özlem Karakaya, Edirne Huzurevinde düzenlenen sıra gecesinde huzurevi sakinleriyle bir araya geldi.",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-29T08:06:11.742Z"
     }
   ],
   "usedImageHashes": [
@@ -3197,5 +3197,5 @@
     "fb:958296888_1170566928895332_5445859758846242230_n.png",
     "fb:968998913_1525361629700442_5897931005946415187_n.png"
   ],
-  "lastUpdated": "2026-12-29T07:06:26.314Z"
+  "lastUpdated": "2026-12-29T08:06:12.587Z"
 }
