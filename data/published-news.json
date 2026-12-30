@@ -1,33 +1,6 @@
 {
   "published": [
     {
-      "key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQzBreFpMN05ybjY5azRqd0NxZHlXVWhvYVBCLTFkbHlTcUZnN0tHX3dwYnlBekdxRnV2SWg5ZTI4MzNETnpfT0Eydmc0NlZFTEVvOVdlY2pXZjFicUhGMi1adDIxUjgwQ29tZlBNbkFTT0NIR2ZLdTJPU2x5MjhWb2FEMEVFbHJLY2Y3UXpxLXd2Nm9qUFFOd1FxTjFvXzFpWXRtOHlpZFlXeXNw0gG6AUFVX3lxTE0xUW5uQVZCNWRoa3ZsU3NSTERHU3BrQ1Azbk9fcEZ2NEE2dENpQ0JIMllzQ1hmR0JjZVd2bnV2WWJ2MmZhX1dDWWg1TDN4V2Zta0ZKLU9hbVZtcTZkeE5zSU92U2dwYUNQYlE5RF9EMjIwWF8xS1VYTEgwVW1sZmVzRTVEV19vZWRuUndxYWNaYzA2WWo5OUxIMkNUQ2o4dUNXMmU5U3NKRzZTQzRoWXFIQzFDOHRCYmNnQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQzBreFpMN05ybjY5azRqd0NxZHlXVWhvYVBCLTFkbHlTcUZnN0tHX3dwYnlBekdxRnV2SWg5ZTI4MzNETnpfT0Eydmc0NlZFTEVvOVdlY2pXZjFicUhGMi1adDIxUjgwQ29tZlBNbkFTT0NIR2ZLdTJPU2x5MjhWb2FEMEVFbHJLY2Y3UXpxLXd2Nm9qUFFOd1FxTjFvXzFpWXRtOHlpZFlXeXNw0gG6AUFVX3lxTE0xUW5uQVZCNWRoa3ZsU3NSTERHU3BrQ1Azbk9fcEZ2NEE2dENpQ0JIMllzQ1hmR0JjZVd2bnV2WWJ2MmZhX1dDWWg1TDN4V2Zta0ZKLU9hbVZtcTZkeE5zSU92U2dwYUNQYlE5RF9EMjIwWF8xS1VYTEgwVW1sZmVzRTVEV19vZWRuUndxYWNaYzA2WWo5OUxIMkNUQ2o4dUNXMmU5U3NKRzZTQzRoWXFIQzFDOHRCYmNnQQ?oc=5",
-      "title": "Uzunköprü Acı Kayıp! Eski Şoför Günay Aksoy Son Yolculuğuna Uğurlandı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-22T19:05:53.918Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-ozel-bireyler-yeni-yili-davul-zurna-esliginde-karsiladi-230321",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-ozel-bireyler-yeni-yili-davul-zurna-esliginde-karsiladi-230321",
-      "title": "Edirne’de Özel Bireyler Yeni Yılı Davul Zurna Eşliğinde Karşıladı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "requires_original_photo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-22T19:05:56.865Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeTlwSWJMRTJRM1lNTWdQajFtMVlOa0R4M3gyb2Rob2V0TmJzZTBfUXkwU2gzVVhZTWVNNkFtZmE3QThlSUJ1MUtSeVJjSWE4Q0U3eEYzSGZNY0trcHZOTnhleHNpVFA5NE81S0xDTTB0UDdhVmFKMDVfUmw4cVNvajZRZlB5SDlNUjZjcDVuU3NmR3AwemNGVnpGZmNzV29DR01NMXhLVENxRERS0gG6AUFVX3lxTE02Qnl2OVpRRVNXeDVvLUZVUHhrYjRJNFZNSzJpUmNPUl9nVWQxQ0ZGNEZsSEdXZGM1ZGNMQjlWLWVCN2ZLQjg4OExMRUIwWGVjRlBvRGR6T0NpVjdRcFVKOGE1S0FKNm1SeDkxV1RDTGJ4UGVYQU5mN3A3Vm5PdHprYTRoM2l1Z2NTdUxocHpDV016R1RzUkY0eHgtLXQ0X2h1UnVwdlRrR3MzZEgyMF85SldnT0IwZEgzUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeTlwSWJMRTJRM1lNTWdQajFtMVlOa0R4M3gyb2Rob2V0TmJzZTBfUXkwU2gzVVhZTWVNNkFtZmE3QThlSUJ1MUtSeVJjSWE4Q0U3eEYzSGZNY0trcHZOTnhleHNpVFA5NE81S0xDTTB0UDdhVmFKMDVfUmw4cVNvajZRZlB5SDlNUjZjcDVuU3NmR3AwemNGVnpGZmNzV29DR01NMXhLVENxRERS0gG6AUFVX3lxTE02Qnl2OVpRRVNXeDVvLUZVUHhrYjRJNFZNSzJpUmNPUl9nVWQxQ0ZGNEZsSEdXZGM1ZGNMQjlWLWVCN2ZLQjg4OExMRUIwWGVjRlBvRGR6T0NpVjdRcFVKOGE1S0FKNm1SeDkxV1RDTGJ4UGVYQU5mN3A3Vm5PdHprYTRoM2l1Z2NTdUxocHpDV016R1RzUkY0eHgtLXQ0X2h1UnVwdlRrR3MzZEgyMF85SldnT0IwZEgzUQ?oc=5",
-      "title": "Uzunköprü'nün Milli Gururu Furkan Arda'nın Hedefi Dünya Şampiyonluğu",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-22T22:05:52.775Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3A1TF9YRktKcXZVWmE3S2JzVjJCajVLc0xuQ3JjY0dxNnZUS1dTc3Y2R01COXJkbUttMThYb0dLYk5CZ214eXYwT091eDVjS0Rid0hueGo2b0ZZc3NhOExoa3d0cE1JajNFRUlRN1FYSDFkeGkzSW84YjhDQjlyZGR1R0xUMTZWdEhqRUJGeTIxNjRYYUI0ZHJBUFNEZ9IBqwFBVV95cUxPdkZHU3BuMGxSdGtTVnluc1NhQzk2WXZydmFhc0dDN2lLS0oyMDVvaVZTSTcwbGFPcEtjdjNMY2ljamYxUFVsWEdxeEpZYW9wVHFYXzVBd3BiNDVtblk2U0J3NFlrZlA1QjZRY21yZExQc0drXzdiWGNsTXc3TE5rN2Nnd2t5dDN4VXdMS0R2cWxFSzRsZDRRSXlDSFBENl9fbWlEeUd0NHJ3NHM?oc=5",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3A1TF9YRktKcXZVWmE3S2JzVjJCajVLc0xuQ3JjY0dxNnZUS1dTc3Y2R01COXJkbUttMThYb0dLYk5CZ214eXYwT091eDVjS0Rid0hueGo2b0ZZc3NhOExoa3d0cE1JajNFRUlRN1FYSDFkeGkzSW84YjhDQjlyZGR1R0xUMTZWdEhqRUJGeTIxNjRYYUI0ZHJBUFNEZ9IBqwFBVV95cUxPdkZHU3BuMGxSdGtTVnluc1NhQzk2WXZydmFhc0dDN2lLS0oyMDVvaVZTSTcwbGFPcEtjdjNMY2ljamYxUFVsWEdxeEpZYW9wVHFYXzVBd3BiNDVtblk2U0J3NFlrZlA1QjZRY21yZExQc0drXzdiWGNsTXc3TE5rN2Nnd2t5dDN4VXdMS0R2cWxFSzRsZDRRSXlDSFBENl9fbWlEeUd0NHJ3NHM?oc=5",
       "title": "Uzunköprü'de Bir Kayıp Daha! Gülharman Ailesi'nin Acı Günü!",
@@ -3179,6 +3152,33 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "İYİ Parti Uzunköprü İlçe Başkanlığı",
       "publishedAt": "2026-12-30T01:06:08.109Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PaWN1Wjc4Vkc0Q0ExcllsYUhWTFVSTzU2SVRibVNnOUxKVVRmaU16VThMUkkxem1SWVJLa0pTOUFyb3RJb3YtQzVhNkV4TjM2cG9xMjNqR2VwaTJCZHRrWnV4QUFVZWxMT1ZIbnJyOThlZTFZN05DTWdXOUtzcUk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PaWN1Wjc4Vkc0Q0ExcllsYUhWTFVSTzU2SVRibVNnOUxKVVRmaU16VThMUkkxem1SWVJLa0pTOUFyb3RJb3YtQzVhNkV4TjM2cG9xMjNqR2VwaTJCZHRrWnV4QUFVZWxMT1ZIbnJyOThlZTFZN05DTWdXOUtzcUk?oc=5",
+      "title": "İba’dan Uzunköprü’de Yoğun Mesai",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-30T02:05:56.591Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOenNtX2VselFZMnBxcUpwUmtaZDg1UU56dV9rOXRsb2s1Mk1sMnZZOVNXUVA5V2hYSEx6bmpCYlBPZWlPWWFSd21ZQWRONUYzbkZHbGhiRGV6TTB0NGZydE8wTjdSMlBKbFByQi1jUjFpVVRHT0g5d3BTMDdTQzNaWnZKakJ2bmPSAZQBQVVfeXFMTzFzTDRMV1ZhOWJlMkpuOVliQ05yUWx0Qk1feUUzcGR4N25tRWRlUW5tbHAyeVdOc2RuNVMxbDkxT205SG9JaWRCRDFtWF9Jck1CS1c1cDZ6b2dEdW51NDBreGxUSXhyX2RaTVFEWWE5YWhTTlZrV3hEWFlwa2ZqTWs4SXJsd2RXQktQc1p5OEthZUQ1SQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOenNtX2VselFZMnBxcUpwUmtaZDg1UU56dV9rOXRsb2s1Mk1sMnZZOVNXUVA5V2hYSEx6bmpCYlBPZWlPWWFSd21ZQWRONUYzbkZHbGhiRGV6TTB0NGZydE8wTjdSMlBKbFByQi1jUjFpVVRHT0g5d3BTMDdTQzNaWnZKakJ2bmPSAZQBQVVfeXFMTzFzTDRMV1ZhOWJlMkpuOVliQ05yUWx0Qk1feUUzcGR4N25tRWRlUW5tbHAyeVdOc2RuNVMxbDkxT205SG9JaWRCRDFtWF9Jck1CS1c1cDZ6b2dEdW51NDBreGxUSXhyX2RaTVFEWWE5YWhTTlZrV3hEWFlwa2ZqTWs4SXJsd2RXQktQc1p5OEthZUQ1SQ?oc=5",
+      "title": "Uzunköprü'de Ruhsatlar Sahiplerini Buldu",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-30T02:05:56.591Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY19yNE9uWlotSl9pRER3cXlQZHlpSXpaR1lWZXREU1J1SlJVU055a3RqZUI5N0tYUEk1Q2Z5cjZqOUlQV1FaTXYzQXlaQ0s4NWRodlF4MmowNnh2RnZ2SlhmYTV6ZENlZk5CcjJDSDZYSk0tWkMyUlBsNFQzY1VjX1NvY1VmeUU2Y1FNc3JBemoxaGRjSTJHZVVSakXSAaoBQVVfeXFMUGlidVUwcmJGSVBldlRudE9QUjlaZVV6aFFaRFFtV3BFT2NOOExIQi1BLWhNZWpDZW9ndDY2eVV5Mll6d3Qta1hmUDVER3pKNHVYMGViVE5RMy1YUS0yS3Ftc1ZpMTF0WWstbXBzTUJ5LUhGY3kzX1dHSlk3UUFwdnc2aVhPLUU1QVVSbzVzZlowTmlNWGZYU1p1TlE3MnI2VnZKWWRObmFHc3c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY19yNE9uWlotSl9pRER3cXlQZHlpSXpaR1lWZXREU1J1SlJVU055a3RqZUI5N0tYUEk1Q2Z5cjZqOUlQV1FaTXYzQXlaQ0s4NWRodlF4MmowNnh2RnZ2SlhmYTV6ZENlZk5CcjJDSDZYSk0tWkMyUlBsNFQzY1VjX1NvY1VmeUU2Y1FNc3JBemoxaGRjSTJHZVVSakXSAaoBQVVfeXFMUGlidVUwcmJGSVBldlRudE9QUjlaZVV6aFFaRFFtV3BFT2NOOExIQi1BLWhNZWpDZW9ndDY2eVV5Mll6d3Qta1hmUDVER3pKNHVYMGViVE5RMy1YUS0yS3Ftc1ZpMTF0WWstbXBzTUJ5LUhGY3kzX1dHSlk3UUFwdnc2aVhPLUU1QVVSbzVzZlowTmlNWGZYU1p1TlE3MnI2VnZKWWRObmFHc3c?oc=5",
+      "title": "Uzunköprü'den Acı Kayıp! Muhittin Yavuz Hayatını Kaybetti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-30T02:05:56.591Z"
     }
   ],
   "usedImageHashes": [
@@ -3209,5 +3209,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-30T01:06:08.992Z"
+  "lastUpdated": "2026-12-30T02:05:57.328Z"
 }
