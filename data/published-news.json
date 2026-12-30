@@ -1,57 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/edirne-haberler/erdogandan-koca-yusuf-cagrisi-kabri-yeni-kirkpinar-er-meydanina-getirilsin/107128",
-      "link": "https://www.edirneahval.com/edirne-haberler/erdogandan-koca-yusuf-cagrisi-kabri-yeni-kirkpinar-er-meydanina-getirilsin/107128",
-      "title": "Erdoğan’dan Koca Yusuf Çağrısı: \"Kabri Yeni Kırkpınar Er Meydanı'na Getirilsin\"",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "source": "Edirne Ahval",
-      "publishedAt": "2026-12-23T09:06:49.527Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirnenin-sakli-doga-hazinesi-tavuk-ormani/107131",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirnenin-sakli-doga-hazinesi-tavuk-ormani/107131",
-      "title": "Edirne’nin Saklı Doğa Hazinesi: Tavuk Ormanı",
-      "cardTitle": "Tarihi Tavuk Ormanı Doğal Zenginliğiyle Öne Çıkıyor",
-      "snippet": "Osmanlı padişahlarının av sahası Tavuk Ormanı'nda 150'yi aşkın bitki türü bulunuyor",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T09:06:58.957Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0Vsc0RLR29iMVRFMjZDcGRhczB1OE42RjNFdERHR1lCYlc0OUJfMHpEcW4wRy1pOWMweGl1bHN2QmJUVlJ0TXZSNjlQZEMydHJGdDlQaVZ5LW5WenctclJIQjROYUFzOVFxRjdOdG5pVkVpR1JoakVNMWtXdmI5T2JWRXhEX1Q4OTQwRjRfc09GbWNFYTFKVWdPNlDSAZgBQVVfeXFMUEFVTWNsQTVBX0liLWloX2UxenYxSFdYWTRKckMwOEE1Q21qLWgxdGZxdnp2RjdfM1AyVlp2d0NuUVhobXVJZm94YTB1Q0hnWXViZWwtdnVDNmdMWEJFalNFaHdzNm55TW93N0tncEVYYmdycVZOQUFZbDlEUC1VdUJ2eEd6cG55ZEc2UU9vUThSNHhtTFBIYUo?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0Vsc0RLR29iMVRFMjZDcGRhczB1OE42RjNFdERHR1lCYlc0OUJfMHpEcW4wRy1pOWMweGl1bHN2QmJUVlJ0TXZSNjlQZEMydHJGdDlQaVZ5LW5WenctclJIQjROYUFzOVFxRjdOdG5pVkVpR1JoakVNMWtXdmI5T2JWRXhEX1Q4OTQwRjRfc09GbWNFYTFKVWdPNlDSAZgBQVVfeXFMUEFVTWNsQTVBX0liLWloX2UxenYxSFdYWTRKckMwOEE1Q21qLWgxdGZxdnp2RjdfM1AyVlp2d0NuUVhobXVJZm94YTB1Q0hnWXViZWwtdnVDNmdMWEJFalNFaHdzNm55TW93N0tncEVYYmdycVZOQUFZbDlEUC1VdUJ2eEd6cG55ZEc2UU9vUThSNHhtTFBIYUo?oc=5",
-      "title": "Uzunköprü'de belediye yol ve kaldırım onarımını tamamladı, kanal arızalarını giderdi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Son Dakika",
-      "publishedAt": "2026-12-23T10:05:50.846Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/2027-asgari-ucreti-emekcileri-acliga-mahkum-etti/204900",
-      "link": "https://edirnesonhaber.com/2027-asgari-ucreti-emekcileri-acliga-mahkum-etti/204900",
-      "title": "\"2027 asgari ücreti emekçileri açlığa mahkum etti\"",
-      "cardTitle": "2027 Yılı Asgari Ücreti Tepki Çekti",
-      "snippet": "2027 yılı için 36 bin 521 TL olarak belirlenen asgari ücrete tepki gösteren Eğitim-İş Edirne Şube Başkanı Nedim Zobar, açıklanan rakamın mil",
-      "visualMode": "custom_card",
-      "source": "Edirne Sonhaber",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T10:05:58.960Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/guncel/kesanspora-besteli-destek/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kesanspora-besteli-destek",
-      "link": "https://hudutgazetesi.com/guncel/kesanspora-besteli-destek/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kesanspora-besteli-destek",
-      "title": "Keşanspor’a besteli destek",
-      "cardTitle": "Keşanspor İçin Beste Yaptı Kliple Taçlandırdı",
-      "snippet": "Sonay CAN Keşan’ın Yörük Mahallesi’nde ikamet eden, evli ve iki kız çocuğu babası, tekstil işçisi Şakir Çelik, şu sıralar Keşanspor için yap",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T10:06:04.491Z"
-    },
-    {
       "key": "https://www.edirneahval.com/edirne-haberler/edirneden-filistine-destek-yuruyusune-ucretsiz-ulasim/107133",
       "link": "https://www.edirneahval.com/edirne-haberler/edirneden-filistine-destek-yuruyusune-ucretsiz-ulasim/107133",
       "title": "Edirne’den Filistin’e Destek Yürüyüşüne Ücretsiz Ulaşım",
@@ -3191,6 +3140,55 @@
       "source": "Edirne Sonhaber",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-30T12:06:16.526Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/yuksel-yesil-ilkokulunda-oyunla-dusun-uret-etkinligi-duzenlendi/206471",
+      "link": "https://edirnesonhaber.com/yuksel-yesil-ilkokulunda-oyunla-dusun-uret-etkinligi-duzenlendi/206471",
+      "title": "Yüksel Yeşil İlkokulunda \"Oyunla Düşün, Üret\" etkinliği düzenlendi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-30T13:05:58.386Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-pandemi-donemini-hatirlatan-goruntuler-232004",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-pandemi-donemini-hatirlatan-goruntuler-232004",
+      "title": "Edirne’de Pandemi Dönemini Hatırlatan Görüntüler",
+      "cardTitle": "Edirne'de Grip Salgını Artıyor Maske Kullanımı Geri Döndü",
+      "snippet": "Edirne’de grip salgınındaki artış ile pandemi döneminden alışık olduğumuz görüntüler tekrar ortaya çıktı. Grip salgını dolayısıyla vatandaşl",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T13:06:08.490Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/18-osmanli-padisahinin-tugrasini-isledi-en-buyuk-hayali-edirne-sarayinda-sergilenmesi/107308",
+      "link": "https://www.edirneahval.com/edirne-haberler/18-osmanli-padisahinin-tugrasini-isledi-en-buyuk-hayali-edirne-sarayinda-sergilenmesi/107308",
+      "title": "18 Osmanlı Padişahının Tuğrasını İşledi: En Büyük Hayali Edirne Sarayı’nda Sergilenmesi",
+      "cardTitle": "18 Padişahın Tuğrası Sırma İplikle İşlendi",
+      "snippet": "Edirneli sim sırma sanatçısı Radife Ot, üç yılda işlediği 18 Osmanlı padişahının tuğrasından oluşan koleksiyonunun Edirne Sarayı’nda sergile",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T13:06:19.600Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/vehbi-resat-ayan-son-yolculuguna-ugurlandi/206464",
+      "link": "https://edirnesonhaber.com/vehbi-resat-ayan-son-yolculuguna-ugurlandi/206464",
+      "title": "Vehbi Reşat Ayan son yolculuğuna uğurlandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "taziye_vefat_ilani",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-30T13:06:24.150Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/irmak-2027-ulkemize-ve-edirnemize-bereket-getirsin/206467",
+      "link": "https://edirnesonhaber.com/irmak-2027-ulkemize-ve-edirnemize-bereket-getirsin/206467",
+      "title": "Irmak, “2027, Ülkemize ve Edirne’mize bereket getirsin”",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province_or_unrelated",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-30T13:06:29.225Z"
     }
   ],
   "usedImageHashes": [
@@ -3221,5 +3219,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-30T12:06:17.420Z"
+  "lastUpdated": "2026-12-30T13:06:29.782Z"
 }
