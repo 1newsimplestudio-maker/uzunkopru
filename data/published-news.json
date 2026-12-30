@@ -1,50 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-teoride-ve-pratikte-kemalizm-soylesisi-230504",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-teoride-ve-pratikte-kemalizm-soylesisi-230504",
-      "title": "Edirne’de “Teoride ve Pratikte Kemalizm” Söyleşisi",
-      "cardTitle": "Kemalizm Söyleşisi Edirne'de Gerçekleşti",
-      "snippet": "Edirne’de Av. Fatih Altun ve Av. Dr. Ulaş Çam’ın sunumlarıyla TAKSAV İl Temsilciliği’nde “Teoride ve Pratikte Kemalizm” konulu söyleşi düzen",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T13:05:59.259Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesi-duyurdu-sifir-atik-marketlere-yil-sonu-molasi/107144",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesi-duyurdu-sifir-atik-marketlere-yil-sonu-molasi/107144",
-      "title": "Edirne Belediyesi Duyurdu: Sıfır Atık Marketlere Yıl Sonu Molası",
-      "cardTitle": "Sıfır Atık Marketlerde Yıl Sonu Molası",
-      "snippet": "Edirne Belediyesi Sıfır Atık Marketleri, teknik çalışmalar nedeniyle 29-31 Aralık tarihlerinde hizmet veremeyecek. Marketler 2 Ocak’ta yenid",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T13:06:06.224Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/belediye-ekipleri-duraklari-tek-tek-temizliyor-230483",
-      "link": "https://www.batiekspres.com/gundem/belediye-ekipleri-duraklari-tek-tek-temizliyor-230483",
-      "title": "Belediye Ekipleri, Durakları Tek Tek Temizliyor",
-      "cardTitle": "Keşan'da Durak Temizliği Sürdürülüyor",
-      "snippet": "Keşan Belediyesi Zabıta Müdürlüğü ve Temizlik İşleri Müdürlüğü işbirliğinde ilçe merkezinde duraklara gelişigüzel asılan afiş ve pankartlar ",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T13:06:11.761Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirneli-hayirsever-kuran-kursuna-6-daire-ve-2-dukkan-bagisladi/107143",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirneli-hayirsever-kuran-kursuna-6-daire-ve-2-dukkan-bagisladi/107143",
-      "title": "Edirneli Hayırsever Kur'an Kursuna 6 Daire Ve 2 Dükkan Bağışladı",
-      "cardTitle": "Hayırseverden Kur'an Kursuna Büyük Bağış",
-      "snippet": "Edirne'de hayırsever Erdoğan Abalı, yapımı tamamlanan yatılı hafızlık Kur'an kursu yararına kullanılmak üzere 6 daire ve 2 dükkanını Türkiye",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T13:06:17.270Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/edirne-de-elektrik-trafolari-yenileniyor-230477",
       "link": "https://www.batiekspres.com/edirne/edirne-de-elektrik-trafolari-yenileniyor-230477",
       "title": "Edirne’de Elektrik Trafoları Yenileniyor",
@@ -3189,6 +3145,48 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-30T14:07:14.246Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-son-gunde-herkes-talih-kusuna-yoneldi-232043",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-son-gunde-herkes-talih-kusuna-yoneldi-232043",
+      "title": "Edirne’de Son Günde Herkes Talih Kuşuna Yöneldi",
+      "cardTitle": "Yılbaşı Çekilişi Öncesi Bilet Kuyruğu",
+      "snippet": "Edirneliler yılın son günlerinde bir milyar liralık büyük ikramiye için sıraya girdi. Edirne’de yılbaşı çekilişi öncesi Milli Piyango bileti",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T15:06:12.952Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/etso-baskani-irmak-2027-ulkemize-ve-edirnemize-bereket-getirsin/107309",
+      "link": "https://www.edirneahval.com/edirne-haberler/etso-baskani-irmak-2027-ulkemize-ve-edirnemize-bereket-getirsin/107309",
+      "title": "ETSO Başkanı Irmak: “2027, Ülkemize ve Edirne’mize Bereket Getirsin”",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-30T15:06:23.323Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/eski-cami-onundeki-tuvaletlere-ucretsiz-yazisi-asildi-232040",
+      "link": "https://www.batiekspres.com/edirne/eski-cami-onundeki-tuvaletlere-ucretsiz-yazisi-asildi-232040",
+      "title": "Eski Cami Önündeki Tuvaletlere “Ücretsiz” Yazısı Asıldı",
+      "cardTitle": "Eski Cami Tuvaletlerinde Ücretsiz Dönem",
+      "snippet": "Edirne’de Eski Cami önünde bulunan belediyeye ait tuvaletlerin girişine bugün “Ücretsiz” yazısı eklendi. Edirne’de Eski Cami önünde bulunan ",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T15:06:32.933Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-belediyesi-nden-2027-de-10-bin-kisilik-iftar-yemegi-232037",
+      "link": "https://www.batiekspres.com/edirne/edirne-belediyesi-nden-2027-de-10-bin-kisilik-iftar-yemegi-232037",
+      "title": "Edirne Belediyesi’nden 2027'de 10 Bin Kişilik İftar Yemeği",
+      "cardTitle": "Edirne'de 10 Bin Kişilik İftar İhalesi Duyurusu",
+      "snippet": "Edirne Belediyesi yaklaşan Ramazan Ayı için hazırlıklara başladı. Ramazan ayı için toplam 10 bin kişilik iftar yemeği verilecek. Edirne Bele",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-2.5-flash",
+      "publishedAt": "2026-12-30T15:06:50.918Z"
     }
   ],
   "usedImageHashes": [
@@ -3219,5 +3217,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-30T14:07:15.106Z"
+  "lastUpdated": "2026-12-30T15:06:51.482Z"
 }
