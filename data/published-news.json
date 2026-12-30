@@ -1,77 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirneden-filistine-destek-yuruyusune-ucretsiz-ulasim/107133",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirneden-filistine-destek-yuruyusune-ucretsiz-ulasim/107133",
-      "title": "Edirne’den Filistin’e Destek Yürüyüşüne Ücretsiz Ulaşım",
-      "cardTitle": "Edirne'den İstanbul'a Ücretsiz Ulaşım Desteği",
-      "snippet": "TÜGVA Edirne Temsilciliği İstanbul'daki Filistin’e Destek Yürüyüşü’ne katılmak isteyenlere ulaşım imkanı sunacak",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T10:06:11.845Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/guncel/etsodan-mobil-uygulama-hizmeti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=etsodan-mobil-uygulama-hizmeti",
-      "link": "https://hudutgazetesi.com/guncel/etsodan-mobil-uygulama-hizmeti/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=etsodan-mobil-uygulama-hizmeti",
-      "title": "ETSO’dan mobil uygulama hizmeti",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-23T11:06:01.147Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-riskli-apartmanlarda-tahliye-sureci-basladi-230450",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-riskli-apartmanlarda-tahliye-sureci-basladi-230450",
-      "title": "Edirne’de Riskli Apartmanlarda Tahliye Süreci Başladı",
-      "cardTitle": "Edirne'de Riskli Binalar İçin Tahliye Süreci",
-      "snippet": "Edirne’nin Kocasinan Mahallesi’nde karot analizi sonucu riskli yapı olduğu belirlenen 3 apartman için tahliye kararı verildi. Edirne’nin Koc",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T11:06:15.440Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/asgari-ucret-sadece-bir-kisinin-degil-ailenin-gecimini-esas-almali/204905",
-      "link": "https://edirnesonhaber.com/asgari-ucret-sadece-bir-kisinin-degil-ailenin-gecimini-esas-almali/204905",
-      "title": "“Asgari ücret sadece bir kişinin değil, ailenin geçimini esas almalı”",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-23T11:06:17.594Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/guncel/esnafin-belini-faiz-buktu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=esnafin-belini-faiz-buktu",
-      "link": "https://hudutgazetesi.com/guncel/esnafin-belini-faiz-buktu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=esnafin-belini-faiz-buktu",
-      "title": "Esnafın belini faiz büktü!",
-      "cardTitle": "ETSO Başkanı Sezai Irmak: Yüksek Faiz Esnafın Belini Büktü",
-      "snippet": "Olgay GÜLER Edirne Ticaret ve Sanayi Odası (ETSO) Yönetim Kurulu Başkanı Sezai Irmak, 2026’nın işveren açısından ekonomik olarak iyi geçmedi",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T12:06:19.086Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/etsoda-dijital-donusum-7-24-ucretsiz-e-belge-ve-online-aidat-odeme-cepte/107137",
-      "link": "https://www.edirneahval.com/edirne-haberler/etsoda-dijital-donusum-7-24-ucretsiz-e-belge-ve-online-aidat-odeme-cepte/107137",
-      "title": "ETSO'da Dijital Dönüşüm: 7/24 Ücretsiz E-Belge ve Online Aidat Ödeme Cepte",
-      "cardTitle": "ETSO'dan Dijital Dönüşüm Adımı 7/24 E-Belge Dönemi Başladı",
-      "snippet": "Edirne Ticaret ve Sanayi Odası (ETSO), dijital dönüşüm kapsamında geliştirdiği mobil uygulamasını üyelerinin hizmetine sundu. 7/24 ücretsiz ",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T12:06:29.165Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWNNTWZFUUxzYTE1UWM2bVI2SFF2V2RwZVNXRkZjS0FsUHhFUEVleFRMTHNMYXowNzlOUjFzVGdUNncta1kyUVZIZnRURi1SY2ozVHJ3LXlCQVZOcERlaDlxekJXY09nLWZlMTNKUzdzcHZRMTJ6eDREM29ZQVhxblBVWWxVaE5Yd3U5S0U2dmh1TTVUd3lBcEV6dEh1NDjSAawBQVVfeXFMTld2T29JUXRvSHNtZFdIazFzNlJkSTF3blY4MWJ0ZHd4ck83YmpxZjhOQ3F3ek5yTGlWV1lqZGpsd3Y1SE9INEo3cURlZUpDM1VtSWZBUmlXb185eTY1NkcyeEl0UE9QNkRxUmhyWlNrb01ORlZUYS1UTWNsMkVHa2gydTRvS0NXdGdnenRfX1BsbVhzeFlBQW9mYzdWQllFNjF3MXpfeTZaaHJUcA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWNNTWZFUUxzYTE1UWM2bVI2SFF2V2RwZVNXRkZjS0FsUHhFUEVleFRMTHNMYXowNzlOUjFzVGdUNncta1kyUVZIZnRURi1SY2ozVHJ3LXlCQVZOcERlaDlxekJXY09nLWZlMTNKUzdzcHZRMTJ6eDREM29ZQVhxblBVWWxVaE5Yd3U5S0U2dmh1TTVUd3lBcEV6dEh1NDjSAawBQVVfeXFMTld2T29JUXRvSHNtZFdIazFzNlJkSTF3blY4MWJ0ZHd4ck83YmpxZjhOQ3F3ek5yTGlWV1lqZGpsd3Y1SE9INEo3cURlZUpDM1VtSWZBUmlXb185eTY1NkcyeEl0UE9QNkRxUmhyWlNrb01ORlZUYS1UTWNsMkVHa2gydTRvS0NXdGdnenRfX1BsbVhzeFlBQW9mYzdWQllFNjF3MXpfeTZaaHJUcA?oc=5",
-      "title": "Uzunköprüde Acı Kayıp! Rıfat Eren Son Yolculuğuna Uğurlandı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-23T13:05:51.007Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/edirne-de-teoride-ve-pratikte-kemalizm-soylesisi-230504",
       "link": "https://www.batiekspres.com/edirne/edirne-de-teoride-ve-pratikte-kemalizm-soylesisi-230504",
       "title": "Edirne’de “Teoride ve Pratikte Kemalizm” Söyleşisi",
@@ -3189,6 +3118,77 @@
       "skipReason": "other_province_or_unrelated",
       "source": "Edirne Sonhaber",
       "publishedAt": "2026-12-30T13:06:29.225Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/uzunkoprude-yandan-carpisma-iki-surucu-hastaneye-kaldirildi/107311",
+      "link": "https://www.edirneahval.com/edirne-haberler/uzunkoprude-yandan-carpisma-iki-surucu-hastaneye-kaldirildi/107311",
+      "title": "Uzunköprü’de İki Otomobil Çarpıştı: 2 Yaralı",
+      "cardTitle": "Uzunköprü'de Kaza: İki Yaralı Var",
+      "snippet": "Edirne-Çanakkale Karayolu’nda Hamidiye Kavşağı mevkiinde meydana gelen çift taraflı kazada iki sürücü yaralandı. Kazazedeler Uzunköprü Devle",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T14:06:12.359Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeFM0ejByUU9ZVVJESDFjVGJBTDFpanpreEM0ZkpXOEQ1NG5DSEZJenVBWE5iUWZ5aEJrVExJTFJSRE1Lb2F3YlBCeDZEVV84bHVEd1V3anR4SVQ0a1lOZEtzdjdzSUhIc0dud0s0MGZ1Q1Fzb3BmNHd3LW5lN3I5ekV5QjlmdlQ1dWtBa2ZjZnloa29oOTc2M1VjMHFXRzJJQWRVd2ZZUTB1VzRGeVpzLXJ0eFhOWVpGcDRjU0MxU3ZiWmc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeFM0ejByUU9ZVVJESDFjVGJBTDFpanpreEM0ZkpXOEQ1NG5DSEZJenVBWE5iUWZ5aEJrVExJTFJSRE1Lb2F3YlBCeDZEVV84bHVEd1V3anR4SVQ0a1lOZEtzdjdzSUhIc0dud0s0MGZ1Q1Fzb3BmNHd3LW5lN3I5ekV5QjlmdlQ1dWtBa2ZjZnloa29oOTc2M1VjMHFXRzJJQWRVd2ZZUTB1VzRGeVpzLXJ0eFhOWVpGcDRjU0MxU3ZiWmc?oc=5",
+      "title": "Uzunköprü'de korkutan kavşak kazası: Güvenlik kameraları o anları saniye saniye kaydetti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "www.havadis.com",
+      "publishedAt": "2026-12-30T14:06:12.360Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/kesan-belediyesi-nden-700-evler-toki-ve-karanlik-dere-de-genis-capli-temizlik-232025",
+      "link": "https://www.batiekspres.com/gundem/kesan-belediyesi-nden-700-evler-toki-ve-karanlik-dere-de-genis-capli-temizlik-232025",
+      "title": "Keşan Belediyesi'nden 700 Evler TOKİ ve Karanlık Dere’de Geniş Çaplı Temizlik",
+      "cardTitle": "Keşan'da Kapsamlı Temizlik Çalışmaları Gerçekleştirildi",
+      "snippet": "Keşan Belediyesi Temizlik İşleri Müdürlüğü ekipleri, 700 Evler TOKİ Konutları ve Karanlık Dere bölgesinde geniş çaplı bir temizlik çalışması",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T14:06:25.168Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/vehbi-resat-ayana-aci-veda/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=vehbi-resat-ayana-aci-veda",
+      "link": "https://hudutgazetesi.com/guncel/vehbi-resat-ayana-aci-veda/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=vehbi-resat-ayana-aci-veda",
+      "title": "Vehbi Reşat Ayan’a acı veda",
+      "cardTitle": "SKIPPED",
+      "skipReason": "vefat_taziye",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2026-12-30T14:06:42.554Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/baskan-gencandan-2027-mesaji-yeni-yilda-da-hep-birlikte/107315",
+      "link": "https://www.edirneahval.com/edirne-haberler/baskan-gencandan-2027-mesaji-yeni-yilda-da-hep-birlikte/107315",
+      "title": "Başkan Gencan’dan 2027 Mesajı: “Yeni Yılda Da Hep Birlikte”",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-30T14:06:53.602Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/sehirli-nin-ermeni-iddialari-tehciri-ve-teroru-kitabi-yayimlandi-232016",
+      "link": "https://www.batiekspres.com/gundem/sehirli-nin-ermeni-iddialari-tehciri-ve-teroru-kitabi-yayimlandi-232016",
+      "title": "Şehirli’nin “Ermeni İddiaları, Tehciri ve Terörü” Kitabı Yayımlandı",
+      "cardTitle": "Akademisyenin Yeni Kitabı Yayımlandı",
+      "snippet": "TÜ Eğitim Fakültesi Temel Eğitim Bölümü, Sınıf Eğitimi Ana Bilim Dalı Doktor Öğretim Üyesi Yücel Atila Şehirli’nin “Ermeni İddiaları, Tehcir",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T14:07:08.045Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-minik-ogrenciler-oyunla-dusunuyor-uretiyor/107310",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-minik-ogrenciler-oyunla-dusunuyor-uretiyor/107310",
+      "title": "Edirne’de Minik Öğrenciler Oyunla Düşünüyor, Üretiyor",
+      "cardTitle": "Minik Öğrenciler İçin Oyunla Üretim Etkinliği",
+      "snippet": "Edirne Yüksel Yeşil İlkokulunda “Maarifin Kalbinde Oyun” projesi kapsamında öğrencilerin düşünme ve üretme becerilerini destekleyen etkinlik",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T14:07:14.246Z"
     }
   ],
   "usedImageHashes": [
@@ -3219,5 +3219,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-30T13:06:29.782Z"
+  "lastUpdated": "2026-12-30T14:07:15.106Z"
 }
