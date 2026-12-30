@@ -1,44 +1,6 @@
 {
   "published": [
     {
-      "key": "https://edirnesonhaber.com/edirneden-kisa-kisa-26/204809",
-      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-26/204809",
-      "title": "Edirne'den kısa kısa",
-      "cardTitle": "SKIPPED",
-      "skipReason": "incomplete_5n1k",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-23T08:06:04.024Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/turk-kizilay-edirne-subesinden-askerlere-saglikli-yasam-semineri-230408",
-      "link": "https://www.batiekspres.com/gundem/turk-kizilay-edirne-subesinden-askerlere-saglikli-yasam-semineri-230408",
-      "title": "Türk Kızılay Edirne Şubesinden Askerlere \"Sağlıklı Yaşam\" Semineri",
-      "cardTitle": "Askerlere Yönelik Sağlıklı Yaşam Semineri",
-      "snippet": "Türk Kızılay Edirne Şubesi tarafından 54'üncü Mekanize Piyade Tugay Komutanlığına bağlı General Kocaman Kışlası'nda görev yapan askerlere yö",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T08:06:15.317Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/edirnede-hasan-sezai-turbesi-ve-yesilce-camisinin-halilari-yenilendi/204788",
-      "link": "https://edirnesonhaber.com/edirnede-hasan-sezai-turbesi-ve-yesilce-camisinin-halilari-yenilendi/204788",
-      "title": "Edirne'de Hasan Sezai Türbesi ve Yeşilce Camisi'nin halıları yenilendi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "not_enough_local_relevance",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-23T08:06:20.639Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/kirklareli-belediye-baskani-bulut-tan-edirne-de-ziyaretler-230375",
-      "link": "https://www.batiekspres.com/gundem/kirklareli-belediye-baskani-bulut-tan-edirne-de-ziyaretler-230375",
-      "title": "Kırklareli Belediye Başkanı Bulut'tan Edirne'de Ziyaretler",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-23T08:06:23.260Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0Vsc0RLR29iMVRFMjZDcGRhczB1OE42RjNFdERHR1lCYlc0OUJfMHpEcW4wRy1pOWMweGl1bHN2QmJUVlJ0TXZSNjlQZEMydHJGdDlQaVZ5LW5WenctclJIQjROYUFzOVFxRjdOdG5pVkVpR1JoakVNMWtXdmI5T2JWRXhEX1Q4OTQwRjRfc09GbWNFYTFKVWdPNlA?oc=5",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0Vsc0RLR29iMVRFMjZDcGRhczB1OE42RjNFdERHR1lCYlc0OUJfMHpEcW4wRy1pOWMweGl1bHN2QmJUVlJ0TXZSNjlQZEMydHJGdDlQaVZ5LW5WenctclJIQjROYUFzOVFxRjdOdG5pVkVpR1JoakVNMWtXdmI5T2JWRXhEX1Q4OTQwRjRfc09GbWNFYTFKVWdPNlA?oc=5",
       "title": "Uzunköprü'de belediye yol ve kaldırım onarımını tamamladı, kanal arızalarını giderdi",
@@ -3185,6 +3147,48 @@
       "source": "Edirne Sonhaber",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-30T10:06:24.488Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOcFlTRWR0X1I4c1dhSDc4ZlFOTUgzMmFiSjVJbVlaR1Y5TGlFQ0NaLVR2TXRDSExnWUxUaFY1RC1oWjltZklfU2VHMWJrREFydTV5UFhGeWtQa0EtaW9BUnhvSGR3MTdmcHN2enNOV2h0MTkybkHSAXpBVV95cUxObVVJbDVCSmZxZmZiRnN3U1VpNXVnOHkxMk5FVGF5NXcyQU1zd3NvcUVkcnlheEdnUDNZVXZpMkd2eTdhTldiT21ydEUzRjROaU52c0xUYXhLZVRfZGU3UFAyalNtbEp1emhkUEU5dGJWNnpYWGhZdE1IQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOcFlTRWR0X1I4c1dhSDc4ZlFOTUgzMmFiSjVJbVlaR1Y5TGlFQ0NaLVR2TXRDSExnWUxUaFY1RC1oWjltZklfU2VHMWJrREFydTV5UFhGeWtQa0EtaW9BUnhvSGR3MTdmcHN2enNOV2h0MTkybkHSAXpBVV95cUxObVVJbDVCSmZxZmZiRnN3U1VpNXVnOHkxMk5FVGF5NXcyQU1zd3NvcUVkcnlheEdnUDNZVXZpMkd2eTdhTldiT21ydEUzRjROaU52c0xUYXhLZVRfZGU3UFAyalNtbEp1emhkUEU5dGJWNnpYWGhZdE1IQQ?oc=5",
+      "title": "İba’dan Uzunköprü çıkarması",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Edirne Yenigün",
+      "publishedAt": "2026-12-30T11:06:06.620Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-de-acil-onarim-elektrikleri-kesti-231986",
+      "link": "https://www.batiekspres.com/edirne/edirne-de-acil-onarim-elektrikleri-kesti-231986",
+      "title": "Edirne’de Acil Onarım Elektrikleri Kesti",
+      "cardTitle": "Edirne'de Acil Su Arızası Elektrik Kesintisine Yol Açtı",
+      "snippet": "Edirne Belediyesi ekiplerinin içme suyu hattında gerçekleştirdiği acil onarım çalışması nedeniyle Saraçlar Caddesi ve çevresinde elektrik ke",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T11:06:15.564Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/tahliye-edilen-chpli-meclis-uyesi-yeniden-tutuklandi/206394",
+      "link": "https://edirnesonhaber.com/tahliye-edilen-chpli-meclis-uyesi-yeniden-tutuklandi/206394",
+      "title": "Tahliye edilen CHP’li meclis üyesi yeniden tutuklandı",
+      "cardTitle": "Edirne Belediye Meclis Üyesi Yeniden Tutuklandı",
+      "snippet": "EDİRNE (AA) – Edirne'de \"rüşvet almaya teşebbüs\" suçundan tutuklu yargılandığı davada tahliye edilen Edirne Belediye Meclisinin CHP’li üyesi",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T11:06:20.433Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-emeklilerden-8-maddelik-talep-sadaka-degil-hakkimizi-istiyoruz/107301",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-emeklilerden-8-maddelik-talep-sadaka-degil-hakkimizi-istiyoruz/107301",
+      "title": "Edirne’de Emeklilerden 8 Maddelik Talep: “Sadaka Değil, Hakkımızı İstiyoruz”",
+      "cardTitle": "Edirne'de Emeklilerden Talep: 'Sadaka Değil Hakkımızı İstiyoruz'",
+      "snippet": "Edirne Emekliler Derneği Başkanı Ziya Yaz, hayat pahalılığına ve düşük maaşlara dikkat çekerek emeklilerin 8 maddelik talebini kamuoyuna açı",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T11:06:29.047Z"
     }
   ],
   "usedImageHashes": [
@@ -3215,5 +3219,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-30T10:06:25.251Z"
+  "lastUpdated": "2026-12-30T11:06:29.687Z"
 }
