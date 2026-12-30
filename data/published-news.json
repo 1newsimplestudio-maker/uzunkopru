@@ -1,35 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesi-abdurrahman-mahallesinde-tahsilat-veznesi-acti/107124",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesi-abdurrahman-mahallesinde-tahsilat-veznesi-acti/107124",
-      "title": "Edirne Belediyesi Abdurrahman Mahallesi'nde Tahsilat Veznesi Açtı",
-      "cardTitle": "Abdurrahman Mahallesi'nde Yeni Tahsilat Veznesi Hizmete Girdi",
-      "snippet": "Edirne Belediyesi, Ayşekadın semtindeki Abdurrahman Mahallesi'nde tahsilat veznesi açtı. Vatandaş ve esnaf emlak, çevre temizlik, ilan-rekla",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T07:06:31.241Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/luleburgazli-genc-flutcu-ece-cinar-dan-uluslararasi-basari-230243",
-      "link": "https://www.batiekspres.com/gundem/luleburgazli-genc-flutcu-ece-cinar-dan-uluslararasi-basari-230243",
-      "title": "Lüleburgazlı Genç Flütçü Ece Çınar’dan Uluslararası Başarı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-23T07:06:33.757Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamJfTzdtcnBtRzZEZzFmRXhIRW1iTFdBbkh3WjVrLVFYU2JMYTNXR2xDV2xuaGtzbGdMcFNkQllVWnBEZHpDbFc1UmZNWmxFSGFsQUx1RVgxcnNFdWY2UGFURTdhZ0MtMGxHS0NqZkIwOFBWcUdzRkRINVM3SHBWdC04cDZDX2x1Q2lTelRmRFphdFdiQkV4aUJnZzdza24xMTUtQzQ2OS1semxlOTF5TGx3YTRqdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamJfTzdtcnBtRzZEZzFmRXhIRW1iTFdBbkh3WjVrLVFYU2JMYTNXR2xDV2xuaGtzbGdMcFNkQllVWnBEZHpDbFc1UmZNWmxFSGFsQUx1RVgxcnNFdWY2UGFURTdhZ0MtMGxHS0NqZkIwOFBWcUdzRkRINVM3SHBWdC04cDZDX2x1Q2lTelRmRFphdFdiQkV4aUJnZzdza24xMTUtQzQ2OS1semxlOTF5TGx3YTRqdw?oc=5",
-      "title": "Uzunköprü'de belediye yol ve kaldırım onarımını tamamladı, kanal arızalarını giderdi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Radyo Durak 92.0",
-      "publishedAt": "2026-12-23T08:05:57.280Z"
-    },
-    {
       "key": "https://edirnesonhaber.com/edirneden-kisa-kisa-26/204809",
       "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-26/204809",
       "title": "Edirne'den kısa kısa",
@@ -3183,6 +3154,37 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-30T09:06:31.553Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/asayis/uzunkopru-de-fazla-tonaja-20-bin-tl-ceza-231941",
+      "link": "https://www.batiekspres.com/asayis/uzunkopru-de-fazla-tonaja-20-bin-tl-ceza-231941",
+      "title": "Uzunköprü'de Fazla Tonaja 20 Bin TL Ceza",
+      "cardTitle": "Uzunköprü'de Tonaj Denetimi: 20 Bin TL Ceza Kesildi",
+      "snippet": "Edirne'nin Uzunköprü ilçesinde jandarma ekipleri tarafından gerçekleştirilen tonaj denetiminde, yük sınırını aşan bir araca 20 bin TL trafik",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T10:06:17.509Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHdPeU5rMGhaQ2traFZRNEtvY20tb0NYajVKdFRvTmpzWnB4MVN1UDZFNFNBYmlBSUN5OFhIcF9yZ3FLS0hVM2pwLU53SHh2VFNUamU0MzRtQV9EVTBqM0tYVDhuVWp2bmF4YW9PSldZaTFFX1d6cUNTUHVobHIxUDZRbXplLWFULVVsdC1R?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHdPeU5rMGhaQ2traFZRNEtvY20tb0NYajVKdFRvTmpzWnB4MVN1UDZFNFNBYmlBSUN5OFhIcF9yZ3FLS0hVM2pwLU53SHh2VFNUamU0MzRtQV9EVTBqM0tYVDhuVWp2bmF4YW9PSldZaTFFX1d6cUNTUHVobHIxUDZRbXplLWFULVVsdC1R?oc=5",
+      "title": "UZUNKÖPRÜ'YE 120 KW'LIK HIZLI ŞARJ İSTASYONU",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Edirne Gazetesi",
+      "publishedAt": "2026-12-30T10:06:17.509Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/bedensel-engelli-satranc-oyuncusu-gozunu-aday-usta-unvanina-dikti/206352",
+      "link": "https://edirnesonhaber.com/bedensel-engelli-satranc-oyuncusu-gozunu-aday-usta-unvanina-dikti/206352",
+      "title": "Bedensel engelli satranç oyuncusu gözünü \"Aday Usta\" ünvanına dikti",
+      "cardTitle": "Edirneli Satranç Sporcusundan \"Aday Usta\" Hedefi",
+      "snippet": "- Edirne'de doğuştan spina bifida hastası olan ve bugüne kadar 12 ameliyat geçiren bilgisayar mühendisi Kerem Demiral, 7 yaşında tanıştığı s",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T10:06:24.488Z"
     }
   ],
   "usedImageHashes": [
@@ -3213,5 +3215,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-30T09:06:32.063Z"
+  "lastUpdated": "2026-12-30T10:06:25.251Z"
 }
