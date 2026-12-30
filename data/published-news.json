@@ -1,35 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/asayis/esinin-kardesinden-sikayetci-oldu-230522",
-      "link": "https://www.batiekspres.com/asayis/esinin-kardesinden-sikayetci-oldu-230522",
-      "title": "‎Eşinin Kardeşinden Şikayetçi Oldu",
-      "cardTitle": "SKIPPED",
-      "skipReason": "incomplete_5n1k",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-23T14:06:14.497Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/asayis/internetten-cicek-siparisi-vermek-isterken-dolandirildi-230519",
-      "link": "https://www.batiekspres.com/asayis/internetten-cicek-siparisi-vermek-isterken-dolandirildi-230519",
-      "title": "‎İnternetten Çiçek Siparişi Vermek İsterken Dolandırıldı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-23T14:06:20.337Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/asayis/kesan-da-dolandiricilik-iddiasi-230516",
-      "link": "https://www.batiekspres.com/asayis/kesan-da-dolandiricilik-iddiasi-230516",
-      "title": "‎Keşan’da Dolandırıcılık İddiası",
-      "cardTitle": "Keşan'da Dolandırıcılık Olayı Şikayetçi Olundu",
-      "snippet": "‎Edirne’nin Keşan ilçesinde dolandırıldığını belirten kişi, polis merkezine giderek şikayetçi oldu. ‎Edirne’nin Keşan ilçesinde meydana gele",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T14:06:39.932Z"
-    },
-    {
       "key": "https://www.batiekspres.com/gundem/uzunkopru-de-yol-kaldirim-ve-altyapi-calismalari-suruyor-230420",
       "link": "https://www.batiekspres.com/gundem/uzunkopru-de-yol-kaldirim-ve-altyapi-calismalari-suruyor-230420",
       "title": "Uzunköprü’de Yol, Kaldırım ve Altyapı Çalışmaları Sürüyor",
@@ -3185,6 +3156,33 @@
       "skipReason": "too_short_stub",
       "source": "Aksiyon.com.TR",
       "publishedAt": "2026-12-30T16:06:02.793Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5c2FBMDFlQ3k5T0Jtcm1OSjM2Z0JOSGVaT0stMGVtdW9RSFRNMFd6dWFFNktlX2hkWGhIX2xVVFIyNHVSVHpiSXlHc0x4MS16OGJVanBuWldMVmllejhrVTdiMVBoRnMyR2JvMHdzUXhzQXI0anlrOUdjOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5c2FBMDFlQ3k5T0Jtcm1OSjM2Z0JOSGVaT0stMGVtdW9RSFRNMFd6dWFFNktlX2hkWGhIX2xVVFIyNHVSVHpiSXlHc0x4MS16OGJVanBuWldMVmllejhrVTdiMVBoRnMyR2JvMHdzUXhzQXI0anlrOUdjOA?oc=5",
+      "title": "Uzunköprü feci çarpışma! Otomobil tarlaya uçtu",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Türkinform",
+      "publishedAt": "2026-12-30T17:06:25.444Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSlppRlh1ZVI5UTloeGpVa3k1am1vNEljbm9HVlZOaTNnRkE2alJPbWpfRnU0dnA3LWZuX0tNMFlEYU9TWmhTNFBtTHZSa3NrY2tqNXpyd0F1bWRMSjdGX2o5XzF4ZWxrZGJ3Y2xZbHExRnhPbmptX0ZTMXNXeWQweXJCbVRDSWFfek1hdVlfOEhrOVB1aGJnY0F0VnBRdGFPN2NFemZZcGE0aWFxeDRvLXlZX3Zla0t2RG5yRWRzZEVvd09GZ1VUeHZ2NTFZYnZiWEFiQUJjMG1DUmRHbXRFMEJtUktfOFFaMFc1azJPUW1XSHNaalg0QXdWTHNtUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSlppRlh1ZVI5UTloeGpVa3k1am1vNEljbm9HVlZOaTNnRkE2alJPbWpfRnU0dnA3LWZuX0tNMFlEYU9TWmhTNFBtTHZSa3NrY2tqNXpyd0F1bWRMSjdGX2o5XzF4ZWxrZGJ3Y2xZbHExRnhPbmptX0ZTMXNXeWQweXJCbVRDSWFfek1hdVlfOEhrOVB1aGJnY0F0VnBRdGFPN2NFemZZcGE0aWFxeDRvLXlZX3Zla0t2RG5yRWRzZEVvd09GZ1VUeHZ2NTFZYnZiWEFiQUJjMG1DUmRHbXRFMEJtUktfOFFaMFc1azJPUW1XSHNaalg0QXdWTHNtUQ?oc=5",
+      "title": "İl Millî Eğitim Müdürümüz Sayın Dr. Ahmet ALİREİSOĞLU başkanlığında, Uzunköprü İlçesi Koordinasyon Toplantısı gerçekleştirildi.",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Edirne MEB",
+      "publishedAt": "2026-12-30T17:06:25.444Z"
+    },
+    {
+      "key": "f6b8438910c88f1e",
+      "link": "https://www.facebook.com/edirne.sydv",
+      "title": "2026 yılında Vakfımız Mütevelli Heyetinde görev yapan ve görev süreleri sona erecek olan Sayın Öyküm Engin, Sayın Neslihan Dönmez Dürüktaş v",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne SYDV",
+      "publishedAt": "2026-12-30T17:06:48.111Z"
     }
   ],
   "usedImageHashes": [
@@ -3215,5 +3213,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-30T16:06:03.645Z"
+  "lastUpdated": "2026-12-30T17:06:48.771Z"
 }
