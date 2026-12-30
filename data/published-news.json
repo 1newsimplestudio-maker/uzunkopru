@@ -1,15 +1,6 @@
 {
   "published": [
     {
-      "key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3lxVE1fa05BM3RZWHllRGt6Q3JILTF2bGNoei15c24xS1pwcFppakJPeklWbFYwX2dKZVVNWDRNd3BGNHh4ZUg5ZC1pV3FIVHhPUEs0Q2k5S0R5R1A4dEFheldYS0FxMi1Za056M3ZUMUdnUUVSMVRjMEI4RUFPUDVkWU1ZYXYxRnllanFwR181cUVxbGw5UWk3MNIBlwFBVV95cUxPaU43X05IWlJIaUlfZnlPVW43YnJpU0VFa2xiN3ZmVlBWdFo1MExid0dodUtIYVpZb3YxdzlBc3VsVDJKR3dPcHF0T3JaVUJMQzJyR3BoRklwdEJJYXg0NFh1SV9Dckw1VnJLU3dwUjhDX2RpSGpEVFZhYUU3Uzhmd1F5aHBKcnRmT1ZCTjVnMk9NUVBfZGEw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3lxVE1fa05BM3RZWHllRGt6Q3JILTF2bGNoei15c24xS1pwcFppakJPeklWbFYwX2dKZVVNWDRNd3BGNHh4ZUg5ZC1pV3FIVHhPUEs0Q2k5S0R5R1A4dEFheldYS0FxMi1Za056M3ZUMUdnUUVSMVRjMEI4RUFPUDVkWU1ZYXYxRnllanFwR181cUVxbGw5UWk3MNIBlwFBVV95cUxPaU43X05IWlJIaUlfZnlPVW43YnJpU0VFa2xiN3ZmVlBWdFo1MExid0dodUtIYVpZb3YxdzlBc3VsVDJKR3dPcHF0T3JaVUJMQzJyR3BoRklwdEJJYXg0NFh1SV9Dckw1VnJLU3dwUjhDX2RpSGpEVFZhYUU3Uzhmd1F5aHBKcnRmT1ZCTjVnMk9NUVBfZGEw?oc=5",
-      "title": "Uzunköprü'de belediye ekipleri yol ve kaldırım tamir etti, kanal arızalarını giderdi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Haberler",
-      "publishedAt": "2026-12-23T07:06:23.266Z"
-    },
-    {
       "key": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesi-abdurrahman-mahallesinde-tahsilat-veznesi-acti/107124",
       "link": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesi-abdurrahman-mahallesinde-tahsilat-veznesi-acti/107124",
       "title": "Edirne Belediyesi Abdurrahman Mahallesi'nde Tahsilat Veznesi Açtı",
@@ -3181,6 +3172,17 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-30T08:05:59.346Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirne-muradiye-mevlevihanesinin-tarihi-ve-kulturel-mirasi-anlatildi/107298",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirne-muradiye-mevlevihanesinin-tarihi-ve-kulturel-mirasi-anlatildi/107298",
+      "title": "Edirne Muradiye Mevlevihanesi'nin Tarihi Ve Kültürel Mirası Anlatıldı",
+      "cardTitle": "Muradiye Mevlevihanesi'nin Tarihi Kültürel Mirası Anlatıldı",
+      "snippet": "Trakya Üniversitesi Edebiyat Fakültesi Dekanı Prof. Dr. Müberra Gürgendereli , Edirne Muradiye Mevlevihanesi'nde düzenlenen \"Dinle Neyden\" s",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T09:06:31.553Z"
     }
   ],
   "usedImageHashes": [
@@ -3211,5 +3213,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-30T08:05:59.856Z"
+  "lastUpdated": "2026-12-30T09:06:32.063Z"
 }
