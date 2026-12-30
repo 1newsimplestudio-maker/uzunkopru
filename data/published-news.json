@@ -1,28 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-elektrik-trafolari-yenileniyor-230477",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-elektrik-trafolari-yenileniyor-230477",
-      "title": "Edirne’de Elektrik Trafoları Yenileniyor",
-      "cardTitle": "Edirne'de Elektrik Altyapısı Trafolar Yenileniyor",
-      "snippet": "Edirne’de elektrik dağıtım firması, bir süredir devam eden abone hattı yenileme çalışmalarının ardından kentin birçok noktasında trafoları d",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T13:06:26.020Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/ogrenciler-cocuklarin-ihtiyaclari-icin-kollari-sivadi-230468",
-      "link": "https://www.batiekspres.com/edirne/ogrenciler-cocuklarin-ihtiyaclari-icin-kollari-sivadi-230468",
-      "title": "Öğrenciler Çocukların İhtiyaçları İçin Kolları Sıvadı",
-      "cardTitle": "Üniversitelilerden Umut Projesi Kan Bağışı ve Çocuklar İçin",
-      "snippet": "Edirne’de Trakya Üniversitesi Tıp Fakültesi öğrencileri, çocukların ihtiyaçlarına dikkat çekmek ve kan bağışının önemini anlatmak amacıyla b",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-23T13:06:31.827Z"
-    },
-    {
       "key": "https://www.batiekspres.com/asayis/esinin-kardesinden-sikayetci-oldu-230522",
       "link": "https://www.batiekspres.com/asayis/esinin-kardesinden-sikayetci-oldu-230522",
       "title": "‎Eşinin Kardeşinden Şikayetçi Oldu",
@@ -3187,6 +3165,26 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-2.5-flash",
       "publishedAt": "2026-12-30T15:06:50.918Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/uzunkopru-kent-konseyi-kadin-meclisi-yeni-baskani-tukuk-232049",
+      "link": "https://www.batiekspres.com/edirne/uzunkopru-kent-konseyi-kadin-meclisi-yeni-baskani-tukuk-232049",
+      "title": "Uzunköprü Kent Konseyi Kadın Meclisi Yeni Başkanı Tukuk",
+      "cardTitle": "Uzunköprü Kadın Meclisi Yeni Başkanını Seçti",
+      "snippet": "Uzunköprü Kent Konseyi Kadın Meclisi Başkanlığı seçimi tamamlandı. Yapılan seçimde 133 oy alan Gülşen Tukuk, Kadın Meclisi’nin yeni başkanı ",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-30T16:06:02.792Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcDI0dkdvR2dRaG95ajNhWmtQcnI1Y29TaVVpbkY3d3lFSmtHVUNFZ25Gb0wyal85QWtUMTVhbENxZkNzRmhQTUJfV2RnXzlHSXFaNnFZdWRQOUNveXdpOXFwel91UE80R1FVbDFkREF5ME1ERVExOXlLUFczUWJRLUw4b1BpN0lyR2VmeFBNRnA2eWRONEN30gGcAUFVX3lxTE51THlJQmdXYzZ0RDZ3ZkVSTlNIdHpDTmZhVDRfN0d4U3M5OENaUG5jVVYtQkk5MEpPdE8tLUVtM0FXMGxTRFlBTGdkV2gtTWU4d0JqZkNyTUJFOW8yMmtsdkpZcjZ6S05UOUxxd0ZIVGFab3c0TkFYaXpIak15RHIyYWt1UjA3VW40dlBEZndSNTZVaUV3Z2NNWEdVcA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcDI0dkdvR2dRaG95ajNhWmtQcnI1Y29TaVVpbkY3d3lFSmtHVUNFZ25Gb0wyal85QWtUMTVhbENxZkNzRmhQTUJfV2RnXzlHSXFaNnFZdWRQOUNveXdpOXFwel91UE80R1FVbDFkREF5ME1ERVExOXlLUFczUWJRLUw4b1BpN0lyR2VmeFBNRnA2eWRONEN30gGcAUFVX3lxTE51THlJQmdXYzZ0RDZ3ZkVSTlNIdHpDTmZhVDRfN0d4U3M5OENaUG5jVVYtQkk5MEpPdE8tLUVtM0FXMGxTRFlBTGdkV2gtTWU4d0JqZkNyTUJFOW8yMmtsdkpZcjZ6S05UOUxxd0ZIVGFab3c0TkFYaXpIak15RHIyYWt1UjA3VW40dlBEZndSNTZVaUV3Z2NNWEdVcA?oc=5",
+      "title": "Uzunköprü’de çarpışan otomobillerden biri tarlaya savruldu",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Aksiyon.com.TR",
+      "publishedAt": "2026-12-30T16:06:02.793Z"
     }
   ],
   "usedImageHashes": [
@@ -3217,5 +3215,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-30T15:06:51.482Z"
+  "lastUpdated": "2026-12-30T16:06:03.645Z"
 }
