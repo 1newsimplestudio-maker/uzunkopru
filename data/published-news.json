@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/gundem/meric-kaymakami-odabasi-judoda-derece-elde-eden-ogrenciyi-kabul-etti-230711",
-      "link": "https://www.batiekspres.com/gundem/meric-kaymakami-odabasi-judoda-derece-elde-eden-ogrenciyi-kabul-etti-230711",
-      "title": "Meriç Kaymakamı Odabaşı, Judoda Derece Elde Eden Öğrenciyi Kabul Etti",
-      "cardTitle": "Meriç Kaymakamı Odabaşı'ndan Başarılı Öğrenciye Kabul",
-      "snippet": "Meriç Kaymakamı Feyza Nur Odabaşı, judo branşında beşincilik elde eden öğrenci Altay Kaynar ve Okul Müdürü Mutlu Ekin'i makamında kabul etti",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T13:06:54.538Z"
-    },
-    {
       "key": "https://www.batiekspres.com/gundem/edirne-de-iyilik-var-gonulluluk-platformu-tanitildi-230744",
       "link": "https://www.batiekspres.com/gundem/edirne-de-iyilik-var-gonulluluk-platformu-tanitildi-230744",
       "title": "Edirne’de İyilik Var Gönüllülük Platformu Tanıtıldı",
@@ -3181,6 +3170,15 @@
       "skipReason": "too_short_stub",
       "source": "Haberay",
       "publishedAt": "2026-12-31T21:06:02.860Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGRBeUREQk5STkNZMkhqZGZua3FpX1pmMThCWWZKN0N5Y3l4YzJ1NW91RXRCMXZ5M0swWlphRTFScmZKd2U2S0xlN181MzVOSkVFSnZCd0hYT21zS3NNX0o3aHVCT1VLdFNLVUlvdmxDSHE3TjRfWFI1aE1Yek9yM0J6c04wVVBiUm9jcV9ETFEwNXRNQlhSdUlDa9IBlwFBVV95cUxQbzBKNFRsRFZITDVmaDRPbFVQZERDQTRqb1NUWkJVRm04UGJfbGd6eXB3c2tMa1VXM2RhLTMzT1R5TWU5dkNUamJLUkZPdlRLNGk5Qk1iaWxpRTNrdTRyMUJRV2NSU25tQXdTcTlGMWM2RUJ0NWM5ZU92MWhYeGs3QmVBRE1MWTh4Y29la3dmR0ZKbWdFZ1R3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGRBeUREQk5STkNZMkhqZGZua3FpX1pmMThCWWZKN0N5Y3l4YzJ1NW91RXRCMXZ5M0swWlphRTFScmZKd2U2S0xlN181MzVOSkVFSnZCd0hYT21zS3NNX0o3aHVCT1VLdFNLVUlvdmxDSHE3TjRfWFI1aE1Yek9yM0J6c04wVVBiUm9jcV9ETFEwNXRNQlhSdUlDa9IBlwFBVV95cUxQbzBKNFRsRFZITDVmaDRPbFVQZERDQTRqb1NUWkJVRm04UGJfbGd6eXB3c2tMa1VXM2RhLTMzT1R5TWU5dkNUamJLUkZPdlRLNGk5Qk1iaWxpRTNrdTRyMUJRV2NSU25tQXdTcTlGMWM2RUJ0NWM5ZU92MWhYeGs3QmVBRE1MWTh4Y29la3dmR0ZKbWdFZ1R3?oc=5",
+      "title": "Edirne Uzunköprü'de yasa dışı yurt dışı çıkışı operasyonunda 5 kişi tutuklandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Haberler",
+      "publishedAt": "2026-12-31T22:06:02.952Z"
     }
   ],
   "usedImageHashes": [
@@ -3211,5 +3209,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-31T21:06:03.700Z"
+  "lastUpdated": "2026-12-31T22:06:03.591Z"
 }
