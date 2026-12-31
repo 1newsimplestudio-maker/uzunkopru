@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-yeralti-sularinin-gelecegi-gorusuldu/107164",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-yeralti-sularinin-gelecegi-gorusuldu/107164",
-      "title": "Edirne’de Yeraltı Sularının Geleceği Görüşüldü",
-      "cardTitle": "Edirne'de Yeraltı Suları Masaya Yatırıldı",
-      "snippet": "Edirne'de yeraltı sularının mevcut durumu değerlendirildi",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T13:06:37.854Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/kis-aylarinda-sac-kabarmasina-dikkat-uzmanindan-uyarilar-230720",
       "link": "https://www.batiekspres.com/edirne/kis-aylarinda-sac-kabarmasina-dikkat-uzmanindan-uyarilar-230720",
       "title": "‎Kış Aylarında Saç Kabarmasına Dikkat! Uzmanından Uyarılar",
@@ -3185,6 +3174,15 @@
       "source": "Edirne Ahval",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-31T15:06:11.302Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHVFZEFCdDVJamE1TkdWaGN5VERjOXJnMTlPYU9vQ2RkNmluYWxGeDZTdnc3TXB2T19BNHNlVHJfVW52bWhUVHJvd0Z1ckk2Nk0yY1F5QTl4Um1jNFpIazJpai05ajJHT1NkejNDVHVVWFhQV0xad0pkdzh4T1pJeGFocDBjSll5R29YUHlQa3NQemw0VUQyTUpGWGNLVWg0OVBOOXRfT3RySVlqeTd6VjdhWGt3WmhiT2fSAb8BQVVfeXFMTW1jcTduZ3ZLNkVZU01PUHhyMktEWUhEVnhsU01DVnNxZ2hYNFFLNWFsNzVHc2VfMy1Xb2UzRFloR0taX1NzdHFJcmhBa0lXUFhSQW1kQ0hJR1VUX0tfTkpybVNWWElvckM2N1JEZ2ZsZldlLWd5V255dUZXdWNWWDJlMkdlc3lFLW5JdUwzS25HajlUbUR1dW83WjQ2YnNwT1JjU3Fmc2FXdUlfRlhTNHNEckIyc2ZrZmViLXBEUms?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHVFZEFCdDVJamE1TkdWaGN5VERjOXJnMTlPYU9vQ2RkNmluYWxGeDZTdnc3TXB2T19BNHNlVHJfVW52bWhUVHJvd0Z1ckk2Nk0yY1F5QTl4Um1jNFpIazJpai05ajJHT1NkejNDVHVVWFhQV0xad0pkdzh4T1pJeGFocDBjSll5R29YUHlQa3NQemw0VUQyTUpGWGNLVWg0OVBOOXRfT3RySVlqeTd6VjdhWGt3WmhiT2fSAb8BQVVfeXFMTW1jcTduZ3ZLNkVZU01PUHhyMktEWUhEVnhsU01DVnNxZ2hYNFFLNWFsNzVHc2VfMy1Xb2UzRFloR0taX1NzdHFJcmhBa0lXUFhSQW1kQ0hJR1VUX0tfTkpybVNWWElvckM2N1JEZ2ZsZldlLWd5V255dUZXdWNWWDJlMkdlc3lFLW5JdUwzS25HajlUbUR1dW83WjQ2YnNwT1JjU3Fmc2FXdUlfRlhTNHNEckIyc2ZrZmViLXBEUms?oc=5",
+      "title": "Edirne'de sınır hattında FETÖ operasyonu: Kaçmaya çalışan şüphelilere geçit yok",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Muhalif",
+      "publishedAt": "2026-12-31T19:06:10.968Z"
     }
   ],
   "usedImageHashes": [
@@ -3215,5 +3213,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-31T15:06:11.929Z"
+  "lastUpdated": "2026-12-31T19:06:11.664Z"
 }
