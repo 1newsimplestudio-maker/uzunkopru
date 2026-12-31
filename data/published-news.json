@@ -1,46 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-vagon-ustunde-akima-kapilan-gocmen-oldu-230615",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-vagon-ustunde-akima-kapilan-gocmen-oldu-230615",
-      "title": "Edirne’de Vagon Üstünde Akıma Kapılan Göçmen Öldü",
-      "cardTitle": "Trende Akıma Kapılan Göçmen Hayatını Kaybetti",
-      "snippet": "Edirne’den yasa dışı yollarla Bulgaristan’a geçmek isterken yük treninin vagonuna çıkan düzensiz göçmen, elektrik akımına kapılarak hayatını",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T07:06:08.961Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/edirneden-kisa-kisa-27/205089",
-      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-27/205089",
-      "title": "Edirne'den kısa kısa",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-24T07:06:11.366Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/trakya-universitesi-ile-istanbul-universitesi-dijital-donusum-alaninda-is-birligini-gorustu-230594",
-      "link": "https://www.batiekspres.com/gundem/trakya-universitesi-ile-istanbul-universitesi-dijital-donusum-alaninda-is-birligini-gorustu-230594",
-      "title": "Trakya Üniversitesi İle İstanbul Üniversitesi Dijital Dönüşüm Alanında İş Birliğini Görüştü",
-      "cardTitle": "Trakya ve İstanbul Üniversitesinden Dijital Dönüşüm İş Birliği",
-      "snippet": "Trakya Üniversitesi heyeti, iki üniversite arasında imzalanan akademik iş birliği protokolü kapsamında bilişim teknolojileri ve dijital dönü",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T07:06:18.007Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-valisi-karakaya-yaralilari-hastanede-ziyaret-etti-230543",
-      "link": "https://www.batiekspres.com/edirne/edirne-valisi-karakaya-yaralilari-hastanede-ziyaret-etti-230543",
-      "title": "Edirne Valisi Karakaya, Yaralıları Hastanede Ziyaret Etti",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-24T07:06:21.137Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/yilbasi-heyecani-kuruyemis-tezgahlarina-yansimadi-230627",
       "link": "https://www.batiekspres.com/edirne/yilbasi-heyecani-kuruyemis-tezgahlarina-yansimadi-230627",
       "title": "Yılbaşı Heyecanı Kuruyemiş Tezgâhlarına Yansımadı",
@@ -3187,6 +3147,48 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-31T09:06:52.362Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/uzunkopru-de-minikler-yeni-yil-partisinde-bulustu-232205",
+      "link": "https://www.batiekspres.com/gundem/uzunkopru-de-minikler-yeni-yil-partisinde-bulustu-232205",
+      "title": "Uzunköprü’de Minikler Yeni Yıl Partisinde Buluştu",
+      "cardTitle": "Minikler İçin Yeni Yıl Partisi Düzenlendi",
+      "snippet": "Uzunköprü Belediyesi Çocuk Gündüz Bakımevinde eğitim gören çocuklar için yeni yıl partisi düzenlendi. Etkinlikte miniklere hediyeleri verile",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-31T10:06:04.972Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirnede-17-yillik-tek-agac-antep-fistigi-uretiminin-onunu-acti/206544",
+      "link": "https://edirnesonhaber.com/edirnede-17-yillik-tek-agac-antep-fistigi-uretiminin-onunu-acti/206544",
+      "title": "Edirne'de 17 yıllık tek ağaç, Antep fıstığı üretiminin önünü açtı",
+      "cardTitle": "İpsala'da Alternatif Üretim: Antep Fıstığı Bahçesi Kuruldu",
+      "snippet": "EDİRNE (AA) – CİHAN DEMİRCİ – Edirne'nin İpsala ilçesinde çiftçilik yapan 73 yaşındaki Necmettin Sevgi, 17 yıl önce deneme amacıyla diktiği ",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-31T10:06:13.000Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/esetce-de-seracilik-faaliyetleri-yerinde-incelendi-232211",
+      "link": "https://www.batiekspres.com/gundem/esetce-de-seracilik-faaliyetleri-yerinde-incelendi-232211",
+      "title": "Esetçe’de Seracılık Faaliyetleri Yerinde İncelendi",
+      "cardTitle": "Esetçe'de Seracılık Faaliyetleri Yerinde İncelendi",
+      "snippet": "Esetçe beldesinde Havva Gider’e ait serada gerçekleştirilen fide dikim çalışmasına ilçe protokolü katıldı. Ziyarette seracılık faaliyetleri ",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-2.5-flash",
+      "publishedAt": "2026-12-31T10:06:22.837Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/asayis/aile-arasindaki-tartisma-nedeniyle-fenalasti-232199",
+      "link": "https://www.batiekspres.com/asayis/aile-arasindaki-tartisma-nedeniyle-fenalasti-232199",
+      "title": "Aile Arasındaki Tartışma Nedeniyle Fenalaştı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-31T10:06:25.209Z"
     }
   ],
   "usedImageHashes": [
@@ -3217,5 +3219,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-31T09:06:52.988Z"
+  "lastUpdated": "2026-12-31T10:06:25.870Z"
 }
