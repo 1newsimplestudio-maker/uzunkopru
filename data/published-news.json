@@ -1,68 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/yilbasi-heyecani-kuruyemis-tezgahlarina-yansimadi-230627",
-      "link": "https://www.batiekspres.com/edirne/yilbasi-heyecani-kuruyemis-tezgahlarina-yansimadi-230627",
-      "title": "Yılbaşı Heyecanı Kuruyemiş Tezgâhlarına Yansımadı",
-      "cardTitle": "Yılbaşı Öncesi Esnafın Yüzü Piyasada Durgunluk Hakim",
-      "snippet": "Edirne'de yılbaşı öncesinde kuruyemiş ve şekerleme sektöründe beklenen hareketlilik yaşanmadı. Esnaf, artan fiyatlar ve Bulgar müşterilerin ",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T08:06:13.653Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/edirne-ve-kirklarelinde-saganak-etkili-oluyor-4/205099",
-      "link": "https://edirnesonhaber.com/edirne-ve-kirklarelinde-saganak-etkili-oluyor-4/205099",
-      "title": "Edirne ve Kırklareli'nde sağanak etkili oluyor",
-      "cardTitle": "Edirne'de Sağanak Yağış Ulaşımı Zorlaştırıyor",
-      "snippet": "EDİRNE (AA) - Edirne ve Kırklareli'nde sağanak etkili oluyor.",
-      "visualMode": "custom_card",
-      "source": "Edirne Sonhaber",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T08:06:18.921Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/vali-karakaya-yarali-iscileri-hastanede-ziyaret-etti-son-durumlarini-acikladi/107150",
-      "link": "https://www.edirneahval.com/edirne-haberler/vali-karakaya-yarali-iscileri-hastanede-ziyaret-etti-son-durumlarini-acikladi/107150",
-      "title": "Vali Karakaya Yaralı İşçileri Hastanede Ziyaret Etti, Son Durumlarını Açıkladı!",
-      "cardTitle": "Lalapaşa'dan Uzunköprü'ye Giden Servis Tarlaya Devrildi",
-      "snippet": "Edirne Valisi Ahmet Karakaya, trafik kazasında yaralanan tarım işçilerini hastanede ziyaret etti. Karakaya, 14 yaralının genel sağlık durumu",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T08:06:25.645Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-araliklarla-yagmur-bekleniyor-230621",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-araliklarla-yagmur-bekleniyor-230621",
-      "title": "Edirne’de Aralıklarla Yağmur Bekleniyor",
-      "cardTitle": "SKIPPED",
-      "skipReason": "handled_by_dedicated_module",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-24T08:06:28.512Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-noel-ve-yilbasi-bereketi-balkanlardan-turist-akini-bekleniyor/107155",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-noel-ve-yilbasi-bereketi-balkanlardan-turist-akini-bekleniyor/107155",
-      "title": "Edirne’de Noel ve Yılbaşı Bereketi: Balkanlardan Turist Akını Bekleniyor!",
-      "cardTitle": "Yılbaşında Edirne'ye Balkan Turist Akını",
-      "snippet": "Edirne, Noel ve yılbaşında Balkanlar'dan gelecek turistleri ağırlamaya hazırlanıyor",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T08:06:34.271Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/uzunkopru-de-yol-ve-kaldirim-onarimlari-yapildi-230639",
-      "link": "https://www.batiekspres.com/gundem/uzunkopru-de-yol-ve-kaldirim-onarimlari-yapildi-230639",
-      "title": "Uzunköprü’de Yol ve Kaldırım Onarımları Yapıldı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-24T09:05:57.815Z"
-    },
-    {
       "key": "https://hudutgazetesi.com/siyaset/faizciye-trilyonlar-emekciye-aclik/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=faizciye-trilyonlar-emekciye-aclik",
       "link": "https://hudutgazetesi.com/siyaset/faizciye-trilyonlar-emekciye-aclik/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=faizciye-trilyonlar-emekciye-aclik",
       "title": "‘Faizciye trilyonlar, emekçiye açlık!’",
@@ -3189,6 +3127,70 @@
       "skipReason": "duplicate",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-31T10:06:25.209Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/gencandan-basarili-yuzucu-toprak-topatana-tebrik/206554",
+      "link": "https://edirnesonhaber.com/gencandan-basarili-yuzucu-toprak-topatana-tebrik/206554",
+      "title": "Gencan’dan başarılı yüzücü Toprak Topatan’a tebrik",
+      "cardTitle": "Millî Yüzücü Toprak Topatan, Ulusal Başarılarla Gururlandırdı",
+      "snippet": "Edirne Belediye Başkanı Filiz Gencan, Multinations Gençler Milli Takımı kotası kazanan Edirneli yüzücü Toprak Topatan’ı belediyede ağırlayar",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-31T11:06:01.505Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/uyusturucuda-bir-darbe-daha-4/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=uyusturucuda-bir-darbe-daha-4",
+      "link": "https://hudutgazetesi.com/guncel/uyusturucuda-bir-darbe-daha-4/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=uyusturucuda-bir-darbe-daha-4",
+      "title": "Uyuşturucuda bir darbe daha",
+      "cardTitle": "Edirne'de Narkotik Operasyonu: Çok Sayıda Şüpheli Yakalandı",
+      "snippet": "Edirne’nin de aralarında bulunduğu 75 ilde düzenlenen narkotik operasyonlarında 847 kilo 342 gram uyuşturucu madde ile 1 milyon 27 bin 431 a",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-31T11:06:10.454Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/baskan-geldi-den-pazarci-esnafina-yeni-yil-ziyareti-232208",
+      "link": "https://www.batiekspres.com/gundem/baskan-geldi-den-pazarci-esnafina-yeni-yil-ziyareti-232208",
+      "title": "Başkan Geldi’den Pazarcı Esnafına Yeni Yıl Ziyareti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-31T11:06:13.959Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-yilbasi-gecesi-3-bin-198-kolluk-kuvveti-gorev-yapacak/107331",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-yilbasi-gecesi-3-bin-198-kolluk-kuvveti-gorev-yapacak/107331",
+      "title": "Edirne’de Yılbaşı Gecesi 3 Bin 198 Kolluk Kuvveti Görev Yapacak",
+      "cardTitle": "Edirne'de Yılbaşı Gecesi 3.198 Personel Görev Başında",
+      "snippet": "Trakya'da Yılbaşı Gecesi 9 Bin 112 Kolluk Kuvveti Görev Yapacak",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-31T11:06:20.471Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/uzmanindan-ailelere-miyopi-uyarisi/206550",
+      "link": "https://edirnesonhaber.com/uzmanindan-ailelere-miyopi-uyarisi/206550",
+      "title": "Uzmanından ailelere miyopi uyarısı",
+      "cardTitle": "Uzmanlardan Ailelere Miyopi Uyarısı",
+      "snippet": "EDİRNE (AA) – SEMAY EZGİ ÖZÇETİN – Çocuklarda görülme sıklığı son yıllarda artan miyopinin ilerleyen yaşlarda ciddi göz hastalıklarına yol a",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-31T11:06:25.517Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/spor/edirnespor-baskanindan-transfer-paylasimi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnespor-baskanindan-transfer-paylasimi",
+      "link": "https://hudutgazetesi.com/spor/edirnespor-baskanindan-transfer-paylasimi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnespor-baskanindan-transfer-paylasimi",
+      "title": "Edirnespor başkanından ‘transfer’ paylaşımı",
+      "cardTitle": "Edirnespor'da Transfer Mesajı: İkinci Devreye Güçlü Giriş",
+      "snippet": "Olgay GÜLER Edirnespor Kulüp Başkanı Onur Yaren Ayaydın, Profesyonelliğe Geçiş Ligi’nde ilk devrenin sona ermesiyle birlikte kulüpten ayrıla",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2026-12-31T11:06:33.479Z"
     }
   ],
   "usedImageHashes": [
@@ -3219,5 +3221,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-31T10:06:25.870Z"
+  "lastUpdated": "2026-12-31T11:06:34.178Z"
 }
