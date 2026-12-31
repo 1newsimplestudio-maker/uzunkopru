@@ -1,75 +1,6 @@
 {
   "published": [
     {
-      "key": "https://hudutgazetesi.com/siyaset/turkan-bebegi-unutmadik-unutturmayacagiz/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=turkan-bebegi-unutmadik-unutturmayacagiz",
-      "link": "https://hudutgazetesi.com/siyaset/turkan-bebegi-unutmadik-unutturmayacagiz/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=turkan-bebegi-unutmadik-unutturmayacagiz",
-      "title": "‘Türkan Bebeği unutmadık, unutturmayacağız!’",
-      "cardTitle": "SKIPPED",
-      "skipReason": "partisan_propaganda_or_attack",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-24T10:06:07.263Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/edirne-emlak-sektorunde-yeni-donem-basliyor/205145",
-      "link": "https://edirnesonhaber.com/edirne-emlak-sektorunde-yeni-donem-basliyor/205145",
-      "title": "Edirne emlak sektöründe yeni dönem başlıyor",
-      "cardTitle": "Edirne Emlak Sektöründe Tek Emlakçı Dönemi",
-      "snippet": "Edirne Emlak Müşavirleri Derneği Başkanı Serhat Çeker, emlak sektöründe uzun süredir tartışma konusu olan aynı taşınmazın birden fazla emlak",
-      "visualMode": "custom_card",
-      "source": "Edirne Sonhaber",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T11:06:00.778Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaUhpWThBSnVUdzQwR3EtVlNjUElmMmRub2diczRlN2YtZFZPRHFwazI2NEMzc0dTYTBucEtsOXllTVcxR2x1OV9QZDEtTVRCTEZycVdRai1HMEZmay1FYmFBeDZlSWV0Q1JWdmlWdkNqdld1WnhlSXV6cklSRGlDNHVEUzlsYTFzMGN5MER6cE9hVGM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaUhpWThBSnVUdzQwR3EtVlNjUElmMmRub2diczRlN2YtZFZPRHFwazI2NEMzc0dTYTBucEtsOXllTVcxR2x1OV9QZDEtTVRCTEZycVdRai1HMEZmay1FYmFBeDZlSWV0Q1JWdmlWdkNqdld1WnhlSXV6cklSRGlDNHVEUzlsYTFzMGN5MER6cE9hVGM?oc=5",
-      "title": "Uzunköprü’de Yol ve Kaldırım Onarımları Yapıldı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-24T12:05:50.423Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/siyaset/yazgandan-cifte-soru-onergesi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yazgandan-cifte-soru-onergesi",
-      "link": "https://hudutgazetesi.com/siyaset/yazgandan-cifte-soru-onergesi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yazgandan-cifte-soru-onergesi",
-      "title": "Yazgan’dan çifte soru önergesi",
-      "cardTitle": "Eskiköy ve Enez Sınır Kapıları Meclis Gündemine Taşındı",
-      "snippet": "Cumhuriyet Halk Partisi (CHP) Edirne Milletvekili Ahmet Baran Yazgan, Ticaret ile Ulaştırma ve Altyapı bakanlıklarına ayrı ayrı verdiği soru",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T12:06:00.225Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/sonhaber-ailesi-33-yili-kutladi/205198",
-      "link": "https://edirnesonhaber.com/sonhaber-ailesi-33-yili-kutladi/205198",
-      "title": "Sonhaber ailesi 33. yılı kutladı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "competitor_media_self_promo",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-24T12:06:00.432Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesinden-arac-bakiminda-dijital-donusum/107162",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirne-belediyesinden-arac-bakiminda-dijital-donusum/107162",
-      "title": "Edirne Belediyesi’nden Araç Bakımında Dijital Dönüşüm",
-      "cardTitle": "Araç Bakımında Dijital Dönüşüm Adımı",
-      "snippet": "Edirne Belediyesi, araç bakım ve onarım işlemlerinin yüzde 97,13’ünü kendi atölyelerinde gerçekleştirirken tüm süreci kendi yazılımıyla taki",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T12:06:06.445Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/meric-kaymakami-odabasi-judoda-derece-elde-eden-ogrenciyi-kabul-etti/205192",
-      "link": "https://edirnesonhaber.com/meric-kaymakami-odabasi-judoda-derece-elde-eden-ogrenciyi-kabul-etti/205192",
-      "title": "Meriç Kaymakamı Odabaşı, judoda derece elde eden öğrenciyi kabul etti",
-      "cardTitle": "SKIPPED",
-      "skipReason": "insignificant_or_routine",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-24T12:06:08.904Z"
-    },
-    {
       "key": "https://www.edirneahval.com/edirne-haberler/balkanli-gecim-bir-lutuf-degil-temel-haktir/107161",
       "link": "https://www.edirneahval.com/edirne-haberler/balkanli-gecim-bir-lutuf-degil-temel-haktir/107161",
       "title": "Balkanlı: “Geçim Bir Lütuf Değil, Temel Haktır”",
@@ -3191,6 +3122,69 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2026-12-31T12:06:42.227Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oS1h4cFJnTjFVTlBYNFVyUWlqaWhTak9VeEpJS3gyY1FxY0hOMk5OWmpvV2stclMwc3lqcHFFcXl1c2d6MUJpOE9PaWszMmJVemNUbGFKaFNQX00xMTM2Mm4yaHVtUjlOeGxQaUxYOHhFS0xwU1VYbg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oS1h4cFJnTjFVTlBYNFVyUWlqaWhTak9VeEpJS3gyY1FxY0hOMk5OWmpvV2stclMwc3lqcHFFcXl1c2d6MUJpOE9PaWszMmJVemNUbGFKaFNQX00xMTM2Mm4yaHVtUjlOeGxQaUxYOHhFS0xwU1VYbg?oc=5",
+      "title": "Uzunköprü’de trafik kazası: 2 kişi yaralandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Edirne TV",
+      "publishedAt": "2026-12-31T13:05:50.870Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLWhhRTV0VEsydGNmMzZEYVhKV1VEeFpsYVJ0WVRLTjhmdExPbUhueExCWXM1UzQ0UDUxQkU0b0JONzk3WUFKekJEOU8wNFBPamRQRzExc2N5cXlKQTdWLXRNYWg3YXoybmtBUFloU0NWeXRMeUg2QTRldlRCWGs5dkhhOXFKWGRlTXdKZk0wMNIBnAFBVV95cUxPMG13WXhiSk9ROGdsVmxEamRkU1VFVTlFR19tLVpDWnkyVEFBMG1IamZYY3dHSUwyaUpiSGNkZFEwMHJ4eXVLczNnUW9walBSbTYwWnhIY0ZjUHppTmdLcVpwbHlrQmFPRDNHcWtteE1FX1pzay1QQmhXVFlRV3FYamdEWlNEbk1yZFMtUnhVbGhKRjRtWTFvYlNIeEU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLWhhRTV0VEsydGNmMzZEYVhKV1VEeFpsYVJ0WVRLTjhmdExPbUhueExCWXM1UzQ0UDUxQkU0b0JONzk3WUFKekJEOU8wNFBPamRQRzExc2N5cXlKQTdWLXRNYWg3YXoybmtBUFloU0NWeXRMeUg2QTRldlRCWGs5dkhhOXFKWGRlTXdKZk0wMNIBnAFBVV95cUxPMG13WXhiSk9ROGdsVmxEamRkU1VFVTlFR19tLVpDWnkyVEFBMG1IamZYY3dHSUwyaUpiSGNkZFEwMHJ4eXVLczNnUW9walBSbTYwWnhIY0ZjUHppTmdLcVpwbHlrQmFPRDNHcWtteE1FX1pzay1QQmhXVFlRV3FYamdEWlNEbk1yZFMtUnhVbGhKRjRtWTFvYlNIeEU?oc=5",
+      "title": "Başkan İba'dan Uzunköprü'de Yoğun Saha Mesaisi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2026-12-31T13:05:50.870Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/promet-emekcilerin-haklarini-korumak-icin-mucadeleyi-surdurecegiz/206571",
+      "link": "https://edirnesonhaber.com/promet-emekcilerin-haklarini-korumak-icin-mucadeleyi-surdurecegiz/206571",
+      "title": "Promet, “Emekçilerin haklarını korumak için mücadeleyi sürdüreceğiz”",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-31T13:05:53.018Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/zurnaci-ailesi-nin-aci-gunu-232262",
+      "link": "https://www.batiekspres.com/edirne/zurnaci-ailesi-nin-aci-gunu-232262",
+      "title": "Zurnacı Ailesi’nin Acı Günü",
+      "cardTitle": "SKIPPED",
+      "skipReason": "death_notice",
+      "source": "Batı Ekspres",
+      "publishedAt": "2026-12-31T13:05:55.203Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/akgungorden-2027-mesaji-emegin-karsiligini-buldugu-bir-yil-diliyoruz/107339",
+      "link": "https://www.edirneahval.com/edirne-haberler/akgungorden-2027-mesaji-emegin-karsiligini-buldugu-bir-yil-diliyoruz/107339",
+      "title": "Akgüngör’den 2027 Mesajı: “Emeğin Karşılığını Bulduğu Bir Yıl Diliyoruz”",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-31T13:05:57.731Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/egitim-isin-2027-gundemi-emek-ve-adalet/206569",
+      "link": "https://edirnesonhaber.com/egitim-isin-2027-gundemi-emek-ve-adalet/206569",
+      "title": "Eğitim İş’in 2027 gündemi emek ve adalet",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2026-12-31T13:05:59.870Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/oykum-enginden-2027-mesaji-edirneye-umut-dolu-cagri/107338",
+      "link": "https://www.edirneahval.com/edirne-haberler/oykum-enginden-2027-mesaji-edirneye-umut-dolu-cagri/107338",
+      "title": "Öyküm Engin’den 2027 Mesajı: Edirne’ye Umut Dolu Çağrı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Edirne Ahval",
+      "publishedAt": "2026-12-31T13:06:01.989Z"
     }
   ],
   "usedImageHashes": [
@@ -3221,5 +3215,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-31T12:06:42.688Z"
+  "lastUpdated": "2026-12-31T13:06:02.571Z"
 }
