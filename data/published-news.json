@@ -1,57 +1,6 @@
 {
   "published": [
     {
-      "key": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWtkbnV4Rmpic29qdDZ6T0UwLVBlaTlnSV8yZjMxU2pSNGtWNXdGckl2YW01UmhJeTJreVp5a2FJaEtHVlhGd0JZdzhObGdQVlhHRE9jWGNBZGFjb3pJUXQzc0Y4clhLaEJpSWJxMHZSTVZvNDZtNXBZcWxWXy11MXJEZU5DMGdjOWE1MA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWtkbnV4Rmpic29qdDZ6T0UwLVBlaTlnSV8yZjMxU2pSNGtWNXdGckl2YW01UmhJeTJreVp5a2FJaEtHVlhGd0JZdzhObGdQVlhHRE9jWGNBZGFjb3pJUXQzc0Y4clhLaEJpSWJxMHZSTVZvNDZtNXBZcWxWXy11MXJEZU5DMGdjOWE1MA?oc=5",
-      "title": "TYBB Edirne Şubesi Kongresi 17 Ocak’ta toplanacak",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Medya Keşan",
-      "publishedAt": "2026-12-24T18:06:22.798Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/guncel/edirne-belediyenden-adres-guncelleme-uyarisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-belediyenden-adres-guncelleme-uyarisi",
-      "link": "https://hudutgazetesi.com/guncel/edirne-belediyenden-adres-guncelleme-uyarisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirne-belediyenden-adres-guncelleme-uyarisi",
-      "title": "Edirne Belediye'nden adres güncelleme uyarısı",
-      "cardTitle": "Edirne Belediyesinden Uyarı: Adresleri Güncelleyin",
-      "snippet": "Edirne Belediyesi, kentte yaşayan ancak yerleşim yeri adresi başka bir yerde kayıtlı olan vatandaşlara, yıl sonu nüfus kayıtları oluşmadan a",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T19:06:03.622Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/guncel/barodan-dilekce-hakkinin-engellenmesine-suc-duyurusu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=barodan-dilekce-hakkinin-engellenmesine-suc-duyurusu",
-      "link": "https://hudutgazetesi.com/guncel/barodan-dilekce-hakkinin-engellenmesine-suc-duyurusu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=barodan-dilekce-hakkinin-engellenmesine-suc-duyurusu",
-      "title": "Baro’dan dilekçe hakkının engellenmesine suç duyurusu",
-      "cardTitle": "Edirne Barosu'ndan Suç Duyurusu: Dilekçe Hakkı Engellendi",
-      "snippet": "Olgay GÜLER Edirne Barosu, müvekkili adına dilekçe vermek üzere Edirne Dini İhtisas Merkezi Müdürlüğü’ne giden Av. Ataol Aydın’ın dilekçesin",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T20:06:03.113Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-bugun-aramizdan-ayrilanlar-24-aralik-2026/107174",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-bugun-aramizdan-ayrilanlar-24-aralik-2026/107174",
-      "title": "Edirne’de Bugün Aramızdan Ayrılanlar (24 Aralık 2026)",
-      "cardTitle": "SKIPPED",
-      "skipReason": "vefat/taziye ilanı",
-      "source": "Edirne Ahval",
-      "publishedAt": "2026-12-24T21:06:01.869Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/balkan-senfoni-orkestrasi-ndan-rock-rhapsody-konseri-230765",
-      "link": "https://www.batiekspres.com/edirne/balkan-senfoni-orkestrasi-ndan-rock-rhapsody-konseri-230765",
-      "title": "Balkan Senfoni Orkestrası’ndan “Rock Rhapsody” Konseri",
-      "cardTitle": "Balkan Senfoni Orkestrası'ndan Rock Rhapsody Konseri",
-      "snippet": "TÜ Balkan Senfoni Orkestrası, “Rock Rhapsody” konseptiyle düzenlediği yeni yıl konserinde, unutulmaz bir performans sergiledi. Şebnem Ferah’",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T23:06:11.595Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSkpPaVFocHRHa29saTJXcjlnWUNHVXBZenBTMnY2eUNkODlGQ0tIaVFrUUNrb3JTb2M4bzRIanJOWTF2QWF5emdZWnUxSHZCRDlRYklzRF9vNlpRcUlVbTVDcUpzTzVlSlNlZEdjYUdKTFQ3eUhzUzBtcHFmWmtjNkxiUE03YzNHZXpUajhBbkwtb2RWUk8zcm5vVXRrTXdHR2JENzhVakV1UFFaMXBHNVdJcEVGZjFhN1NFNm9JRQ?oc=5",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSkpPaVFocHRHa29saTJXcjlnWUNHVXBZenBTMnY2eUNkODlGQ0tIaVFrUUNrb3JTb2M4bzRIanJOWTF2QWF5emdZWnUxSHZCRDlRYklzRF9vNlpRcUlVbTVDcUpzTzVlSlNlZEdjYUdKTFQ3eUhzUzBtcHFmWmtjNkxiUE03YzNHZXpUajhBbkwtb2RWUk8zcm5vVXRrTXdHR2JENzhVakV1UFFaMXBHNVdJcEVGZjFhN1NFNm9JRQ?oc=5",
       "title": "Uzunköprü'de 27/12 2026 Pazar Elektrik Kesintisi Hakkında Detaylar",
@@ -3177,6 +3126,55 @@
       "source": "Edirne Sonhaber",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2027-01-01T09:06:01.088Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMingFBVV95cUxPblFnd3JjdGdIRVRPUEFGVVYtcmt0bjhEbGlKUlRjNmVCT1R4RG5weGhYYkplbUctTWNvQkJKOTlfMnhHdjBuTHAwcndnMjJMcGZRek1zUTdQbDkwT3JZSjhWSVU0aUo2YmlJNkxBd2swelR6UkhlTTZMMmhQdmV0S0VHNVY2UGxickZHYlRicnFkOWVDd0YwREhOdnV1d9IBmAFBVV95cUxQbTVab1FSR19yZGlkZFg3c3BzUkZJdmRKakpqLVR1U1dLQ1pvMnU1WEtVUW15M2pBV2VNclZabkVtMUFhZUFROWpMNkQyV2N4RUZZMHlpczE0RGp3OFIxNFhwZkkxYzBBU1ZlNGV5RFM0UGQ2elU2S3pjam9SMWV3azlxeG14Y2hxZWNNdHdIYWItb1pkRGFZVw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPblFnd3JjdGdIRVRPUEFGVVYtcmt0bjhEbGlKUlRjNmVCT1R4RG5weGhYYkplbUctTWNvQkJKOTlfMnhHdjBuTHAwcndnMjJMcGZRek1zUTdQbDkwT3JZSjhWSVU0aUo2YmlJNkxBd2swelR6UkhlTTZMMmhQdmV0S0VHNVY2UGxickZHYlRicnFkOWVDd0YwREhOdnV1d9IBmAFBVV95cUxQbTVab1FSR19yZGlkZFg3c3BzUkZJdmRKakpqLVR1U1dLQ1pvMnU1WEtVUW15M2pBV2VNclZabkVtMUFhZUFROWpMNkQyV2N4RUZZMHlpczE0RGp3OFIxNFhwZkkxYzBBU1ZlNGV5RFM0UGQ2elU2S3pjam9SMWV3azlxeG14Y2hxZWNNdHdIYWItb1pkRGFZVw?oc=5",
+      "title": "Edirne Uzunköprü'de yurt dışına kaçmaya çalışan şüphelilerden 5'i tutuklandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Haberler",
+      "publishedAt": "2027-01-01T10:05:57.185Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/vali-karakayadan-tarihi-mirasa-yakin-takip/206604",
+      "link": "https://edirnesonhaber.com/vali-karakayadan-tarihi-mirasa-yakin-takip/206604",
+      "title": "Vali Karakaya’dan tarihi mirasa yakın takip",
+      "cardTitle": "Vali Karakaya'dan Tarihi Restorasyon İncelemesi",
+      "snippet": "Edirne Valisi Ahmet Karakaya, kentin tarihi yapıları arasında yer alan Gazimihal Hamamı’nda devam eden restorasyon çalışmalarını yerinde inc",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2027-01-01T10:06:06.798Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/baskan-martin-den-persembe-pazari-nda-yeni-yil-bulusmasi-232367",
+      "link": "https://www.batiekspres.com/gundem/baskan-martin-den-persembe-pazari-nda-yeni-yil-bulusmasi-232367",
+      "title": "Başkan Martin’den Perşembe Pazarı’nda Yeni Yıl Buluşması",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Batı Ekspres",
+      "publishedAt": "2027-01-01T10:06:11.592Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirnede-yikilan-orduevinin-bulundugu-alan-askeri-rustiye-mektebi-olarak-tescillendi/107352",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirnede-yikilan-orduevinin-bulundugu-alan-askeri-rustiye-mektebi-olarak-tescillendi/107352",
+      "title": "Edirne'de Yıkılan Orduevinin Bulunduğu Alan Askeri Rüştiye Mektebi Olarak Tescillendi",
+      "cardTitle": "Tarihi Askeri Rüştiye Mektebi Yeniden Tescillendi",
+      "snippet": "Edirne'de yıkılan orduevinin bulunduğu alan askeri rüştiye mektebi olarak tescillendi",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2027-01-01T10:06:17.530Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/selimiye-camisi-nde-sabah-namazi-bulusmasi-duzenlendi-232325",
+      "link": "https://www.batiekspres.com/gundem/selimiye-camisi-nde-sabah-namazi-bulusmasi-duzenlendi-232325",
+      "title": "Selimiye Camisi'nde Sabah Namazı Buluşması Düzenlendi",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Batı Ekspres",
+      "publishedAt": "2027-01-01T10:06:22.305Z"
     }
   ],
   "usedImageHashes": [
@@ -3207,5 +3205,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2027-01-01T09:06:01.766Z"
+  "lastUpdated": "2027-01-01T10:06:22.926Z"
 }
