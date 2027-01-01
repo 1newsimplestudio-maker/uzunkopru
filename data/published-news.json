@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirneden-umut-erol-icin-adalet-cagrisi-cocuklarimizin-hayatindan-endise-etmek-istemiyoruz/107172",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirneden-umut-erol-icin-adalet-cagrisi-cocuklarimizin-hayatindan-endise-etmek-istemiyoruz/107172",
-      "title": "Edirne’den Umut Erol İçin Adalet Çağrısı: “Çocuklarımızın Hayatından Endişe Etmek İstemiyoruz”",
-      "cardTitle": "Edirne'den Umut Erol İçin Adalet Çağrısı Yapıldı",
-      "snippet": "Edirne’de engelli bireyler ve aileleri, Umut Erol’un ölümü üzerine adalet çağrısı yaparak bakım merkezlerinin etkin ve habersiz denetlenmesi",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-24T14:06:38.403Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/bulgaristan-da-isim-benzerliginden-tutuklanmisti-turkiye-ye-getirildi-230756",
       "link": "https://www.batiekspres.com/edirne/bulgaristan-da-isim-benzerliginden-tutuklanmisti-turkiye-ye-getirildi-230756",
       "title": "Bulgaristan’da İsim Benzerliğinden Tutuklanmıştı, Türkiye’ye Getirildi",
@@ -3177,6 +3166,15 @@
       "skipReason": "requires_original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2026-12-31T23:06:07.275Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGoyWVQ2TkpPZXFXcFJFQ0x3a1N6UkQ3MlBYUlVYa1I5ZDdlZHhHQ3lSc0xpSnVpOU1ab1RnMzAyUm5vRzZtMXhqNDQ1QkNHSXBTbVpyTXp5TlhDdUhMdm4wWWF3MXJjMTRrMEF6cEt3RXg5OHI1MDloejRLX25oekZndHl6Nm5JTVpyRldrbFhCclIyd0w4cXRB0gGnAUFVX3lxTE9aY090Y1l4Q2J1MnlCWW1kSWFPSmFBQVUxckhFZVlHR0xudWZUVUhrNFoyZDZUb0ZzNkl1VEVTeTN4dWE2ZmZiNEZpQjFfTzVUQ25mUmJIZU1XMFIwSS1CaEh2VkpTcFFrb0NkWnRkQTk1ZTl5ZmUzOUtEWHNGbElHNU5hUkhNcllsVUpWLTdQcGRqOHJoaXFWMl9WNjBsWTFMUzlFZlpR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGoyWVQ2TkpPZXFXcFJFQ0x3a1N6UkQ3MlBYUlVYa1I5ZDdlZHhHQ3lSc0xpSnVpOU1ab1RnMzAyUm5vRzZtMXhqNDQ1QkNHSXBTbVpyTXp5TlhDdUhMdm4wWWF3MXJjMTRrMEF6cEt3RXg5OHI1MDloejRLX25oekZndHl6Nm5JTVpyRldrbFhCclIyd0w4cXRB0gGnAUFVX3lxTE9aY090Y1l4Q2J1MnlCWW1kSWFPSmFBQVUxckhFZVlHR0xudWZUVUhrNFoyZDZUb0ZzNkl1VEVTeTN4dWE2ZmZiNEZpQjFfTzVUQ25mUmJIZU1XMFIwSS1CaEh2VkpTcFFrb0NkWnRkQTk1ZTl5ZmUzOUtEWHNGbElHNU5hUkhNcllsVUpWLTdQcGRqOHJoaXFWMl9WNjBsWTFMUzlFZlpR?oc=5",
+      "title": "Uzunköprü'den Acı Kayıp! İbrahim Yurt Hayatını Kaybetti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2027-01-01T03:06:04.166Z"
     }
   ],
   "usedImageHashes": [
@@ -3207,5 +3205,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2026-12-31T23:06:07.875Z"
+  "lastUpdated": "2027-01-01T03:06:04.707Z"
 }
