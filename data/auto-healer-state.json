@@ -7,7 +7,8 @@
       "2026-12-21T18:42:05+00:00"
     ],
     "pharmacy": [
-      "2027-01-01T06:02:17+00:00"
+      "2027-01-01T06:02:17+00:00",
+      "2027-01-01T06:04:28+00:00"
     ]
   },
   "history": [
@@ -58,6 +59,15 @@
     },
     {
       "at": "2027-01-01T06:02:33+00:00",
+      "workflow": "Uzunkopru Gunluk Nobetci Eczane (09:00)",
+      "runId": "53097810425",
+      "category": "TRANSIENT_RETRY",
+      "status": "✅ Otomatik Onarıldı (Yeniden Çalıştırıldı)",
+      "changedFiles": [],
+      "dryRun": false
+    },
+    {
+      "at": "2027-01-01T06:04:44+00:00",
       "workflow": "Uzunkopru Gunluk Nobetci Eczane (09:00)",
       "runId": "53097810425",
       "category": "TRANSIENT_RETRY",
