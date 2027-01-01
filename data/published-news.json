@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/kultur-sanat/edirnede-hicazkar-huzzam-ve-nihavent-dolu-gece-bir-sonraki-konser-5-ocakta/107188",
-      "link": "https://www.edirneahval.com/kultur-sanat/edirnede-hicazkar-huzzam-ve-nihavent-dolu-gece-bir-sonraki-konser-5-ocakta/107188",
-      "title": "Edirne'de Hicazkar, Hüzzam ve Nihavent Dolu Gece: Bir Sonraki Konser 5 Ocak'ta",
-      "cardTitle": "SKIPPED",
-      "skipReason": "requires_original_photo",
-      "source": "Edirne Ahval",
-      "publishedAt": "2026-12-25T09:06:06.110Z"
-    },
-    {
-      "key": "https://hudutgazetesi.com/guncel/edirnenin-cicekleri-bu-sergide-acacak/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnenin-cicekleri-bu-sergide-acacak",
-      "link": "https://hudutgazetesi.com/guncel/edirnenin-cicekleri-bu-sergide-acacak/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=edirnenin-cicekleri-bu-sergide-acacak",
-      "title": "Edirne’nin çiçekleri bu sergide açacak",
-      "cardTitle": "Edirne'nin Çiçekleri Sergide Açacak",
-      "snippet": "Edirne Belediyesi ve Trakya Üniversitesi iş birliğiyle hayata geçirilecek olan “Edirne’de Açan Çiçekler: Gelenekten Yeniden Üretime Süheyl Ü",
-      "visualMode": "custom_card",
-      "source": "Hudut Gazetesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T10:06:02.551Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/havsa-hayvan-pazari-saldiri-sonrasi-guvenlik-onlemleriyle-aciliyor-230882",
       "link": "https://www.batiekspres.com/edirne/havsa-hayvan-pazari-saldiri-sonrasi-guvenlik-onlemleriyle-aciliyor-230882",
       "title": "Havsa Hayvan Pazarı Saldırı Sonrası Güvenlik Önlemleriyle Açılıyor",
@@ -3175,6 +3155,24 @@
       "skipReason": "too_short_stub",
       "source": "Batı Ekspres",
       "publishedAt": "2027-01-01T19:05:59.273Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CQVJpSXVaS05HeG96cXdwSC1xNFFub05IVVJwLVpQeU5LaG1BQ3Axelh1OG1DR1NTWjgwNkJUcnhHU2M5OFBPeHpCdUI4REJPa2pYek9Tb2hWT3hzT25QbnN3YUUxZ0sxV0VlM2FwSlhGOWdXcksySg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CQVJpSXVaS05HeG96cXdwSC1xNFFub05IVVJwLVpQeU5LaG1BQ3Axelh1OG1DR1NTWjgwNkJUcnhHU2M5OFBPeHpCdUI4REJPa2pYek9Tb2hWT3hzT25QbnN3YUUxZ0sxV0VlM2FwSlhGOWdXcksySg?oc=5",
+      "title": "Uzunköprü’de nefes kesen operasyon",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Medya Keşan",
+      "publishedAt": "2027-01-01T21:05:50.354Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM192SzZSUG04RDNHT1dEZnQ4N2tRTVVWYmxuajR2UFhVa0tpMDV6anhTZTRKMGNqa3g0Y29fUzVQR0I3XzNTUW1nbzJLXzZLNTlhUDFERHdUdy1FRjhQUWFsaWtwV29tY2NIem5EbjR5cFRhcTNHdjZwemVoV2NncVpfbUN5ZTE0Y2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM192SzZSUG04RDNHT1dEZnQ4N2tRTVVWYmxuajR2UFhVa0tpMDV6anhTZTRKMGNqa3g0Y29fUzVQR0I3XzNTUW1nbzJLXzZLNTlhUDFERHdUdy1FRjhQUWFsaWtwV29tY2NIem5EbjR5cFRhcTNHdjZwemVoV2NncVpfbUN5ZTE0Y2c?oc=5",
+      "title": "Edirne Uzunköprü’de motosiklet şarampole düştü: 2 yaralı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "www.nhaberizmir.com",
+      "publishedAt": "2027-01-01T21:05:50.354Z"
     }
   ],
   "usedImageHashes": [
@@ -3205,5 +3203,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2027-01-01T19:05:59.751Z"
+  "lastUpdated": "2027-01-01T21:05:50.964Z"
 }
