@@ -1,39 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-ekmek-fiyati-22-5-liraya-cikabilir-230879",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-ekmek-fiyati-22-5-liraya-cikabilir-230879",
-      "title": "‎Edirne’de Ekmek Fiyatı 22,5 Liraya Çıkabilir",
-      "cardTitle": "Edirne'de Ekmek Fiyatı 22,5 Liraya Çıkabilir",
-      "snippet": "‎Edirne’de 17,5 liradan satılan ekmeğin yeni yıldan itibaren 22,5 liraya yükselmesi için fırıncı esnafının başvuru hazırlığında olduğu öğren",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T10:06:24.605Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/uzunkopru-de-cocuklara-akil-ve-zeka-oyunlari-ile-resim-kursu-230915",
-      "link": "https://www.batiekspres.com/gundem/uzunkopru-de-cocuklara-akil-ve-zeka-oyunlari-ile-resim-kursu-230915",
-      "title": "Uzunköprü’de Çocuklara Akıl ve Zekâ Oyunları ile Resim Kursu",
-      "cardTitle": "Uzunköprü'de Çocuklara Yönelik Kurslar Başlatıldı",
-      "snippet": "Uzunköprü Belediyesi tarafından Mehmet Bağcı, Mahmure Eren Bağcı Çocuk Kültür ve Spor Tesisi’nde düzenlenen akıl ve zekâ oyunları ile resim ",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T11:06:08.472Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/balkanlidan-meric-ve-uzunkopru-icin-kritik-uyari-yarin-cok-gec-olabilir/107195",
-      "link": "https://www.edirneahval.com/edirne-haberler/balkanlidan-meric-ve-uzunkopru-icin-kritik-uyari-yarin-cok-gec-olabilir/107195",
-      "title": "Balkanlı’dan Meriç ve Uzunköprü İçin Kritik Uyarı: “Yarın Çok Geç Olabilir!”",
-      "cardTitle": "Meriç ve Uzunköprü'de RES Projelerine Yönelik Uyarı",
-      "snippet": "Yeni Parti Edirne İl Başkanı Yücel Balkanlı, Meriç ve Uzunköprü’de planlanan RES projelerinin tarımsal ve çevresel etkilerine dikkat çekerek",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T11:06:16.998Z"
-    },
-    {
       "key": "https://edirnesonhaber.com/gaytancioglundan-kanola-ureticisi-icin-destek-cagrisi/205422",
       "link": "https://edirnesonhaber.com/gaytancioglundan-kanola-ureticisi-icin-destek-cagrisi/205422",
       "title": "Gaytancıoğlu’ndan kanola üreticisi için destek çağrısı",
@@ -3171,6 +3138,33 @@
       "skipReason": "too_short_stub",
       "source": "Hey Haber",
       "publishedAt": "2027-01-01T22:06:07.092Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa2cwNU43NmZ0ak54WkFiNWNnRm5Tc3JkaUZlZzdUQnB1cmNjYXFsRzdlZEQ4eXFTNWVlbWVzUkNrRFp5UjA1b1FzcFhvYkFsU1dScm9kd096TDBXVHk5c1dFTkR3ZVNKcldaU2hVNmwxcGlaVmJSdjJTVXhGRFBRX0RUckNpOFBmNlVz?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa2cwNU43NmZ0ak54WkFiNWNnRm5Tc3JkaUZlZzdUQnB1cmNjYXFsRzdlZEQ4eXFTNWVlbWVzUkNrRFp5UjA1b1FzcFhvYkFsU1dScm9kd096TDBXVHk5c1dFTkR3ZVNKcldaU2hVNmwxcGlaVmJSdjJTVXhGRFBRX0RUckNpOFBmNlVz?oc=5",
+      "title": "Uzunköprü motosiklet kazasında sürücü ve yolcu yaralandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Haber Kenti",
+      "publishedAt": "2027-01-01T23:05:48.773Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONDNfV0U5aEtZU3VDTXFHbmRNMWk3Q2d2TVVuYVFTaTU4RGVSMW0wZml2bVFlT09iY3k4c3Y3d0pDNnMzY21WOHI0QWM4Y2xHVDhkTnV2LUFvS2FCYVoyRTNVcHNORTVjaWp0dG4zUzFRZHhlaDdsMWFMYTl0bkJiWGJlSXItTVFNeE5LWVNMcWNNQjNX0gGPAUFVX3lxTE1ncl93UEVZdnpuZzZyTkNVemFUUzNSZjJPT2VJM3R1SG1tZXNSa19ucVVHRmRYU3p5bWtqSDB3Rkp0ZVJNMzV3LTllRnZ5Y0hxNy11Mm5zeDkyUVJoZG9FX2NIbE5jOHJidXFiZTYwcnVLbHd2VG1HcjNtVTQ1b0ttcTFaLXljNS05dGhqTVE0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONDNfV0U5aEtZU3VDTXFHbmRNMWk3Q2d2TVVuYVFTaTU4RGVSMW0wZml2bVFlT09iY3k4c3Y3d0pDNnMzY21WOHI0QWM4Y2xHVDhkTnV2LUFvS2FCYVoyRTNVcHNORTVjaWp0dG4zUzFRZHhlaDdsMWFMYTl0bkJiWGJlSXItTVFNeE5LWVNMcWNNQjNX0gGPAUFVX3lxTE1ncl93UEVZdnpuZzZyTkNVemFUUzNSZjJPT2VJM3R1SG1tZXNSa19ucVVHRmRYU3p5bWtqSDB3Rkp0ZVJNMzV3LTllRnZ5Y0hxNy11Mm5zeDkyUVJoZG9FX2NIbE5jOHJidXFiZTYwcnVLbHd2VG1HcjNtVTQ1b0ttcTFaLXljNS05dGhqTVE0?oc=5",
+      "title": "Edirne Uzunköprü'de motosiklet şarampole yuvarlandı, kazada 2 kişi yaralandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Son Dakika",
+      "publishedAt": "2027-01-01T23:05:48.774Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVnhBQnVuT0tvbFF5eTdmaXhNZVZrYkhqTlI1TURYbmJQYnpfcjFDX2JfVFFKYXNjTENlU2EyWnE0dnNoTm5oTll5SFhld3piRS14NTFyWUhXY1RQNDNGSk9tdlIwdml2ck5Nb3ZNVGdlRjE1MjdPakNJQUVta3M3RTk3SjEwVGZYc0ZTRHVLY1ZvZGxkWU53TjJ6RDVHOXJESkV6SmFR0gGzAUFVX3lxTE1nazVsMWhFZ3R6N1JucTRkMU5BZFZIdncxUTY0T3ZuZTRwMjBmS3ZYa3pKYVdKdUtkQVFGQ3g4Nms1WHlFLXVCU0pCc2FnX0RLa29RU1RNcHU0SG5Od0RoQ3VuZzF2ZVplTXVfd1hmZ2Q2NXkwaWxVUnYwSlkwUmN4bWllXy1LOHZ2c3RTdjdGVF9wUGc3WkJDQXJtaktlWF9FQ0hBR3RLZkg4cWh4ZFJSdS1N?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVnhBQnVuT0tvbFF5eTdmaXhNZVZrYkhqTlI1TURYbmJQYnpfcjFDX2JfVFFKYXNjTENlU2EyWnE0dnNoTm5oTll5SFhld3piRS14NTFyWUhXY1RQNDNGSk9tdlIwdml2ck5Nb3ZNVGdlRjE1MjdPakNJQUVta3M3RTk3SjEwVGZYc0ZTRHVLY1ZvZGxkWU53TjJ6RDVHOXJESkV6SmFR0gGzAUFVX3lxTE1nazVsMWhFZ3R6N1JucTRkMU5BZFZIdncxUTY0T3ZuZTRwMjBmS3ZYa3pKYVdKdUtkQVFGQ3g4Nms1WHlFLXVCU0pCc2FnX0RLa29RU1RNcHU0SG5Od0RoQ3VuZzF2ZVplTXVfd1hmZ2Q2NXkwaWxVUnYwSlkwUmN4bWllXy1LOHZ2c3RTdjdGVF9wUGc3WkJDQXJtaktlWF9FQ0hBR3RLZkg4cWh4ZFJSdS1N?oc=5",
+      "title": "Uzunköprü'den Acı Ölüm! Filiz Kalkanlı Son Yolculuğuna Uğurlandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2027-01-01T23:05:48.774Z"
     }
   ],
   "usedImageHashes": [
@@ -3201,5 +3195,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2027-01-01T22:06:07.742Z"
+  "lastUpdated": "2027-01-01T23:05:49.373Z"
 }
