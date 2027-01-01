@@ -1,17 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/havsa-hayvan-pazari-saldiri-sonrasi-guvenlik-onlemleriyle-aciliyor-230882",
-      "link": "https://www.batiekspres.com/edirne/havsa-hayvan-pazari-saldiri-sonrasi-guvenlik-onlemleriyle-aciliyor-230882",
-      "title": "Havsa Hayvan Pazarı Saldırı Sonrası Güvenlik Önlemleriyle Açılıyor",
-      "cardTitle": "Havsa Hayvan Pazarı Yeniden Açılıyor",
-      "snippet": "Edirne’nin Havsa ilçesinde bulunan hayvan pazarı, personele yönelik saldırı nedeniyle verilen bir haftalık aranın ardından 26 Aralık’ta yeni",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-2.5-flash",
-      "publishedAt": "2026-12-25T10:06:18.611Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/edirne-de-ekmek-fiyati-22-5-liraya-cikabilir-230879",
       "link": "https://www.batiekspres.com/edirne/edirne-de-ekmek-fiyati-22-5-liraya-cikabilir-230879",
       "title": "‎Edirne’de Ekmek Fiyatı 22,5 Liraya Çıkabilir",
@@ -3173,6 +3162,15 @@
       "skipReason": "too_short_stub",
       "source": "www.nhaberizmir.com",
       "publishedAt": "2027-01-01T21:05:50.354Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wTzhpTTkwdkJqOVdianlZTUxPN2hHZjdzaGV0SjBNUllYdTNnNU9HSVRxd1VnQk9PdFRQbEJVaTNQd08tY3hrRk5GU0dESWtBSTNLSFRGRzAyQ1F2UU5HN0xkRDBIZFRGQzkwLWlNbG4wUE1RUkU3eg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wTzhpTTkwdkJqOVdianlZTUxPN2hHZjdzaGV0SjBNUllYdTNnNU9HSVRxd1VnQk9PdFRQbEJVaTNQd08tY3hrRk5GU0dESWtBSTNLSFRGRzAyQ1F2UU5HN0xkRDBIZFRGQzkwLWlNbG4wUE1RUkU3eg?oc=5",
+      "title": "Uzunköprü'de motosiklet kazası: 2 kişi yaralandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Hey Haber",
+      "publishedAt": "2027-01-01T22:06:07.092Z"
     }
   ],
   "usedImageHashes": [
@@ -3203,5 +3201,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2027-01-01T21:05:50.964Z"
+  "lastUpdated": "2027-01-01T22:06:07.742Z"
 }
