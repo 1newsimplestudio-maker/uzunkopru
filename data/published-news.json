@@ -1,37 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/gundem/lalapasa-kaymakami-nalbant-ogrencilerle-sabah-namazinda-bulustu-230828",
-      "link": "https://www.batiekspres.com/gundem/lalapasa-kaymakami-nalbant-ogrencilerle-sabah-namazinda-bulustu-230828",
-      "title": "Lalapaşa Kaymakamı Nalbant Öğrencilerle Sabah Namazında Buluştu",
-      "cardTitle": "Lalapaşa Kaymakamı Nalbant Öğrencilerle Buluştu",
-      "snippet": "Lalapaşa Kaymakamı Furkan Recep Nalbant, öğrencilerle birlikte Edirne’nin tarihî camilerinden Şahabettin Paşa (Kirazlı) Camii’nde sabah nama",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T07:06:15.592Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/trakya-universitesi-marmara-balikesir-bolgesel-kariyer-fuari-na-katildi-230810",
-      "link": "https://www.batiekspres.com/gundem/trakya-universitesi-marmara-balikesir-bolgesel-kariyer-fuari-na-katildi-230810",
-      "title": "Trakya Üniversitesi Marmara Balıkesir Bölgesel Kariyer Fuarı'na Katıldı",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-25T07:06:18.261Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/ipsala-da-ana-sinifi-ogrencilerine-atki-ve-bere-hediye-edildi-230807",
-      "link": "https://www.batiekspres.com/gundem/ipsala-da-ana-sinifi-ogrencilerine-atki-ve-bere-hediye-edildi-230807",
-      "title": "İpsala'da Ana Sınıfı Öğrencilerine Atkı ve Bere Hediye Edildi",
-      "cardTitle": "İpsala'da Öğrencilere Kışlık Atkı ve Bere Hediyesi",
-      "snippet": "Edirne'nin İpsala ilçesinde \"Isıtan Eller Projesi\" kapsamında ana sınıfı öğrencilerine atkı ve bere dağıtıldı. İpsala İlçe Milli Eğitim Müdü",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T07:06:24.049Z"
-    },
-    {
       "key": "b7138949b409a715",
       "link": "https://www.facebook.com/havsabelediyesi22",
       "title": "Safa geldin Ulugazi! Gazi Mustafa Kemal Atatürk’ün ilçemiz Havsa’yı onurlandırmasının 96. yıldönümünde; bağımsızlığımızın mimarı, Cumhuriyet",
@@ -3185,6 +3154,37 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2027-01-01T11:07:01.004Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/biz-buyuk-bir-aileyiz/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=biz-buyuk-bir-aileyiz",
+      "link": "https://hudutgazetesi.com/guncel/biz-buyuk-bir-aileyiz/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=biz-buyuk-bir-aileyiz",
+      "title": "‘Biz büyük bir aileyiz,’",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Hudut Gazetesi",
+      "publishedAt": "2027-01-01T12:05:53.805Z"
+    },
+    {
+      "key": "https://www.edirneahval.com/edirne-haberler/edirne-ipsala-sinir-kapisinda-40-kilo-kokain-ele-gecirildi/107360",
+      "link": "https://www.edirneahval.com/edirne-haberler/edirne-ipsala-sinir-kapisinda-40-kilo-kokain-ele-gecirildi/107360",
+      "title": "Edirne İpsala Sınır Kapısı’nda 40 Kilo Kokain Ele Geçirildi!",
+      "cardTitle": "İpsala Sınır Kapısı'nda Kokain Operasyonu",
+      "snippet": "Edirne’nin İpsala Gümrük Kapısı’nda Gümrükler Muhafaza ekiplerince düzenlenen operasyonda 40 kilo 608 gram kokain ele geçirildi.",
+      "visualMode": "custom_card",
+      "source": "Edirne Ahval",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2027-01-01T12:06:01.129Z"
+    },
+    {
+      "key": "https://hudutgazetesi.com/guncel/dolandiricilar-av-pesinde/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=dolandiricilar-av-pesinde",
+      "link": "https://hudutgazetesi.com/guncel/dolandiricilar-av-pesinde/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=dolandiricilar-av-pesinde",
+      "title": "Dolandırıcılar av peşinde!",
+      "cardTitle": "Edirne'de Dolandırıcılık Olayı 1 Milyon Lira Vurgun",
+      "snippet": "Edirne merkezde 6 kişi, henüz kimlikleri belirlenmeyen kişi ya da kişiler tarafından toplamda yaklaşık 1 milyon 350 bin lira dolandırıldı. 8",
+      "visualMode": "custom_card",
+      "source": "Hudut Gazetesi",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2027-01-01T12:06:08.892Z"
     }
   ],
   "usedImageHashes": [
@@ -3215,5 +3215,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2027-01-01T11:07:01.640Z"
+  "lastUpdated": "2027-01-01T12:06:09.566Z"
 }
