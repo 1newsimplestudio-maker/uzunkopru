@@ -1,48 +1,6 @@
 {
   "published": [
     {
-      "key": "b7138949b409a715",
-      "link": "https://www.facebook.com/havsabelediyesi22",
-      "title": "Safa geldin Ulugazi! Gazi Mustafa Kemal Atatürk’ün ilçemiz Havsa’yı onurlandırmasının 96. yıldönümünde; bağımsızlığımızın mimarı, Cumhuriyet",
-      "cardTitle": "Atatürk'ün Havsa'ya Gelişi 96. Yıldönümünde Anıldı",
-      "snippet": "Safa geldin Ulugazi! Gazi Mustafa Kemal Atatürk’ün ilçemiz Havsa’yı onurlandırmasının 96. yıldönümünde; bağımsızlığımızın mimarı, Cumhuriyet",
-      "visualMode": "custom_card",
-      "source": "Havsa Belediyesi",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T08:05:57.462Z"
-    },
-    {
-      "key": "https://edirnesonhaber.com/edirneden-kisa-kisa-28/205278",
-      "link": "https://edirnesonhaber.com/edirneden-kisa-kisa-28/205278",
-      "title": "Edirne'den kısa kısa",
-      "cardTitle": "SKIPPED",
-      "skipReason": "incomplete_5n1k",
-      "source": "Edirne Sonhaber",
-      "publishedAt": "2026-12-25T08:05:59.640Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/gundem/kent-lokantasi-iki-yilda-231-bin-897-ogun-yemek-sundu-230846",
-      "link": "https://www.batiekspres.com/gundem/kent-lokantasi-iki-yilda-231-bin-897-ogun-yemek-sundu-230846",
-      "title": "Kent Lokantası İki Yılda 231 Bin 897 Öğün Yemek Sundu",
-      "cardTitle": "Kent Lokantası İki Yılda 231 Bin Öğe Sundu",
-      "snippet": "Edirne Belediyesi tarafından 25 Aralık 2024 tarihinde hizmete açılan Kent Lokantası, ikinci hizmet yılını tamamladı. Açıldığı günden bu yana",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T08:06:05.076Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirne-lisesinde-yarinin-dunyasinda-sinema-ve-yayincilik-soylesisi-duzenlendi/107183",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirne-lisesinde-yarinin-dunyasinda-sinema-ve-yayincilik-soylesisi-duzenlendi/107183",
-      "title": "Edirne Lisesinde \"Yarının Dünyasında Sinema Ve Yayıncılık\" Söyleşisi Düzenlendi",
-      "cardTitle": "Edirne Lisesinde Söyleşi: Sinema ve Yayıncılık",
-      "snippet": "Edirne Lisesinde \"Maarifin Kalbinde Gençlik Buluşmaları\" kapsamında gazeteci ve senarist Ömer Erbil'in katılımıyla 185 öğrencinin yer aldığı",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T08:06:13.073Z"
-    },
-    {
       "key": "https://www.edirneahval.com/trakya-universitesi/trakya-universitesi-marmara-balikesir-bolgesel-kariyer-fuarina-katildi/107182",
       "link": "https://www.edirneahval.com/trakya-universitesi/trakya-universitesi-marmara-balikesir-bolgesel-kariyer-fuarina-katildi/107182",
       "title": "Trakya Üniversitesi, Marmara Balıkesir Bölgesel Kariyer Fuarı'na Katıldı",
@@ -3185,6 +3143,44 @@
       "source": "Hudut Gazetesi",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2027-01-01T12:06:08.892Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUUg2alUtZi1vNThrcm0zbnlnSDZ1b1VvTndRSEUzdmE1SEIzWXdMVXFhenE0c1BOUV9QR3ZOS1NwLU14Y0NidEZDUjJIQUdSOE8tLWdjMU9ZNnREQ3BDMmNUTllxbWlNTmt4V3dPUVZkWmMzZHRiNV9waEJYS0NwWEZoR1pBTjU0SEowOHA2bHhPbEpQNWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUUg2alUtZi1vNThrcm0zbnlnSDZ1b1VvTndRSEUzdmE1SEIzWXdMVXFhenE0c1BOUV9QR3ZOS1NwLU14Y0NidEZDUjJIQUdSOE8tLWdjMU9ZNnREQ3BDMmNUTllxbWlNTmt4V3dPUVZkWmMzZHRiNV9waEJYS0NwWEZoR1pBTjU0SEowOHA2bHhPbEpQNWc?oc=5",
+      "title": "Uzunköprü'de yakalanan 8 şüpheliden 5'i tutuklandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Saray Medya",
+      "publishedAt": "2027-01-01T13:05:52.938Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkFkVUc4eTVGUHhHS0hqS3dpLTBEZ3AxR05ubDE5TmRXU0lxSl9JcmNXNWw3ZS04LVNDbWVqRF9VTGJ2QjczeW0wRjBZRkZ1VTdMZUpEcEk2d21HQWR4eDV0SmxfZHRtcVdIZGlYSHVjdzl5cF9MOC1MQ1Y5S181UHlHNGFVbmFQcEpuamVkQThpUWtiSGhvRndZX1V1ako5bHFZaW1icVkyUzBxcDhrMWdma0J0MFhSSFlnbnA5OGjSAVdBVV95cUxPU2NfR0ZiR1E1OTA0RkF2Mk1rQUVlSlVhaUF3TG8zVEctWVJ3MW5JaTNOODlpWkRiMmh0OEZmZkFXanh0RU5ISjRFWHdiMndpQkgtQjM1R3M?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkFkVUc4eTVGUHhHS0hqS3dpLTBEZ3AxR05ubDE5TmRXU0lxSl9JcmNXNWw3ZS04LVNDbWVqRF9VTGJ2QjczeW0wRjBZRkZ1VTdMZUpEcEk2d21HQWR4eDV0SmxfZHRtcVdIZGlYSHVjdzl5cF9MOC1MQ1Y5S181UHlHNGFVbmFQcEpuamVkQThpUWtiSGhvRndZX1V1ako5bHFZaW1icVkyUzBxcDhrMWdma0J0MFhSSFlnbnA5OGjSAVdBVV95cUxPU2NfR0ZiR1E1OTA0RkF2Mk1rQUVlSlVhaUF3TG8zVEctWVJ3MW5JaTNOODlpWkRiMmh0OEZmZkFXanh0RU5ISjRFWHdiMndpQkgtQjM1R3M?oc=5",
+      "title": "Edirne Uzunköprü'de FETÖ Operasyonunda 5 Kişi Tutuklandı, İki Kişi Ev Hapsine Alındı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Mersin Haber",
+      "publishedAt": "2027-01-01T13:05:52.938Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/celtikte-basari-var-ureticide-kazanc-yok/206624",
+      "link": "https://edirnesonhaber.com/celtikte-basari-var-ureticide-kazanc-yok/206624",
+      "title": "Çeltikte başarı var, üreticide kazanç yok",
+      "cardTitle": "Çeltikte Verim Arttı Üretici Beklentide",
+      "snippet": "Türkiye’de çeltik üretiminin son 30 yılda önemli bir gelişim gösterdiğini belirten CHP Edirne 27’nci Dönem Milletvekili Okan Gaytancıoğlu, d",
+      "visualMode": "custom_card",
+      "source": "Edirne Sonhaber",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2027-01-01T13:06:03.979Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/baskan-ozcan-yeni-yil-coskusunu-belediye-personeliyle-paylasti-232454",
+      "link": "https://www.batiekspres.com/gundem/baskan-ozcan-yeni-yil-coskusunu-belediye-personeliyle-paylasti-232454",
+      "title": "Başkan Özcan Yeni Yıl Coşkusunu Belediye Personeliyle Paylaştı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Batı Ekspres",
+      "publishedAt": "2027-01-01T13:06:06.587Z"
     }
   ],
   "usedImageHashes": [
@@ -3215,5 +3211,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2027-01-01T12:06:09.566Z"
+  "lastUpdated": "2027-01-01T13:06:07.416Z"
 }
