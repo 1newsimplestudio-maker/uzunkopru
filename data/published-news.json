@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.edirneahval.com/edirne-haberler/isim-benzerligi-nedeniyle-bulgaristanda-3-ay-tutuklu-kaldi-sacettin-demir-dun-tahliye-edildi/107175",
-      "link": "https://www.edirneahval.com/edirne-haberler/isim-benzerligi-nedeniyle-bulgaristanda-3-ay-tutuklu-kaldi-sacettin-demir-dun-tahliye-edildi/107175",
-      "title": "İsim Benzerliği Nedeniyle Bulgaristan'da 3 Ay Tutuklu Kaldı: Sacettin Demir Dün Tahliye Edildi",
-      "cardTitle": "SKIPPED",
-      "skipReason": "other_province",
-      "source": "Edirne Ahval",
-      "publishedAt": "2026-12-25T14:06:03.579Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/edirne-adliyesinde-sma-hastasi-ata-bebek-icin-yardim-kermesi-duzenlenecek/107202",
-      "link": "https://www.edirneahval.com/edirne-haberler/edirne-adliyesinde-sma-hastasi-ata-bebek-icin-yardim-kermesi-duzenlenecek/107202",
-      "title": "Edirne Adliyesinde SMA Hastası Ata Bebek İçin Yardım Kermesi Düzenlenecek",
-      "cardTitle": "Ata Bebek İçin Edirne'de Yardım Kermesi Düzenlenecek",
-      "snippet": "Edirne Adliyesinde, SMA hastası Ata bebeğin tedavisine destek olmak amacıyla 28 Aralık’ta yardım kermesi düzenlenecek.",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T14:06:12.552Z"
-    },
-    {
       "key": "https://www.batiekspres.com/asayis/kesan-da-motosikletli-kuryenin-uzerinden-ruhsatsiz-tabanca-ve-uyusturucu-cikti-230978",
       "link": "https://www.batiekspres.com/asayis/kesan-da-motosikletli-kuryenin-uzerinden-ruhsatsiz-tabanca-ve-uyusturucu-cikti-230978",
       "title": "Keşan'da Motosikletli Kuryenin Üzerinden Ruhsatsız Tabanca ve Uyuşturucu Çıktı",
@@ -3161,6 +3141,26 @@
       "source": "Batı Ekspres",
       "provider": "gemini:gemini-3.5-flash-lite",
       "publishedAt": "2027-01-02T06:06:40.946Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/ak-parti-kesan-da-yeni-uyelere-rozet-takildi-232526",
+      "link": "https://www.batiekspres.com/edirne/ak-parti-kesan-da-yeni-uyelere-rozet-takildi-232526",
+      "title": "AK Parti Keşan’da Yeni Üyelere Rozet Takıldı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Batı Ekspres",
+      "publishedAt": "2027-01-02T07:06:10.579Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/motosiklet-sarampole-uctu-surucu-alkollu-cikti-2-yarali-232502",
+      "link": "https://www.batiekspres.com/edirne/motosiklet-sarampole-uctu-surucu-alkollu-cikti-2-yarali-232502",
+      "title": "Motosiklet Şarampole Uçtu, Sürücü Alkollü Çıktı: 2 Yaralı",
+      "cardTitle": "Uzunköprü'de Motosiklet Kazası: İki Yaralı Var",
+      "snippet": "Edirne'nin Uzunköprü ilçesinde motosikletin şarampole uçtuğu kazada 2 kişi yaralandı. Motosiklet sürücüsünün 2.05 promil alkollü olduğu beli",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2027-01-02T07:06:17.548Z"
     }
   ],
   "usedImageHashes": [
@@ -3191,5 +3191,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2027-01-02T06:06:41.797Z"
+  "lastUpdated": "2027-01-02T07:06:18.291Z"
 }
