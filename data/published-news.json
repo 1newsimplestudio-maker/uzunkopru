@@ -1,15 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/edirne/kaymakam-adayi-elmas-tan-edirne-il-tarim-mudurlugune-ziyaret-230996",
-      "link": "https://www.batiekspres.com/edirne/kaymakam-adayi-elmas-tan-edirne-il-tarim-mudurlugune-ziyaret-230996",
-      "title": "Kaymakam Adayı Elmas’tan Edirne İl Tarım Müdürlüğüne Ziyaret",
-      "cardTitle": "SKIPPED",
-      "skipReason": "incomplete_5n1k",
-      "source": "Batı Ekspres",
-      "publishedAt": "2026-12-26T08:06:26.424Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGt4cnRubzFBYXY4dTZHUVN3ZXd2cVo5UjFKM3VRWDRNV1hzSFhIc2pwVndzVlp3VkM4Y2xpNDB6OFpIck5yMk8tajV3MkVYTVNqcEVRMVFOdS1PcnBVM1FZVkw5RFV0b1NKeDVkX3BlY3JqdElyaHZpYmFXVmpQdA?oc=5",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGt4cnRubzFBYXY4dTZHUVN3ZXd2cVo5UjFKM3VRWDRNV1hzSFhIc2pwVndzVlp3VkM4Y2xpNDB6OFpIck5yMk8tajV3MkVYTVNqcEVRMVFOdS1PcnBVM1FZVkw5RFV0b1NKeDVkX3BlY3JqdElyaHZpYmFXVmpQdA?oc=5",
       "title": "‘Meriç ve Uzunköprü’nün geleceği tehlikede!’",
@@ -3165,6 +3156,17 @@
       "skipReason": "requires_original_photo",
       "source": "Batı Ekspres",
       "publishedAt": "2027-01-02T15:06:20.062Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-valiligi-vatandaslari-firtinaya-karsi-uyardi-232667",
+      "link": "https://www.batiekspres.com/edirne/edirne-valiligi-vatandaslari-firtinaya-karsi-uyardi-232667",
+      "title": "Edirne Valiliği Vatandaşları Fırtınaya Karşı Uyardı",
+      "cardTitle": "Edirne Valiliğinden Fırtına Uyarısı Tedbirli Olunması İstendi",
+      "snippet": "Edirne Valiliği, 3 Ocak Pazar günü gece saatlerinden itibaren Kuzey Ege’de etkili olması beklenen fırtınaya karşı vatandaşları uyardı. Edirn",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2027-01-02T16:05:58.970Z"
     }
   ],
   "usedImageHashes": [
@@ -3195,5 +3197,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2027-01-02T15:06:20.686Z"
+  "lastUpdated": "2027-01-02T16:05:59.491Z"
 }
