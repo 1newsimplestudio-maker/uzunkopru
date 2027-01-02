@@ -1,39 +1,6 @@
 {
   "published": [
     {
-      "key": "https://www.batiekspres.com/gundem/edirne-deki-okullara-eti-30-bisiklet-bagisladi-230900",
-      "link": "https://www.batiekspres.com/gundem/edirne-deki-okullara-eti-30-bisiklet-bagisladi-230900",
-      "title": "Edirne'deki Okullara ETİ 30 Bisiklet Bağışladı",
-      "cardTitle": "Edirne'deki Okullara 30 Bisiklet Bağışı",
-      "snippet": "ETİ Gıda Sanayi ve Ticaret A.Ş, Edirne'deki okullarda hareketli yaşamı teşvik etmek amacıyla 30 bisiklet bağışladı. Edirne İl Milli Eğitim M",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T11:06:29.693Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/edirne-haberler/dort-yani-acik-cadirlarda-ekmek-mucadelesi/107194",
-      "link": "https://www.edirneahval.com/edirne-haberler/dort-yani-acik-cadirlarda-ekmek-mucadelesi/107194",
-      "title": "Dört Yanı Açık Çadırlarda Ekmek Mücadelesi!",
-      "cardTitle": "Saraçlar'da Emekçi Kadınların Yağmur Altında Mücadelesi",
-      "snippet": "Edirne Saraçlar Caddesi’nde yılbaşı stantları açan emekçi kadınlar, yoğun yağmur ve soğuk havaya rağmen el emeği ürünlerini satmaya çalışıyo",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T11:06:39.517Z"
-    },
-    {
-      "key": "https://www.edirneahval.com/trakya-universitesi/trakya-universitesi-hastanesi-acil-servisi-yenilendi-yatak-kapasitesi-yuzde-76-artti/107193",
-      "link": "https://www.edirneahval.com/trakya-universitesi/trakya-universitesi-hastanesi-acil-servisi-yenilendi-yatak-kapasitesi-yuzde-76-artti/107193",
-      "title": "Trakya Üniversitesi Hastanesi Acil Servisi Yenilendi: Yatak Kapasitesi Yüzde 76 Arttı",
-      "cardTitle": "Trakya Üniversitesi Hastanesi Acil Servisi Yenilenen Yüzüyle Hizmete Giriyor",
-      "snippet": "Trakya Üniversitesi Hastanesi Acil Servisinde 12 bin metrekarelik alanda yürütülen yenileme ve güçlendirme çalışmaları tamamlandı.",
-      "visualMode": "custom_card",
-      "source": "Edirne Ahval",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T11:06:46.918Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEFoa25OUkNhMTFNbHFUZjRrX2p2U3hDOTlDU25wOUJoaEtTcVVsQ2JmR0lCMEh1YVBJVVBfZHRiV29MaGpBa2RJdGFqZDcwX3RXMjhyRmY0YkdHU25NZEJ5UmVJb1UyNkF2QUJrMFpPekM5MFlja0JiTmNoVThBa3o2RzlNai1M0gGMAUFVX3lxTFBHS3dqejlhN1BMVU93M2NuX2kzY05EWXMxaGxkWFE0MVNBeUoyLWdyZVlmQWIwMHYtMkJZRGREMm5KU1ZlelBjaEhEeGtSeHIycDhXeWtUOTlYcW44TTJlc25MT2xDUnduc2NCYTBMbEpmRi1jQkhTVDZYdHMyZ2xjX2JtbFpYQ2g3dTI5?oc=5",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEFoa25OUkNhMTFNbHFUZjRrX2p2U3hDOTlDU25wOUJoaEtTcVVsQ2JmR0lCMEh1YVBJVVBfZHRiV29MaGpBa2RJdGFqZDcwX3RXMjhyRmY0YkdHU25NZEJ5UmVJb1UyNkF2QUJrMFpPekM5MFlja0JiTmNoVThBa3o2RzlNai1M0gGMAUFVX3lxTFBHS3dqejlhN1BMVU93M2NuX2kzY05EWXMxaGxkWFE0MVNBeUoyLWdyZVlmQWIwMHYtMkJZRGREMm5KU1ZlelBjaEhEeGtSeHIycDhXeWtUOTlYcW44TTJlc25MT2xDUnduc2NCYTBMbEpmRi1jQkhTVDZYdHMyZ2xjX2JtbFpYQ2g3dTI5?oc=5",
       "title": "‘Meriç ve Uzunköprü’nün geleceği tehlikede!’",
@@ -3163,6 +3130,33 @@
       "skipReason": "too_short_stub",
       "source": "dikGAZETE.com",
       "publishedAt": "2027-01-02T00:06:02.964Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHAxd1N6SG1GTzM5QnhaNGVRRHJNTnZudUc5WXRUX0Q2ckoyQmo0V3ByOFJ5TENDb3owbVcyNGMxalhhRmowaGxyYm9NRU8wYTkwaVFSYURVcl83VDd5bUt5MWIwbU9ta2JNYlA3NlB5TXNxZWl1b3NCMkpNRWx5UlJWcEFJc0V1cGpDWXBBRWtfRW1EU2tMNGtQR0JxOGdnWFdXM3JXTG_SAVdBVV95cUxQaUM0T0RaZjliRF9PSTNsZjhOYzlVelFXUy1qYlVyUzhYbWRya3k2a053ZUZ5YlJYZHBNTW9ReFVIY0xybnRSbEZWbFBQS2d5bWVXX0taQ28?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHAxd1N6SG1GTzM5QnhaNGVRRHJNTnZudUc5WXRUX0Q2ckoyQmo0V3ByOFJ5TENDb3owbVcyNGMxalhhRmowaGxyYm9NRU8wYTkwaVFSYURVcl83VDd5bUt5MWIwbU9ta2JNYlA3NlB5TXNxZWl1b3NCMkpNRWx5UlJWcEFJc0V1cGpDWXBBRWtfRW1EU2tMNGtQR0JxOGdnWFdXM3JXTG_SAVdBVV95cUxQaUM0T0RaZjliRF9PSTNsZjhOYzlVelFXUy1qYlVyUzhYbWRya3k2a053ZUZ5YlJYZHBNTW9ReFVIY0xybnRSbEZWbFBQS2d5bWVXX0taQ28?oc=5",
+      "title": "Edirne Uzunköprü'de Motosikletin Şarampole Uçtuğu Kazada 2 Yaralı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Mersin Haber",
+      "publishedAt": "2027-01-02T01:05:55.409Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80NHBRd1c0TldKLS1lRmNoU3dkM0lvZ2lobDRZZ0ZNUnhNQXdpd1FZZnYyMUxrVXN0VDJhaDhVZFJUOGdYZ1JXVGpVSDFzX0gwenhpMkVsU2pTUmdMdE5DeFQ3bUZ5VGtWQXQ1a3UtdW9zV1pBM3pB0gGEAUFVX3lxTE16NDUxLTZBZzlxbDc3QnJZbTdKUld2LTF1Rm01NXpDaDg5dDNlZnA1ekxLYWVoLXh2bTEwS0dCX0tHNjBIMDdnZ0MzV3NEV1BqSkxJSTRxaUkwbVhVdVlHOE91MHUwVWlzc25pbHJHSUVkOXl1UFBlRWxRaHpvcjRXcEhLTw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80NHBRd1c0TldKLS1lRmNoU3dkM0lvZ2lobDRZZ0ZNUnhNQXdpd1FZZnYyMUxrVXN0VDJhaDhVZFJUOGdYZ1JXVGpVSDFzX0gwenhpMkVsU2pTUmdMdE5DeFQ3bUZ5VGtWQXQ1a3UtdW9zV1pBM3pB0gGEAUFVX3lxTE16NDUxLTZBZzlxbDc3QnJZbTdKUld2LTF1Rm01NXpDaDg5dDNlZnA1ekxLYWVoLXh2bTEwS0dCX0tHNjBIMDdnZ0MzV3NEV1BqSkxJSTRxaUkwbVhVdVlHOE91MHUwVWlzc25pbHJHSUVkOXl1UFBlRWxRaHpvcjRXcEhLTw?oc=5",
+      "title": "Uzunköprü'de Dört Ayrı Vefat!",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2027-01-02T01:05:55.409Z"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGQ1aURQMk0zTGFOaTJTNS01MVlZSzJIM21ZelE0Y0k3blA2QWVGS29DYU9NbnJBVXZHYkplRjBmLW5XNG5QZV9FQlNQbDJVYkpoejRaM3hLRkxISnJ6YTRkRE8wOV9OcUpNMUpMcW5XVzBVZVM1bkNZTmd3UkJjeVVlUFBPSGZ0Zkw2WE42ZTFjZlJ0cS1nZ1VvMkwtZkpuYzEtZGJpSmRNYy1OU1RR0gG8AUFVX3lxTFB4aEdIcVAxcGYwWHZYSVI2b1gxNFg0TjZPczNHWGdteGhjcmpIYkZhUXlZdGFUS082TTBLQlhtMlRUdmNvS3l3UEd5R1V0Q3V0M3ZCWWlKeGdhcERzWURJX3g3ajhSd0Y3NTJhdEZpVGJxbU1kTmVNc1BmSURGYXFqNUFWMF9Ic0pfa2RhOENQUjB6Nm9Ka25nSHJ2Y2MzanhCQjRFa01OSVpfMmpaMlNjRDJaMDFZV19JSkZQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGQ1aURQMk0zTGFOaTJTNS01MVlZSzJIM21ZelE0Y0k3blA2QWVGS29DYU9NbnJBVXZHYkplRjBmLW5XNG5QZV9FQlNQbDJVYkpoejRaM3hLRkxISnJ6YTRkRE8wOV9OcUpNMUpMcW5XVzBVZVM1bkNZTmd3UkJjeVVlUFBPSGZ0Zkw2WE42ZTFjZlJ0cS1nZ1VvMkwtZkpuYzEtZGJpSmRNYy1OU1RR0gG8AUFVX3lxTFB4aEdIcVAxcGYwWHZYSVI2b1gxNFg0TjZPczNHWGdteGhjcmpIYkZhUXlZdGFUS082TTBLQlhtMlRUdmNvS3l3UEd5R1V0Q3V0M3ZCWWlKeGdhcERzWURJX3g3ajhSd0Y3NTJhdEZpVGJxbU1kTmVNc1BmSURGYXFqNUFWMF9Ic0pfa2RhOENQUjB6Nm9Ka25nSHJ2Y2MzanhCQjRFa01OSVpfMmpaMlNjRDJaMDFZV19JSkZQ?oc=5",
+      "title": "Uzunköprü'den Acı Kayıp!Emekli Muhasebeci Nedim Onan Hayatını Kaybetti",
+      "cardTitle": "SKIPPED",
+      "skipReason": "too_short_stub",
+      "source": "Önadım Gazetesi",
+      "publishedAt": "2027-01-02T01:05:55.409Z"
     }
   ],
   "usedImageHashes": [
@@ -3193,5 +3187,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2027-01-02T00:06:03.393Z"
+  "lastUpdated": "2027-01-02T01:05:56.006Z"
 }
