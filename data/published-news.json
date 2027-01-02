@@ -1,59 +1,6 @@
 {
   "published": [
     {
-      "key": "6e0918b450eb6a01",
-      "link": "https://www.facebook.com/edirnetarimorman",
-      "title": "🌿 Kaymakam Adayı Emrecan Elmas’tan İl Müdürlüğümüze Ziyaret 🌾",
-      "cardTitle": "SKIPPED",
-      "skipReason": "routine_protocol_visit",
-      "source": "Edirne İl Tarım ve Orman Müdürlüğü",
-      "publishedAt": "2026-12-26T07:05:55.981Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/kesan-da-elektronik-atiklar-geri-donusume-kazandiriliyor-231008",
-      "link": "https://www.batiekspres.com/edirne/kesan-da-elektronik-atiklar-geri-donusume-kazandiriliyor-231008",
-      "title": "Keşan’da Elektronik Atıklar Geri Dönüşüme Kazandırılıyor",
-      "cardTitle": "Keşan'da Elektronik Atıklar Geri Dönüşüme Kazandırılıyor",
-      "snippet": "Keşan Belediyesi, elektronik atıkların çevreye zarar vermesini önlemek ve doğal kaynakların korunmasına katkı sağlamak amacıyla toplama çalı",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-26T07:06:03.407Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/cumartesi-pazari-gune-sakin-basladi-231050",
-      "link": "https://www.batiekspres.com/edirne/cumartesi-pazari-gune-sakin-basladi-231050",
-      "title": "Cumartesi Pazarı Güne Sakin Başladı",
-      "cardTitle": "Cumartesi Pazarı'nda Beklenen Yılbaşı Yoğunluğu Yaşanmadı",
-      "snippet": "Edirne’de her hafta cumartesi günü kurulan halk pazarı, yeni yıl öncesinde beklenen hareketliliğe ulaşamadı. Edirne’de cumartesi günleri kur",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-26T08:06:11.044Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirne-de-okul-sporlari-hentbol-yildiz-il-birinciligi-musabakalari-tamamlandi-231038",
-      "link": "https://www.batiekspres.com/edirne/edirne-de-okul-sporlari-hentbol-yildiz-il-birinciligi-musabakalari-tamamlandi-231038",
-      "title": "Edirne'de Okul Sporları Hentbol Yıldız İl Birinciliği Müsabakaları Tamamlandı",
-      "cardTitle": "Hentbol Yıldız İl Birinciliği Müsabakaları Sona Erdi",
-      "snippet": "Edirne'de Okul Sporları Hentbol Yıldız Kız-Erkek İl Birinciliği müsabakaları sona erdi. Edirne Gençlik ve Spor İl Müdürlüğünden yapılan açık",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-26T08:06:17.729Z"
-    },
-    {
-      "key": "https://www.batiekspres.com/edirne/edirneli-fotografci-ulgudur-den-yuzyillik-bakis-sunumu-231035",
-      "link": "https://www.batiekspres.com/edirne/edirneli-fotografci-ulgudur-den-yuzyillik-bakis-sunumu-231035",
-      "title": "Edirneli Fotoğrafçı Ülgüdür'den \"Yüzyıllık Bakış\" Sunumu",
-      "cardTitle": "Edirne'nin Tarihi Değişimi 'Yüzyıllık Bakış'ta Buluştu",
-      "snippet": "Edirne Fotoğraf Sanatı Derneği (EFOD) 45. Yıl Sunumları kapsamında fotoğrafçı Turhan Ülgüdür, \"Yüzyıllık Bakış\" başlıklı sunumda eski ve yen",
-      "visualMode": "custom_card",
-      "source": "Batı Ekspres",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-26T08:06:23.850Z"
-    },
-    {
       "key": "https://www.batiekspres.com/edirne/kaymakam-adayi-elmas-tan-edirne-il-tarim-mudurlugune-ziyaret-230996",
       "link": "https://www.batiekspres.com/edirne/kaymakam-adayi-elmas-tan-edirne-il-tarim-mudurlugune-ziyaret-230996",
       "title": "Kaymakam Adayı Elmas’tan Edirne İl Tarım Müdürlüğüne Ziyaret",
@@ -3171,6 +3118,53 @@
       "skipReason": "protocol_or_courtesy_visit",
       "source": "Batı Ekspres",
       "publishedAt": "2027-01-02T14:06:13.627Z"
+    },
+    {
+      "key": "3bf13da2292e2f84",
+      "link": "https://www.facebook.com/evalilik22",
+      "title": "Meteorolojik Uyarı ‼️",
+      "cardTitle": "SKIPPED",
+      "skipReason": "other_province",
+      "source": "Edirne Valiliği",
+      "publishedAt": "2027-01-02T15:06:02.172Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/tunca-nehri-ndeki-akis-hizinda-artis-232664",
+      "link": "https://www.batiekspres.com/edirne/tunca-nehri-ndeki-akis-hizinda-artis-232664",
+      "title": "Tunca Nehri’ndeki Akış Hızında Artış",
+      "cardTitle": "Tunca Nehri Debisinde Artış Yaşandı",
+      "snippet": "Edirne’den geçen Tunca Nehri debisi geçen aya göre artış gözlemleniyor. Tunca Nehri’nin debisi geçen ay ve 2026 yılı ocak ayı ile karşılaştı",
+      "visualMode": "custom_card",
+      "source": "Batı Ekspres",
+      "provider": "gemini:gemini-3.5-flash-lite",
+      "publishedAt": "2027-01-02T15:06:11.460Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/gundem/guler-meric-son-yolculuguna-ugurlandi-232661",
+      "link": "https://www.batiekspres.com/gundem/guler-meric-son-yolculuguna-ugurlandi-232661",
+      "title": "Güler Meriç Son Yolculuğuna Uğurlandı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "vefat_taziye",
+      "source": "Batı Ekspres",
+      "publishedAt": "2027-01-02T15:06:14.218Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/yeni-parti-den-havsa-koylerinde-uye-calismasi-232658",
+      "link": "https://www.batiekspres.com/edirne/yeni-parti-den-havsa-koylerinde-uye-calismasi-232658",
+      "title": "YENİ Parti’den Havsa Köylerinde Üye Çalışması",
+      "cardTitle": "SKIPPED",
+      "skipReason": "partisan_propaganda_or_attack",
+      "source": "Batı Ekspres",
+      "publishedAt": "2027-01-02T15:06:19.740Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/edirne-nin-renkli-depolari-232652",
+      "link": "https://www.batiekspres.com/edirne/edirne-nin-renkli-depolari-232652",
+      "title": "Edirne’nin Renkli Depoları",
+      "cardTitle": "SKIPPED",
+      "skipReason": "requires_original_photo",
+      "source": "Batı Ekspres",
+      "publishedAt": "2027-01-02T15:06:20.062Z"
     }
   ],
   "usedImageHashes": [
@@ -3201,5 +3195,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2027-01-02T14:06:14.484Z"
+  "lastUpdated": "2027-01-02T15:06:20.686Z"
 }
