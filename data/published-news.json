@@ -1,15 +1,6 @@
 {
   "published": [
     {
-      "key": "https://hudutgazetesi.com/spor/salda-devre-molasi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=salda-devre-molasi",
-      "link": "https://hudutgazetesi.com/spor/salda-devre-molasi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=salda-devre-molasi",
-      "title": "SAL’da devre molası",
-      "cardTitle": "SKIPPED",
-      "skipReason": "handled_by_dedicated_module",
-      "source": "Hudut Gazetesi",
-      "publishedAt": "2026-12-26T04:06:23.780Z"
-    },
-    {
       "key": "https://hudutgazetesi.com/spor/1-amatorde-erteleme-maci-kircasalihte/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=1-amatorde-erteleme-maci-kircasalihte",
       "link": "https://hudutgazetesi.com/spor/1-amatorde-erteleme-maci-kircasalihte/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=1-amatorde-erteleme-maci-kircasalihte",
       "title": "1.Amatör’de erteleme maçı Kırcasalih’te",
@@ -3169,6 +3160,15 @@
       "skipReason": "partisan_propaganda_or_attack",
       "source": "Batı Ekspres",
       "publishedAt": "2027-01-02T12:06:16.043Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/nku-rektoru-sahin-den-etso-ya-ziyaret-232622",
+      "link": "https://www.batiekspres.com/edirne/nku-rektoru-sahin-den-etso-ya-ziyaret-232622",
+      "title": "NKÜ Rektörü Şahin’den ETSO’ya ziyaret",
+      "cardTitle": "SKIPPED",
+      "skipReason": "incomplete_5n1k",
+      "source": "Batı Ekspres",
+      "publishedAt": "2027-01-02T13:06:09.275Z"
     }
   ],
   "usedImageHashes": [
@@ -3199,5 +3199,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2027-01-02T12:06:16.494Z"
+  "lastUpdated": "2027-01-02T13:06:09.929Z"
 }
