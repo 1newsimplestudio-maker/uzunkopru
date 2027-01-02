@@ -1,35 +1,6 @@
 {
   "published": [
     {
-      "key": "4fe8bf5b03f05009",
-      "link": "https://www.facebook.com/evalilik22",
-      "title": "Valimiz Ahmet Karakaya, Edirne Merkez Mahalle Muhtarlarıyla Bir Araya Geldi",
-      "cardTitle": "Vali Karakaya Muhtarlarla Toplantıda Buluştu",
-      "snippet": "Valimiz Ahmet Karakaya, Edirne Merkez Mahalle Muhtarlarıyla Bir Araya Geldi Valimiz Ahmet Karakaya, Edirne merkez mahalle muhtarlarıyla tanı",
-      "visualMode": "custom_card",
-      "source": "Edirne Valiliği",
-      "provider": "gemini:gemini-3.5-flash-lite",
-      "publishedAt": "2026-12-25T23:06:08.009Z"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUNTN2VaLXM2bUVxYm9NZDVrZnJiemd3S3gyNlFOeDcwT3hydnZSZ0hQSGd2SUZSYm5GQ1F5VnAtdV9ldnlqa2hGWHhQVGVPRWFHZWZLZENmSXBaSl9TSzc5MDYyNTRFQUEzbEIyN19LdFRBY2Jla2JTVUwyNnFlLVBRSERUM3VDbmxzVF9xdzMwREdGeEI2dzA5eGl4WVVWYktaNUlSdklSMFJfaUN2Yy1JeHREUHRfdGU40gHIAUFVX3lxTE5ZSDk5Q3VGS2pFVktsdmNiNTRZNGJINXpKYUh1Wk9DaHNyYmpEY183YW9mQURBaGxoWVRsMHdoak1OYktvWkxVWU9yNGQxLTl1dE9la2EyMy1mX3JfSHlRSEd6cUYtYUtTQVgyVHZmZXJzVVNzVU9MYVdCaHd1bUlnSHpuYmpubG9GaG5rNDRhTmxJOXhSbno2eDRIcEtqTnZtemVZOEttdEsxakI1eUhKOFl0RTR6UGpIckcybG9lN2tiUUZDUlhX?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUNTN2VaLXM2bUVxYm9NZDVrZnJiemd3S3gyNlFOeDcwT3hydnZSZ0hQSGd2SUZSYm5GQ1F5VnAtdV9ldnlqa2hGWHhQVGVPRWFHZWZLZENmSXBaSl9TSzc5MDYyNTRFQUEzbEIyN19LdFRBY2Jla2JTVUwyNnFlLVBRSERUM3VDbmxzVF9xdzMwREdGeEI2dzA5eGl4WVVWYktaNUlSdklSMFJfaUN2Yy1JeHREUHRfdGU40gHIAUFVX3lxTE5ZSDk5Q3VGS2pFVktsdmNiNTRZNGJINXpKYUh1Wk9DaHNyYmpEY183YW9mQURBaGxoWVRsMHdoak1OYktvWkxVWU9yNGQxLTl1dE9la2EyMy1mX3JfSHlRSEd6cUYtYUtTQVgyVHZmZXJzVVNzVU9MYVdCaHd1bUlnSHpuYmpubG9GaG5rNDRhTmxJOXhSbno2eDRIcEtqTnZtemVZOEttdEsxakI1eUhKOFl0RTR6UGpIckcybG9lN2tiUUZDUlhX?oc=5",
-      "title": "Uzunköprü'de Şok Dolandırıcılık! Arkadaşının Sesini Taklit Edip Parasını Aldılar",
-      "cardTitle": "SKIPPED",
-      "skipReason": "too_short_stub",
-      "source": "Önadım Gazetesi",
-      "publishedAt": "2026-12-26T00:06:25.226Z"
-    },
-    {
-      "key": "a3c1d5f5bb2c61e0",
-      "link": "https://www.facebook.com/trakyauniversitesirektorlugu",
-      "title": "MEHMET RUŞEN ERKURT ORTAOKULU ÖĞRENCİLERİ TRAKYA ÜNİVERSİTESİ KÜTÜPHANESİNİ ZİYARET ETTİ",
-      "cardTitle": "SKIPPED",
-      "skipReason": "duplicate",
-      "source": "Trakya Üniversitesi",
-      "publishedAt": "2026-12-26T00:06:37.493Z"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3g2eDI4VWV3Z0tSTHdEUEJYN0lWSzV3N3dFeHN3Wmh4MEk3TER0NTI1R2VHdnZhRXFiV09RU0l3TlVDRkFhMzVkbWFRSUh0eW9XenJVdmVmM3ZyRGFlZTJrS3R1aWFhMFlVMWtHRkhRaEZaOFRUMXNYWDZfaGhzOFljVnVUd0l0a2ZvWG1kVklmUjNLRDFkUndHT0N5aExGOGZMOGoyOEpfNDhUWjlaUURLa9IBwAFBVV95cUxOWVJBbHpyODdFUU1XU1JNTHZzSG9yYmZvMzBHTU1YVVpfM0FxaC1SUkVmQTRlbG9qcW8yRFFLSFJaY2REQVBvV3p3d2ZEQXlNQjlSc2I2V0ZqalRZLTlQTEp0NzZaVXoyTFlZb3RNd2tRTDlpdTlrZE9LSXNHQXd4UmN6SEVWS1pCTENYS3ozS040ZUs4X1ZnVndEVE00M05pMy1vQWNpWmJ2VlB4MlBldWU5c05KVHZTU0gwa3h2aFQ?oc=5",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3g2eDI4VWV3Z0tSTHdEUEJYN0lWSzV3N3dFeHN3Wmh4MEk3TER0NTI1R2VHdnZhRXFiV09RU0l3TlVDRkFhMzVkbWFRSUh0eW9XenJVdmVmM3ZyRGFlZTJrS3R1aWFhMFlVMWtHRkhRaEZaOFRUMXNYWDZfaGhzOFljVnVUd0l0a2ZvWG1kVklmUjNLRDFkUndHT0N5aExGOGZMOGoyOEpfNDhUWjlaUURLa9IBwAFBVV95cUxOWVJBbHpyODdFUU1XU1JNTHZzSG9yYmZvMzBHTU1YVVpfM0FxaC1SUkVmQTRlbG9qcW8yRFFLSFJaY2REQVBvV3p3d2ZEQXlNQjlSc2I2V0ZqalRZLTlQTEp0NzZaVXoyTFlZb3RNd2tRTDlpdTlrZE9LSXNHQXd4UmN6SEVWS1pCTENYS3ozS040ZUs4X1ZnVndEVE00M05pMy1vQWNpWmJ2VlB4MlBldWU5c05KVHZTU0gwa3h2aFQ?oc=5",
       "title": "Uzunköprü Yeniköy Muhtarından Doğalgaz Müjdesi \"Martta İlk Kazma Vurulacak!\"",
@@ -3163,6 +3134,33 @@
       "skipReason": "protocol_or_empty_visit",
       "source": "Batı Ekspres",
       "publishedAt": "2027-01-02T10:06:10.345Z"
+    },
+    {
+      "key": "https://www.batiekspres.com/edirne/aksal-dan-nureddin-nebati-ye-bassagligi-mesaji-232595",
+      "link": "https://www.batiekspres.com/edirne/aksal-dan-nureddin-nebati-ye-bassagligi-mesaji-232595",
+      "title": "Aksal’dan Nureddin Nebati’ye Başsağlığı Mesajı",
+      "cardTitle": "SKIPPED",
+      "skipReason": "taziye_ve_bireysel_mesaj",
+      "source": "Batı Ekspres",
+      "publishedAt": "2027-01-02T11:05:56.767Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/kadem-edirne-temsilcisi-ekrikayadan-yesilaya-ziyaret/206830",
+      "link": "https://edirnesonhaber.com/kadem-edirne-temsilcisi-ekrikayadan-yesilaya-ziyaret/206830",
+      "title": "KADEM Edirne Temsilcisi Ekrikaya'dan Yeşilay'a ziyaret",
+      "cardTitle": "SKIPPED",
+      "skipReason": "importance_too_low",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2027-01-02T11:05:59.058Z"
+    },
+    {
+      "key": "https://edirnesonhaber.com/edirnede-asayis-5/206817",
+      "link": "https://edirnesonhaber.com/edirnede-asayis-5/206817",
+      "title": "Edirne'de asayiş",
+      "cardTitle": "SKIPPED",
+      "skipReason": "duplicate",
+      "source": "Edirne Sonhaber",
+      "publishedAt": "2027-01-02T11:06:01.471Z"
     }
   ],
   "usedImageHashes": [
@@ -3193,5 +3191,5 @@
     "fb:983041799_18229065721340446_7358959945020217109_n.jpg",
     "fb:972858818_18229065712340446_5264488499569039222_n.jpg"
   ],
-  "lastUpdated": "2027-01-02T10:06:11.208Z"
+  "lastUpdated": "2027-01-02T11:06:02.082Z"
 }
